@@ -1,0 +1,74 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETH WALLENCH 35          400IM     LV    10-99  CUMB   7:11.28
+BETH WALLENCH 35          25Free    LV    10-99  CUMB     14.56
+BETH WALLENCH 35          200Free   LV    10-99  CUMB   2:52.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIA GANE 38             25Fly     LV    01-00  LGVY     16.81
+JULIA GANE 38             25Free    LV    10-99  CUMB     13.59
+JULIA GANE 38             50Free    LV    11-99  GRBG     30.77
+JULIA GANE 38             100Free   LV    01-00  LGVY   1:10.25
+JULIA GANE 38             500Free   LV    01-00  LGVY   7:41.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM PHILLIPS 41           25Back    LV    11-99  GRBG     19.44
+KIM PHILLIPS 41           50Brst    LV    11-99  GRBG     47.22
+KIM PHILLIPS 41           50Free    LV    11-99  GRBG     38.43
+KIM PHILLIPS 41           100Free   LV    01-00  LGVY   1:37.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MAUREEN GAUL 40           25Back    LV    01-00  LGVY     20.13
+MAUREEN GAUL 40           50Brst    LV    01-00  LGVY     46.00
+MAUREEN GAUL 40           50Free    LV    01-00  LGVY     35.25
+MAUREEN GAUL 40           100Free   LV    01-00  LGVY   1:17.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATTY RENNELS 46          50Brst    LV    01-00  LGVY     50.13
+PATTY RENNELS 46          25Fly     LV    01-00  LGVY     18.94
+PATTY RENNELS 46          50Free    LV    01-00  LGVY     40.63
+PATTY RENNELS 46          100Free   LV    01-00  LGVY   1:27.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANCOIS DARY 36          50Brst    LV    01-00  LGVY     40.03
+FRANCOIS DARY 36          100Brst   LV    01-00  LGVY   1:30.82
+FRANCOIS DARY 36          25Fly     LV    11-99  GRBG     17.48
+FRANCOIS DARY 36          500Free   LV    01-00  LGVY   9:23.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NED CAUGHEY 48            50Back    LV    10-99  CUMB     38.70
+NED CAUGHEY 48            200Back   LV    09-99  SEWY   3:36.56
+NED CAUGHEY 48            50Brst    LV    01-00  LGVY     39.50
+NED CAUGHEY 48            100Brst   LV    09-99  SEWY   1:35.97
+NED CAUGHEY 48            50Fly     LV    10-99  CUMB     36.15
+NED CAUGHEY 48            200Fly    LV    01-00  LGVY   3:48.35
+NED CAUGHEY 48            100IM     LV    10-99  CUMB   1:28.37
+NED CAUGHEY 48            200IM     LV    09-99  SEWY   3:24.68
+NED CAUGHEY 48            400IM     LV    10-99  CUMB   7:25.83
+NED CAUGHEY 48            50Free    LV    01-00  LGVY     28.78
+NED CAUGHEY 48            100Free   LV    09-99  SEWY   1:10.49
+NED CAUGHEY 48            500Free   LV    01-00  LGVY   7:54.47
+NED CAUGHEY 48            1650Free  LV    02-00  MAIL  30:27.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARRY TUSCANO 48          200IM     LV    01-00  LGVY   2:57.50
+BARRY TUSCANO 48          50Free    LV    01-00  LGVY     30.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB PESCATORE 50          25Back    LV    11-99  GRBG     21.75
+BOB PESCATORE 50          50Back    LV    10-99  CUMB     48.43
+BOB PESCATORE 50          25Brst    LV    10-99  CUMB     18.32
+BOB PESCATORE 50          50Brst    LV    11-99  GRBG     44.35
+BOB PESCATORE 50          100Brst   LV    01-00  LGVY   1:44.34
+BOB PESCATORE 50          25Free    LV    10-99  CUMB     14.78
+BOB PESCATORE 50          50Free    LV    11-99  GRBG     34.65
+BOB PESCATORE 50          100Free   LV    01-00  LGVY   1:19.00

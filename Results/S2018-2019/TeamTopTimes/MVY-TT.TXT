@@ -1,0 +1,102 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELIZABETH SPROWLS 24      50Back    MVY   11/18  GRBG     33.29
+ELIZABETH SPROWLS 24      100Back   MVY   11/18  GRBG   1:11.32
+ELIZABETH SPROWLS 24      200Brst   MVY   11/18  GRBG   2:58.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY DUNAY 33              25Back    MVY   10/18  CRAN     19.50
+AMY DUNAY 33              50Back    MVY   11/18  GRBG     41.27
+AMY DUNAY 33              100Back   MVY   11/18  GRBG   1:28.34
+AMY DUNAY 33              50Fly     MVY   11/18  GRBG     37.46
+AMY DUNAY 33              100IM     MVY   09/18  BFY    1:26.25
+AMY DUNAY 33              50Free    MVY   10/18  CRAN     32.82
+AMY DUNAY 33              100Free   MVY   10/18  CRAN   1:14.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARCY SARBER 46           25Brst    MVY   01/19  GROV     21.09
+MARCY SARBER 46           50Brst    MVY   02/19  FRNK     49.53
+MARCY SARBER 46           100Brst   MVY   02/19  AVY    1:50.50
+MARCY SARBER 46           200Brst   MVY   04/19  SPIR   3:48.36
+MARCY SARBER 46           25Fly     MVY   02/19  AVY      24.64
+MARCY SARBER 46           100IM     MVY   11/18  EDIN   1:51.64
+MARCY SARBER 46           25Free    MVY   09/18  BFY      18.69
+MARCY SARBER 46           50Free    MVY   12/18  SEWY     42.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELSIE REEBY 78            25Back    MVY   12/18  SEWY     41.81
+ELSIE REEBY 78            50Back    MVY   01/19  GROV   1:30.82
+ELSIE REEBY 78            25Brst    MVY   11/18  GRBG     39.18
+ELSIE REEBY 78            50Brst    MVY   10/18  CRAN   1:24.70
+ELSIE REEBY 78            25Fly     MVY   12/18  SEWY     51.53
+ELSIE REEBY 78            50Fly     MVY   11/18  EDIN   1:55.22
+ELSIE REEBY 78            100IM     MVY   09/18  BFY    3:15.25
+ELSIE REEBY 78            25Free    MVY   11/18  GRBG     30.62
+ELSIE REEBY 78            50Free    MVY   02/19  AVY    1:13.38
+ELSIE REEBY 78            100Free   MVY   10/18  CRAN   2:33.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN JACKSON 48           50Brst    MVY   10/18  CRAN   1:01.98
+JOHN JACKSON 48           50Free    MVY   10/18  CRAN     45.06
+JOHN JACKSON 48           100Free   MVY   10/18  CRAN   1:42.16
+JOHN JACKSON 48           500Free   MVY   10/18  CRAN  10:40.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK STAFFEN 53          25Back    MVY   10/18  CRAN     30.07
+FRANK STAFFEN 53          50Back    MVY   11/18  GRBG   1:12.09
+FRANK STAFFEN 53          25Brst    MVY   09/18  BFY      22.43
+FRANK STAFFEN 53          50Brst    MVY   12/18  SEWY     51.58
+FRANK STAFFEN 53          25Fly     MVY   12/18  SEWY     19.48
+FRANK STAFFEN 53          50Fly     MVY   09/18  BFY      59.75
+FRANK STAFFEN 53          25Free    MVY   09/18  BFY      18.00
+FRANK STAFFEN 53          50Free    MVY   12/18  SEWY     41.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIEL ROSSI 59           25Brst    MVY   11/18  GRBG     23.12
+DANIEL ROSSI 59           50Brst    MVY   12/18  SEWY     53.11
+DANIEL ROSSI 59           100Brst   MVY   12/18  SEWY   1:58.18
+DANIEL ROSSI 59           200Brst   MVY   11/18  GRBG   4:16.52
+DANIEL ROSSI 59           25Free    MVY   11/18  GRBG     18.07
+DANIEL ROSSI 59           50Free    MVY   10/18  CRAN     43.84
+DANIEL ROSSI 59           100Free   MVY   10/18  CRAN   1:43.85
+DANIEL ROSSI 59           200Free   MVY   11/18  GRBG   4:07.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK WESLAGER 62          25Back    MVY   10/18  CRAN     19.79
+RICK WESLAGER 62          50Back    MVY   11/18  GRBG     45.05
+RICK WESLAGER 62          25Brst    MVY   11/18  GRBG     22.76
+RICK WESLAGER 62          50Brst    MVY   10/18  CRAN     54.75
+RICK WESLAGER 62          25Fly     MVY   10/18  CRAN     19.35
+RICK WESLAGER 62          50Fly     MVY   09/18  BFY      48.28
+RICK WESLAGER 62          25Free    MVY   09/18  BFY      15.03
+RICK WESLAGER 62          50Free    MVY   10/18  CRAN     35.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL GENNARO 65           25Back    MVY   10/18  CRAN     32.78
+PHIL GENNARO 65           50Back    MVY   09/18  BFY    1:24.09
+PHIL GENNARO 65           25Brst    MVY   11/18  GRBG     45.32
+PHIL GENNARO 65           50Brst    MVY   10/18  CRAN   1:51.62
+PHIL GENNARO 65           25Fly     MVY   10/18  CRAN     39.13
+PHIL GENNARO 65           50Fly     MVY   09/18  BFY    1:45.25
+PHIL GENNARO 65           25Free    MVY   09/18  BFY      24.59
+PHIL GENNARO 65           50Free    MVY   10/18  CRAN     59.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EDWARD BISHOP 78          50Back    MVY   11/18  GRBG     47.11
+EDWARD BISHOP 78          25Brst    MVY   01/19  GROV     20.19
+EDWARD BISHOP 78          50Brst    MVY   10/18  CRAN     48.22
+EDWARD BISHOP 78          100Brst   MVY   10/18  CRAN   1:44.84
+EDWARD BISHOP 78          200Brst   MVY   11/18  GRBG   3:53.28
+EDWARD BISHOP 78          25Free    MVY   09/18  BFY      15.62
+EDWARD BISHOP 78          50Free    MVY   10/18  CRAN     36.55
+EDWARD BISHOP 78          100Free   MVY   10/18  CRAN   1:26.60

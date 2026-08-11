@@ -1,0 +1,42 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+VANESSA JOHNSON 23        100Back   CLFD  02/12  CLFD   1:40.17
+VANESSA JOHNSON 23        50Brst    CLFD  11/11  GRBG     50.20
+VANESSA JOHNSON 23        100Fly    CLFD  02/12  CLFD   1:56.52
+VANESSA JOHNSON 23        200Fly    CLFD  11/11  GRBG   4:15.04
+VANESSA JOHNSON 23        100IM     CLFD  02/12  CLFD   1:30.65
+VANESSA JOHNSON 23        50Free    CLFD  11/11  GRBG     34.65
+VANESSA JOHNSON 23        100Free   CLFD  11/11  GRBG   1:15.74
+VANESSA JOHNSON 23        1650Free  CLFD  03/12  MAIL  30:12.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM QUICK 40              50Brst    CLFD  03/12  DUQN     51.79
+JIM QUICK 40              100Brst   CLFD  03/12  DUQN   2:00.73
+JIM QUICK 40              200Brst   CLFD  02/12  CRAN   4:40.98
+JIM QUICK 40              100IM     CLFD  02/12  CRAN   1:56.38
+JIM QUICK 40              50Free    CLFD  03/12  DUQN     37.44
+JIM QUICK 40              100Free   CLFD  03/12  DUQN   1:38.95
+JIM QUICK 40              200Free   CLFD  02/12  CRAN   4:03.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 50          50Back    CLFD  10/11  HLBG     42.06
+MARK KUCHERER 50          100Back   CLFD  02/12  CLFD   1:23.40
+MARK KUCHERER 50          200Back   CLFD  01/12  GROV   2:58.44
+MARK KUCHERER 50          50Brst    CLFD  11/11  ERIE     45.02
+MARK KUCHERER 50          100Brst   CLFD  11/11  GRBG   1:36.19
+MARK KUCHERER 50          200Brst   CLFD  02/12  CRAN   3:21.61
+MARK KUCHERER 50          50Fly     CLFD  10/11  JMST     36.34
+MARK KUCHERER 50          100Fly    CLFD  12/11  SEWY   1:32.62
+MARK KUCHERER 50          200Fly    CLFD  11/11  GRBG   3:08.84
+MARK KUCHERER 50          100IM     CLFD  10/11  HLBG   1:29.03
+MARK KUCHERER 50          200IM     CLFD  01/12  GROV   2:56.44
+MARK KUCHERER 50          400IM     CLFD  02/12  CLFD   6:22.96
+MARK KUCHERER 50          50Free    CLFD  11/11  GRBG     32.46
+MARK KUCHERER 50          100Free   CLFD  04/12  CLAR   1:18.08
+MARK KUCHERER 50          200Free   CLFD  02/12  CLFD   2:31.01
+MARK KUCHERER 50          500Free   CLFD  11/11  GRBG   6:38.16
+MARK KUCHERER 50          1000Free  CLFD  04/12  CLAR  14:06.73
+MARK KUCHERER 50          1650Free  CLFD  03/12  MAIL  23:25.19

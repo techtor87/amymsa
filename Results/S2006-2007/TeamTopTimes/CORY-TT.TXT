@@ -1,0 +1,20 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN MATTESON 38          25Brst    CORY  11/06  ERIE     27.45
+JOHN MATTESON 38          25Free    CORY  11/06  ERIE     15.58
+JOHN MATTESON 38          50Free    CORY  10/06  JMST     35.75
+JOHN MATTESON 38          100Free   CORY  12/06  ALGC   1:11.12
+JOHN MATTESON 38          200Free   CORY  11/06  ERIE   3:13.03
+JOHN MATTESON 38          500Free   CORY  10/06  JMST   9:09.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 60          25Brst    CORY  04/07  CLAR     17.17
+JACK MCINTYRE 60          50Brst    CORY  10/06  JMST     38.26
+JACK MCINTYRE 60          100Brst   CORY  04/07  CLAR   1:30.68
+JACK MCINTYRE 60          200Brst   CORY  04/07  CLAR   3:41.46
+JACK MCINTYRE 60          25Fly     CORY  04/07  CLAR     17.15
+JACK MCINTYRE 60          50Fly     CORY  04/07  CLAR     40.62
+JACK MCINTYRE 60          100Fly    CORY  04/07  CLAR   1:35.85
+JACK MCINTYRE 60          100IM     CORY  01/07  GROV   1:36.73

@@ -1,0 +1,10 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE LUKACH 30            50Brst    CORY  04-01  CLAR     47.17
+MIKE LUKACH 30            100Brst   CORY  04-01  CLAR   1:42.12
+MIKE LUKACH 30            25Fly     CORY  02-01  CMU      18.25
+MIKE LUKACH 30            50Fly     UNKN  01-01  MEAD     26.22
+MIKE LUKACH 30            50Free    CORY  04-01  CLAR     39.22
+MIKE LUKACH 30            100Free   CORY  02-01  BRAD   1:39.35
+MIKE LUKACH 30            500Free   CORY  04-01  CLAR  10:50.42

@@ -1,0 +1,189 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTEN MCKNIGHT 25       50Back    BFY   12/15  SEWY     32.44
+KRISTEN MCKNIGHT 25       100Back   BFY   12/15  SEWY   1:09.16
+KRISTEN MCKNIGHT 25       100IM     BFY   12/15  SEWY   1:13.49
+KRISTEN MCKNIGHT 25       200Free   BFY   12/15  SEWY   2:23.70
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEATHER FISHER 41         25Back    BFY   03/16  FRNK     17.01
+HEATHER FISHER 41         50Back    BFY   12/15  SEWY     36.72
+HEATHER FISHER 41         100Back   BFY   12/15  SEWY   1:17.32
+HEATHER FISHER 41         200Back   BFY   03/16  FRNK   2:42.36
+HEATHER FISHER 41         25Brst    BFY   10/15  GRBG     15.97
+HEATHER FISHER 41         50Brst    BFY   04/16  SPIR     34.09
+HEATHER FISHER 41         100Brst   BFY   04/16  SPIR   1:15.80
+HEATHER FISHER 41         200Brst   BFY   12/15  SEWY   2:58.18
+HEATHER FISHER 41         25Fly     BFY   09/15  BFY      13.31
+HEATHER FISHER 41         50Fly     BFY   04/16  SPIR     28.85
+HEATHER FISHER 41         100Fly    BFY   04/16  SPIR   1:05.48
+HEATHER FISHER 41         200Fly    BFY   01/16  GROV   2:55.13
+HEATHER FISHER 41         100IM     BFY   02/16  CRAN   1:11.61
+HEATHER FISHER 41         200IM     BFY   04/16  SPIR   2:28.35
+HEATHER FISHER 41         400IM     BFY   04/16  SPIR   5:17.62
+HEATHER FISHER 41         50Free    BFY   03/16  FRNK     28.69
+HEATHER FISHER 41         100Free   BFY   04/16  SPIR     59.21
+HEATHER FISHER 41         200Free   BFY   02/16  CRAN   2:19.93
+HEATHER FISHER 41         500Free   BFY   09/15  BFY    6:25.11
+HEATHER FISHER 41         1650Free  BFY   03/16  03/16 22:28.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+REBECCA BERTY 41          25Back    BFY   09/15  BFY      16.47
+REBECCA BERTY 41          50Brst    BFY   09/15  BFY      38.43
+REBECCA BERTY 41          50Free    BFY   09/15  BFY      27.97
+REBECCA BERTY 41          100Free   BFY   09/15  BFY    1:02.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTI NERONI 48         50Back    BFY   02/16  CRAN     53.30
+CHRISTI NERONI 48         25Brst    BFY   02/16  CRAN     22.61
+CHRISTI NERONI 48         25Free    BFY   02/16  CRAN     18.85
+CHRISTI NERONI 48         50Free    BFY   09/15  BFY      43.69
+CHRISTI NERONI 48         100Free   BFY   09/15  BFY    1:34.97
+CHRISTI NERONI 48         200Free   BFY   02/16  CRAN   3:24.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANINE SCHULIGER 54       25Back    BFY   11/15  GRBG     18.15
+JANINE SCHULIGER 54       50Back    BFY   10/15  GRBG     39.48
+JANINE SCHULIGER 54       100Back   BFY   04/16  SPIR   1:18.11
+JANINE SCHULIGER 54       200Back   BFY   11/15  GRBG   3:11.02
+JANINE SCHULIGER 54       25Brst    BFY   10/15  GRBG     20.03
+JANINE SCHULIGER 54       50Brst    BFY   01/16  DUQN     40.37
+JANINE SCHULIGER 54       100Brst   BFY   04/16  SPIR   1:25.40
+JANINE SCHULIGER 54       200Brst   BFY   10/15  GRBG   3:18.13
+JANINE SCHULIGER 54       50Fly     BFY   12/15  SEWY     39.10
+JANINE SCHULIGER 54       100Fly    BFY   02/16  CRAN   1:25.71
+JANINE SCHULIGER 54       200Fly    BFY   01/16  DUQN   3:21.54
+JANINE SCHULIGER 54       100IM     BFY   04/16  SPIR   1:16.49
+JANINE SCHULIGER 54       200IM     BFY   04/16  SPIR   2:44.26
+JANINE SCHULIGER 54       400IM     BFY   04/16  SPIR   5:51.71
+JANINE SCHULIGER 54       25Free    BFY   12/15  SEWY     14.30
+JANINE SCHULIGER 54       50Free    BFY   03/16  FRNK     30.51
+JANINE SCHULIGER 54       100Free   BFY   04/16  SPIR   1:05.83
+JANINE SCHULIGER 54       200Free   BFY   04/16  SPIR   2:22.47
+JANINE SCHULIGER 54       500Free   BFY   09/15  BFY    7:00.11
+JANINE SCHULIGER 54       1650Free  BFY   03/16  03/16 23:19.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ROWAN 59             25Back    BFY   04/16  SPIR     16.76
+JEAN ROWAN 59             50Back    BFY   04/16  SPIR     35.81
+JEAN ROWAN 59             25Brst    BFY   12/15  SEWY     16.15
+JEAN ROWAN 59             50Brst    BFY   04/16  SPIR     39.50
+JEAN ROWAN 59             100Brst   BFY   04/16  SPIR   1:26.65
+JEAN ROWAN 59             200Brst   BFY   12/15  SEWY   3:10.91
+JEAN ROWAN 59             25Fly     BFY   04/16  SPIR     15.33
+JEAN ROWAN 59             50Fly     BFY   04/16  SPIR     36.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUE MITTERMEIER 58        50Free    BFY   09/15  BFY      30.83
+SUE MITTERMEIER 58        100Free   BFY   09/15  BFY    1:08.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL BERTY 42          25Back    BFY   09/15  BFY      15.47
+MICHAEL BERTY 42          50Brst    BFY   09/15  BFY      34.87
+MICHAEL BERTY 42          50Free    BFY   09/15  BFY      26.09
+MICHAEL BERTY 42          100Free   BFY   09/15  BFY      59.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN FISHER 41            25Back    BFY   03/16  FRNK     15.45
+JOHN FISHER 41            200Back   BFY   01/16  DUQN   2:41.26
+JOHN FISHER 41            25Fly     BFY   01/16  GROV     12.99
+JOHN FISHER 41            50Fly     BFY   02/16  CRAN     29.08
+JOHN FISHER 41            100IM     BFY   12/15  SEWY   1:08.18
+JOHN FISHER 41            200IM     BFY   11/15  GRBG   2:42.41
+JOHN FISHER 41            25Free    BFY   12/15  SEWY     10.64
+JOHN FISHER 41            50Free    BFY   09/15  BFY      25.53
+JOHN FISHER 41            100Free   BFY   04/16  SPIR     55.98
+JOHN FISHER 41            200Free   BFY   04/16  SPIR   2:07.79
+JOHN FISHER 41            500Free   BFY   04/16  SPIR   5:56.47
+JOHN FISHER 41            1000Free  BFY   04/16  SPIR  12:57.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED CHOW 49                200Brst   BFY   10/15  GRBG   2:50.11
+ED CHOW 49                200Free   BFY   10/15  GRBG   2:24.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM JENSEN 54             25Back    BFY   09/15  BFY      15.34
+JIM JENSEN 54             200Back   BFY   09/15  BFY    2:45.56
+JIM JENSEN 54             25Fly     BFY   09/15  BFY      13.78
+JIM JENSEN 54             100Free   BFY   09/15  BFY    1:02.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN TOBIN 50              25Back    BFY   11/15  GRBG     16.62
+DAN TOBIN 50              50Back    BFY   12/15  SEWY     36.71
+DAN TOBIN 50              100Back   BFY   02/16  CRAN   1:17.25
+DAN TOBIN 50              200Back   BFY   11/15  GRBG   2:50.04
+DAN TOBIN 50              50Brst    BFY   11/15  GRBG     37.63
+DAN TOBIN 50              100Brst   BFY   11/15  GRBG   1:20.00
+DAN TOBIN 50              200Brst   BFY   02/16  CRAN   2:56.97
+DAN TOBIN 50              25Fly     BFY   04/16  SPIR     13.28
+DAN TOBIN 50              50Fly     BFY   12/15  SEWY     31.32
+DAN TOBIN 50              100Fly    BFY   02/16  CRAN   1:15.39
+DAN TOBIN 50              200Fly    BFY   04/16  SPIR   2:43.00
+DAN TOBIN 50              100IM     BFY   04/16  SPIR   1:11.06
+DAN TOBIN 50              200IM     BFY   01/16  DUQN   2:37.05
+DAN TOBIN 50              400IM     BFY   12/15  SEWY   5:37.50
+DAN TOBIN 50              25Free    BFY   04/16  SPIR     12.02
+DAN TOBIN 50              50Free    BFY   04/16  SPIR     26.53
+DAN TOBIN 50              100Free   BFY   01/16  DUQN     59.85
+DAN TOBIN 50              200Free   BFY   02/16  CRAN   2:17.18
+DAN TOBIN 50              500Free   BFY   04/16  SPIR   5:59.21
+DAN TOBIN 50              1650Free  BFY   03/16  03/16 22:08.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATRICK KENNEDY 55        25Back    BFY   11/15  CLFD     29.92
+PATRICK KENNEDY 55        50Back    BFY   10/15  INDY   1:15.99
+PATRICK KENNEDY 55        100Back   BFY   10/15  GRBG   2:36.71
+PATRICK KENNEDY 55        200Back   BFY   11/15  CLFD   5:32.17
+PATRICK KENNEDY 55        25Brst    BFY   04/16  SPIR     22.07
+PATRICK KENNEDY 55        50Brst    BFY   04/16  SPIR   1:00.65
+PATRICK KENNEDY 55        100Brst   BFY   04/16  SPIR   2:10.36
+PATRICK KENNEDY 55        200Brst   BFY   10/15  GRBG   4:38.43
+PATRICK KENNEDY 55        25Fly     BFY   03/16  FRNK     23.27
+PATRICK KENNEDY 55        50Fly     BFY   02/16  FRNK     53.01
+PATRICK KENNEDY 55        100Fly    BFY   02/16  CRAN   1:59.40
+PATRICK KENNEDY 55        200Fly    BFY   04/16  SPIR   4:23.85
+PATRICK KENNEDY 55        100IM     BFY   02/16  FRNK   2:02.17
+PATRICK KENNEDY 55        200IM     BFY   01/16  GROV   4:30.63
+PATRICK KENNEDY 55        400IM     BFY   12/15  SEWY   9:26.98
+PATRICK KENNEDY 55        25Free    BFY   10/15  GRBG     23.54
+PATRICK KENNEDY 55        50Free    BFY   01/16  DUQN     43.81
+PATRICK KENNEDY 55        100Free   BFY   01/16  DUQN   1:41.82
+PATRICK KENNEDY 55        200Free   BFY   10/15  GRBG   3:52.80
+PATRICK KENNEDY 55        500Free   BFY   01/16  GROV  11:11.73
+PATRICK KENNEDY 55        1650Free  BFY   03/16  03/16 36:43.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARRY MITTERMEIER 59      50Free    BFY   09/15  BFY      32.32
+BARRY MITTERMEIER 59      100Free   BFY   09/15  BFY    1:21.53
+BARRY MITTERMEIER 59      500Free   BFY   09/15  BFY    8:05.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVEN WILDE 57           50Back    BFY   12/15  SEWY     35.39
+STEVEN WILDE 57           25Fly     BFY   09/15  BFY      13.67
+STEVEN WILDE 57           50Fly     BFY   04/16  SPIR     30.02
+STEVEN WILDE 57           100Fly    BFY   02/16  CRAN   1:13.87
+STEVEN WILDE 57           100IM     BFY   04/16  SPIR   1:12.58
+STEVEN WILDE 57           200IM     BFY   04/16  SPIR   2:43.98
+STEVEN WILDE 57           50Free    BFY   04/16  SPIR     27.16
+STEVEN WILDE 57           100Free   BFY   04/16  SPIR   1:02.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROB VOLKMAN 62            50Free    BFY   09/15  BFY      36.93
+ROB VOLKMAN 62            100Free   BFY   09/15  BFY    1:18.75
+ROB VOLKMAN 62            500Free   BFY   09/15  BFY    7:35.81

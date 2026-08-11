@@ -1,0 +1,23 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BANDEMER 48          25Back    LHRY  03/06  ALDE     15.78
+JOHN BANDEMER 48          50Back    LHRY  02/06  HLBG     35.71
+JOHN BANDEMER 48          100Back   LHRY  02/06  HLBG   1:21.99
+JOHN BANDEMER 48          25Brst    LHRY  02/06  SEWY     16.46
+JOHN BANDEMER 48          50Brst    LHRY  03/06  ALDE     37.47
+JOHN BANDEMER 48          25Fly     LHRY  03/06  ALDE     14.40
+JOHN BANDEMER 48          100IM     LHRY  02/06  SEWY   1:17.08
+JOHN BANDEMER 48          50Free    LHRY  03/06  ALDE     29.09
+JOHN BANDEMER 48          100Free   LHRY  01/06  AVY    1:09.56
+JOHN BANDEMER 48          500Free   LHRY  01/06  AVY    6:58.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RON ADDIS 50              25Brst    LHRY  02/06  HLBG     21.32
+RON ADDIS 50              50Brst    LHRY  01/06  AVY      49.50
+RON ADDIS 50              25Free    LHRY  02/06  HLBG     15.87
+RON ADDIS 50              50Free    LHRY  03/06  ALDE     36.69
+RON ADDIS 50              100Free   LHRY  03/06  ALDE   1:21.23
+RON ADDIS 50              200Free   LHRY  02/06  HLBG   3:00.19
+RON ADDIS 50              500Free   LHRY  03/06  ALDE   8:19.97

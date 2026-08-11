@@ -1,0 +1,29 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE ZAWACKI 23            25Brst    UNIO  02/02  ALDC     17.17
+LEE ZAWACKI 23            200Brst   UNIO  02/02  ALDC   3:24.04
+LEE ZAWACKI 23            25Free    UNIO  02/02  ALDC     15.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTTY CASTEEL 26         25Back    UNIO  04/02  CLAR     23.19
+SCOTTY CASTEEL 26         50Back    UNIO  04/02  CLAR     51.03
+SCOTTY CASTEEL 26         25Brst    UNIO  02/02  ALDC     22.57
+SCOTTY CASTEEL 26         50Brst    UNIO  01/02  AVY      51.09
+SCOTTY CASTEEL 26         25Free    UNIO  02/02  ALDC     16.18
+SCOTTY CASTEEL 26         50Free    UNIO  01/02  AVY      35.90
+SCOTTY CASTEEL 26         100Free   UNIO  04/02  CLAR   1:21.15
+SCOTTY CASTEEL 26         1650Free  UNIO  03/02  MAIL  29:32.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL ULMER 40             50Back    UNIO  02/02  ALDC     32.45
+BILL ULMER 40             100Back   UNIO  12/01  GROV   1:16.62
+BILL ULMER 40             25Brst    UNIO  02/02  ALDC     16.30
+BILL ULMER 40             50Brst    UNIO  11/01  GRBG     38.62
+BILL ULMER 40             200Brst   UNIO  02/02  ALDC   2:59.04
+BILL ULMER 40             100IM     UNIO  12/01  GROV   1:14.50
+BILL ULMER 40             25Free    UNIO  02/02  ALDC     13.02
+BILL ULMER 40             100Free   UNIO  11/01  GRBG   1:08.39
+BILL ULMER 40             500Free   UNIO  11/01  GRBG   7:06.65

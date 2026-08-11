@@ -1,0 +1,120 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICOLE PARISH 20          25Back    BFY   09/17  BFY      14.56
+NICOLE PARISH 20          50Back    BFY   10/17  AVY      31.27
+NICOLE PARISH 20          200Back   BFY   11/17  EDIN   2:30.91
+NICOLE PARISH 20          25Brst    BFY   12/17  SEWY     17.03
+NICOLE PARISH 20          50Brst    BFY   09/17  BFY      35.94
+NICOLE PARISH 20          25Fly     BFY   09/17  BFY      12.84
+NICOLE PARISH 20          50Fly     BFY   02/18  CRAN     29.29
+NICOLE PARISH 20          100Fly    BFY   12/17  SEWY   1:05.96
+NICOLE PARISH 20          100IM     BFY   10/17  AVY    1:08.19
+NICOLE PARISH 20          200IM     BFY   11/17  GRBG   2:34.91
+NICOLE PARISH 20          25Free    BFY   01/18  FRNK     11.30
+NICOLE PARISH 20          50Free    BFY   09/17  BFY      27.13
+NICOLE PARISH 20          100Free   BFY   01/18  DUQU     59.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALLISON MURSLACK 23       200Back   BFY   04/18  SPIR   2:26.36
+ALLISON MURSLACK 23       50Brst    BFY   04/18  SPIR     36.97
+ALLISON MURSLACK 23       100Brst   BFY   04/18  SPIR   1:18.18
+ALLISON MURSLACK 23       25Fly     BFY   04/18  SPIR     13.11
+ALLISON MURSLACK 23       100Fly    BFY   02/18  CRAN   1:06.11
+ALLISON MURSLACK 23       100IM     BFY   02/18  CRAN   1:08.82
+ALLISON MURSLACK 23       200IM     BFY   04/18  SPIR   2:21.03
+ALLISON MURSLACK 23       50Free    BFY   04/18  SPIR     26.74
+ALLISON MURSLACK 23       100Free   BFY   04/18  SPIR     56.14
+ALLISON MURSLACK 23       200Free   BFY   02/18  CRAN   2:06.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTEN MURSLACK 23       25Back    BFY   04/18  SPIR     13.53
+KRISTEN MURSLACK 23       50Brst    BFY   04/18  SPIR     30.08
+KRISTEN MURSLACK 23       100Brst   BFY   04/18  SPIR   1:04.11
+KRISTEN MURSLACK 23       25Fly     BFY   04/18  SPIR     11.50
+KRISTEN MURSLACK 23       50Fly     BFY   02/18  CRAN     27.07
+KRISTEN MURSLACK 23       100Fly    BFY   02/18  CRAN     59.04
+KRISTEN MURSLACK 23       100IM     BFY   02/18  CRAN   1:00.47
+KRISTEN MURSLACK 23       200IM     BFY   04/18  SPIR   2:09.53
+KRISTEN MURSLACK 23       50Free    BFY   04/18  SPIR     24.62
+KRISTEN MURSLACK 23       100Free   BFY   04/18  SPIR     52.87
+KRISTEN MURSLACK 23       200Free   BFY   02/18  CRAN   2:00.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELAINE FERRENCE 59        25Back    BFY   04/18  SPIR     21.35
+ELAINE FERRENCE 59        50Back    BFY   04/18  SPIR     47.53
+ELAINE FERRENCE 59        25Brst    BFY   02/18  CRAN     24.59
+ELAINE FERRENCE 59        50Brst    BFY   04/18  SPIR     57.87
+ELAINE FERRENCE 59        25Free    BFY   02/18  CRAN     17.01
+ELAINE FERRENCE 59        50Free    BFY   01/18  GROV     41.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTHA DANIEL 64          50Back    BFY   04/18  SPIR     48.65
+MARTHA DANIEL 64          25Brst    BFY   12/17  SEWY     23.11
+MARTHA DANIEL 64          25Free    BFY   12/17  SEWY     15.68
+MARTHA DANIEL 64          50Free    BFY   09/17  BFY      36.82
+MARTHA DANIEL 64          100Free   BFY   09/17  BFY    1:23.43
+MARTHA DANIEL 64          200Free   BFY   04/18  SPIR   3:05.60
+MARTHA DANIEL 64          500Free   BFY   09/17  BFY    8:18.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATRICK KENNEDY 57        25Back    BFY   09/17  BFY      39.78
+PATRICK KENNEDY 57        50Back    BFY   10/17  CLFD   1:29.41
+PATRICK KENNEDY 57        100Back   BFY   10/17  AVY    3:09.88
+PATRICK KENNEDY 57        200Back   BFY   11/17  EDIN   6:47.81
+PATRICK KENNEDY 57        25Brst    BFY   10/17  CLFD     33.34
+PATRICK KENNEDY 57        50Brst    BFY   04/18  SPIR   1:04.98
+PATRICK KENNEDY 57        100Brst   BFY   04/18  SPIR   2:26.62
+PATRICK KENNEDY 57        200Brst   BFY   12/17  SEWY   5:17.42
+PATRICK KENNEDY 57        25Fly     BFY   01/18  GROV     27.85
+PATRICK KENNEDY 57        50Fly     BFY   10/17  CLFD   1:07.28
+PATRICK KENNEDY 57        100Fly    BFY   02/18  CRAN   2:26.19
+PATRICK KENNEDY 57        200IM     BFY   11/17  EDIN   5:34.20
+PATRICK KENNEDY 57        400IM     BFY   04/18  SPIR  11:46.91
+PATRICK KENNEDY 57        50Free    BFY   03/18  OILC   1:06.00
+PATRICK KENNEDY 57        100Free   BFY   01/18  GROV   2:10.13
+PATRICK KENNEDY 57        200Free   BFY   12/17  SEWY   4:50.80
+PATRICK KENNEDY 57        500Free   BFY   04/18  SPIR  13:30.10
+PATRICK KENNEDY 57        1000Free  BFY   04/18  SPIR  26:52.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVEN WILDE 59           25Back    BFY   09/17  BFY      16.68
+STEVEN WILDE 59           50Back    BFY   12/17  SEWY     33.61
+STEVEN WILDE 59           25Brst    BFY   02/18  CRAN     17.11
+STEVEN WILDE 59           25Fly     BFY   04/18  SPIR     12.87
+STEVEN WILDE 59           50Fly     BFY   12/17  SEWY     30.03
+STEVEN WILDE 59           100Fly    BFY   02/18  CRAN   1:13.09
+STEVEN WILDE 59           100IM     BFY   04/18  SPIR   1:13.96
+STEVEN WILDE 59           200IM     BFY   04/18  SPIR   2:55.51
+STEVEN WILDE 59           50Free    BFY   09/17  BFY      27.16
+STEVEN WILDE 59           100Free   BFY   09/17  BFY    1:03.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HARRY KUNZE 59            25Back    BFY   01/18  GROV     17.19
+HARRY KUNZE 59            50Back    BFY   04/18  SPIR     37.33
+HARRY KUNZE 59            100Back   BFY   04/18  SPIR   1:27.15
+HARRY KUNZE 59            200Back   BFY   04/18  SPIR   3:21.34
+HARRY KUNZE 59            50Brst    BFY   11/17  EDIN     40.70
+HARRY KUNZE 59            25Fly     BFY   09/17  BFY      16.03
+HARRY KUNZE 59            50Fly     BFY   02/18  CRAN     35.87
+HARRY KUNZE 59            100IM     BFY   04/18  SPIR   1:20.79
+HARRY KUNZE 59            200IM     BFY   01/18  GROV   3:12.24
+HARRY KUNZE 59            400IM     BFY   12/17  SEWY   7:27.55
+HARRY KUNZE 59            50Free    BFY   04/18  SPIR     29.50
+HARRY KUNZE 59            100Free   BFY   01/18  GROV   1:10.10
+HARRY KUNZE 59            200Free   BFY   02/18  CRAN   2:45.56
+HARRY KUNZE 59            500Free   BFY   11/17  EDIN   7:44.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICHARD DURSTEIN 62       25Fly     BFY   09/17  BFY      14.75
+RICHARD DURSTEIN 62       50Free    BFY   09/17  BFY      28.47
+RICHARD DURSTEIN 62       100Free   BFY   09/17  BFY    1:03.16
+RICHARD DURSTEIN 62       500Free   BFY   09/17  BFY    6:26.34

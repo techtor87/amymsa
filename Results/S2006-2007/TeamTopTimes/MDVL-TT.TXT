@@ -1,0 +1,50 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIT CONCILUS 46           100Brst   MDVL  12/06  ALGC   1:26.86
+KIT CONCILUS 46           50Free    MDVL  12/06  ALGC     29.28
+KIT CONCILUS 46           100Free   MDVL  12/06  ALGC   1:05.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANNE LA ROCHELLE 47       50Brst    MDVL  02/07  JMST     51.66
+ANNE LA ROCHELLE 47       100Brst   MDVL  02/07  JMST   1:56.46
+ANNE LA ROCHELLE 47       200IM     MDVL  10/06  JMST   4:29.07
+ANNE LA ROCHELLE 47       50Free    MDVL  10/06  JMST     45.01
+ANNE LA ROCHELLE 47       100Free   MDVL  12/06  ALGC   1:46.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 54          50Back    MDVL  11/06  ERIE     37.95
+BILL LAWRENCE 54          100Back   MDVL  01/07  GROV   1:21.85
+BILL LAWRENCE 54          200Back   MDVL  04/07  CLAR   2:55.24
+BILL LAWRENCE 54          25Brst    MDVL  03/07  NEWC     15.08
+BILL LAWRENCE 54          50Brst    MDVL  10/06  JMST     36.69
+BILL LAWRENCE 54          100Brst   MDVL  12/06  ALGC   1:22.15
+BILL LAWRENCE 54          200Brst   MDVL  04/07  CLAR   3:05.68
+BILL LAWRENCE 54          50Fly     MDVL  11/06  GRBG     36.42
+BILL LAWRENCE 54          100Fly    MDVL  01/07  GROV   1:25.80
+BILL LAWRENCE 54          200Fly    MDVL  02/07  JMST   3:23.38
+BILL LAWRENCE 54          100IM     MDVL  01/07  GROV   1:15.17
+BILL LAWRENCE 54          200IM     MDVL  02/07  HLBG   2:50.86
+BILL LAWRENCE 54          400IM     MDVL  04/07  CLAR   6:21.82
+BILL LAWRENCE 54          25Free    MDVL  11/06  GRBG     13.41
+BILL LAWRENCE 54          50Free    MDVL  02/07  HLBG     27.97
+BILL LAWRENCE 54          100Free   MDVL  12/06  ALGC   1:04.98
+BILL LAWRENCE 54          200Free   MDVL  11/06  GRBG   2:29.96
+BILL LAWRENCE 54          500Free   MDVL  10/06  JMST   7:37.03
+BILL LAWRENCE 54          1650Free  MDVL  03/07  MAIL  25:05.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE HALL 56             50Brst    MDVL  12/06  ALGC     39.20
+STEVE HALL 56             100Brst   MDVL  12/06  ALGC   1:27.24
+STEVE HALL 56             100Free   MDVL  12/06  ALGC   1:17.17
+STEVE HALL 56             500Free   MDVL  12/06  ALGC   8:08.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL KENNEDY 79           50Brst    MDVL  12/06  ALGC   1:12.41
+BILL KENNEDY 79           100Brst   MDVL  12/06  ALGC   2:57.60
+BILL KENNEDY 79           50Free    MDVL  12/06  ALGC     58.91
+BILL KENNEDY 79           100Free   MDVL  12/06  ALGC   2:52.35

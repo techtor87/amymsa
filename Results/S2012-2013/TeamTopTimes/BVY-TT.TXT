@@ -1,0 +1,69 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTINA BOBURBKA 19      50Brst    BVY   02/13  CRAN     37.33
+KRISTINA BOBURBKA 19      100Brst   BVY   02/13  CRAN   1:21.39
+KRISTINA BOBURBKA 19      200Brst   BVY   01/13  GROV   3:00.97
+KRISTINA BOBURBKA 19      200IM     BVY   02/13  CRAN   2:43.37
+KRISTINA BOBURBKA 19      100Free   BVY   02/13  CRAN   1:06.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 30          100Back   BVY   09/12  BFY    1:27.28
+JULIE RONCONE 30          50Brst    BVY   02/13  CRAN     39.69
+JULIE RONCONE 30          100Brst   BVY   02/13  CRAN   1:24.23
+JULIE RONCONE 30          200Brst   BVY   09/12  BFY    3:04.31
+JULIE RONCONE 30          200Fly    BVY   02/13  CRAN   3:20.39
+JULIE RONCONE 30          100IM     BVY   09/12  BFY    1:20.65
+JULIE RONCONE 30          25Free    BVY   09/12  BFY      14.96
+JULIE RONCONE 30          50Free    BVY   12/12  SEWY     31.83
+JULIE RONCONE 30          100Free   BVY   02/13  CRAN   1:09.52
+JULIE RONCONE 30          500Free   BVY   12/12  SEWY   6:16.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICHOLE CAIN 31           50Back    BVY   01/13  GROV     43.49
+NICHOLE CAIN 31           100Back   BVY   09/12  BFY    1:35.53
+NICHOLE CAIN 31           200Back   BVY   02/13  FRNK   3:47.60
+NICHOLE CAIN 31           50Brst    BVY   02/13  FRNK     50.24
+NICHOLE CAIN 31           200Brst   BVY   01/13  GROV   3:57.70
+NICHOLE CAIN 31           50Fly     BVY   01/13  GROV     46.42
+NICHOLE CAIN 31           100Fly    BVY   09/12  BFY    1:48.37
+NICHOLE CAIN 31           100IM     BVY   09/12  BFY    1:32.56
+NICHOLE CAIN 31           200IM     BVY   02/13  FRNK   3:32.89
+NICHOLE CAIN 31           400IM     BVY   01/13  GROV   7:52.25
+NICHOLE CAIN 31           200Free   BVY   09/12  BFY    3:12.94
+NICHOLE CAIN 31           500Free   BVY   02/13  FRNK   9:03.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY ANN MILLER 40        25Back    BVY   02/13  CRAN     22.80
+MARY ANN MILLER 40        50Brst    BVY   02/13  CRAN     50.63
+MARY ANN MILLER 40        25Fly     BVY   02/13  CRAN     20.51
+MARY ANN MILLER 40        50Free    BVY   02/13  CRAN     39.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 47          50Brst    BVY   12/12  SEWY     36.03
+PHIL THOMPSON 47          100Brst   BVY   12/12  SEWY   1:18.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 48            25Back    BVY   12/12  SEWY     18.03
+MARK MURTHA 48            50Back    BVY   09/12  BFY      40.72
+MARK MURTHA 48            25Brst    BVY   01/13  GROV     18.50
+MARK MURTHA 48            200Brst   BVY   09/12  BFY    3:29.84
+MARK MURTHA 48            100IM     BVY   09/12  BFY    1:20.16
+MARK MURTHA 48            25Free    BVY   01/13  GROV     12.04
+MARK MURTHA 48            50Free    BVY   12/12  SEWY     29.45
+MARK MURTHA 48            100Free   BVY   12/12  SEWY   1:07.21
+MARK MURTHA 48            200Free   BVY   01/13  GROV   2:31.85
+MARK MURTHA 48            500Free   BVY   12/12  SEWY   7:05.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM FETKOVICH 45          25Back    BVY   02/13  CRAN     16.01
+TOM FETKOVICH 45          25Fly     BVY   02/13  CRAN     13.54
+TOM FETKOVICH 45          50Free    BVY   02/13  CRAN     27.87
+TOM FETKOVICH 45          100Free   BVY   02/13  CRAN   1:02.09
+TOM FETKOVICH 45          500Free   BVY   02/13  FRNK   6:38.15

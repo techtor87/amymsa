@@ -1,0 +1,194 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAITLYN SIRKOCH 25        25Back    SPY   04/17  SPIR     15.81
+CAITLYN SIRKOCH 25        50Back    SPY   04/17  SPIR     33.49
+CAITLYN SIRKOCH 25        25Brst    SPY   04/17  SPIR     16.10
+CAITLYN SIRKOCH 25        200Brst   SPY   04/17  SPIR   2:53.03
+CAITLYN SIRKOCH 25        50Fly     SPY   11/16  GRBG     31.94
+CAITLYN SIRKOCH 25        100IM     SPY   01/17  DUQU   1:08.73
+CAITLYN SIRKOCH 25        25Free    SPY   04/17  SPIR     12.61
+CAITLYN SIRKOCH 25        50Free    SPY   04/17  SPIR     27.56
+CAITLYN SIRKOCH 25        1650Free  SPY   03/17  MAIL  24:31.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAYLA JOY 25              25Back    SPY   04/17  SPIR     16.60
+KAYLA JOY 25              50Back    SPY   04/17  SPIR     33.52
+KAYLA JOY 25              100Back   SPY   04/17  SPIR   1:12.59
+KAYLA JOY 25              200Back   SPY   04/17  SPIR   2:40.43
+KAYLA JOY 25              25Fly     SPY   04/17  SPIR     14.86
+KAYLA JOY 25              100IM     SPY   01/17  DUQU   1:17.62
+KAYLA JOY 25              25Free    SPY   01/17  DUQU     14.02
+KAYLA JOY 25              200Free   SPY   04/17  SPIR   2:26.90
+KAYLA JOY 25              1650Free  SPY   03/17  MAIL  24:16.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MADDY ZALEWSKI 26         50Back    SPY   11/16  GRBG     36.31
+MADDY ZALEWSKI 26         50Brst    SPY   04/17  SPIR     39.32
+MADDY ZALEWSKI 26         25Fly     SPY   04/17  SPIR     14.62
+MADDY ZALEWSKI 26         50Fly     SPY   04/17  SPIR     31.53
+MADDY ZALEWSKI 26         100Fly    SPY   04/17  SPIR   1:13.21
+MADDY ZALEWSKI 26         200Fly    SPY   04/17  SPIR   2:47.31
+MADDY ZALEWSKI 26         100IM     SPY   01/17  DUQU   1:13.55
+MADDY ZALEWSKI 26         50Free    SPY   04/17  SPIR     30.28
+MADDY ZALEWSKI 26         1650Free  SPY   03/17  MAIL  24:40.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELINDA MCELHANEY 29      25Back    SPY   04/17  SPIR     18.57
+MELINDA MCELHANEY 29      50Back    SPY   04/17  SPIR     40.26
+MELINDA MCELHANEY 29      25Free    SPY   11/16  GRBG     13.13
+MELINDA MCELHANEY 29      50Free    SPY   04/17  SPIR     29.79
+MELINDA MCELHANEY 29      100Free   SPY   02/17  CRAN   1:09.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURA BROCKENBROUGH 46    25Back    SPY   10/16  INDY     16.43
+LAURA BROCKENBROUGH 46    50Back    SPY   11/16  GRBG     35.60
+LAURA BROCKENBROUGH 46    100Back   SPY   11/16  GRBG   1:15.48
+LAURA BROCKENBROUGH 46    200Back   SPY   10/16  INDY   2:44.75
+LAURA BROCKENBROUGH 46    100IM     SPY   11/16  GRBG   1:14.83
+LAURA BROCKENBROUGH 46    400IM     SPY   11/16  GRBG   5:44.50
+LAURA BROCKENBROUGH 46    50Free    SPY   10/16  INDY     29.99
+LAURA BROCKENBROUGH 46    100Free   SPY   10/16  INDY   1:05.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANNE MICHE LYONS 46       25Brst    SPY   01/17  DUQU     20.17
+ANNE MICHE LYONS 46       50Brst    SPY   12/16  SEWY     46.87
+ANNE MICHE LYONS 46       100Brst   SPY   12/16  SEWY   1:39.15
+ANNE MICHE LYONS 46       200Brst   SPY   01/17  DUQU   3:31.12
+ANNE MICHE LYONS 46       25Free    SPY   01/17  DUQU     15.11
+ANNE MICHE LYONS 46       50Free    SPY   12/16  SEWY     33.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK FIGURELLI 19         25Brst    SPY   04/17  SPIR     14.13
+NICK FIGURELLI 19         50Brst    SPY   04/17  SPIR     31.20
+NICK FIGURELLI 19         100Brst   SPY   04/17  SPIR   1:12.85
+NICK FIGURELLI 19         100IM     SPY   01/17  DUQU   1:07.18
+NICK FIGURELLI 19         25Free    SPY   04/17  SPIR     11.28
+NICK FIGURELLI 19         50Free    SPY   10/16  EDIN     25.44
+NICK FIGURELLI 19         100Free   SPY   04/17  SPIR   1:02.14
+NICK FIGURELLI 19         1650Free  SPY   03/17  MAIL  20:42.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAKE STACKIEWICZ 18       25Back    SPY   10/16  EDIN     15.13
+JAKE STACKIEWICZ 18       25Free    SPY   01/17  DUQU     11.94
+JAKE STACKIEWICZ 18       50Free    SPY   10/16  EDIN     26.25
+JAKE STACKIEWICZ 18       1650Free  SPY   03/17  MAIL  28:16.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MITCH MCGOWAN 19          100Back   SPY   04/17  SPIR   1:11.80
+MITCH MCGOWAN 19          25Fly     SPY   10/16  EDIN     11.70
+MITCH MCGOWAN 19          50Fly     SPY   04/17  SPIR     26.79
+MITCH MCGOWAN 19          25Free    SPY   01/17  DUQU     11.15
+MITCH MCGOWAN 19          50Free    SPY   10/16  EDIN     24.22
+MITCH MCGOWAN 19          100Free   SPY   04/17  SPIR   1:03.14
+MITCH MCGOWAN 19          1650Free  SPY   03/17  MAIL  21:37.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JARED MALECKI 24          50Back    SPY   11/16  GRBG     28.54
+JARED MALECKI 24          25Brst    SPY   04/17  SPIR     12.40
+JARED MALECKI 24          50Brst    SPY   04/17  SPIR     28.64
+JARED MALECKI 24          100Brst   SPY   04/17  SPIR   1:00.68
+JARED MALECKI 24          200Brst   SPY   04/17  SPIR   2:15.85
+JARED MALECKI 24          100Fly    SPY   04/17  SPIR     56.39
+JARED MALECKI 24          100IM     SPY   11/16  GRBG     58.42
+JARED MALECKI 24          200IM     SPY   04/17  SPIR   2:13.70
+JARED MALECKI 24          25Free    SPY   01/17  GROV     10.25
+JARED MALECKI 24          50Free    SPY   04/17  SPIR     22.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CORY FLEMING 24           25Back    SPY   10/16  INDY     19.05
+CORY FLEMING 24           50Back    SPY   11/16  GRBG     40.41
+CORY FLEMING 24           100Back   SPY   04/17  SPIR   1:28.21
+CORY FLEMING 24           25Free    SPY   01/17  GROV     15.21
+CORY FLEMING 24           50Free    SPY   10/16  INDY     32.55
+CORY FLEMING 24           100Free   SPY   10/16  INDY   1:14.66
+CORY FLEMING 24           200Free   SPY   04/17  SPIR   2:58.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANE GING 21             25Brst    SPY   04/17  SPIR     14.59
+SHANE GING 21             50Brst    SPY   04/17  SPIR     31.60
+SHANE GING 21             50Fly     SPY   04/17  SPIR     27.53
+SHANE GING 21             100IM     SPY   04/17  SPIR   1:06.59
+SHANE GING 21             25Free    SPY   01/17  DUQU     11.35
+SHANE GING 21             50Free    SPY   02/17  CRAN     24.86
+SHANE GING 21             100Free   SPY   04/17  SPIR     53.73
+SHANE GING 21             1650Free  SPY   03/17  MAIL  23:42.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TODD SLOBODNYAK 26        25Back    SPY   02/17  CRAN     14.08
+TODD SLOBODNYAK 26        50Back    SPY   04/17  SPIR     29.35
+TODD SLOBODNYAK 26        100Back   SPY   04/17  SPIR   1:05.55
+TODD SLOBODNYAK 26        200Back   SPY   04/17  SPIR   2:30.77
+TODD SLOBODNYAK 26        25Fly     SPY   04/17  SPIR     13.10
+TODD SLOBODNYAK 26        50Fly     SPY   01/17  GROV     28.87
+TODD SLOBODNYAK 26        400IM     SPY   04/17  SPIR   5:41.95
+TODD SLOBODNYAK 26        1650Free  SPY   03/17  MAIL  21:13.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK SIRKOCH 28           25Back    SPY   04/17  SPIR     13.36
+MARK SIRKOCH 28           25Brst    SPY   04/17  SPIR     13.54
+MARK SIRKOCH 28           50Brst    SPY   04/17  SPIR     30.39
+MARK SIRKOCH 28           25Fly     SPY   04/17  SPIR     11.90
+MARK SIRKOCH 28           50Fly     SPY   11/16  GRBG     27.90
+MARK SIRKOCH 28           100IM     SPY   01/17  DUQU   1:01.28
+MARK SIRKOCH 28           25Free    SPY   04/17  SPIR     11.00
+MARK SIRKOCH 28           50Free    SPY   04/17  SPIR     23.32
+MARK SIRKOCH 28           1650Free  SPY   03/17  MAIL  20:13.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARRON 30            50Back    SPY   11/16  GRBG     31.21
+MARK BARRON 30            100Back   SPY   11/16  CLFD   1:05.44
+MARK BARRON 30            200Back   SPY   02/17  FRAN   2:17.14
+MARK BARRON 30            25Brst    SPY   01/17  GROV     14.55
+MARK BARRON 30            50Brst    SPY   12/16  SEWY     31.24
+MARK BARRON 30            100Brst   SPY   10/16  INDY   1:08.55
+MARK BARRON 30            200Brst   SPY   11/16  GRBG   2:31.42
+MARK BARRON 30            25Fly     SPY   12/16  SEWY     12.23
+MARK BARRON 30            50Fly     SPY   11/16  GRBG     28.17
+MARK BARRON 30            100Fly    SPY   11/16  GRBG   1:04.08
+MARK BARRON 30            200Fly    SPY   04/17  SPIR   2:19.07
+MARK BARRON 30            100IM     SPY   04/17  SPIR   1:00.63
+MARK BARRON 30            200IM     SPY   04/17  SPIR   2:10.41
+MARK BARRON 30            400IM     SPY   11/16  CLFD   4:41.51
+MARK BARRON 30            25Free    SPY   04/17  SPIR     10.74
+MARK BARRON 30            50Free    SPY   02/17  CRAN     24.65
+MARK BARRON 30            100Free   SPY   10/16  EDIN     53.75
+MARK BARRON 30            200Free   SPY   04/17  SPIR   1:54.44
+MARK BARRON 30            500Free   SPY   04/17  SPIR   5:10.92
+MARK BARRON 30            1000Free  SPY   04/17  SPIR  10:51.53
+MARK BARRON 30            1650Free  SPY   03/17  MAIL  19:05.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWN HAUPT 36            25Back    SPY   04/17  SPIR     14.87
+SHAWN HAUPT 36            50Back    SPY   11/16  GRBG     32.87
+SHAWN HAUPT 36            100Back   SPY   04/17  SPIR   1:13.92
+SHAWN HAUPT 36            200Back   SPY   04/17  SPIR   2:47.36
+SHAWN HAUPT 36            25Fly     SPY   04/17  SPIR     14.12
+SHAWN HAUPT 36            100IM     SPY   04/17  SPIR   1:11.77
+SHAWN HAUPT 36            25Free    SPY   04/17  SPIR     13.19
+SHAWN HAUPT 36            50Free    SPY   02/17  CRAN     29.47
+SHAWN HAUPT 36            1650Free  SPY   03/17  MAIL  25:56.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL ACKERMAN 65          25Back    SPY   04/17  SPIR     19.09
+BILL ACKERMAN 65          50Back    SPY   03/17  OILC     39.59
+BILL ACKERMAN 65          25Free    SPY   11/16  CLFD     12.66
+BILL ACKERMAN 65          50Free    SPY   04/17  SPIR     28.13
+BILL ACKERMAN 65          100Free   SPY   04/17  SPIR   1:07.94
+BILL ACKERMAN 65          200Free   SPY   11/16  CLFD   2:40.99

@@ -1,0 +1,99 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KARA KOHLER 23            25Brst    JOHN  12/11  SEWY     16.50
+KARA KOHLER 23            200Brst   JOHN  12/11  SEWY   3:01.10
+KARA KOHLER 23            100IM     JOHN  12/11  SEWY   1:18.38
+KARA KOHLER 23            25Free    JOHN  12/11  SEWY     13.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALLISON TOMKOWSKI 23      25Back    JOHN  11/11  GRBG     14.90
+ALLISON TOMKOWSKI 23      50Back    JOHN  12/11  SEWY     31.78
+ALLISON TOMKOWSKI 23      100Back   JOHN  12/11  SEWY   1:09.20
+ALLISON TOMKOWSKI 23      25Fly     JOHN  11/11  GRBG     14.31
+ALLISON TOMKOWSKI 23      50Fly     JOHN  12/11  SEWY     32.77
+ALLISON TOMKOWSKI 23      25Free    JOHN  12/11  SEWY     12.72
+ALLISON TOMKOWSKI 23      50Free    JOHN  11/11  GRBG     27.91
+ALLISON TOMKOWSKI 23      100Free   JOHN  11/11  GRBG   1:02.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIELLE WARSHEL 20       25Back    JOHN  11/11  GRBG     17.36
+DANIELLE WARSHEL 20       100Brst   JOHN  11/11  GRBG   1:30.73
+DANIELLE WARSHEL 20       200IM     JOHN  11/11  GRBG   3:01.57
+DANIELLE WARSHEL 20       100Free   JOHN  11/11  GRBG   1:07.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMANDA CONONIE 20         50Free    JOHN  11/11  GRBG     31.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY GILES 26            200Back   JOHN  11/11  GRBG   2:28.43
+BECKY GILES 26            100Brst   JOHN  11/11  GRBG   1:16.72
+BECKY GILES 26            200IM     JOHN  11/11  GRBG   2:26.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRITTANY HANZL 26         25Fly     JOHN  11/11  GRBG     13.16
+BRITTANY HANZL 26         200IM     JOHN  11/11  GRBG   2:26.96
+BRITTANY HANZL 26         50Free    JOHN  11/11  GRBG     25.35
+BRITTANY HANZL 26         100Free   JOHN  11/11  GRBG     55.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHERRI KOFMEHL 50         25Back    JOHN  11/11  GRBG     16.33
+SHERRI KOFMEHL 50         50Back    JOHN  10/11  HLBG     36.14
+SHERRI KOFMEHL 50         100Back   JOHN  10/11  HLBG   1:21.72
+SHERRI KOFMEHL 50         25Brst    JOHN  10/11  HLBG     18.14
+SHERRI KOFMEHL 50         50Brst    JOHN  11/11  GRBG     41.03
+SHERRI KOFMEHL 50         25Free    JOHN  12/11  SEWY     13.81
+SHERRI KOFMEHL 50         50Free    JOHN  11/11  GRBG     31.06
+SHERRI KOFMEHL 50         100Free   JOHN  11/11  GRBG   1:09.88
+SHERRI KOFMEHL 50         200Free   JOHN  12/11  SEWY   2:41.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHARON GILES 57           25Back    JOHN  11/11  GRBG     24.38
+SHARON GILES 57           50Back    JOHN  10/11  HLBG     55.83
+SHARON GILES 57           25Brst    JOHN  10/11  HLBG     27.36
+SHARON GILES 57           50Brst    JOHN  11/11  GRBG     57.86
+SHARON GILES 57           100Brst   JOHN  11/11  GRBG   2:02.15
+SHARON GILES 57           200Brst   JOHN  10/11  HLBG   4:16.00
+SHARON GILES 57           25Free    JOHN  10/11  HLBG     19.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EILEEN ROZICH 68          25Back    JOHN  11/11  GRBG     32.68
+EILEEN ROZICH 68          50Back    JOHN  10/11  HLBG   1:11.78
+EILEEN ROZICH 68          25Brst    JOHN  12/11  SEWY     34.77
+EILEEN ROZICH 68          50Brst    JOHN  11/11  GRBG   1:15.80
+EILEEN ROZICH 68          200Brst   JOHN  12/11  SEWY   5:39.45
+EILEEN ROZICH 68          25Free    JOHN  12/11  SEWY     27.53
+EILEEN ROZICH 68          50Free    JOHN  11/11  GRBG   1:06.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MITCH SMITH 21            25Back    JOHN  11/11  GRBG     12.40
+MITCH SMITH 21            200Back   JOHN  11/11  GRBG   2:24.94
+MITCH SMITH 21            25Fly     JOHN  11/11  GRBG     11.45
+MITCH SMITH 21            50Free    JOHN  11/11  GRBG     23.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WAYNE HANSON 69           25Back    JOHN  11/11  GRBG     25.84
+WAYNE HANSON 69           25Brst    JOHN  12/11  SEWY     25.75
+WAYNE HANSON 69           25Fly     JOHN  11/11  ERIE     24.75
+WAYNE HANSON 69           50Free    JOHN  11/11  GRBG     40.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WAYNE PAPPERT 69          25Back    JOHN  11/11  ERIE     18.10
+WAYNE PAPPERT 69          50Back    JOHN  12/11  SEWY     39.08
+WAYNE PAPPERT 69          100Back   JOHN  12/11  SEWY   1:31.18
+WAYNE PAPPERT 69          50Brst    JOHN  11/11  GRBG     51.12
+WAYNE PAPPERT 69          25Fly     JOHN  11/11  ERIE     16.28
+WAYNE PAPPERT 69          25Free    JOHN  12/11  SEWY     14.73
+WAYNE PAPPERT 69          50Free    JOHN  11/11  ERIE     33.05
+WAYNE PAPPERT 69          100Free   JOHN  11/11  GRBG   1:20.54

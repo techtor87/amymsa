@@ -1,0 +1,100 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NINA BELL 36              50Back    MDVL  01/03  MEAD     46.66
+NINA BELL 36              100Back   MDVL  01/03  MEAD   1:40.83
+NINA BELL 36              200Back   MDVL  10/02  BUTL   3:33.33
+NINA BELL 36              50Brst    MDVL  12/02  GCAC     50.00
+NINA BELL 36              100Brst   MDVL  12/02  GCAC   1:48.96
+NINA BELL 36              200Brst   MDVL  11/02  ERIE   3:48.65
+NINA BELL 36              50Fly     MDVL  11/02  ERIE     43.50
+NINA BELL 36              100Fly    MDVL  11/02  ERIE   1:44.08
+NINA BELL 36              200Fly    MDVL  12/02  GCAC   3:44.99
+NINA BELL 36              100IM     MDVL  11/02  ERIE   1:34.46
+NINA BELL 36              200IM     MDVL  12/02  GCAC   3:23.26
+NINA BELL 36              400IM     MDVL  01/03  MEAD   7:00.79
+NINA BELL 36              50Free    MDVL  10/02  BUTL     34.67
+NINA BELL 36              100Free   MDVL  10/02  BUTL   1:18.11
+NINA BELL 36              200Free   MDVL  01/03  MEAD   2:49.75
+NINA BELL 36              500Free   MDVL  10/02  BUTL   7:35.92
+NINA BELL 36              1650Free  MDVL  03/03  MAIL  26:20.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIT CONCILUS 42           50Fly     MDVL  01/03  MEAD     35.73
+KIT CONCILUS 42           100IM     MDVL  01/03  MEAD   1:16.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANNE LA ROCHELLE 43       50Back    MDVL  11/02  GRBG     53.90
+ANNE LA ROCHELLE 43       100Back   MDVL  11/02  GRBG   2:03.57
+ANNE LA ROCHELLE 43       25Brst    MDVL  11/02  ERIE     21.65
+ANNE LA ROCHELLE 43       50Brst    MDVL  02/03  JMST     49.22
+ANNE LA ROCHELLE 43       100Brst   MDVL  02/03  JMST   1:53.04
+ANNE LA ROCHELLE 43       200Brst   MDVL  04/03  CLAR   4:07.45
+ANNE LA ROCHELLE 43       25Fly     MDVL  02/03  JMST     24.35
+ANNE LA ROCHELLE 43       100IM     MDVL  04/03  CLAR   2:00.89
+ANNE LA ROCHELLE 43       50Free    MDVL  02/03  JMST     47.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHERRY MASON 50           50Back    MDVL  01/03  MEAD     52.50
+SHERRY MASON 50           100Back   MDVL  11/02  ERIE   1:50.21
+SHERRY MASON 50           200Brst   MDVL  11/02  ERIE   3:52.20
+SHERRY MASON 50           50Fly     MDVL  11/02  ERIE     46.59
+SHERRY MASON 50           100Fly    MDVL  01/03  MEAD   1:53.35
+SHERRY MASON 50           100IM     MDVL  11/02  ERIE   1:45.69
+SHERRY MASON 50           400IM     MDVL  01/03  MEAD   8:07.03
+SHERRY MASON 50           200Free   MDVL  01/03  MEAD   3:26.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EVA WHITBECK 58           50Back    MDVL  01/03  MEAD     47.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE MICHAELSON 39        25Back    MDVL  10/02  BUTL     17.70
+MIKE MICHAELSON 39        50Free    MDVL  10/02  BUTL     28.84
+MIKE MICHAELSON 39        100Free   MDVL  10/02  BUTL   1:02.74
+MIKE MICHAELSON 39        500Free   MDVL  10/02  BUTL   6:45.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 50          25Back    MDVL  10/02  BUTL     16.50
+BILL LAWRENCE 50          50Back    MDVL  01/03  AVY      35.88
+BILL LAWRENCE 50          100Back   MDVL  04/03  CLAR   1:14.69
+BILL LAWRENCE 50          200Back   MDVL  04/03  CLAR   2:40.62
+BILL LAWRENCE 50          25Brst    MDVL  11/02  ERIE     15.10
+BILL LAWRENCE 50          50Brst    MDVL  02/03  UNIO     33.96
+BILL LAWRENCE 50          100Brst   MDVL  04/03  CLAR   1:14.87
+BILL LAWRENCE 50          200Brst   MDVL  04/03  CLAR   2:45.85
+BILL LAWRENCE 50          25Fly     MDVL  10/02  BUTL     15.13
+BILL LAWRENCE 50          50Fly     MDVL  03/03  HLBG     32.82
+BILL LAWRENCE 50          100Fly    MDVL  01/03  MEAD   1:19.28
+BILL LAWRENCE 50          200Fly    MDVL  02/03  JMST   3:01.12
+BILL LAWRENCE 50          100IM     MDVL  03/03  HLBG   1:09.20
+BILL LAWRENCE 50          200IM     MDVL  04/03  CLAR   2:32.40
+BILL LAWRENCE 50          400IM     MDVL  04/03  CLAR   5:35.22
+BILL LAWRENCE 50          25Free    MDVL  11/02  GRBG     12.52
+BILL LAWRENCE 50          50Free    MDVL  02/03  JMST     27.38
+BILL LAWRENCE 50          100Free   MDVL  02/03  UNIO     59.68
+BILL LAWRENCE 50          200Free   MDVL  03/03  HLBG   2:15.39
+BILL LAWRENCE 50          500Free   MDVL  02/03  UNIO   6:27.93
+BILL LAWRENCE 50          1650Free  MDVL  03/03  MAIL  22:52.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB CONCILUS 55           50Fly     MDVL  01/03  MEAD     35.35
+BOB CONCILUS 55           100IM     MDVL  01/03  MEAD   1:20.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL KENNEDY 75           25Back    MDVL  10/02  BUTL     30.89
+BILL KENNEDY 75           50Back    MDVL  11/02  ERIE   1:12.20
+BILL KENNEDY 75           100Back   MDVL  01/03  MEAD   2:41.30
+BILL KENNEDY 75           25Brst    MDVL  01/03  MEAD     23.32
+BILL KENNEDY 75           50Brst    MDVL  10/02  BUTL     58.20
+BILL KENNEDY 75           100Brst   MDVL  10/02  BUTL   2:31.68
+BILL KENNEDY 75           100IM     MDVL  01/03  MEAD   2:23.35
+BILL KENNEDY 75           25Free    MDVL  01/03  MEAD     20.60
+BILL KENNEDY 75           50Free    MDVL  10/02  BUTL     50.50

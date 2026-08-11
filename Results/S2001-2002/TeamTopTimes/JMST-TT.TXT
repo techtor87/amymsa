@@ -1,0 +1,82 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTHA YOUNG 47           25Back    JMST  04/02  CLAR     26.10
+MARTHA YOUNG 47           50Back    JMST  10-01  CORY     53.20
+MARTHA YOUNG 47           100Back   JMST  10-01  CORY   1:57.99
+MARTHA YOUNG 47           200Back   JMST  11-01  ERIE   4:05.77
+MARTHA YOUNG 47           50Brst    JMST  01/02  MDVL     55.59
+MARTHA YOUNG 47           100Brst   JMST  11-01  ERIE   2:02.82
+MARTHA YOUNG 47           200Brst   JMST  02/02  JMST   4:12.57
+MARTHA YOUNG 47           25Fly     JMST  04/02  CLAR     21.31
+MARTHA YOUNG 47           50Fly     JMST  02/02  JMST     52.22
+MARTHA YOUNG 47           100Fly    JMST  10-01  CORY   2:08.03
+MARTHA YOUNG 47           200Fly    JMST  01/02  MDVL   4:37.82
+MARTHA YOUNG 47           100IM     JMST  10-01  CORY   1:49.60
+MARTHA YOUNG 47           200IM     JMST  01/02  MDVL   3:50.93
+MARTHA YOUNG 47           400IM     JMST  02/02  JMST   8:19.12
+MARTHA YOUNG 47           50Free    JMST  01/02  MDVL     43.26
+MARTHA YOUNG 47           100Free   JMST  04/02  CLAR   1:33.88
+MARTHA YOUNG 47           200Free   JMST  02/02  JMST   3:25.14
+MARTHA YOUNG 47           500Free   JMST  04/02  CLAR   8:51.00
+MARTHA YOUNG 47           1650Free  JMST  03/02  MAIL  30:44.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 75             25Back    JMST  11-01  ERIE     27.74
+JUDY YOUNG 75             50Back    JMST  10-01  CORY     52.66
+JUDY YOUNG 75             100Back   JMST  10-01  CORY   1:55.45
+JUDY YOUNG 75             200Back   JMST  11-01  ERIE   4:06.74
+JUDY YOUNG 75             25Free    JMST  10-01  CORY     21.00
+JUDY YOUNG 75             50Free    JMST  11-01  ERIE     46.18
+JUDY YOUNG 75             200Free   JMST  10-01  CORY   3:55.56
+JUDY YOUNG 75             500Free   JMST  11-01  ERIE  10:30.17
+JUDY YOUNG 75             1650Free  JMST  03/02  MAIL  37:22.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID YOUNG 49            25Back    JMST  04/02  CLAR     16.96
+DAVID YOUNG 49            50Back    JMST  10-01  CORY     38.10
+DAVID YOUNG 49            100Back   JMST  10-01  CORY   1:29.66
+DAVID YOUNG 49            200Back   JMST  04/02  CLAR   3:06.52
+DAVID YOUNG 49            50Brst    JMST  01/02  MDVL     49.70
+DAVID YOUNG 49            100Brst   JMST  11-01  ERIE   2:00.42
+DAVID YOUNG 49            25Fly     JMST  04/02  CLAR     16.98
+DAVID YOUNG 49            100Fly    JMST  10-01  CORY   1:49.49
+DAVID YOUNG 49            200Fly    JMST  01/02  MDVL   3:57.56
+DAVID YOUNG 49            100IM     JMST  10-01  CORY   1:31.78
+DAVID YOUNG 49            200IM     JMST  04/02  CLAR   3:16.33
+DAVID YOUNG 49            50Free    JMST  04/02  CLAR     32.00
+DAVID YOUNG 49            100Free   JMST  04/02  CLAR   1:12.53
+DAVID YOUNG 49            500Free   JMST  04/02  CLAR   7:36.71
+DAVID YOUNG 49            1650Free  JMST  03/02  MAIL  28:14.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 53               25Back    JMST  11-01  ERIE     15.16
+TOM MANN 53               50Back    JMST  12/01  GROV     35.35
+TOM MANN 53               25Brst    JMST  12/01  GROV     15.41
+TOM MANN 53               50Brst    JMST  01/02  MDVL     34.69
+TOM MANN 53               25Fly     JMST  04/02  CLAR     12.84
+TOM MANN 53               50Fly     JMST  04/02  CLAR     31.93
+TOM MANN 53               100IM     JMST  04/02  CLAR   1:13.77
+TOM MANN 53               25Free    JMST  10-01  CORY     12.70
+TOM MANN 53               500Free   JMST  04/02  CLAR   7:12.92
+TOM MANN 53               1000Free  JMST  04/02  CLAR  14:58.47
+TOM MANN 53               1650Free  JMST  03/02  MAIL  23:56.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL RADACK 64            25Back    JMST  04/02  CLAR     15.62
+BILL RADACK 64            50Back    JMST  02/02  JMST     34.47
+BILL RADACK 64            100Back   JMST  04/02  CLAR   1:22.07
+BILL RADACK 64            200Back   JMST  11-01  ERIE   3:08.16
+BILL RADACK 64            25Brst    JMST  02/02  JMST     17.31
+BILL RADACK 64            50Brst    JMST  04/02  CLAR     37.64
+BILL RADACK 64            100Brst   JMST  01/02  MDVL   1:26.81
+BILL RADACK 64            25Fly     JMST  04/02  CLAR     14.25
+BILL RADACK 64            50Fly     JMST  02/02  JMST     33.18
+BILL RADACK 64            100IM     JMST  02/02  JMST   1:14.83
+BILL RADACK 64            25Free    JMST  04/02  CLAR     13.09
+BILL RADACK 64            50Free    JMST  01/02  MDVL     28.17
+BILL RADACK 64            100Free   JMST  01/02  MDVL   1:07.94

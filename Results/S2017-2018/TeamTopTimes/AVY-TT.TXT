@@ -1,0 +1,81 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICOLE KNAPEK 39          50Back    AVY   10/17  AVY      48.10
+NICOLE KNAPEK 39          25Brst    AVY   10/17  AVY      20.59
+NICOLE KNAPEK 39          100IM     AVY   10/17  AVY    1:45.55
+NICOLE KNAPEK 39          25Free    AVY   10/17  AVY      17.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAWN BRENNAN 37           25Back    AVY   04/18  SPIR     17.82
+DAWN BRENNAN 37           50Back    AVY   10/17  AVY      40.53
+DAWN BRENNAN 37           25Brst    AVY   04/18  SPIR     20.26
+DAWN BRENNAN 37           50Brst    AVY   04/18  SPIR     45.20
+DAWN BRENNAN 37           100Brst   AVY   04/18  SPIR   1:41.51
+DAWN BRENNAN 37           25Fly     AVY   04/18  SPIR     17.19
+DAWN BRENNAN 37           50Fly     AVY   04/18  SPIR     37.83
+DAWN BRENNAN 37           100IM     AVY   10/17  AVY    1:28.54
+DAWN BRENNAN 37           200IM     AVY   01/18  DUQU   3:15.64
+DAWN BRENNAN 37           25Free    AVY   04/18  SPIR     15.37
+DAWN BRENNAN 37           50Free    AVY   01/18  DUQU     33.17
+DAWN BRENNAN 37           100Free   AVY   01/18  DUQU   1:15.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA RADIO 39             25Brst    AVY   10/17  AVY      15.95
+LISA RADIO 39             50Brst    AVY   01/18  DUQU     39.06
+LISA RADIO 39             200Brst   AVY   10/17  AVY    3:07.11
+LISA RADIO 39             25Fly     AVY   01/18  DUQU     14.41
+LISA RADIO 39             25Free    AVY   10/17  AVY      14.14
+LISA RADIO 39             50Free    AVY   01/18  DUQU     30.32
+LISA RADIO 39             100Free   AVY   01/18  DUQU   1:07.56
+LISA RADIO 39             200Free   AVY   10/17  AVY    2:28.31
+LISA RADIO 39             500Free   AVY   09/17  BFY    6:54.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROL BRONKAJ 53          25Back    AVY   01/18  DUQU     21.33
+CAROL BRONKAJ 53          50Back    AVY   12/17  SEWY     48.40
+CAROL BRONKAJ 53          25Brst    AVY   12/17  SEWY     22.03
+CAROL BRONKAJ 53          50Brst    AVY   01/18  DUQU     51.34
+CAROL BRONKAJ 53          25Fly     AVY   01/18  DUQU     20.85
+CAROL BRONKAJ 53          50Fly     AVY   12/17  SEWY     49.12
+CAROL BRONKAJ 53          25Free    AVY   12/17  SEWY     16.80
+CAROL BRONKAJ 53          50Free    AVY   01/18  DUQU     37.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 81         50Back    AVY   10/17  AVY    1:24.85
+ODESSA GARLITZ 81         100Back   AVY   10/17  AVY    2:59.73
+ODESSA GARLITZ 81         25Free    AVY   10/17  AVY      37.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK RADIO 39             25Back    AVY   09/17  BFY      17.22
+NICK RADIO 39             50Brst    AVY   03/18  OILC     39.84
+NICK RADIO 39             200Brst   AVY   10/17  AVY    3:22.61
+NICK RADIO 39             25Fly     AVY   03/18  OILC     14.50
+NICK RADIO 39             100IM     AVY   12/17  SEWY   1:12.84
+NICK RADIO 39             200IM     AVY   03/18  OILC   2:42.72
+NICK RADIO 39             400IM     AVY   10/17  AVY    6:41.40
+NICK RADIO 39             25Free    AVY   12/17  SEWY     12.21
+NICK RADIO 39             50Free    AVY   01/18  GROV     26.31
+NICK RADIO 39             100Free   AVY   01/18  GROV     57.89
+NICK RADIO 39             200Free   AVY   12/17  SEWY   2:20.23
+NICK RADIO 39             500Free   AVY   03/18  OILC   6:32.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS HASSLER 46           25Back    AVY   04/18  SPIR     15.70
+ROSS HASSLER 46           50Back    AVY   04/18  SPIR     34.17
+ROSS HASSLER 46           25Brst    AVY   04/18  SPIR     15.05
+ROSS HASSLER 46           50Brst    AVY   04/18  SPIR     33.94
+ROSS HASSLER 46           100Brst   AVY   03/18  OILC   1:22.80
+ROSS HASSLER 46           25Fly     AVY   04/18  SPIR     12.60
+ROSS HASSLER 46           50Fly     AVY   01/18  FRNK     32.56
+ROSS HASSLER 46           100IM     AVY   01/18  FRNK   1:15.38
+ROSS HASSLER 46           200IM     AVY   03/18  OILC   2:51.12
+ROSS HASSLER 46           25Free    AVY   04/18  SPIR     11.59
+ROSS HASSLER 46           50Free    AVY   04/18  SPIR     26.72
+ROSS HASSLER 46           100Free   AVY   01/18  DUQU   1:05.00

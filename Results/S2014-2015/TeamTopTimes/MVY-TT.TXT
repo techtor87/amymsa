@@ -1,0 +1,212 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ASHLEY KRIEG 21           50Back    MVY   11/14  GRBG     37.01
+ASHLEY KRIEG 21           100Back   MVY   09/14  BFY    1:19.70
+ASHLEY KRIEG 21           100Brst   MVY   04/15  SPIR   1:28.75
+ASHLEY KRIEG 21           200Brst   MVY   11/14  GRBG   3:11.22
+ASHLEY KRIEG 21           50Fly     MVY   09/14  BFY      32.86
+ASHLEY KRIEG 21           100Fly    MVY   04/15  SPIR   1:19.16
+ASHLEY KRIEG 21           100IM     MVY   09/14  BFY    1:18.73
+ASHLEY KRIEG 21           200IM     MVY   04/15  SPIR   2:49.44
+ASHLEY KRIEG 21           1650Free  MVY   03/15  MAIL  25:42.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELIZABETH SPROWLS 20      50Back    MVY   11/14  GRBG     33.16
+ELIZABETH SPROWLS 20      100Back   MVY   01/15  WVU    1:14.00
+ELIZABETH SPROWLS 20      200Brst   MVY   11/14  GRBG   2:54.70
+ELIZABETH SPROWLS 20      50Fly     MVY   11/14  GRBG     33.07
+ELIZABETH SPROWLS 20      1650Free  MVY   03/15  MAIL  27:48.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERIKA DEAN 24             25Back    MVY   12/14  SEWY     19.63
+ERIKA DEAN 24             50Back    MVY   11/14  GRBG     42.58
+ERIKA DEAN 24             100Back   MVY   03/15  EDIN   1:34.80
+ERIKA DEAN 24             200Back   MVY   02/15  CRAN   3:12.41
+ERIKA DEAN 24             25Brst    MVY   11/14  GRBG     21.00
+ERIKA DEAN 24             100Brst   MVY   02/15  CRAN   1:39.91
+ERIKA DEAN 24             25Fly     MVY   12/14  SEWY     19.90
+ERIKA DEAN 24             100IM     MVY   01/15  WVU    1:28.87
+ERIKA DEAN 24             200IM     MVY   02/15  CRAN   3:22.08
+ERIKA DEAN 24             25Free    MVY   01/15  GROV     15.25
+ERIKA DEAN 24             50Free    MVY   12/14  SEWY     32.96
+ERIKA DEAN 24             100Free   MVY   04/15  SPIR   1:17.09
+ERIKA DEAN 24             200Free   MVY   01/15  WVU    2:47.70
+ERIKA DEAN 24             500Free   MVY   04/15  SPIR   7:50.00
+ERIKA DEAN 24             1000Free  MVY   04/15  SPIR  16:02.28
+ERIKA DEAN 24             1650Free  MVY   03/15  MAIL  30:41.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+REBECCA SCRIP 21          25Back    MVY   02/15  CRAN     32.95
+REBECCA SCRIP 21          50Back    MVY   03/15  EDIN   1:23.24
+REBECCA SCRIP 21          100Back   MVY   03/15  EDIN   3:00.58
+REBECCA SCRIP 21          25Free    MVY   03/15  EDIN     22.12
+REBECCA SCRIP 21          50Free    MVY   02/15  CRAN     54.32
+REBECCA SCRIP 21          100Free   MVY   02/15  CRAN   2:03.19
+REBECCA SCRIP 21          200Free   MVY   03/15  EDIN   4:24.28
+REBECCA SCRIP 21          500Free   MVY   02/15  CRAN  12:25.84
+REBECCA SCRIP 21          1650Free  MVY   03/15  MAIL  51:28.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY DUNAY 29              50Back    MVY   01/15  WVU      40.99
+AMY DUNAY 29              100Back   MVY   01/15  WVU    1:32.69
+AMY DUNAY 29              50Fly     MVY   01/15  WVU      36.50
+AMY DUNAY 29              100IM     MVY   01/15  WVU    1:23.13
+AMY DUNAY 29              200IM     MVY   04/15  SPIR   3:10.74
+AMY DUNAY 29              50Free    MVY   04/15  SPIR     33.24
+AMY DUNAY 29              100Free   MVY   04/15  SPIR   1:13.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY YURKOVICH 36        25Back    MVY   12/14  SEWY     15.91
+KELLY YURKOVICH 36        50Back    MVY   11/14  GRBG     33.99
+KELLY YURKOVICH 36        100Back   MVY   11/14  GRBG   1:10.94
+KELLY YURKOVICH 36        25Brst    MVY   01/15  WVU      17.04
+KELLY YURKOVICH 36        25Fly     MVY   04/15  SPIR     13.59
+KELLY YURKOVICH 36        50Fly     MVY   04/15  SPIR     30.14
+KELLY YURKOVICH 36        100Fly    MVY   01/15  WVU    1:06.53
+KELLY YURKOVICH 36        200Fly    MVY   10/14  INDY   2:29.71
+KELLY YURKOVICH 36        100IM     MVY   11/14  GRBG   1:09.38
+KELLY YURKOVICH 36        200IM     MVY   10/14  INDY   2:32.08
+KELLY YURKOVICH 36        400IM     MVY   09/14  BFY    5:24.71
+KELLY YURKOVICH 36        25Free    MVY   04/15  SPIR     12.90
+KELLY YURKOVICH 36        50Free    MVY   04/15  SPIR     27.67
+KELLY YURKOVICH 36        100Free   MVY   04/15  SPIR   1:00.70
+KELLY YURKOVICH 36        200Free   MVY   01/15  WVU    2:11.65
+KELLY YURKOVICH 36        500Free   MVY   12/14  SEWY   5:51.47
+KELLY YURKOVICH 36        1000Free  MVY   04/15  SPIR  11:56.92
+KELLY YURKOVICH 36        1650Free  MVY   03/15  MAIL  19:02.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARCY SARBER 42           25Brst    MVY   01/15  GROV     20.67
+MARCY SARBER 42           50Brst    MVY   10/14  INDY     45.54
+MARCY SARBER 42           100Brst   MVY   10/14  INDY   1:38.94
+MARCY SARBER 42           200Brst   MVY   01/15  GROV   3:32.28
+MARCY SARBER 42           25Fly     MVY   10/14  INDY     22.03
+MARCY SARBER 42           100IM     MVY   01/15  GROV   1:39.99
+MARCY SARBER 42           25Free    MVY   01/15  GROV     17.61
+MARCY SARBER 42           50Free    MVY   10/14  INDY     40.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY KREIS 44             1650Free  MVY   03/15  MAIL  30:37.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DORIS BEERBOWER 68        50Back    MVY   11/14  GRBG     58.72
+DORIS BEERBOWER 68        25Brst    MVY   09/14  BFY      29.83
+DORIS BEERBOWER 68        25Free    MVY   09/14  BFY      21.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MAUREEN PATTON 65         25Back    MVY   02/15  CRAN     23.83
+MAUREEN PATTON 65         50Back    MVY   01/15  GROV     51.38
+MAUREEN PATTON 65         100Back   MVY   01/15  GROV   1:56.95
+MAUREEN PATTON 65         25Brst    MVY   01/15  GROV     24.05
+MAUREEN PATTON 65         50Brst    MVY   04/15  SPIR     53.33
+MAUREEN PATTON 65         100Brst   MVY   04/15  SPIR   2:04.69
+MAUREEN PATTON 65         25Fly     MVY   02/15  FRNK     25.25
+MAUREEN PATTON 65         100IM     MVY   01/15  WVU    1:52.90
+MAUREEN PATTON 65         25Free    MVY   09/14  BFY      18.09
+MAUREEN PATTON 65         50Free    MVY   10/14  INDY     43.97
+MAUREEN PATTON 65         100Free   MVY   02/15  CRAN   1:45.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELSIE REEBY 74            25Back    MVY   12/14  SEWY     36.48
+ELSIE REEBY 74            50Back    MVY   09/14  BFY    1:06.62
+ELSIE REEBY 74            100Back   MVY   01/15  GROV   2:50.26
+ELSIE REEBY 74            25Brst    MVY   09/14  BFY      32.25
+ELSIE REEBY 74            50Brst    MVY   10/14  INDY   1:13.79
+ELSIE REEBY 74            100Brst   MVY   12/14  SEWY   2:31.42
+ELSIE REEBY 74            100IM     MVY   11/14  GRBG   2:32.65
+ELSIE REEBY 74            25Free    MVY   09/14  BFY      25.98
+ELSIE REEBY 74            50Free    MVY   10/14  INDY     57.34
+ELSIE REEBY 74            100Free   MVY   02/15  CRAN   2:01.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID CRISS 25            50Brst    MVY   10/14  INDY     36.57
+DAVID CRISS 25            50Fly     MVY   09/14  BFY      28.48
+DAVID CRISS 25            100Fly    MVY   09/14  BFY    1:07.12
+DAVID CRISS 25            100IM     MVY   09/14  BFY    1:05.09
+DAVID CRISS 25            25Free    MVY   09/14  BFY      11.31
+DAVID CRISS 25            50Free    MVY   10/14  INDY     25.37
+DAVID CRISS 25            100Free   MVY   10/14  INDY     58.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AARON BRADDOCK 33         25Back    MVY   04/15  SPIR     16.13
+AARON BRADDOCK 33         50Brst    MVY   04/15  SPIR     37.63
+AARON BRADDOCK 33         100IM     MVY   04/15  SPIR   1:15.48
+AARON BRADDOCK 33         25Free    MVY   04/15  SPIR     12.59
+AARON BRADDOCK 33         50Free    MVY   04/15  SPIR     27.88
+AARON BRADDOCK 33         100Free   MVY   04/15  SPIR   1:04.14
+AARON BRADDOCK 33         200Free   MVY   04/15  SPIR   2:37.70
+AARON BRADDOCK 33         1650Free  MVY   03/15  MAIL  29:37.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY PORTER 36            25Brst    MVY   04/15  SPIR     18.03
+GARY PORTER 36            50Brst    MVY   02/15  CRAN     40.78
+GARY PORTER 36            100Brst   MVY   02/15  CRAN   1:27.45
+GARY PORTER 36            200Brst   MVY   04/15  SPIR   3:11.33
+GARY PORTER 36            25Free    MVY   04/15  SPIR     14.10
+GARY PORTER 36            100Free   MVY   02/15  CRAN   1:11.14
+GARY PORTER 36            200Free   MVY   04/15  SPIR   2:30.86
+GARY PORTER 36            500Free   MVY   04/15  SPIR   6:55.11
+GARY PORTER 36            1000Free  MVY   04/15  SPIR  14:03.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK WESLAGER 58          25Back    MVY   04/15  SPIR     17.55
+RICK WESLAGER 58          50Back    MVY   01/15  WVU      41.85
+RICK WESLAGER 58          25Brst    MVY   04/15  SPIR     21.78
+RICK WESLAGER 58          50Brst    MVY   02/15  FRNK     52.14
+RICK WESLAGER 58          25Fly     MVY   04/15  SPIR     16.45
+RICK WESLAGER 58          50Fly     MVY   01/15  GROV     42.49
+RICK WESLAGER 58          25Free    MVY   11/14  GRBG     14.21
+RICK WESLAGER 58          50Free    MVY   04/15  SPIR     32.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WALT BIANCHI 58           25Back    MVY   04/15  SPIR     19.59
+WALT BIANCHI 58           50Back    MVY   04/15  SPIR     44.24
+WALT BIANCHI 58           25Brst    MVY   04/15  SPIR     24.58
+WALT BIANCHI 58           50Brst    MVY   04/15  SPIR     52.09
+WALT BIANCHI 58           25Fly     MVY   04/15  SPIR     23.99
+WALT BIANCHI 58           100IM     MVY   03/15  EDIN   2:07.09
+WALT BIANCHI 58           25Free    MVY   04/15  SPIR     15.83
+WALT BIANCHI 58           50Free    MVY   04/15  SPIR     33.56
+WALT BIANCHI 58           100Free   MVY   02/15  CRAN   1:27.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EDWARD BISHOP 74          25Back    MVY   02/15  CRAN     20.51
+EDWARD BISHOP 74          50Back    MVY   09/14  BFY      46.23
+EDWARD BISHOP 74          100Back   MVY   03/15  EDIN   1:43.83
+EDWARD BISHOP 74          25Brst    MVY   09/14  BFY      19.56
+EDWARD BISHOP 74          50Brst    MVY   12/14  SEWY     46.36
+EDWARD BISHOP 74          25Fly     MVY   02/15  CRAN     18.64
+EDWARD BISHOP 74          100IM     MVY   03/15  EDIN   1:36.53
+EDWARD BISHOP 74          25Free    MVY   01/15  GROV     14.50
+EDWARD BISHOP 74          50Free    MVY   02/15  CRAN     32.75
+EDWARD BISHOP 74          100Free   MVY   02/15  CRAN   1:17.06
+EDWARD BISHOP 74          200Free   MVY   03/15  EDIN   3:10.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICHARD DICK 71           25Back    MVY   02/15  CRAN     18.83
+RICHARD DICK 71           50Back    MVY   04/15  SPIR     53.12
+RICHARD DICK 71           25Brst    MVY   11/14  CLFD     17.73
+RICHARD DICK 71           50Brst    MVY   02/15  CRAN     41.98
+RICHARD DICK 71           100Brst   MVY   12/14  SEWY   1:42.00
+RICHARD DICK 71           200Brst   MVY   11/14  GRBG   4:04.74
+RICHARD DICK 71           25Fly     MVY   02/15  FRNK     18.50
+RICHARD DICK 71           25Free    MVY   04/15  SPIR     14.79
+RICHARD DICK 71           50Free    MVY   12/14  SEWY     43.21

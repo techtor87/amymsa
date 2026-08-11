@@ -1,0 +1,189 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KARIN STAMFORD 38         25Back    GRBG  02/15  CRAN     18.23
+KARIN STAMFORD 38         50Back    GRBG  11/14  GRBG     38.11
+KARIN STAMFORD 38         100Back   GRBG  01/15  GROV   1:26.85
+KARIN STAMFORD 38         25Brst    GRBG  11/14  GRBG     19.72
+KARIN STAMFORD 38         50Fly     GRBG  11/14  GRBG     33.62
+KARIN STAMFORD 38         100IM     GRBG  01/15  GROV   1:20.88
+KARIN STAMFORD 38         25Free    GRBG  11/14  GRBG     13.53
+KARIN STAMFORD 38         50Free    GRBG  02/15  CRAN     31.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHERI MOREAU 44           25Back    GRBG  02/15  CRAN     23.02
+CHERI MOREAU 44           50Back    GRBG  11/14  GRBG     51.19
+CHERI MOREAU 44           100Back   GRBG  11/14  CLFD   1:58.74
+CHERI MOREAU 44           200Back   GRBG  12/14  SEWY   4:11.68
+CHERI MOREAU 44           25Free    GRBG  11/14  CLFD     20.74
+CHERI MOREAU 44           50Free    GRBG  02/15  FRNK     49.35
+CHERI MOREAU 44           100Free   GRBG  10/14  HAHS   1:56.77
+CHERI MOREAU 44           200Free   GRBG  01/15  GROV   4:08.26
+CHERI MOREAU 44           1650Free  GRBG  03/15  MAIL  39:21.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NORA ANDRUS 59            50Back    GRBG  11/14  CLFD   1:00.64
+NORA ANDRUS 59            100Back   GRBG  01/15  GROV   2:08.08
+NORA ANDRUS 59            200Back   GRBG  10/14  INDY   4:28.50
+NORA ANDRUS 59            25Brst    GRBG  11/14  GRBG     33.02
+NORA ANDRUS 59            50Brst    GRBG  10/14  HAHS   1:09.69
+NORA ANDRUS 59            100Brst   GRBG  10/14  HAHS   2:35.99
+NORA ANDRUS 59            200Brst   GRBG  09/14  BFY    5:32.15
+NORA ANDRUS 59            25Fly     GRBG  02/15  FRNK     28.58
+NORA ANDRUS 59            50Fly     GRBG  11/14  CLFD   1:02.93
+NORA ANDRUS 59            100Fly    GRBG  11/14  GRBG   2:41.00
+NORA ANDRUS 59            200Fly    GRBG  10/14  HAHS   6:33.15
+NORA ANDRUS 59            100IM     GRBG  01/15  WVU    2:12.90
+NORA ANDRUS 59            200IM     GRBG  10/14  INDY   4:50.12
+NORA ANDRUS 59            400IM     GRBG  11/14  CLFD  10:10.54
+NORA ANDRUS 59            25Free    GRBG  01/15  WVU      25.53
+NORA ANDRUS 59            50Free    GRBG  10/14  HAHS     49.87
+NORA ANDRUS 59            100Free   GRBG  10/14  INDY   1:46.56
+NORA ANDRUS 59            200Free   GRBG  11/14  GRBG   4:21.22
+NORA ANDRUS 59            500Free   GRBG  10/14  INDY  11:03.32
+NORA ANDRUS 59            1650Free  GRBG  03/15  MAIL  43:06.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM GOLDSTROHM 57         25Back    GRBG  02/15  CRAN     22.07
+KIM GOLDSTROHM 57         100Back   GRBG  01/15  GROV   1:33.52
+KIM GOLDSTROHM 57         200Brst   GRBG  01/15  GROV   3:47.55
+KIM GOLDSTROHM 57         50Fly     GRBG  01/15  GROV     42.05
+KIM GOLDSTROHM 57         100IM     GRBG  01/15  GROV   1:32.32
+KIM GOLDSTROHM 57         50Free    GRBG  02/15  CRAN     34.60
+KIM GOLDSTROHM 57         100Free   GRBG  02/15  CRAN   1:14.49
+KIM GOLDSTROHM 57         1650Free  GRBG  03/15  MAIL  25:46.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL BARTOLAC 19       100Brst   GRBG  10/14  INDY   1:12.96
+MICHAEL BARTOLAC 19       200IM     GRBG  10/14  INDY   2:25.69
+MICHAEL BARTOLAC 19       50Free    GRBG  10/14  INDY     26.47
+MICHAEL BARTOLAC 19       100Free   GRBG  10/14  INDY     57.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BENNETT DANDAR 20         50Brst    GRBG  10/14  INDY  1:35:39.59
+BENNETT DANDAR 20         100Brst   GRBG  10/14  INDY   1:25.69
+BENNETT DANDAR 20         200IM     GRBG  10/14  INDY   2:42.27
+BENNETT DANDAR 20         100Free   GRBG  10/14  INDY   1:01.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JON BALKO 37              25Brst    GRBG  11/14  GRBG     15.90
+JON BALKO 37              50Fly     GRBG  11/14  GRBG     29.56
+JON BALKO 37              100IM     GRBG  11/14  GRBG   1:08.52
+JON BALKO 37              25Free    GRBG  09/14  BFY      11.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM KELLAM 40             25Back    GRBG  10/14  HAHS     16.91
+JIM KELLAM 40             50Back    GRBG  01/15  GROV     36.28
+JIM KELLAM 40             100Brst   GRBG  04/15  SPIR   1:20.78
+JIM KELLAM 40             200Brst   GRBG  01/15  WVU    3:01.98
+JIM KELLAM 40             50Fly     GRBG  11/14  GRBG     31.58
+JIM KELLAM 40             100IM     GRBG  09/14  BFY    1:13.78
+JIM KELLAM 40             200IM     GRBG  10/14  HAHS   2:50.95
+JIM KELLAM 40             25Free    GRBG  01/15  GROV     12.94
+JIM KELLAM 40             50Free    GRBG  04/15  SPIR     28.72
+JIM KELLAM 40             100Free   GRBG  12/14  SEWY   1:05.59
+JIM KELLAM 40             200Free   GRBG  01/15  WVU    2:30.65
+JIM KELLAM 40             1650Free  GRBG  03/15  MAIL  24:50.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG HAGY 58              50Back    GRBG  11/14  CLFD     42.87
+DOUG HAGY 58              100Back   GRBG  11/14  CLFD   1:40.42
+DOUG HAGY 58              200Back   GRBG  12/14  SEWY   3:47.48
+DOUG HAGY 58              25Brst    GRBG  01/15  GROV     20.36
+DOUG HAGY 58              50Brst    GRBG  12/14  SEWY     44.71
+DOUG HAGY 58              100Brst   GRBG  10/14  HAHS   1:53.53
+DOUG HAGY 58              200Brst   GRBG  11/14  GRBG   4:02.59
+DOUG HAGY 58              25Fly     GRBG  02/15  FRNK     15.97
+DOUG HAGY 58              50Fly     GRBG  03/15  EDIN     37.02
+DOUG HAGY 58              100Fly    GRBG  09/14  BFY    1:46.31
+DOUG HAGY 58              200Fly    GRBG  12/14  SEWY   3:39.82
+DOUG HAGY 58              100IM     GRBG  01/15  GROV   1:28.26
+DOUG HAGY 58              200IM     GRBG  10/14  HAHS   3:33.21
+DOUG HAGY 58              400IM     GRBG  04/15  SPIR   7:37.32
+DOUG HAGY 58              25Free    GRBG  03/15  EDIN     13.27
+DOUG HAGY 58              50Free    GRBG  02/15  CRAN     30.47
+DOUG HAGY 58              100Free   GRBG  10/14  HAHS   1:15.46
+DOUG HAGY 58              200Free   GRBG  11/14  GRBG   2:54.00
+DOUG HAGY 58              500Free   GRBG  04/15  SPIR   7:52.47
+DOUG HAGY 58              1000Free  GRBG  04/15  SPIR  16:15.79
+DOUG HAGY 58              1650Free  GRBG  03/15  MAIL  26:46.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN KUZMKOWSKI 60        25Back    GRBG  02/15  CRAN     20.03
+JOHN KUZMKOWSKI 60        50Back    GRBG  11/14  CLFD     44.00
+JOHN KUZMKOWSKI 60        100Back   GRBG  09/14  BFY    1:32.63
+JOHN KUZMKOWSKI 60        200Back   GRBG  10/14  HAHS   3:15.90
+JOHN KUZMKOWSKI 60        25Brst    GRBG  11/14  GRBG     17.31
+JOHN KUZMKOWSKI 60        50Brst    GRBG  02/15  CRAN     38.72
+JOHN KUZMKOWSKI 60        100Brst   GRBG  02/15  CRAN   1:28.68
+JOHN KUZMKOWSKI 60        200Brst   GRBG  09/14  BFY    3:12.39
+JOHN KUZMKOWSKI 60        50Fly     GRBG  09/14  BFY      43.00
+JOHN KUZMKOWSKI 60        100Fly    GRBG  11/14  CLFD   1:42.89
+JOHN KUZMKOWSKI 60        200Fly    GRBG  10/14  INDY   3:36.51
+JOHN KUZMKOWSKI 60        100IM     GRBG  09/14  BFY    1:23.34
+JOHN KUZMKOWSKI 60        200IM     GRBG  02/15  CRAN   3:08.28
+JOHN KUZMKOWSKI 60        400IM     GRBG  01/15  GROV   6:42.72
+JOHN KUZMKOWSKI 60        25Free    GRBG  11/14  GRBG     14.38
+JOHN KUZMKOWSKI 60        50Free    GRBG  10/14  INDY     31.67
+JOHN KUZMKOWSKI 60        100Free   GRBG  10/14  INDY   1:11.53
+JOHN KUZMKOWSKI 60        200Free   GRBG  01/15  WVU    2:35.68
+JOHN KUZMKOWSKI 60        500Free   GRBG  10/14  HAHS   6:43.03
+JOHN KUZMKOWSKI 60        1650Free  GRBG  03/15  MAIL  23:39.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARNHART 68          1650Free  GRBG  03/15  MAIL  38:12.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALLEN RAY 67              25Back    GRBG  10/14  HAHS     24.44
+ALLEN RAY 67              50Back    GRBG  09/14  BFY    1:05.66
+ALLEN RAY 67              25Brst    GRBG  04/15  SPIR     25.00
+ALLEN RAY 67              50Brst    GRBG  12/14  SEWY   1:02.57
+ALLEN RAY 67              25Fly     GRBG  02/15  CRAN     27.66
+ALLEN RAY 67              50Fly     GRBG  11/14  GRBG   1:04.73
+ALLEN RAY 67              100IM     GRBG  01/15  WVU    2:24.71
+ALLEN RAY 67              25Free    GRBG  09/14  BFY      17.37
+ALLEN RAY 67              50Free    GRBG  04/15  SPIR     38.30
+ALLEN RAY 67              100Free   GRBG  10/14  INDY   1:44.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN ANDRUS 66             50Back    GRBG  11/14  CLFD     49.28
+DAN ANDRUS 66             100Back   GRBG  11/14  CLFD   1:57.94
+DAN ANDRUS 66             200Back   GRBG  10/14  HAHS   4:15.90
+DAN ANDRUS 66             25Brst    GRBG  01/15  WVU      17.13
+DAN ANDRUS 66             50Brst    GRBG  02/15  FRNK     42.00
+DAN ANDRUS 66             100Brst   GRBG  10/14  HAHS   1:42.80
+DAN ANDRUS 66             200Brst   GRBG  11/14  GRBG   4:06.20
+DAN ANDRUS 66             25Fly     GRBG  10/14  HAHS     17.61
+DAN ANDRUS 66             50Fly     GRBG  09/14  BFY      43.53
+DAN ANDRUS 66             100Fly    GRBG  09/14  BFY    1:47.54
+DAN ANDRUS 66             200Fly    GRBG  10/14  INDY   3:57.77
+DAN ANDRUS 66             100IM     GRBG  11/14  GRBG   1:47.17
+DAN ANDRUS 66             200IM     GRBG  10/14  INDY   4:02.95
+DAN ANDRUS 66             400IM     GRBG  11/14  CLFD   8:45.98
+DAN ANDRUS 66             50Free    GRBG  02/15  FRNK     36.66
+DAN ANDRUS 66             100Free   GRBG  02/15  FRNK   1:22.66
+DAN ANDRUS 66             200Free   GRBG  09/14  BFY    3:05.90
+DAN ANDRUS 66             500Free   GRBG  12/14  SEWY   8:46.00
+DAN ANDRUS 66             1650Free  GRBG  03/15  MAIL  32:17.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID ROBINSON 74         25Back    GRBG  04/15  SPIR     18.27
+DAVID ROBINSON 74         50Back    GRBG  01/15  WVU      43.86
+DAVID ROBINSON 74         100Back   GRBG  04/15  SPIR   1:43.77
+DAVID ROBINSON 74         200Back   GRBG  04/15  SPIR   3:53.34
+DAVID ROBINSON 74         25Free    GRBG  04/15  SPIR     18.78
+DAVID ROBINSON 74         50Free    GRBG  04/15  SPIR     44.26
+DAVID ROBINSON 74         100Free   GRBG  04/15  SPIR   1:44.34

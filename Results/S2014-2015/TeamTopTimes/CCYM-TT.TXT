@@ -1,0 +1,51 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICHOLE MANSELL 24        25Back    CCYM  12/14  SEWY     17.35
+NICHOLE MANSELL 24        50Back    CCYM  01/15  GROV     37.48
+NICHOLE MANSELL 24        50Fly     CCYM  01/15  GROV     34.09
+NICHOLE MANSELL 24        100IM     CCYM  01/15  GROV   1:17.81
+NICHOLE MANSELL 24        25Free    CCYM  11/14  CLFD     13.52
+NICHOLE MANSELL 24        50Free    CCYM  12/14  SEWY     29.21
+NICHOLE MANSELL 24        100Free   CCYM  12/14  SEWY   1:04.24
+NICHOLE MANSELL 24        200Free   CCYM  11/14  CLFD   2:22.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LENA HOLDERMAN 22         50Back    CCYM  11/14  CLFD     40.42
+LENA HOLDERMAN 22         50Fly     CCYM  11/14  CLFD     42.40
+LENA HOLDERMAN 22         100IM     CCYM  11/14  CLFD   1:34.43
+LENA HOLDERMAN 22         25Free    CCYM  11/14  CLFD     16.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM FORSTMEIER 20         50Back    CCYM  11/14  CLFD     35.92
+TOM FORSTMEIER 20         100IM     CCYM  11/14  CLFD   1:17.25
+TOM FORSTMEIER 20         25Free    CCYM  11/14  CLFD     12.48
+TOM FORSTMEIER 20         200Free   CCYM  11/14  CLFD   2:28.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ZACK SMITH 22             50Back    CCYM  11/14  CLFD     30.93
+ZACK SMITH 22             50Fly     CCYM  11/14  CLFD     29.04
+ZACK SMITH 22             100IM     CCYM  11/14  CLFD   1:10.71
+ZACK SMITH 22             25Free    CCYM  11/14  CLFD     12.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY POLLICK 54          25Brst    CCYM  11/14  CLFD     16.35
+RANDY POLLICK 54          50Brst    CCYM  02/15  FRNK     37.67
+RANDY POLLICK 54          100Brst   CCYM  02/15  FRNK   1:22.94
+RANDY POLLICK 54          200Brst   CCYM  11/14  CLFD   3:37.68
+RANDY POLLICK 54          25Free    CCYM  11/14  CLFD     12.38
+RANDY POLLICK 54          50Free    CCYM  02/15  FRNK     28.53
+RANDY POLLICK 54          100Free   CCYM  02/15  FRNK   1:05.03
+RANDY POLLICK 54          200Free   CCYM  11/14  CLFD   2:40.16
+RANDY POLLICK 54          1650Free  CCYM  03/15  MAIL  25:02.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL SCIABICA 61          25Brst    CCYM  11/14  CLFD     25.44
+PAUL SCIABICA 61          50Fly     CCYM  11/14  CLFD     49.85
+PAUL SCIABICA 61          100IM     CCYM  11/14  CLFD   1:49.76
+PAUL SCIABICA 61          200Free   CCYM  11/14  CLFD   3:07.06

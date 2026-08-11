@@ -1,0 +1,74 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIRIAM MCGEATH 24         200Back   JSY   09/15  BFY    2:21.60
+MIRIAM MCGEATH 24         100Brst   JSY   01/16  DUQN   1:11.36
+MIRIAM MCGEATH 24         200IM     JSY   09/15  BFY    2:19.30
+MIRIAM MCGEATH 24         100Free   JSY   09/15  BFY      56.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRET LUKE 23              25Back    JSY   09/15  BFY      15.50
+BRET LUKE 23              200Back   JSY   09/15  BFY    2:15.90
+BRET LUKE 23              25Fly     JSY   09/15  BFY      12.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICAH METZEL 29           50Back    JSY   10/15  INDY     32.77
+MICAH METZEL 29           50Fly     JSY   10/15  INDY     31.70
+MICAH METZEL 29           100IM     JSY   10/15  INDY   1:08.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AARON STEHMAN 34          25Back    JSY   04/16  SPIR     15.12
+AARON STEHMAN 34          50Back    JSY   04/16  SPIR     32.42
+AARON STEHMAN 34          100Back   JSY   04/16  SPIR   1:13.99
+AARON STEHMAN 34          25Fly     JSY   04/16  SPIR     14.03
+AARON STEHMAN 34          50Fly     JSY   04/16  SPIR     31.47
+AARON STEHMAN 34          100IM     JSY   04/16  SPIR   1:11.26
+AARON STEHMAN 34          200IM     JSY   04/16  SPIR   2:41.23
+AARON STEHMAN 34          50Free    JSY   11/15  CLFD     28.68
+AARON STEHMAN 34          1650Free  JSY   03/16  03/16 25:02.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE SHEETS 44            25Back    JSY   01/16  DUQN     13.26
+DAVE SHEETS 44            25Fly     JSY   01/16  DUQN     11.94
+DAVE SHEETS 44            50Free    JSY   01/16  DUQN     24.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 64          25Back    JSY   11/15  GRBG     15.85
+STEVE MUTHLER 64          50Back    JSY   04/16  SPIR     33.77
+STEVE MUTHLER 64          100Back   JSY   04/16  SPIR   1:15.98
+STEVE MUTHLER 64          200Back   JSY   04/16  SPIR   2:47.30
+STEVE MUTHLER 64          25Brst    JSY   02/16  FRNK     16.44
+STEVE MUTHLER 64          50Brst    JSY   01/16  GROV     37.32
+STEVE MUTHLER 64          100Brst   JSY   11/15  CLFD   1:23.12
+STEVE MUTHLER 64          200Brst   JSY   10/15  INDY   3:15.19
+STEVE MUTHLER 64          25Fly     JSY   01/16  GROV     13.19
+STEVE MUTHLER 64          50Fly     JSY   12/15  SEWY     30.87
+STEVE MUTHLER 64          100Fly    JSY   10/15  GRBG   1:25.69
+STEVE MUTHLER 64          200Fly    JSY   09/15  BFY    3:14.08
+STEVE MUTHLER 64          100IM     JSY   04/16  SPIR   1:08.73
+STEVE MUTHLER 64          200IM     JSY   01/16  DUQN   2:37.38
+STEVE MUTHLER 64          400IM     JSY   10/15  INDY   6:11.14
+STEVE MUTHLER 64          25Free    JSY   12/15  SEWY     13.05
+STEVE MUTHLER 64          50Free    JSY   11/15  CLFD     28.40
+STEVE MUTHLER 64          100Free   JSY   03/16  FRNK   1:01.57
+STEVE MUTHLER 64          200Free   JSY   10/15  GRBG   2:34.88
+STEVE MUTHLER 64          500Free   JSY   09/15  BFY    6:54.41
+STEVE MUTHLER 64          1650Free  JSY   03/16  03/16 26:08.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 66          25Back    JSY   01/16  GROV     17.32
+MIKE CAMPBELL 66          200Back   JSY   01/16  GROV   3:13.30
+MIKE CAMPBELL 66          50Brst    JSY   04/16  SPIR     35.91
+MIKE CAMPBELL 66          100Brst   JSY   11/15  CLFD   1:21.51
+MIKE CAMPBELL 66          25Fly     JSY   11/15  CLFD     13.81
+MIKE CAMPBELL 66          50Fly     JSY   04/16  SPIR     30.31
+MIKE CAMPBELL 66          100IM     JSY   04/16  SPIR   1:12.01
+MIKE CAMPBELL 66          25Free    JSY   04/16  SPIR     12.59
+MIKE CAMPBELL 66          50Free    JSY   04/16  SPIR     27.30
+MIKE CAMPBELL 66          100Free   JSY   04/16  SPIR   1:00.31

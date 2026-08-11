@@ -1,0 +1,142 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY GAMMON 31             50Back    BFY   09/14  BFY      41.41
+AMY GAMMON 31             100Back   BFY   09/14  BFY    1:32.86
+AMY GAMMON 31             200Back   BFY   10/14  INDY   3:23.60
+AMY GAMMON 31             50Brst    BFY   10/14  INDY     47.95
+AMY GAMMON 31             100Brst   BFY   10/14  HAHS   1:36.93
+AMY GAMMON 31             200Brst   BFY   11/14  GRBG   3:34.05
+AMY GAMMON 31             50Fly     BFY   11/14  GRBG     49.60
+AMY GAMMON 31             100Fly    BFY   11/14  GRBG   1:51.70
+AMY GAMMON 31             200Fly    BFY   10/14  INDY   4:20.59
+AMY GAMMON 31             100IM     BFY   09/14  BFY    1:33.93
+AMY GAMMON 31             200IM     BFY   10/14  HAHS   3:22.81
+AMY GAMMON 31             400IM     BFY   09/14  BFY    7:58.94
+AMY GAMMON 31             50Free    BFY   10/14  INDY     35.99
+AMY GAMMON 31             100Free   BFY   10/14  HAHS   1:15.80
+AMY GAMMON 31             200Free   BFY   11/14  GRBG   2:46.56
+AMY GAMMON 31             500Free   BFY   10/14  HAHS   7:35.30
+AMY GAMMON 31             1650Free  BFY   03/15  MAIL  26:18.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEATHER FISHER 40         25Brst    BFY   01/15  WVU      16.90
+HEATHER FISHER 40         50Brst    BFY   04/15  SPIR     35.10
+HEATHER FISHER 40         100Brst   BFY   04/15  SPIR   1:18.61
+HEATHER FISHER 40         200Brst   BFY   11/14  GRBG   3:06.17
+HEATHER FISHER 40         50Fly     BFY   04/15  SPIR     29.97
+HEATHER FISHER 40         100Fly    BFY   04/15  SPIR   1:09.97
+HEATHER FISHER 40         100IM     BFY   04/15  SPIR   1:09.61
+HEATHER FISHER 40         25Free    BFY   09/14  BFY      13.87
+HEATHER FISHER 40         50Free    BFY   02/15  CRAN     29.04
+HEATHER FISHER 40         100Free   BFY   04/15  SPIR   1:00.76
+HEATHER FISHER 40         200Free   BFY   01/15  WVU    2:21.59
+HEATHER FISHER 40         500Free   BFY   04/15  SPIR   6:09.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANINE SCHULIGER 53       25Back    BFY   02/15  CRAN     18.00
+JANINE SCHULIGER 53       50Back    BFY   01/15  GROV     37.75
+JANINE SCHULIGER 53       100Back   BFY   04/15  SPIR   1:21.15
+JANINE SCHULIGER 53       200Back   BFY   12/14  SEWY   3:00.96
+JANINE SCHULIGER 53       25Brst    BFY   03/15  EDIN     19.94
+JANINE SCHULIGER 53       100Brst   BFY   04/15  SPIR   1:27.63
+JANINE SCHULIGER 53       50Fly     BFY   03/15  EDIN     38.66
+JANINE SCHULIGER 53       100IM     BFY   04/15  SPIR   1:18.71
+JANINE SCHULIGER 53       200IM     BFY   02/15  CRAN   2:51.31
+JANINE SCHULIGER 53       25Free    BFY   09/14  BFY      15.60
+JANINE SCHULIGER 53       50Free    BFY   02/15  CRAN     31.40
+JANINE SCHULIGER 53       100Free   BFY   04/15  SPIR   1:07.46
+JANINE SCHULIGER 53       200Free   BFY   04/15  SPIR   2:30.51
+JANINE SCHULIGER 53       500Free   BFY   12/14  SEWY   7:04.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ROWAN 58             25Back    BFY   04/15  SPIR     17.68
+JEAN ROWAN 58             100Back   BFY   11/14  GRBG   1:31.21
+JEAN ROWAN 58             50Brst    BFY   12/14  SEWY     40.35
+JEAN ROWAN 58             100Brst   BFY   04/15  SPIR   1:26.11
+JEAN ROWAN 58             200Brst   BFY   04/15  SPIR   3:12.38
+JEAN ROWAN 58             25Fly     BFY   12/14  SEWY     15.77
+JEAN ROWAN 58             50Fly     BFY   04/15  SPIR     36.95
+JEAN ROWAN 58             50Free    BFY   12/14  SEWY     33.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN FISHER 40            25Back    BFY   04/15  SPIR     15.21
+JOHN FISHER 40            50Back    BFY   09/14  BFY      35.48
+JOHN FISHER 40            100Back   BFY   01/15  WVU    1:14.12
+JOHN FISHER 40            50Brst    BFY   04/15  SPIR     46.11
+JOHN FISHER 40            100Brst   BFY   04/15  SPIR   1:23.99
+JOHN FISHER 40            25Fly     BFY   02/15  FRNK     12.66
+JOHN FISHER 40            50Fly     BFY   01/15  GROV     29.58
+JOHN FISHER 40            100IM     BFY   01/15  GROV   1:08.95
+JOHN FISHER 40            25Free    BFY   09/14  BFY      11.14
+JOHN FISHER 40            50Free    BFY   04/15  SPIR     26.01
+JOHN FISHER 40            100Free   BFY   04/15  SPIR     57.16
+JOHN FISHER 40            200Free   BFY   01/15  GROV   2:12.08
+JOHN FISHER 40            500Free   BFY   04/15  SPIR   6:14.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN TOBIN 49              100Back   BFY   11/14  GRBG   1:19.75
+DAN TOBIN 49              100Brst   BFY   12/14  SEWY   1:21.45
+DAN TOBIN 49              200Brst   BFY   11/14  GRBG   2:56.60
+DAN TOBIN 49              25Fly     BFY   04/15  SPIR     13.20
+DAN TOBIN 49              50Fly     BFY   04/15  SPIR     29.80
+DAN TOBIN 49              100Fly    BFY   11/14  GRBG   1:17.69
+DAN TOBIN 49              200Fly    BFY   12/14  SEWY   2:44.53
+DAN TOBIN 49              100IM     BFY   09/14  BFY    1:11.82
+DAN TOBIN 49              200IM     BFY   12/14  SEWY   2:38.64
+DAN TOBIN 49              400IM     BFY   04/15  SPIR   5:32.72
+DAN TOBIN 49              25Free    BFY   04/15  SPIR     11.68
+DAN TOBIN 49              50Free    BFY   02/15  CRAN     26.78
+DAN TOBIN 49              100Free   BFY   02/15  CRAN   1:00.43
+DAN TOBIN 49              200Free   BFY   11/14  GRBG   2:21.62
+DAN TOBIN 49              500Free   BFY   04/15  SPIR   6:05.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATRICK KENNEDY 54        25Back    BFY   02/15  CRAN     28.40
+PATRICK KENNEDY 54        50Back    BFY   03/15  EDIN   1:02.49
+PATRICK KENNEDY 54        200Back   BFY   10/14  INDY   5:16.39
+PATRICK KENNEDY 54        25Brst    BFY   04/15  SPIR     27.31
+PATRICK KENNEDY 54        50Brst    BFY   02/15  CRAN     59.81
+PATRICK KENNEDY 54        100Brst   BFY   10/14  INDY   2:17.96
+PATRICK KENNEDY 54        200Brst   BFY   11/14  CLFD   4:40.59
+PATRICK KENNEDY 54        25Fly     BFY   04/15  SPIR     21.20
+PATRICK KENNEDY 54        50Fly     BFY   04/15  SPIR     48.89
+PATRICK KENNEDY 54        100IM     BFY   04/15  SPIR   1:53.00
+PATRICK KENNEDY 54        25Free    BFY   11/14  GRBG     19.34
+PATRICK KENNEDY 54        50Free    BFY   04/15  SPIR     42.64
+PATRICK KENNEDY 54        100Free   BFY   12/14  SEWY   1:44.84
+PATRICK KENNEDY 54        200Free   BFY   11/14  GRBG   3:44.67
+PATRICK KENNEDY 54        500Free   BFY   12/14  SEWY   9:42.98
+PATRICK KENNEDY 54        1650Free  BFY   03/15  MAIL  38:26.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM JENSEN 53             25Back    BFY   04/15  SPIR     14.65
+JIM JENSEN 53             50Back    BFY   11/14  GRBG     33.02
+JIM JENSEN 53             100Back   BFY   04/15  SPIR   1:09.18
+JIM JENSEN 53             25Fly     BFY   04/15  SPIR     12.96
+JIM JENSEN 53             50Fly     BFY   09/14  BFY      29.13
+JIM JENSEN 53             100Fly    BFY   11/14  GRBG   1:07.58
+JIM JENSEN 53             200Fly    BFY   12/14  SEWY   2:38.23
+JIM JENSEN 53             100IM     BFY   09/14  BFY    1:08.70
+JIM JENSEN 53             200IM     BFY   04/15  SPIR   2:31.82
+JIM JENSEN 53             100Free   BFY   04/15  SPIR     59.29
+JIM JENSEN 53             200Free   BFY   09/14  BFY    2:10.47
+JIM JENSEN 53             500Free   BFY   12/14  SEWY   6:17.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVEN WILDE 56           50Back    BFY   09/14  BFY      35.09
+STEVEN WILDE 56           25Fly     BFY   02/15  CRAN     13.15
+STEVEN WILDE 56           50Fly     BFY   04/15  SPIR     30.51
+STEVEN WILDE 56           100IM     BFY   09/14  BFY    1:14.90
+STEVEN WILDE 56           200IM     BFY   02/15  CRAN   2:45.94
+STEVEN WILDE 56           25Free    BFY   09/14  BFY      12.53
+STEVEN WILDE 56           50Free    BFY   12/14  SEWY     26.96
+STEVEN WILDE 56           100Free   BFY   04/15  SPIR   1:02.24

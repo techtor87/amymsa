@@ -1,0 +1,65 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERICA SCHWEIGER 27        50Brst    BVY   02/09  FRNK     45.93
+ERICA SCHWEIGER 27        50Fly     BVY   01/09  GROV     37.27
+ERICA SCHWEIGER 27        25Free    BVY   03/09  CAST     14.28
+ERICA SCHWEIGER 27        50Free    BVY   12/08  SEWY     32.04
+ERICA SCHWEIGER 27        100Free   BVY   02/09  FRNK   1:12.77
+ERICA SCHWEIGER 27        200Free   BVY   01/09  GROV   2:50.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 25          50Back    BVY   03/09  CAST     39.79
+JULIE RONCONE 25          100Back   BVY   01/09  GROV   1:20.56
+JULIE RONCONE 25          50Brst    BVY   02/09  FRNK     38.14
+JULIE RONCONE 25          100Brst   BVY   04/09  CLAR   1:21.30
+JULIE RONCONE 25          200Brst   BVY   04/09  CLAR   2:57.92
+JULIE RONCONE 25          100IM     BVY   03/09  CAST   1:18.34
+JULIE RONCONE 25          50Free    BVY   02/09  FRNK     30.32
+JULIE RONCONE 25          100Free   BVY   02/09  FRNK   1:05.65
+JULIE RONCONE 25          200Free   BVY   04/09  CLAR   2:21.14
+JULIE RONCONE 25          500Free   BVY   04/09  CLAR   6:11.04
+JULIE RONCONE 25          1000Free  BVY   04/09  CLAR  12:44.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERI FORNER 44            25Back    BVY   10/08  UNIO     16.60
+TERI FORNER 44            50Back    BVY   03/09  CAST     35.56
+TERI FORNER 44            100Back   BVY   01/09  GROV   1:20.91
+TERI FORNER 44            25Brst    BVY   03/09  CAST     17.03
+TERI FORNER 44            50Brst    BVY   04/09  CLAR     36.63
+TERI FORNER 44            100Brst   BVY   02/09  FRNK   1:24.07
+TERI FORNER 44            25Fly     BVY   04/09  CLAR     13.49
+TERI FORNER 44            50Fly     BVY   10/08  ERIE     30.06
+TERI FORNER 44            100Fly    BVY   01/09  GROV   1:15.34
+TERI FORNER 44            100IM     BVY   04/09  CLAR   1:12.07
+TERI FORNER 44            200IM     BVY   10/08  UNIO   2:44.91
+TERI FORNER 44            25Free    BVY   10/08  ERIE     11.96
+TERI FORNER 44            50Free    BVY   04/09  CLAR     27.53
+TERI FORNER 44            100Free   BVY   12/08  SEWY   1:05.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 44            25Back    BVY   12/08  SEWY     16.89
+MARK MURTHA 44            25Brst    BVY   01/09  GROV     17.71
+MARK MURTHA 44            50Brst    BVY   02/09  FRNK     41.13
+MARK MURTHA 44            200Brst   BVY   04/09  CLAR   3:17.92
+MARK MURTHA 44            100IM     BVY   03/09  CAST   1:19.00
+MARK MURTHA 44            25Free    BVY   01/09  GROV     13.06
+MARK MURTHA 44            50Free    BVY   02/09  FRNK     29.12
+MARK MURTHA 44            100Free   BVY   02/09  FRNK   1:05.00
+MARK MURTHA 44            200Free   BVY   01/09  GROV   2:34.14
+MARK MURTHA 44            500Free   BVY   04/09  CLAR   6:59.59
+MARK MURTHA 44            1000Free  BVY   04/09  CLAR  14:32.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 43          25Brst    BVY   04/09  CLAR     15.35
+PHIL THOMPSON 43          50Brst    BVY   04/09  CLAR     34.34
+PHIL THOMPSON 43          100Brst   BVY   04/09  CLAR   1:14.73
+PHIL THOMPSON 43          100IM     BVY   04/09  CLAR   1:05.48
+PHIL THOMPSON 43          200IM     BVY   04/09  CLAR   2:21.75
+PHIL THOMPSON 43          25Free    BVY   01/09  GROV     12.50
+PHIL THOMPSON 43          100Free   BVY   04/09  CLAR     56.65
+PHIL THOMPSON 43          200Free   BVY   04/09  CLAR   2:03.78

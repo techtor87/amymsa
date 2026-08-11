@@ -1,0 +1,130 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHELLY IVES 44            25Back    MDVL  01/20  GROV     32.28
+SHELLY IVES 44            200Back   MDVL  01/20  GROV   7:07.48
+SHELLY IVES 44            50Free    MDVL  01/20  GROV   1:12.25
+SHELLY IVES 44            100Free   MDVL  01/20  GROV   3:08.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DONNA OVERMOYER 47        25Back    MDVL  11/19  EDIN     41.32
+DONNA OVERMOYER 47        50Free    MDVL  11/19  EDIN   1:13.70
+DONNA OVERMOYER 47        100Free   MDVL  11/19  EDIN   2:55.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CINDY TRYPUS 52           25Back    MDVL  09/19  EDIN     32.65
+CINDY TRYPUS 52           50Back    MDVL  10/19  OILC   1:09.96
+CINDY TRYPUS 52           100Back   MDVL  10/19  CRAN   2:41.86
+CINDY TRYPUS 52           200Back   MDVL  03/20  THEL   5:58.59
+CINDY TRYPUS 52           25Brst    MDVL  02/20  AVY      50.12
+CINDY TRYPUS 52           25Free    MDVL  10/19  CRAN     27.06
+CINDY TRYPUS 52           50Free    MDVL  01/20  GROV   1:03.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY DUNFORD 58          25Back    MDVL  01/20  GROV     30.20
+BECKY DUNFORD 58          50Back    MDVL  10/19  CRAN   1:03.02
+BECKY DUNFORD 58          100Back   MDVL  02/20  AVY    2:18.23
+BECKY DUNFORD 58          25Brst    MDVL  10/19  OILC     23.11
+BECKY DUNFORD 58          50Brst    MDVL  11/19  EDIN     54.49
+BECKY DUNFORD 58          100Brst   MDVL  01/20  GROV   2:00.87
+BECKY DUNFORD 58          200Brst   MDVL  10/19  CRAN   4:11.84
+BECKY DUNFORD 58          25Fly     MDVL  11/19  EDIN     28.84
+BECKY DUNFORD 58          25Free    MDVL  10/19  OILC     21.87
+BECKY DUNFORD 58          50Free    MDVL  11/19  EDIN     52.28
+BECKY DUNFORD 58          100Free   MDVL  01/20  GROV   1:59.18
+BECKY DUNFORD 58          200Free   MDVL  10/19  OILC   4:15.58
+BECKY DUNFORD 58          500Free   MDVL  11/19  EDIN  11:24.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANA RUTTENBERG 62        25Back    MDVL  11/19  EDIN     20.01
+DANA RUTTENBERG 62        50Back    MDVL  02/20  AVY      43.28
+DANA RUTTENBERG 62        100Back   MDVL  10/19  CRAN   1:33.16
+DANA RUTTENBERG 62        200Back   MDVL  11/19  GRBG   3:27.33
+DANA RUTTENBERG 62        25Brst    MDVL  10/19  OILC     22.97
+DANA RUTTENBERG 62        50Brst    MDVL  11/19  EDIN     50.69
+DANA RUTTENBERG 62        100Brst   MDVL  11/19  GRBG   1:51.96
+DANA RUTTENBERG 62        200Brst   MDVL  10/19  CRAN   4:00.28
+DANA RUTTENBERG 62        25Fly     MDVL  09/19  EDIN     20.52
+DANA RUTTENBERG 62        50Fly     MDVL  12/19  SEWY     47.00
+DANA RUTTENBERG 62        100Fly    MDVL  02/20  FRNK   1:46.78
+DANA RUTTENBERG 62        200Fly    MDVL  09/19  EDIN   4:00.71
+DANA RUTTENBERG 62        100IM     MDVL  02/20  AVY    1:36.45
+DANA RUTTENBERG 62        200IM     MDVL  11/19  EDIN   3:30.50
+DANA RUTTENBERG 62        400IM     MDVL  10/19  OILC   7:31.87
+DANA RUTTENBERG 62        25Free    MDVL  10/19  CRAN     17.14
+DANA RUTTENBERG 62        50Free    MDVL  09/19  EDIN     37.31
+DANA RUTTENBERG 62        100Free   MDVL  11/19  EDIN   1:25.24
+DANA RUTTENBERG 62        200Free   MDVL  10/19  CRAN   3:14.61
+DANA RUTTENBERG 62        500Free   MDVL  01/20  GROV   8:53.93
+DANA RUTTENBERG 62        1650Free  MDVL  03/20  MAIL  28:50.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANNA CATALANO 62        25Back    MDVL  01/20  GROV     23.04
+DIANNA CATALANO 62        50Back    MDVL  12/19  SEWY     50.56
+DIANNA CATALANO 62        100Back   MDVL  02/20  AVY    1:52.66
+DIANNA CATALANO 62        25Brst    MDVL  12/19  SEWY     22.29
+DIANNA CATALANO 62        50Brst    MDVL  11/19  EDIN     49.30
+DIANNA CATALANO 62        100Brst   MDVL  09/19  EDIN   1:50.25
+DIANNA CATALANO 62        25Fly     MDVL  11/19  EDIN     28.90
+DIANNA CATALANO 62        25Free    MDVL  12/19  SEWY     18.88
+DIANNA CATALANO 62        50Free    MDVL  01/20  GROV     42.81
+DIANNA CATALANO 62        100Free   MDVL  01/20  GROV   1:33.91
+DIANNA CATALANO 62        200Free   MDVL  02/20  AVY    3:35.50
+DIANNA CATALANO 62        500Free   MDVL  11/19  EDIN   9:51.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID OYLER 19            25Back    MDVL  01/20  GROV     16.87
+DAVID OYLER 19            50Brst    MDVL  01/20  GROV     39.18
+DAVID OYLER 19            50Free    MDVL  01/20  GROV     27.29
+DAVID OYLER 19            100Free   MDVL  01/20  GROV   1:00.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+OWEN TERRILL 22           50Back    MDVL  10/19  CRAN     36.55
+OWEN TERRILL 22           100Back   MDVL  10/19  OILC   1:17.56
+OWEN TERRILL 22           200Back   MDVL  09/19  EDIN   2:38.90
+OWEN TERRILL 22           50Brst    MDVL  11/19  EDIN     42.34
+OWEN TERRILL 22           100Brst   MDVL  01/20  GROV   1:31.97
+OWEN TERRILL 22           200Brst   MDVL  10/19  CRAN   3:16.84
+OWEN TERRILL 22           50Fly     MDVL  10/19  CRAN     35.74
+OWEN TERRILL 22           100Fly    MDVL  10/19  OILC   1:25.04
+OWEN TERRILL 22           200Fly    MDVL  11/19  GRBG   2:58.72
+OWEN TERRILL 22           100IM     MDVL  10/19  CRAN   1:19.37
+OWEN TERRILL 22           200IM     MDVL  09/19  EDIN   2:53.09
+OWEN TERRILL 22           400IM     MDVL  10/19  OILC   6:06.27
+OWEN TERRILL 22           50Free    MDVL  09/19  EDIN     33.24
+OWEN TERRILL 22           100Free   MDVL  09/19  EDIN   1:13.78
+OWEN TERRILL 22           200Free   MDVL  10/19  OILC   2:45.52
+OWEN TERRILL 22           500Free   MDVL  11/19  EDIN   6:54.02
+OWEN TERRILL 22           1650Free  MDVL  03/20  MAIL  24:43.91
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL OYLER 54             25Back    MDVL  01/20  DUQU     15.94
+PAUL OYLER 54             50Brst    MDVL  11/19  EDIN     36.32
+PAUL OYLER 54             100Brst   MDVL  01/20  GROV   1:21.13
+PAUL OYLER 54             100Fly    MDVL  02/20  AVY    1:02.02
+PAUL OYLER 54             100IM     MDVL  02/20  AVY    1:05.47
+PAUL OYLER 54             200IM     MDVL  01/20  DUQU   2:30.81
+PAUL OYLER 54             400IM     MDVL  02/20  AVY    5:08.19
+PAUL OYLER 54             50Free    MDVL  01/20  DUQU     25.94
+PAUL OYLER 54             100Free   MDVL  01/20  DUQU     57.61
+PAUL OYLER 54             200Free   MDVL  02/20  AVY    2:54.24
+PAUL OYLER 54             500Free   MDVL  01/20  GROV   6:10.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 67          50Back    MDVL  02/20  AVY      41.74
+BILL LAWRENCE 67          100Back   MDVL  02/20  AVY    1:30.80
+BILL LAWRENCE 67          50Brst    MDVL  03/20  THEL     42.05
+BILL LAWRENCE 67          100Brst   MDVL  03/20  THEL   1:34.83
+BILL LAWRENCE 67          100IM     MDVL  02/20  AVY    1:27.83
+BILL LAWRENCE 67          50Free    MDVL  03/20  THEL     31.69
+BILL LAWRENCE 67          100Free   MDVL  03/20  THEL   1:13.53
+BILL LAWRENCE 67          200Free   MDVL  02/20  FRNK   2:59.44

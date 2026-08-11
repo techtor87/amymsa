@@ -1,0 +1,10 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN HARKLESS 52           50Brst    BVRC  04/02  CLAR     37.99
+DAN HARKLESS 52           100Brst   BVRC  04/02  CLAR   1:26.85
+DAN HARKLESS 52           200Brst   BVRC  04/02  CLAR   3:23.71
+DAN HARKLESS 52           100Free   BVRC  04/02  CLAR   1:10.20
+DAN HARKLESS 52           200Free   BVRC  04/02  CLAR   2:43.58
+DAN HARKLESS 52           500Free   BVRC  04/02  CLAR   7:38.15
+DAN HARKLESS 52           1000Free  BVRC  04/02  CLAR  16:14.76

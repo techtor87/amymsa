@@ -1,0 +1,84 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE MILLER 23           50Back    CUMB  02/04  UNIO     35.56
+JAMIE MILLER 23           25Brst    CUMB  10/03  CUMB     15.96
+JAMIE MILLER 23           50Fly     CUMB  02/04  UNIO     29.09
+JAMIE MILLER 23           100Fly    CUMB  02/04  UNIO   1:04.45
+JAMIE MILLER 23           100IM     CUMB  10/03  CUMB   1:07.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY WORKMAN 62            25Back    CUMB  11/03  GRBG     23.11
+AMY WORKMAN 62            50Back    CUMB  02/04  UNIO     51.48
+AMY WORKMAN 62            25Fly     CUMB  11/03  GRBG     21.73
+AMY WORKMAN 62            100IM     CUMB  02/04  UNIO   1:49.87
+AMY WORKMAN 62            25Free    CUMB  02/04  UNIO     18.19
+AMY WORKMAN 62            50Free    CUMB  11/03  GRBG     41.25
+AMY WORKMAN 62            100Free   CUMB  11/03  GRBG   1:31.29
+AMY WORKMAN 62            200Free   CUMB  02/04  UNIO   3:25.99
+AMY WORKMAN 62            1650Free  CUMB  03/04  MAIL  31:34.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHAR ST.AMAND 66          25Back    CUMB  11/03  GRBG     27.04
+CHAR ST.AMAND 66          50Back    CUMB  02/04  UNIO     59.34
+CHAR ST.AMAND 66          25Fly     CUMB  11/03  GRBG     28.47
+CHAR ST.AMAND 66          50Fly     CUMB  02/04  UNIO   1:00.92
+CHAR ST.AMAND 66          100IM     CUMB  02/04  UNIO   2:12.21
+CHAR ST.AMAND 66          50Free    CUMB  11/03  GRBG     54.00
+CHAR ST.AMAND 66          100Free   CUMB  11/03  GRBG   1:55.51
+CHAR ST.AMAND 66          200Free   CUMB  02/04  UNIO   4:01.57
+CHAR ST.AMAND 66          1650Free  CUMB  03/04  MAIL  36:02.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SEAN GALLAGHER 32         50Fly     CUMB  10/03  CUMB     26.46
+SEAN GALLAGHER 32         100IM     CUMB  10/03  CUMB   1:00.33
+SEAN GALLAGHER 32         25Free    CUMB  10/03  CUMB     11.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS MONROE 40            200Brst   CUMB  10/03  CUMB   3:03.51
+ROSS MONROE 40            100IM     CUMB  10/03  CUMB   1:20.75
+ROSS MONROE 40            400IM     CUMB  10/03  CUMB   6:25.62
+ROSS MONROE 40            200Free   CUMB  10/03  CUMB   2:30.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK PARRILL 47           50Fly     CUMB  10/03  CUMB     31.10
+JACK PARRILL 47           100IM     CUMB  10/03  CUMB   1:18.95
+JACK PARRILL 47           25Free    CUMB  10/03  CUMB     12.46
+JACK PARRILL 47           200Free   CUMB  10/03  CUMB   2:23.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WORKMAN 62           25Back    CUMB  11/03  GRBG     26.97
+BILL WORKMAN 62           50Back    CUMB  02/04  UNIO     58.89
+BILL WORKMAN 62           100Back   CUMB  02/04  UNIO   2:04.41
+BILL WORKMAN 62           50Brst    CUMB  11/03  GRBG     50.61
+BILL WORKMAN 62           100Brst   CUMB  11/03  GRBG   1:49.77
+BILL WORKMAN 62           200Brst   CUMB  02/04  UNIO   4:03.38
+BILL WORKMAN 62           25Free    CUMB  02/04  UNIO     19.84
+BILL WORKMAN 62           50Free    CUMB  11/03  GRBG     47.88
+BILL WORKMAN 62           1650Free  CUMB  03/04  MAIL  36:13.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB GARDNER 62            25Back    CUMB  11/03  GRBG     18.39
+BOB GARDNER 62            50Back    CUMB  10/03  CUMB     37.63
+BOB GARDNER 62            100Back   CUMB  10/03  CUMB   1:25.60
+BOB GARDNER 62            200Back   CUMB  11/03  GRBG   3:12.51
+BOB GARDNER 62            100IM     CUMB  10/03  CUMB   1:26.85
+BOB GARDNER 62            200IM     CUMB  11/03  GRBG   3:14.43
+BOB GARDNER 62            400IM     CUMB  10/03  CUMB   7:12.84
+BOB GARDNER 62            50Free    CUMB  11/03  GRBG     33.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GENE DEHAVEN 71           25Back    CUMB  11/03  GRBG     27.03
+GENE DEHAVEN 71           50Back    CUMB  10/03  CUMB   1:02.61
+GENE DEHAVEN 71           25Brst    CUMB  02/04  UNIO     26.70
+GENE DEHAVEN 71           50Brst    CUMB  11/03  GRBG   1:08.53
+GENE DEHAVEN 71           25Free    CUMB  02/04  UNIO     20.42
+GENE DEHAVEN 71           50Free    CUMB  11/03  GRBG     46.09

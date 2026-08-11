@@ -1,0 +1,45 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALEXIS FERRACO 24         50Back    BCY   01/17  DUQU     36.82
+ALEXIS FERRACO 24         25Fly     BCY   10/16  INDY     13.84
+ALEXIS FERRACO 24         50Fly     BCY   01/17  DUQU     31.00
+ALEXIS FERRACO 24         100IM     BCY   01/17  DUQU   1:18.77
+ALEXIS FERRACO 24         50Free    BCY   10/16  INDY     28.72
+ALEXIS FERRACO 24         100Free   BCY   10/16  INDY   1:03.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 34          100Back   BCY   04/17  SPIR   1:28.40
+JULIE RONCONE 34          25Brst    BCY   04/17  SPIR     17.66
+JULIE RONCONE 34          200Brst   BCY   04/17  SPIR   3:07.80
+JULIE RONCONE 34          100IM     BCY   04/17  SPIR   1:21.74
+JULIE RONCONE 34          25Free    BCY   04/17  SPIR     15.42
+JULIE RONCONE 34          200Free   BCY   04/17  SPIR   2:25.09
+JULIE RONCONE 34          1000Free  BCY   04/17  SPIR  12:45.29
+JULIE RONCONE 34          1650Free  BCY   03/17  MAIL  22:11.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDY MOOG 23              50Back    BCY   01/17  DUQU     34.48
+ANDY MOOG 23              100Back   BCY   01/17  DUQU   1:17.42
+ANDY MOOG 23              50Brst    BCY   10/16  INDY     30.66
+ANDY MOOG 23              100Brst   BCY   10/16  INDY   1:08.21
+ANDY MOOG 23              200Brst   BCY   01/17  DUQU   2:44.93
+ANDY MOOG 23              100IM     BCY   01/17  DUQU   1:07.37
+ANDY MOOG 23              50Free    BCY   10/16  INDY     27.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 51          100Brst   BCY   02/17  CRAN   1:18.75
+PHIL THOMPSON 51          200Brst   BCY   01/17  DUQU   2:49.00
+PHIL THOMPSON 51          100Free   BCY   02/17  CRAN     59.77
+PHIL THOMPSON 51          200Free   BCY   01/17  DUQU   2:10.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 52            50Back    BCY   01/17  GROV     41.74
+MARK MURTHA 52            25Brst    BCY   09/16  BFY      19.58
+MARK MURTHA 52            100IM     BCY   01/17  GROV   1:24.98
+MARK MURTHA 52            25Free    BCY   01/17  GROV     12.96
+MARK MURTHA 52            200Free   BCY   01/17  DUQU   2:41.05

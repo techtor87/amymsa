@@ -1,0 +1,135 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATIE BYERS 19            50Back    SAMP  11/14  GRBG     39.47
+KATIE BYERS 19            100IM     SAMP  11/14  GRBG   1:24.69
+KATIE BYERS 19            200Free   SAMP  11/14  GRBG   2:36.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAITLYN SIRKOCH 23        50Back    SAMP  04/15  SPIR     32.57
+CAITLYN SIRKOCH 23        100Back   SAMP  01/15  GROV   1:10.98
+CAITLYN SIRKOCH 23        25Brst    SAMP  04/15  SPIR     15.90
+CAITLYN SIRKOCH 23        50Brst    SAMP  04/15  SPIR     34.90
+CAITLYN SIRKOCH 23        25Fly     SAMP  04/15  SPIR     13.54
+CAITLYN SIRKOCH 23        100IM     SAMP  04/15  SPIR   1:07.99
+CAITLYN SIRKOCH 23        25Free    SAMP  04/15  SPIR     12.21
+CAITLYN SIRKOCH 23        50Free    SAMP  04/15  SPIR     27.24
+CAITLYN SIRKOCH 23        200Free   SAMP  01/15  GROV   2:28.32
+CAITLYN SIRKOCH 23        1650Free  SAMP  03/15  MAIL  28:34.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAUREN FIGURELLI 20       100Back   SAMP  04/15  SPIR   1:11.37
+LAUREN FIGURELLI 20       200Back   SAMP  04/15  SPIR   2:40.31
+LAUREN FIGURELLI 20       25Brst    SAMP  04/15  SPIR     16.37
+LAUREN FIGURELLI 20       100IM     SAMP  04/15  SPIR   1:12.30
+LAUREN FIGURELLI 20       200IM     SAMP  02/15  CRAN   2:44.55
+LAUREN FIGURELLI 20       25Free    SAMP  04/15  SPIR     12.36
+LAUREN FIGURELLI 20       50Free    SAMP  04/15  SPIR     27.77
+LAUREN FIGURELLI 20       100Free   SAMP  02/15  CRAN   1:02.77
+LAUREN FIGURELLI 20       200Free   SAMP  11/14  GRBG   2:22.82
+LAUREN FIGURELLI 20       1650Free  SAMP  03/15  MAIL  24:55.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAYLA JOY 23              50Back    SAMP  04/15  SPIR     33.53
+KAYLA JOY 23              100Back   SAMP  04/15  SPIR   1:11.22
+KAYLA JOY 23              25Fly     SAMP  04/15  SPIR     14.00
+KAYLA JOY 23              100IM     SAMP  11/14  GRBG   1:12.89
+KAYLA JOY 23              25Free    SAMP  11/14  GRBG     13.32
+KAYLA JOY 23              50Free    SAMP  04/15  SPIR     28.40
+KAYLA JOY 23              100Free   SAMP  04/15  SPIR   1:02.80
+KAYLA JOY 23              200Free   SAMP  04/15  SPIR   2:21.46
+KAYLA JOY 23              1650Free  SAMP  03/15  MAIL  25:18.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA VOYTKO 34            25Brst    SAMP  04/15  SPIR     17.03
+LISA VOYTKO 34            50Brst    SAMP  04/15  SPIR     39.21
+LISA VOYTKO 34            100Brst   SAMP  04/15  SPIR   1:25.45
+LISA VOYTKO 34            25Fly     SAMP  02/15  CRAN     16.71
+LISA VOYTKO 34            50Fly     SAMP  04/15  SPIR     39.41
+LISA VOYTKO 34            100IM     SAMP  04/15  SPIR   1:20.56
+LISA VOYTKO 34            25Free    SAMP  11/14  GRBG     14.62
+LISA VOYTKO 34            50Free    SAMP  04/15  SPIR     32.39
+LISA VOYTKO 34            100Free   SAMP  02/15  CRAN   1:11.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY HAUPT 30            50Back    SAMP  04/15  SPIR     34.51
+KELLY HAUPT 30            100Back   SAMP  04/15  SPIR   1:13.60
+KELLY HAUPT 30            200Back   SAMP  04/15  SPIR   2:43.09
+KELLY HAUPT 30            25Free    SAMP  04/15  SPIR     13.90
+KELLY HAUPT 30            50Free    SAMP  04/15  SPIR     29.26
+KELLY HAUPT 30            100Free   SAMP  02/15  CRAN   1:04.18
+KELLY HAUPT 30            200Free   SAMP  04/15  SPIR   2:28.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANE GING 19             25Brst    SAMP  04/15  SPIR     13.87
+SHANE GING 19             50Brst    SAMP  04/15  SPIR     30.08
+SHANE GING 19             25Fly     SAMP  04/15  SPIR     12.53
+SHANE GING 19             50Fly     SAMP  04/15  SPIR     26.96
+SHANE GING 19             100IM     SAMP  04/15  SPIR   1:01.78
+SHANE GING 19             25Free    SAMP  04/15  SPIR     10.87
+SHANE GING 19             50Free    SAMP  04/15  SPIR     23.86
+SHANE GING 19             100Free   SAMP  02/15  CRAN     55.06
+SHANE GING 19             1650Free  SAMP  03/15  MAIL  28:12.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TODD SLOBODNYAK 24        25Back    SAMP  02/15  CRAN     13.57
+TODD SLOBODNYAK 24        50Back    SAMP  01/15  GROV     29.20
+TODD SLOBODNYAK 24        200Back   SAMP  02/15  CRAN   2:18.00
+TODD SLOBODNYAK 24        50Fly     SAMP  01/15  GROV     28.99
+TODD SLOBODNYAK 24        200IM     SAMP  02/15  CRAN   2:33.62
+TODD SLOBODNYAK 24        1650Free  SAMP  03/15  MAIL  21:23.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MCELHANEY 24          25Back    SAMP  04/15  SPIR     12.55
+TOM MCELHANEY 24          50Back    SAMP  01/15  GROV     27.89
+TOM MCELHANEY 24          25Fly     SAMP  04/15  SPIR     11.65
+TOM MCELHANEY 24          50Fly     SAMP  04/15  SPIR     24.89
+TOM MCELHANEY 24          25Free    SAMP  01/15  GROV     10.89
+TOM MCELHANEY 24          50Free    SAMP  04/15  SPIR     23.65
+TOM MCELHANEY 24          100Free   SAMP  04/15  SPIR     53.15
+TOM MCELHANEY 24          1650Free  SAMP  03/15  MAIL  33:56.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CALVIN LUTZ 22            25Brst    SAMP  01/15  GROV     12.87
+CALVIN LUTZ 22            50Fly     SAMP  01/15  GROV     24.66
+CALVIN LUTZ 22            100IM     SAMP  01/15  GROV   1:00.70
+CALVIN LUTZ 22            25Free    SAMP  01/15  GROV     10.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWN HAUPT 34            25Back    SAMP  04/15  SPIR     14.06
+SHAWN HAUPT 34            50Back    SAMP  04/15  SPIR     31.68
+SHAWN HAUPT 34            100Back   SAMP  04/15  SPIR   1:06.26
+SHAWN HAUPT 34            200Back   SAMP  04/15  SPIR   2:30.11
+SHAWN HAUPT 34            25Fly     SAMP  04/15  SPIR     13.12
+SHAWN HAUPT 34            400IM     SAMP  04/15  SPIR   5:35.93
+SHAWN HAUPT 34            25Free    SAMP  11/14  GRBG     13.38
+SHAWN HAUPT 34            50Free    SAMP  02/15  CRAN     27.64
+SHAWN HAUPT 34            100Free   SAMP  04/15  SPIR   1:00.87
+SHAWN HAUPT 34            200Free   SAMP  01/15  GROV   2:34.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE ROWE 45             50Back    SAMP  11/14  GRBG     46.62
+STEVE ROWE 45             25Free    SAMP  11/14  GRBG     17.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GENE WITT 51              25Back    SAMP  04/15  SPIR     15.58
+GENE WITT 51              50Back    SAMP  01/15  GROV     35.72
+GENE WITT 51              25Fly     SAMP  04/15  SPIR     14.84
+GENE WITT 51              100IM     SAMP  04/15  SPIR   1:15.10
+GENE WITT 51              25Free    SAMP  04/15  SPIR     13.02
+GENE WITT 51              50Free    SAMP  04/15  SPIR     28.23
+GENE WITT 51              100Free   SAMP  04/15  SPIR   1:02.88
+GENE WITT 51              200Free   SAMP  04/15  SPIR   2:29.11
+GENE WITT 51              1650Free  SAMP  03/15  MAIL  28:27.43

@@ -1,0 +1,54 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 80           25Back    HCY   10/08  UNIO     25.97
+PHYL CHARNES 80           50Back    HCY   11/08  GRBG     56.92
+PHYL CHARNES 80           100Back   HCY   11/08  GRBG   2:11.25
+PHYL CHARNES 80           200Back   HCY   10/08  UNIO   4:53.20
+PHYL CHARNES 80           25Brst    HCY   11/08  GRBG     32.40
+PHYL CHARNES 80           25Free    HCY   11/08  GRBG     24.48
+PHYL CHARNES 80           50Free    HCY   10/08  UNIO   1:00.18
+PHYL CHARNES 80           100Free   HCY   10/08  UNIO   2:30.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MERINAR 46           50Fly     HCY   11/08  GRBG     30.59
+JACK MERINAR 46           100Fly    HCY   11/08  GRBG   1:11.46
+JACK MERINAR 46           100IM     HCY   11/08  GRBG   1:14.68
+JACK MERINAR 46           200Free   HCY   11/08  GRBG   2:25.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 54            50Back    HCY   11/08  GRBG     39.39
+GARY ABBATE 54            25Brst    HCY   04/09  CLAR     15.74
+GARY ABBATE 54            50Brst    HCY   04/09  CLAR     34.32
+GARY ABBATE 54            100Brst   HCY   04/09  CLAR   1:16.55
+GARY ABBATE 54            200Brst   HCY   04/09  CLAR   3:01.87
+GARY ABBATE 54            25Fly     HCY   04/09  CLAR     14.21
+GARY ABBATE 54            50Fly     HCY   11/08  GRBG     34.04
+GARY ABBATE 54            100IM     HCY   04/09  CLAR   1:17.71
+GARY ABBATE 54            200IM     HCY   10/08  UNIO   2:59.61
+GARY ABBATE 54            400IM     HCY   04/09  CLAR   6:29.04
+GARY ABBATE 54            25Free    HCY   04/09  CLAR     14.03
+GARY ABBATE 54            100Free   HCY   10/08  UNIO   1:13.17
+GARY ABBATE 54            1650Free  HCY   03/09  MAIL  27:44.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 57          50Fly     HCY   04/09  CLAR     29.23
+LEE GUSTAFSON 57          100Fly    HCY   04/09  CLAR   1:06.58
+LEE GUSTAFSON 57          200Fly    HCY   04/09  CLAR   2:45.13
+LEE GUSTAFSON 57          100IM     HCY   04/09  CLAR   1:12.83
+LEE GUSTAFSON 57          200IM     HCY   10/08  UNIO   2:44.11
+LEE GUSTAFSON 57          50Free    HCY   04/09  CLAR     27.18
+LEE GUSTAFSON 57          100Free   HCY   04/09  CLAR   1:00.88
+LEE GUSTAFSON 57          200Free   HCY   04/09  CLAR   2:14.11
+LEE GUSTAFSON 57          500Free   HCY   04/09  CLAR   6:06.20
+LEE GUSTAFSON 57          1650Free  HCY   03/09  MAIL  22:33.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LYNN NYE 74               50Back    HCY   11/08  GRBG   1:07.16
+LYNN NYE 74               100Back   HCY   11/08  GRBG   2:34.04
+LYNN NYE 74               25Free    HCY   11/08  GRBG     19.94
+LYNN NYE 74               200Free   HCY   11/08  GRBG   4:04.19

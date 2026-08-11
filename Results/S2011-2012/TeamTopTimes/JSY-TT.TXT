@@ -1,0 +1,95 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICAH METZEL 25           25Brst    JSY   02/12  CRAN     14.44
+MICAH METZEL 25           100Brst   JSY   01/12  AVY    1:11.01
+MICAH METZEL 25           25Fly     JSY   01/12  AVY      12.62
+MICAH METZEL 25           50Fly     JSY   02/12  CRAN     28.67
+MICAH METZEL 25           100Fly    JSY   02/12  CRAN   1:05.39
+MICAH METZEL 25           100IM     JSY   04/12  CLAR   1:04.58
+MICAH METZEL 25           200IM     JSY   04/12  CLAR   2:21.95
+MICAH METZEL 25           100Free   JSY   04/12  CLAR     56.31
+MICAH METZEL 25           500Free   JSY   04/12  CLAR   6:04.00
+MICAH METZEL 25           1000Free  JSY   04/12  CLAR  13:17.08
+MICAH METZEL 25           1650Free  JSY   03/12  MAIL  24:30.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KEISTER 38           25Back    JSY   04/12  CLAR     15.95
+MARK KEISTER 38           50Back    JSY   04/12  CLAR     37.33
+MARK KEISTER 38           200Back   JSY   04/12  CLAR   3:11.74
+MARK KEISTER 38           50Brst    JSY   04/12  CLAR     39.78
+MARK KEISTER 38           25Fly     JSY   03/12  DUQN     15.02
+MARK KEISTER 38           50Fly     JSY   04/12  CLAR     36.64
+MARK KEISTER 38           100IM     JSY   02/12  CRAN   1:25.20
+MARK KEISTER 38           500Free   JSY   04/12  CLAR   7:48.67
+MARK KEISTER 38           1650Free  JSY   03/12  MAIL  28:31.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE SHEETS 40            25Back    JSY   04/12  CLAR     12.87
+DAVE SHEETS 40            200Back   JSY   04/12  CLAR   2:13.31
+DAVE SHEETS 40            50Brst    JSY   04/12  CLAR     33.85
+DAVE SHEETS 40            25Fly     JSY   04/12  CLAR     11.51
+DAVE SHEETS 40            50Free    JSY   01/12  AVY      23.43
+DAVE SHEETS 40            100Free   JSY   04/12  CLAR     53.28
+DAVE SHEETS 40            1650Free  JSY   03/12  MAIL  19:18.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TED CRAIG 47              50Brst    JSY   03/12  DUQN     40.00
+TED CRAIG 47              100Brst   JSY   03/12  DUQN   1:31.22
+TED CRAIG 47              200Brst   JSY   02/12  CRAN   3:29.64
+TED CRAIG 47              25Fly     JSY   03/12  DUQN     17.93
+TED CRAIG 47              100IM     JSY   02/12  CRAN   1:29.28
+TED CRAIG 47              25Free    JSY   02/12  CRAN     14.28
+TED CRAIG 47              100Free   JSY   03/12  DUQN   1:17.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 62          25Back    JSY   03/12  DUQN     16.30
+MIKE CAMPBELL 62          50Back    JSY   02/12  CRAN     36.42
+MIKE CAMPBELL 62          100Back   JSY   02/12  CLFD   1:24.26
+MIKE CAMPBELL 62          200Back   JSY   11/11  GRBG   3:02.89
+MIKE CAMPBELL 62          25Brst    JSY   10/11  HLBG     16.51
+MIKE CAMPBELL 62          50Brst    JSY   11/11  ERIE     36.95
+MIKE CAMPBELL 62          100Brst   JSY   09/11  BFY    1:21.35
+MIKE CAMPBELL 62          200Brst   JSY   02/12  CLFD   3:01.61
+MIKE CAMPBELL 62          25Fly     JSY   03/12  DUQN     13.59
+MIKE CAMPBELL 62          50Fly     JSY   02/12  CRAN     30.20
+MIKE CAMPBELL 62          100Fly    JSY   04/12  CLAR   1:12.58
+MIKE CAMPBELL 62          200Fly    JSY   11/11  ERIE   3:30.62
+MIKE CAMPBELL 62          100IM     JSY   04/12  CLAR   1:10.74
+MIKE CAMPBELL 62          200IM     JSY   04/12  CLAR   2:37.53
+MIKE CAMPBELL 62          400IM     JSY   10/11  HLBG   6:06.66
+MIKE CAMPBELL 62          25Free    JSY   02/12  CRAN     12.67
+MIKE CAMPBELL 62          50Free    JSY   04/12  CLAR     27.23
+MIKE CAMPBELL 62          100Free   JSY   04/12  CLAR     59.56
+MIKE CAMPBELL 62          200Free   JSY   02/12  CRAN   2:20.03
+MIKE CAMPBELL 62          500Free   JSY   04/12  CLAR   6:14.72
+MIKE CAMPBELL 62          1000Free  JSY   04/12  CLAR  14:06.02
+MIKE CAMPBELL 62          1650Free  JSY   03/12  MAIL  22:51.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 60          25Back    JSY   01/12  AVY      15.50
+STEVE MUTHLER 60          50Back    JSY   10/11  HLBG     32.34
+STEVE MUTHLER 60          100Back   JSY   10/11  HLBG   1:10.02
+STEVE MUTHLER 60          200Back   JSY   11/11  ERIE   2:35.62
+STEVE MUTHLER 60          25Brst    JSY   02/12  CRAN     16.73
+STEVE MUTHLER 60          50Brst    JSY   01/12  AVY      35.45
+STEVE MUTHLER 60          100Brst   JSY   11/11  ERIE   1:20.73
+STEVE MUTHLER 60          200Brst   JSY   10/11  HLBG   2:59.55
+STEVE MUTHLER 60          25Fly     JSY   01/12  AVY      13.10
+STEVE MUTHLER 60          50Fly     JSY   02/12  CRAN     29.07
+STEVE MUTHLER 60          100Fly    JSY   12/11  SEWY   1:10.60
+STEVE MUTHLER 60          200Fly    JSY   09/11  BFY    3:04.15
+STEVE MUTHLER 60          100IM     JSY   12/11  SEWY   1:08.51
+STEVE MUTHLER 60          200IM     JSY   03/12  DUQN   2:37.03
+STEVE MUTHLER 60          400IM     JSY   10/11  HLBG   5:45.11
+STEVE MUTHLER 60          25Free    JSY   02/12  CRAN     12.48
+STEVE MUTHLER 60          50Free    JSY   03/12  DUQN     26.81
+STEVE MUTHLER 60          100Free   JSY   11/11  ERIE     59.82
+STEVE MUTHLER 60          200Free   JSY   12/11  SEWY   2:16.64
+STEVE MUTHLER 60          500Free   JSY   09/11  BFY    6:25.84
+STEVE MUTHLER 60          1650Free  JSY   03/12  MAIL  23:31.39

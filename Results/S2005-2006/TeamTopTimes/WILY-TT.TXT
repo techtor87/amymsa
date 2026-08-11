@@ -1,0 +1,54 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LUCIANNA ASCANIO 29       50Brst    WILY  01/06  AVY      44.26
+LUCIANNA ASCANIO 29       50Free    WILY  01/06  AVY      33.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNE THOMAS 48          25Back    WILY  04/06  CLAR     29.08
+JOANNE THOMAS 48          50Back    WILY  04/06  CLAR   1:01.91
+JOANNE THOMAS 48          25Brst    WMDG  10/05  GROV     27.37
+JOANNE THOMAS 48          50Brst    SEA   11/05  GRBG     58.87
+JOANNE THOMAS 48          25Fly     WILY  04/06  CLAR     29.22
+JOANNE THOMAS 48          100IM     WILY  04/06  CLAR   2:10.96
+JOANNE THOMAS 48          25Free    WILY  04/06  CLAR     21.20
+JOANNE THOMAS 48          50Free    WILY  04/06  CLAR     50.75
+JOANNE THOMAS 48          100Free   WILY  03/06  ALDE   1:52.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DARLENE RUBLE 55          25Back    WILY  03/06  ALDE     22.87
+DARLENE RUBLE 55          50Back    WILY  02/06  SEWY     50.12
+DARLENE RUBLE 55          25Brst    WMDG  10/05  GROV     23.53
+DARLENE RUBLE 55          50Brst    SEA   11/05  GRBG     54.40
+DARLENE RUBLE 55          100Brst   WILY  04/06  CLAR   1:59.33
+DARLENE RUBLE 55          200Brst   WMDG  10/05  GROV   4:10.94
+DARLENE RUBLE 55          25Free    WILY  02/06  SEWY     17.81
+DARLENE RUBLE 55          50Free    SEA   11/05  GRBG     42.11
+DARLENE RUBLE 55          100Free   WILY  04/06  CLAR   1:37.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+VICTOR CORDER 25          25Back    WILY  01/06  AVY      17.12
+VICTOR CORDER 25          50Back    WILY  04/06  CLAR     33.67
+VICTOR CORDER 25          100Back   WILY  04/06  CLAR   1:12.51
+VICTOR CORDER 25          25Fly     WILY  04/06  CLAR     14.73
+VICTOR CORDER 25          100IM     WILY  04/06  CLAR   1:14.57
+VICTOR CORDER 25          25Free    WILY  04/06  CLAR     11.99
+VICTOR CORDER 25          50Free    WILY  03/06  ALDE     27.65
+VICTOR CORDER 25          100Free   WILY  03/06  ALDE   1:02.05
+VICTOR CORDER 25          500Free   WILY  03/06  ALDE   6:49.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENNIS MOFFAT 34          50Back    WILY  04/06  CLAR     33.78
+DENNIS MOFFAT 34          50Brst    WILY  03/06  ALDE     32.61
+DENNIS MOFFAT 34          100Brst   WILY  04/06  CLAR   1:13.28
+DENNIS MOFFAT 34          200Brst   WILY  02/06  HLBG   3:03.87
+DENNIS MOFFAT 34          50Fly     WILY  02/06  SEWY     30.06
+DENNIS MOFFAT 34          100IM     WILY  04/06  CLAR   1:06.17
+DENNIS MOFFAT 34          200IM     WILY  04/06  CLAR   2:37.46
+DENNIS MOFFAT 34          400IM     WILY  02/06  SEWY   6:37.72
+DENNIS MOFFAT 34          100Free   WILY  04/06  CLAR     59.77
+DENNIS MOFFAT 34          200Free   WILY  02/06  HLBG   2:34.66

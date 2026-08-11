@@ -1,0 +1,47 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STACY BERRY 48            25Back    HCY   01/08  AVY      19.87
+STACY BERRY 48            50Brst    HCY   01/08  AVY      43.87
+STACY BERRY 48            25Fly     HCY   01/08  AVY      17.28
+STACY BERRY 48            50Free    HCY   01/08  AVY      33.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 79           25Back    HCY   01/08  AVY      24.15
+PHYL CHARNES 79           200Back   HCY   11/07  GRBG   4:47.90
+PHYL CHARNES 79           50Brst    HCY   11/07  GRBG   1:09.28
+PHYL CHARNES 79           50Free    HCY   11/07  GRBG     57.80
+PHYL CHARNES 79           100Free   HCY   01/08  AVY    2:25.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 53            50Back    HCY   10/07  UNIO     38.87
+GARY ABBATE 53            50Brst    HCY   11/07  GRBG     36.02
+GARY ABBATE 53            100Brst   HCY   11/07  GRBG   1:20.70
+GARY ABBATE 53            25Fly     HCY   01/08  AVY      14.78
+GARY ABBATE 53            50Fly     HCY   10/07  UNIO     34.93
+GARY ABBATE 53            100IM     HCY   10/07  UNIO   1:18.91
+GARY ABBATE 53            200IM     HCY   11/07  GRBG   3:03.26
+GARY ABBATE 53            200Free   HCY   10/07  UNIO   2:43.87
+GARY ABBATE 53            500Free   HCY   11/07  GRBG   7:55.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 56          50Brst    HCY   11/07  GRBG     37.65
+LEE GUSTAFSON 56          25Fly     HCY   01/08  AVY      13.25
+LEE GUSTAFSON 56          50Fly     HCY   10/07  UNIO     30.20
+LEE GUSTAFSON 56          200Fly    HCY   11/07  GRBG   2:52.83
+LEE GUSTAFSON 56          100IM     HCY   10/07  UNIO   1:15.27
+LEE GUSTAFSON 56          200IM     HCY   11/07  GRBG   2:39.62
+LEE GUSTAFSON 56          25Free    HCY   10/07  UNIO     11.69
+LEE GUSTAFSON 56          50Free    HCY   01/08  AVY      27.29
+LEE GUSTAFSON 56          100Free   HCY   01/08  AVY    1:01.59
+LEE GUSTAFSON 56          200Free   HCY   10/07  UNIO   2:17.65
+LEE GUSTAFSON 56          500Free   HCY   01/08  AVY    6:27.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LYNN NYE 73               50Free    HCY   11/07  GRBG     43.29
+LYNN NYE 73               100Free   HCY   11/07  GRBG   1:41.04
+LYNN NYE 73               500Free   HCY   11/07  GRBG  10:50.99

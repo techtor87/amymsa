@@ -1,0 +1,36 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 31          25Back    BCY   04/14  INDY     17.85
+JULIE RONCONE 31          100Back   BCY   12/13  SEWY   1:26.54
+JULIE RONCONE 31          50Brst    BCY   04/14  INDY     38.65
+JULIE RONCONE 31          100Brst   BCY   01/14  GCY    1:24.82
+JULIE RONCONE 31          200Brst   BCY   12/13  SEWY   3:09.24
+JULIE RONCONE 31          50Fly     BCY   12/13  SEWY     40.63
+JULIE RONCONE 31          100IM     BCY   12/13  SEWY   1:19.01
+JULIE RONCONE 31          200IM     BCY   04/14  INDY   2:56.20
+JULIE RONCONE 31          50Free    BCY   04/14  INDY     32.63
+JULIE RONCONE 31          100Free   BCY   01/14  GCY    1:08.36
+JULIE RONCONE 31          1000Free  BCY   04/14  INDY  12:53.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 48          100Brst   BCY   04/14  INDY   1:15.78
+PHIL THOMPSON 48          100IM     BCY   12/13  SEWY   1:08.91
+PHIL THOMPSON 48          200IM     BCY   04/14  INDY   2:30.54
+PHIL THOMPSON 48          100Free   BCY   04/14  INDY     57.90
+PHIL THOMPSON 48          200Free   BCY   02/14  CRAN   2:09.29
+PHIL THOMPSON 48          1650Free  BCY   03/14  MAIL  23:37.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 49            25Back    BCY   04/14  INDY     17.18
+MARK MURTHA 49            50Brst    BCY   04/14  INDY     42.54
+MARK MURTHA 49            100Brst   BCY   04/14  INDY   1:32.34
+MARK MURTHA 49            200Brst   BCY   12/13  SEWY   3:19.05
+MARK MURTHA 49            25Free    BCY   12/13  SEWY     12.77
+MARK MURTHA 49            50Free    BCY   09/13  BFY      29.73
+MARK MURTHA 49            100Free   BCY   04/14  INDY   1:05.78
+MARK MURTHA 49            200Free   BCY   12/13  SEWY   2:33.30
+MARK MURTHA 49            1000Free  BCY   04/14  INDY  14:36.92
+MARK MURTHA 49            1650Free  BCY   03/14  MAIL  25:17.39

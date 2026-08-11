@@ -1,0 +1,516 @@
+#!/usr/bin/perl
+
+# cumb2002.pl
+# Template for final results
+#
+#<FONT size='2' COLOR='#000000'>
+
+use CGI qw(:standard);
+$q = new CGI;
+$script = 'cumb2002.pl';
+
+# HTML VARIABLES
+$color = '../../water.jpg';
+$title = 'Cumberland YMCA';
+
+# BEGIN HTML
+print	$q->header(),
+	"<body background = $color>",
+	$q->start_html(-title=>$title),
+	$q->center,
+        hr;
+print   pre,
+        b,
+        "
+<BODY TEXT='black'>
+<P ALIGN=center>
+
+CUMBERLAND YMCA
+OCTOBER 20, 2002
+
+
+--------------------
+EV #1 M/F 200YD MEDLEY RELAY
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP:  220
+1   SOUTH HILLS A           247   F SHY  3:31.49
+  ELSIE REEBY  62F, KATHY HOLTER  51F, JUDY SPHAR  62F, SALLY MARTIN  72F
+MALE RESULTS:
+AGE GROUP:  140
+1   CUMBERLAND A            167   M CUMB 2:12.05
+  BOB GARDNER  61M, SEAN GALLAGHER  31M, BECKY GALLAGHER  29F, GEORGE WILLIAM  46M
+AGE GROUP:  180
+1   HARRISON COUNTY A       194   M HCY  2:28.25
+  JEFF DOWDELL  50M, STACY BERRY  43F, GARY ABBATE  48M, RICH FERRO  53M
+
+--------------------
+EV #2 M/F 100YD FREESTYLE
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 20-24
+1   LEIGH MATHER              24  F SEWY :57.58
+AGE GROUP: 25-29
+1   BECKY GALLAGHER           29  F CUMB 01:03.18
+AGE GROUP: 35-39
+1   MELANIE VARNER            36  F BDFD 1:02.62
+2   CAROL IDE                 36  F SHY  1:03.81
+AGE GROUP: 45-49
+1   NANCY GORINSKI            47  F GRBG 1:07.78
+AGE GROUP: 60-64
+1   ELSIE RESBY               62  F SHY  1:44.11
+2   JUDY SPAHR                62  F SHY  1:51.55
+AGE GROUP: 65-69
+1   PATRICIA HART             65  F GRBG 2:17.03
+AGE GROUP: 70-74
+1   ALICE SLUSS               71  F AVY  1:35.71
+AGE GROUP: 80-84
+1   BETTY PRYCL               81  F GRBG 2:03.81
+MALE RESULTS:
+AGE GROUP: 20-24
+1   JEREMY CHRONISTER         23  M CUMB :57.36
+AGE GROUP: 18-19
+    CHRIS RUGGIERI            19  M GRBG SCR
+AGE GROUP: 25-29
+1   DAN PRUZINSKY             27  M GRBG 1:01.22
+2   SCOTTY CASTEEL            27  M UNIO 1:24.50
+AGE GROUP: 30-34
+1   BILL WHITE                32  M SEWY :53.46
+2   ROB REDA                  31  M GRBG :58.18
+AGE GROUP: 35-39
+1   BRAD SLUSS                35  M AVY  :58.99
+2   ROSS MONROE               39  M CUMB 1:04.30
+AGE GROUP: 40-44
+1   PRESTON TEST              41  M SEWY :55.07
+2   TOM ZEHMISCH              44  M GROV :56.31
+3   JAMES ZAHN                43  M GROV 1:11.12
+    DAVE GORMAN               43  M HLBG SCR
+AGE GROUP: 45-49
+1   GEORGE WILLIAM            46  M CUMB 1:04.97
+2   RON JOHNSTON              48  M HLBG 1:06.11
+AGE GROUP: 50-54
+1   FRANK HARTYE              54  M HLBG :56.03
+2   ANDRE WEISBROD            53  M SEWY 1:06.27
+3   RICH FERRO                53  M HCY  1:12.29
+    KYLE KIMES                50  M ESPY SCR
+AGE GROUP: 55-59
+1   DALE SIRINEK              57  M SEWY 1:05.32
+2   MARK BARNHART             56  M GRBG 1:26.61
+AGE GROUP: 60-64
+1   BOB GARDNER               61  M CUMB 1:16.46
+2   KEN KANTROWITZ            62  M SHY  1:43.21
+AGE GROUP: 70-74
+1   OLIVER GOODMAN            74  M LHY  1:41.43
+2   FRANK KUZMA               70  M ERIE 1:44.28
+AGE GROUP: 80-84
+    BEDE HINES                84  M HLBG SCR
+
+--------------------
+EV #3 M/F 200YD BUTTERFLY
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 65-69
+1   ELAINE KUZMA              65  F ERIE 7:39.90
+AGE GROUP: 70-74
+1   SALLY MARTIN              72  F SHY  6:30.19
+MALE RESULTS:
+AGE GROUP: 40-44
+1   MARK KUCHERER             41  M CLFD 2:52.64
+AGE GROUP: 45-49
+1   LOREN HERSHBERGER         46  M HLBG 2:54.68
+    STEVE LOVE                48  M GRBG SCR
+AGE GROUP: 50-54
+1   STEVE MUTHLER             51  M LHY  3:10.13
+2   DAN ANDRUS                54  M GRBG 3:26.77
+AGE GROUP: 70-74
+1   FRANK KUZMA               70  M ERIE 7:02.75
+
+
+--------------------
+EV #4 M/F 25YD BACKSTROKE
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 40-44
+1   STACY BERRY               43  F HCY  :18.87
+AGE GROUP: 45-49
+1   NANCY GORINSKI            47  F GRBG :16.01
+2   CAROL METZGER             46  F SEWY :18.94
+3   NORA HIGGINS              47  F GRBG :24.45
+AGE GROUP: 50-54
+1   KATHY HOLTER              51  F SHY  :29.74
+AGE GROUP: 55-59
+1   DIANA BERNER              55  F GROV :20.67
+AGE GROUP: 60-64
+1   JUDY SPAHR                62  F SHY  :23.43
+2   ELSIE RESBY               62  F SHY  :25.45
+AGE GROUP: 75-79
+1   BETTY SCHULTE             77  F GRBG :39.68
+MALE RESULTS:
+AGE GROUP: 18-19
+    CHRIS RUGGIERI            19  M GRBG SCR
+AGE GROUP: 25-29
+1   SCOTTY CASTEEL            27  M UNIO :23.09
+AGE GROUP: 30-34
+1   SEAN GALLAGHER            31  M CUMB :13.23
+2   BILL WHITE                32  M SEWY :13.37
+AGE GROUP: 40-44
+    DAVE GORMAN               43  M HLBG SCR
+AGE GROUP: 50-54
+1   ANDRE WEISBROD            53  M SEWY :13.91
+2   JEFF DOWDELL              50  M HCY  :17.03
+    JIM THORNTON              50  M SEWY SCR
+AGE GROUP: 70-74
+1   BEN PAMULA                73  M ERIE :24.92
+2   GENE DEHAVEN              70  M CUMB :26.19
+AGE GROUP: 80-84
+1   BEDE HINES                84  M HLBG :57.33
+
+
+--------------------
+EV #5 M/F 100YD BREASTSTROKE
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 35-39
+1   NANETTE CUMMINGS          38  F HLBG 1:24.54
+2   MELANIE VARNER            36  F BDFD 1:26.33
+3   TINA JOHNSTON             38  F HLBG 1:26.55
+4   CAROL IDE                 36  F SHY  1:30.55
+AGE GROUP: 45-49
+1   NANCY GORINSKI            47  F GRBG 1:19.20
+2   ROSANNA SIKORA            47  F SHY  1:29.56
+AGE GROUP: 50-54
+1   KATHY HOLTER              51  F SHY  1:58.09
+AGE GROUP: 55-59
+1   DIANA BERNER              55  F GROV 1:51.43
+AGE GROUP: 60-64
+1   ELSIE RESBY               62  F SHY  2:07.73
+AGE GROUP: 65-69
+1   ELAINE KUZMA              65  F ERIE 2:49.44
+2   PATRICIA HART             65  F GRBG 2:54.24
+MALE RESULTS:
+AGE GROUP: 20-24
+1   JEREMY CHRONISTER         23  M CUMB 1:08.87
+AGE GROUP: 25-29
+1   DAN PRUZINSKY             27  M GRBG 1:18.03
+AGE GROUP: 35-39
+1   BRAD SLUSS                35  M AVY  1:17.07
+2   ROSS MONROE               39  M CUMB 1:21.56
+AGE GROUP: 40-44
+1   DENNIS SCHAUMAN           41  M SEWY 1:24.89
+    ED HALTENHOFF             41  M LHY  SCR
+AGE GROUP: 45-49
+1   GARY ABBATE               48  M HCY  1:15.63
+AGE GROUP: 50-54
+1   STEVE MUTHLER             51  M LHY  1:20.29
+    DAN ANDRUS                54  M GRBG SCR
+    JIM THORNTON              50  M SEWY SCR
+AGE GROUP: 55-59
+1   MARK BARNHART             56  M GRBG 1:28.69
+2   DALE SIRINEK              57  M SEWY 1:31.33
+AGE GROUP: 60-64
+1   KEN KANTROWITZ            62  M SHY  1:58.35
+AGE GROUP: 70-74
+1   OLIVER GOODMAN            74  M LHY  2:01.59
+2   BEN PAMULA                73  M ERIE 2:31.15
+AGE GROUP: 75-79
+1   MORRIS SHRATTER           78  M SHY  1:49.49
+
+
+--------------------
+EV #6 M/F 50YD FREESTYLE
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 20-24
+1   LEIGH MATHER              24  F SEWY :26.87
+AGE GROUP: 35-39
+1   MELANIE VARNER            36  F BDFD :27.95
+2   CAROL IDE                 36  F SHY  :29.09
+3   NANETTE CUMMINGS          38  F HLBG :31.33
+AGE GROUP: 40-44
+1   STACY BERRY               43  F HCY  :33.70
+AGE GROUP: 45-49
+1   CAROL METZGER             46  F SEWY :32.51
+2   PATTY BROWN               45  F GROV :35.66
+3   NORA HIGGINS              47  F GRBG :36.21
+AGE GROUP: 60-64
+1   ELSIE RESBY               62  F SHY  :48.80
+2   JUDY SPAHR                62  F SHY  :49.89
+AGE GROUP: 65-69
+1   ELAINE KUZMA              65  F ERIE :56.30
+AGE GROUP: 70-74
+1   ALICE SLUSS               71  F AVY  :38.51
+AGE GROUP: 80-84
+1   BETTY PRYCL               81  F GRBG :54.41
+MALE RESULTS:
+AGE GROUP: 18-19
+    CHRIS RUGGIERI            19  M GRBG SCR
+AGE GROUP: 25-29
+1   SCOTTY CASTEEL            27  M UNIO :37.52
+AGE GROUP: 30-34
+1   BILL WHITE                32  M SEWY :22.83
+2   ROB REDA                  31  M GRBG :25.99
+AGE GROUP: 40-44
+1   PRESTON TEST              41  M SEWY :24.03
+2   TOM ZEHMISCH              44  M GROV :25.13
+3   MARK KUCHERER             41  M CLFD :29.48
+4   JAMES ZAHN                43  M GROV :30.61
+    DAVE GORMAN               43  M HLBG SCR
+AGE GROUP: 45-49
+1   GEORGE WILLIAM            46  M CUMB :27.21
+2   LOREN HERSHBERGER         46  M HLBG :27.29
+3   GARY ABBATE               48  M HCY  :30.27
+    STEVE LOVE                48  M GRBG SCR
+AGE GROUP: 50-54
+1   FRANK HARTYE              54  M HLBG :25.05
+2   RICH FERRO                53  M HCY  :29.57
+3   DAN ANDRUS                54  M GRBG :30.53
+AGE GROUP: 55-59
+1   MARK BARNHART             56  M GRBG :37.77
+AGE GROUP: 60-64
+1   BOB GARDNER               61  M CUMB :33.10
+AGE GROUP: 70-74
+1   GENE DEHAVEN              70  M CUMB :45.95
+2   FRANK KUZMA               70  M ERIE :46.03
+AGE GROUP: 80-84
+1   BEDE HINES                84  M HLBG 1:42.50
+
+
+--------------------
+EV #7 M/F 200YD BACKSTROKE
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 45-49
+1   ROSANNA SIKORA            47  F SHY  2:57.16
+AGE GROUP: 50-54
+1   KATHY HOLTER              51  F SHY  4:14.42
+AGE GROUP: 65-69
+1   PATRICIA HART             65  F GRBG 5:19.30
+AGE GROUP: 70-74
+1   SALLY MARTIN              72  F SHY  4:50.26
+AGE GROUP: 75-79
+1   BETTY SCHULTE             77  F GRBG 5:55.16
+AGE GROUP: 80-84
+1   BETTY PRYCL               81  F GRBG 6:15.31
+MALE RESULTS:
+AGE GROUP: 25-29
+1   DAN PRUZINSKY             27  M GRBG 3:10.09
+AGE GROUP: 30-34
+1   ROB REDA                  31  M GRBG 2:36.04
+AGE GROUP: 40-44
+1   MARK KUCHERER             41  M CLFD 2:50.69
+    DAVE GORMAN               43  M HLBG SCR
+    ED HALTENHOFF             41  M LHY  SCR
+AGE GROUP: 45-49
+    STEVE LOVE                48  M GRBG SCR
+AGE GROUP: 50-54
+1   ANDRE WEISBROD            53  M SEWY 2:36.52
+2   JEFF DOWDELL              50  M HCY  2:59.80
+    JIM THORNTON              50  M SEWY SCR
+    KYLE KIMES                50  M ESPY SCR
+AGE GROUP: 60-64
+1   BOB GARDNER               61  M CUMB 3:04.75
+AGE GROUP: 70-74
+1   FRANK KUZMA               70  M ERIE 5:06.62
+
+
+--------------------
+EV #8 M/F 50YD BREASTSTROKE
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 35-39
+1   MELANIE VARNER            36  F BDFD :37.80
+2   NANETTE CUMMINGS          38  F HLBG :38.07
+3   TINA JOHNSTON             38  F HLBG :40.57
+4   CAROL IDE                 36  F SHY  :42.78
+AGE GROUP: 40-44
+1   STACY BERRY               43  F HCY  :42.17
+AGE GROUP: 45-49
+1   NANCY GORINSKI            47  F GRBG :36.47
+2   CAROL METZGER             46  F SEWY :43.30
+3   PATTY BROWN               45  F GROV :46.73
+    NORA HIGGINS              47  F GRBG SCR
+AGE GROUP: 50-54
+1   KATHY HOLTER              51  F SHY  :54.84
+AGE GROUP: 55-59
+1   DIANA BERNER              55  F GROV :49.39
+AGE GROUP: 60-64
+1   JUDY SPAHR                62  F SHY  :50.93
+AGE GROUP: 65-69
+1   ELAINE KUZMA              65  F ERIE 1:19.45
+    PATRICIA HART             65  F GRBG SCR
+AGE GROUP: 70-74
+1   SALLY MARTIN              72  F SHY  1:02.15
+2   ALICE SLUSS               71  F AVY  1:08.18
+AGE GROUP: 75-79
+1   BETTY SCHULTE             77  F GRBG 1:22.24
+AGE GROUP: 80-84
+1   BETTY PRYCL               81  F GRBG 1:14.23
+MALE RESULTS:
+AGE GROUP: 20-24
+1   JEREMY CHRONISTER         23  M CUMB :30.77
+AGE GROUP: 25-29
+1   DAN PRUZINSKY             27  M GRBG :35.52
+2   SCOTTY CASTEEL            27  M UNIO :54.33
+AGE GROUP: 30-34
+1   SEAN GALLAGHER            31  M CUMB :29.74
+AGE GROUP: 35-39
+1   BRAD SLUSS                35  M AVY  :33.41
+AGE GROUP: 40-44
+1   DENNIS SCHAUMAN           41  M SEWY :38.04
+2   JAMES ZAHN                43  M GROV :38.73
+    ED HALTENHOFF             41  M LHY  SCR
+AGE GROUP: 45-49
+1   LOREN HERSHBERGER         46  M HLBG :33.14
+2   GARY ABBATE               48  M HCY  :33.81
+3   RON JOHNSTON              48  M HLBG :45.42
+    STEVE LOVE                48  M GRBG SCR
+AGE GROUP: 50-54
+1   DAN ANDRUS                54  M GRBG :38.38
+2   RICH FERRO                53  M HCY  :39.71
+3   JEFF DOWDELL              50  M HCY  :43.75
+AGE GROUP: 55-59
+1   MARK BARNHART             56  M GRBG :40.09
+AGE GROUP: 60-64
+1   KEN KANTROWITZ            62  M SHY  :49.41
+AGE GROUP: 70-74
+1   OLIVER GOODMAN            74  M LHY  :49.46
+2   GENE DEHAVEN              70  M CUMB 1:02.97
+3   BEN PAMULA                73  M ERIE 1:03.40
+AGE GROUP: 75-79
+1   MORRIS SHRATTER           78  M SHY  :49.53
+
+
+--------------------
+EV #9 M/F 200YD INDIVIDUAL MEDLEY
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 20-24
+1   LEIGH MATHER              24  F SEWY 2:26.70
+AGE GROUP: 35-39
+1   TINA JOHNSTON             38  F HLBG 2:55.07
+AGE GROUP: 45-49
+1   ROSANNA SIKORA            47  F SHY  2:53.92
+2   PATTY BROWN               45  F GROV 3:33.77
+3   NORA HIGGINS              47  F GRBG 4:05.79
+AGE GROUP: 65-69
+1   PATRICIA HART             65  F GRBG 5:47.24
+MALE RESULTS:
+AGE GROUP: 20-24
+1   JEREMY CHRONISTER         23  M CUMB 2:29.13
+AGE GROUP: 30-34
+1   BILL WHITE                32  M SEWY 2:07.12
+AGE GROUP: 40-44
+1   TOM ZEHMISCH              44  M GROV 2:28.27
+2   MARK KUCHERER             41  M CLFD 2:45.87
+3   DENNIS SCHAUMAN           41  M SEWY 3:02.61
+AGE GROUP: 45-49
+1   RON JOHNSTON              48  M HLBG 3:01.30
+AGE GROUP: 50-54
+1   STEVE MUTHLER             51  M LHY  2:37.75
+    KYLE KIMES                50  M ESPY SCR
+AGE GROUP: 55-59
+1   DALE SIRINEK              57  M SEWY 3:00.81
+AGE GROUP: 60-64
+1   BOB GARDNER               61  M CUMB 3:13.16
+AGE GROUP: 70-74
+1   BEN PAMULA                73  M ERIE 5:23.85
+
+
+--------------------
+EV #10 M/F 25YD BUTTERFLY
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 35-39
+1   NANETTE CUMMINGS          38  F HLBG :16.19
+AGE GROUP: 40-44
+1   STACY BERRY               43  F HCY  :16.56
+AGE GROUP: 45-49
+1   CAROL METZGER             46  F SEWY :17.14
+2   NORA HIGGINS              47  F GRBG :21.11
+AGE GROUP: 70-74
+1   ALICE SLUSS               71  F AVY  :19.46
+MALE RESULTS:
+AGE GROUP: 35-39
+1   BRAD SLUSS                35  M AVY  :10.90
+AGE GROUP: 40-44
+1   PRESTON TEST              41  M SEWY :12.04
+2   TOM ZEHMISCH              44  M GROV :13.07
+AGE GROUP: 45-49
+1   GARY ABBATE               48  M HCY  :13.51
+AGE GROUP: 50-54
+1   FRANK HARTYE              54  M HLBG :12.26
+2   DAN ANDRUS                54  M GRBG :17.22
+3   JEFF DOWDELL              50  M HCY  :18.50
+    JIM THORNTON              50  M SEWY SCR
+AGE GROUP: 60-64
+1   KEN KANTROWITZ            62  M SHY  :16.84
+AGE GROUP: 80-84
+1   BEDE HINES                84  M HLBG :57.29
+
+
+--------------------
+EV #11 MIXED 200YD FREESTYLE RELAY
+--------------------
+
+AGE GROUP:  220
+1   GREENSBURG A            227   X GRBG 2:58.43
+  DAN PRUZINSKY  27M, DAN ANDRUS  54M, BETTY PRYCL  81F, PATRICIA HART  65F
+
+
+--------------------
+EV #12 M/F 500YD FREESTYLE
+--------------------
+
+FEMALE RESULTS:
+AGE GROUP: 20-24
+1   LEIGH MATHER              24  F SEWY 5:47.38
+AGE GROUP: 25-29
+1   BECKY GALLAGHER           29  F CUMB 6:16.23
+AGE GROUP: 35-39
+1   TINA JOHNSTON             38  F HLBG 6:48.88
+AGE GROUP: 45-49
+1   ROSANNA SIKORA            47  F SHY  6:39.58
+2   PATTY BROWN               45  F GROV 9:03.27
+AGE GROUP: 55-59
+1   DIANA BERNER              55  F GROV 9:42.46
+AGE GROUP: 70-74
+1   SALLY MARTIN              72  F SHY  10:21.41
+MALE RESULTS:
+AGE GROUP: 18-19
+    CHRIS RUGGIERI            19  M GRBG SCR
+AGE GROUP: 30-34
+1   SEAN GALLAGHER            31  M CUMB 5:42.31
+2   ROB REDA                  31  M GRBG 6:33.43
+AGE GROUP: 35-39
+1   ROSS MONROE               39  M CUMB 6:45.74
+AGE GROUP: 40-44
+1   PRESTON TEST              41  M SEWY 5:56.98
+2   DENNIS SCHAUMAN           41  M SEWY 7:08.53
+3   JAMES ZAHN                43  M GROV 7:56.07
+    ED HALTENHOFF             41  M LHY  SCR
+AGE GROUP: 45-49
+1   RON JOHNSTON              48  M HLBG 6:33.69
+2   GEORGE WILLIAM            46  M CUMB 6:47.57
+3   LOREN HERSHBERGER         46  M HLBG 7:08.70
+AGE GROUP: 50-54
+1   FRANK HARTYE              54  M HLBG 5:50.70
+2   STEVE MUTHLER             51  M LHY  6:36.63
+3   ANDRE WEISBROD            53  M SEWY 6:53.69
+    KYLE KIMES                50  M ESPY SCR
+AGE GROUP: 55-59
+1   DALE SIRINEK              57  M SEWY 7:11.52
+        ";
+print	hr,
+        br,
+	$q->end_html;
+exit;

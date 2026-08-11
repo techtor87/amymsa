@@ -1,0 +1,132 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SARA ARBLASTER 34         50Back    NEWC  01/15  GROV     46.40
+SARA ARBLASTER 34         100Back   NEWC  01/15  GROV   1:42.81
+SARA ARBLASTER 34         200Back   NEWC  12/14  SEWY   3:47.12
+SARA ARBLASTER 34         25Brst    NEWC  03/15  EDIN     19.32
+SARA ARBLASTER 34         50Brst    NEWC  02/15  CRAN     44.48
+SARA ARBLASTER 34         100Brst   NEWC  10/14  HAHS   1:34.88
+SARA ARBLASTER 34         200Brst   NEWC  01/15  WVU    3:31.12
+SARA ARBLASTER 34         50Fly     NEWC  01/15  WVU      45.56
+SARA ARBLASTER 34         100Fly    NEWC  01/15  WVU    1:45.25
+SARA ARBLASTER 34         200Fly    NEWC  12/14  SEWY   3:46.67
+SARA ARBLASTER 34         100IM     NEWC  01/15  GROV   1:30.17
+SARA ARBLASTER 34         200IM     NEWC  10/14  HAHS   3:18.78
+SARA ARBLASTER 34         400IM     NEWC  01/15  GROV   7:31.37
+SARA ARBLASTER 34         25Free    NEWC  03/15  EDIN     16.64
+SARA ARBLASTER 34         50Free    NEWC  12/14  SEWY     34.74
+SARA ARBLASTER 34         100Free   NEWC  02/15  CRAN   1:20.09
+SARA ARBLASTER 34         200Free   NEWC  03/15  EDIN   2:58.53
+SARA ARBLASTER 34         500Free   NEWC  02/15  CRAN   8:16.51
+SARA ARBLASTER 34         1650Free  NEWC  03/15  MAIL  29:25.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWNA MILLER 39          50Back    NEWC  01/15  GROV     47.29
+SHAWNA MILLER 39          100Back   NEWC  11/14  GRBG   1:50.55
+SHAWNA MILLER 39          50Brst    NEWC  12/14  SEWY     54.58
+SHAWNA MILLER 39          200Brst   NEWC  11/14  GRBG   4:28.65
+SHAWNA MILLER 39          50Fly     NEWC  01/15  GROV     46.22
+SHAWNA MILLER 39          100Fly    NEWC  11/14  GRBG   1:52.35
+SHAWNA MILLER 39          100IM     NEWC  01/15  GROV   1:44.73
+SHAWNA MILLER 39          200IM     NEWC  12/14  SEWY   3:51.70
+SHAWNA MILLER 39          400IM     NEWC  01/15  GROV   8:39.35
+SHAWNA MILLER 39          100Free   NEWC  12/14  SEWY   1:30.31
+SHAWNA MILLER 39          200Free   NEWC  11/14  GRBG   3:41.14
+SHAWNA MILLER 39          500Free   NEWC  12/14  SEWY   9:43.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECCA GELLNER 36          25Back    NEWC  10/14  HAHS     18.46
+BECCA GELLNER 36          50Back    NEWC  01/15  GROV     37.62
+BECCA GELLNER 36          100Back   NEWC  01/15  WVU    1:25.20
+BECCA GELLNER 36          200Back   NEWC  02/15  CRAN   2:53.45
+BECCA GELLNER 36          25Brst    NEWC  03/15  EDIN     19.66
+BECCA GELLNER 36          50Brst    NEWC  02/15  CRAN     41.76
+BECCA GELLNER 36          100Brst   NEWC  12/14  SEWY   1:32.82
+BECCA GELLNER 36          200Brst   NEWC  03/15  EDIN   3:19.65
+BECCA GELLNER 36          25Fly     NEWC  02/15  CRAN     16.53
+BECCA GELLNER 36          50Fly     NEWC  01/15  WVU      37.38
+BECCA GELLNER 36          100Fly    NEWC  03/15  EDIN   1:27.72
+BECCA GELLNER 36          200Fly    NEWC  12/14  SEWY   3:20.09
+BECCA GELLNER 36          100IM     NEWC  01/15  WVU    1:21.07
+BECCA GELLNER 36          200IM     NEWC  10/14  HAHS   2:58.90
+BECCA GELLNER 36          400IM     NEWC  01/15  GROV   6:07.98
+BECCA GELLNER 36          25Free    NEWC  03/15  EDIN     14.62
+BECCA GELLNER 36          50Free    NEWC  12/14  SEWY     31.31
+BECCA GELLNER 36          100Free   NEWC  12/14  SEWY   1:08.90
+BECCA GELLNER 36          200Free   NEWC  01/15  WVU    2:29.38
+BECCA GELLNER 36          500Free   NEWC  02/15  CRAN   6:40.38
+BECCA GELLNER 36          1650Free  NEWC  03/15  MAIL  23:08.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MONIQUE WESTREICH 41      50Back    NEWC  11/14  GRBG     50.02
+MONIQUE WESTREICH 41      25Brst    NEWC  01/15  WVU      18.94
+MONIQUE WESTREICH 41      50Brst    NEWC  04/15  SPIR     43.54
+MONIQUE WESTREICH 41      100Brst   NEWC  04/15  SPIR   1:36.57
+MONIQUE WESTREICH 41      200Brst   NEWC  11/14  GRBG   3:35.00
+MONIQUE WESTREICH 41      25Free    NEWC  01/15  WVU      15.75
+MONIQUE WESTREICH 41      50Free    NEWC  04/15  SPIR     35.04
+MONIQUE WESTREICH 41      100Free   NEWC  04/15  SPIR   1:18.20
+MONIQUE WESTREICH 41      200Free   NEWC  04/15  SPIR   3:00.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATTY COLOMBO 52          25Back    NEWC  10/14  HAHS     23.46
+PATTY COLOMBO 52          50Back    NEWC  11/14  CLFD     47.07
+PATTY COLOMBO 52          100Back   NEWC  11/14  CLFD   1:43.88
+PATTY COLOMBO 52          200Back   NEWC  02/15  FRNK   3:45.75
+PATTY COLOMBO 52          25Brst    NEWC  01/15  WVU      20.81
+PATTY COLOMBO 52          50Brst    NEWC  02/15  FRNK     46.90
+PATTY COLOMBO 52          100Brst   NEWC  10/14  INDY   1:43.46
+PATTY COLOMBO 52          200Brst   NEWC  11/14  CLFD   3:41.99
+PATTY COLOMBO 52          25Fly     NEWC  10/14  INDY     21.35
+PATTY COLOMBO 52          50Fly     NEWC  09/14  BFY      49.73
+PATTY COLOMBO 52          100Fly    NEWC  01/15  GROV   1:48.22
+PATTY COLOMBO 52          200Fly    NEWC  04/15  SPIR   3:59.37
+PATTY COLOMBO 52          100IM     NEWC  01/15  GROV   1:34.78
+PATTY COLOMBO 52          200IM     NEWC  10/14  INDY   3:44.35
+PATTY COLOMBO 52          400IM     NEWC  11/14  GRBG   7:34.13
+PATTY COLOMBO 52          25Free    NEWC  01/15  GROV     15.83
+PATTY COLOMBO 52          50Free    NEWC  04/15  SPIR     35.84
+PATTY COLOMBO 52          100Free   NEWC  10/14  INDY   1:23.48
+PATTY COLOMBO 52          200Free   NEWC  04/15  SPIR   2:47.22
+PATTY COLOMBO 52          500Free   NEWC  04/15  SPIR   7:33.53
+PATTY COLOMBO 52          1000Free  NEWC  04/15  SPIR  15:28.43
+PATTY COLOMBO 52          1650Free  NEWC  03/15  MAIL  28:28.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARRON 28            100Back   NEWC  01/15  GROV   1:06.13
+MARK BARRON 28            50Brst    NEWC  02/15  CRAN     31.63
+MARK BARRON 28            100Brst   NEWC  04/15  SPIR   1:04.41
+MARK BARRON 28            100IM     NEWC  04/15  SPIR     59.67
+MARK BARRON 28            200IM     NEWC  04/15  SPIR   2:06.09
+MARK BARRON 28            400IM     NEWC  03/15  EDIN   4:39.64
+MARK BARRON 28            25Free    NEWC  03/15  EDIN     10.79
+MARK BARRON 28            50Free    NEWC  12/14  SEWY     24.67
+MARK BARRON 28            100Free   NEWC  04/15  SPIR     51.24
+MARK BARRON 28            200Free   NEWC  04/15  SPIR   1:52.55
+MARK BARRON 28            500Free   NEWC  04/15  SPIR   5:08.22
+MARK BARRON 28            1000Free  NEWC  04/15  SPIR  10:42.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMES MORELAND 57         50Back    NEWC  01/15  WVU    1:10.06
+JAMES MORELAND 57         25Free    NEWC  01/15  WVU      17.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 61               50Back    NEWC  03/15  EDIN     57.53
+ED MOVIC 61               200Back   NEWC  04/15  SPIR   4:55.01
+ED MOVIC 61               50Brst    NEWC  02/15  CRAN     48.76
+ED MOVIC 61               100Brst   NEWC  04/15  SPIR   1:49.73
+ED MOVIC 61               50Fly     NEWC  01/15  GROV   1:11.01
+ED MOVIC 61               100IM     NEWC  01/15  GROV   1:57.93
+ED MOVIC 61               200IM     NEWC  02/15  CRAN   4:19.88
+ED MOVIC 61               50Free    NEWC  04/15  SPIR     41.06
+ED MOVIC 61               100Free   NEWC  02/15  CRAN   1:28.71
+ED MOVIC 61               200Free   NEWC  03/15  EDIN   3:18.15
+ED MOVIC 61               500Free   NEWC  04/15  SPIR   9:26.73

@@ -1,0 +1,72 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMILY REISER 33           50Back    OCYM  11/21  VIR1     43.96
+EMILY REISER 33           25Brst    OCYM  11/21  VIR1     24.48
+EMILY REISER 33           200Brst   OCYM  11/21  VIR1   3:50.77
+EMILY REISER 33           50Free    OCYM  10/20  VIR1     31.01
+EMILY REISER 33           100Free   OCYM  10/20  VIR1   1:15.16
+EMILY REISER 33           200Free   OCYM  11/21  VIR1   3:03.37
+EMILY REISER 33           500Free   OCYM  10/20  VIR1   9:11.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JESSICA HOFFMAN 33        100Brst   OCYM  10/20  VIR1   1:33.21
+JESSICA HOFFMAN 33        50Free    OCYM  10/20  VIR1     35.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GLYNNIS FLORES 39         50Back    OCYM  09/20  VIR1     41.78
+GLYNNIS FLORES 39         200Brst   OCYM  09/20  VIR1   3:32.31
+GLYNNIS FLORES 39         100IM     OCYM  09/20  VIR1   1:29.69
+GLYNNIS FLORES 39         200Free   OCYM  09/20  VIR1   2:56.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALLISON BRUNEAU 38        50Brst    OCYM  10/20  VIR1     41.09
+ALLISON BRUNEAU 38        25Fly     OCYM  10/20  VIR1     15.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNIFER KISSELL 40       50Back    OCYM  09/20  VIR1     35.99
+JENNIFER KISSELL 40       100Back   OCYM  11/21  VIR1   1:16.81
+JENNIFER KISSELL 40       200Back   OCYM  12/20  VIR1   2:49.00
+JENNIFER KISSELL 40       50Brst    OCYM  10/20  VIR1     34.62
+JENNIFER KISSELL 40       100Brst   OCYM  12/20  VIR1   1:26.42
+JENNIFER KISSELL 40       200Brst   OCYM  11/21  VIR1   3:03.45
+JENNIFER KISSELL 40       50Fly     OCYM  09/20  VIR1     30.69
+JENNIFER KISSELL 40       100Fly    OCYM  11/21  VIR1   1:15.22
+JENNIFER KISSELL 40       200Fly    OCYM  12/20  VIR1   3:09.06
+JENNIFER KISSELL 40       100IM     OCYM  09/20  VIR1   1:11.94
+JENNIFER KISSELL 40       400IM     OCYM  11/21  VIR1   5:45.12
+JENNIFER KISSELL 40       50Free    OCYM  10/20  VIR1     27.09
+JENNIFER KISSELL 40       100Free   OCYM  10/20  VIR1     58.91
+JENNIFER KISSELL 40       200Free   OCYM  09/20  VIR1   2:14.94
+JENNIFER KISSELL 40       500Free   OCYM  12/20  VIR1   6:18.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEPHANIE SWOPE 45        25Back    OCYM  10/20  VIR1     21.96
+STEPHANIE SWOPE 45        50Back    OCYM  11/21  VIR1     47.75
+STEPHANIE SWOPE 45        100Back   OCYM  11/21  VIR1   1:42.44
+STEPHANIE SWOPE 45        200Back   OCYM  12/20  VIR1   4:00.37
+STEPHANIE SWOPE 45        50Brst    OCYM  10/20  VIR1     55.24
+STEPHANIE SWOPE 45        100Brst   OCYM  12/20  VIR1   2:02.02
+STEPHANIE SWOPE 45        200Brst   OCYM  11/21  VIR1   4:12.82
+STEPHANIE SWOPE 45        25Fly     OCYM  10/20  VIR1     21.54
+STEPHANIE SWOPE 45        100IM     OCYM  11/21  VIR1   1:45.76
+STEPHANIE SWOPE 45        200IM     OCYM  12/20  VIR1   3:56.81
+STEPHANIE SWOPE 45        50Free    OCYM  10/20  VIR1     44.14
+STEPHANIE SWOPE 45        100Free   OCYM  12/20  VIR1   1:40.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID MCCLELLAN 33        25Brst    OCYM  09/20  VIR1     19.88
+DAVID MCCLELLAN 33        25Free    OCYM  09/20  VIR1     14.89
+DAVID MCCLELLAN 33        50Free    OCYM  10/20  VIR1     34.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT SHILEY 36            25Brst    OCYM  09/20  VIR1     16.36
+MATT SHILEY 36            100IM     OCYM  09/20  VIR1   1:27.03
+MATT SHILEY 36            25Free    OCYM  09/20  VIR1     12.47

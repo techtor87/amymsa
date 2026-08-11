@@ -1,0 +1,148 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMILY EPERNETHER 19       50Back    GROV  01/15  GROV     37.42
+EMILY EPERNETHER 19       100Back   GROV  01/15  GROV   1:15.58
+EMILY EPERNETHER 19       25Free    GROV  01/15  GROV     14.54
+EMILY EPERNETHER 19       200Free   GROV  01/15  GROV   2:43.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SARA EPERTHENER 23        50Back    GROV  11/14  GRBG     42.34
+SARA EPERTHENER 23        100Back   GROV  01/15  GROV   1:31.13
+SARA EPERTHENER 23        100IM     GROV  11/14  GRBG   1:31.43
+SARA EPERTHENER 23        25Free    GROV  11/14  GRBG     16.50
+SARA EPERTHENER 23        200Free   GROV  01/15  GROV   2:55.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERA DONNELLY 35          25Back    GROV  04/15  SPIR     17.21
+TERA DONNELLY 35          50Back    GROV  04/15  SPIR     36.36
+TERA DONNELLY 35          100Back   GROV  04/15  SPIR   1:18.24
+TERA DONNELLY 35          200Back   GROV  04/15  SPIR   2:47.46
+TERA DONNELLY 35          50Brst    GROV  02/15  FRNK     49.13
+TERA DONNELLY 35          100Brst   GROV  12/14  SEWY   1:48.01
+TERA DONNELLY 35          200Brst   GROV  09/14  BFY    3:48.37
+TERA DONNELLY 35          25Fly     GROV  04/15  SPIR     15.68
+TERA DONNELLY 35          50Fly     GROV  04/15  SPIR     35.28
+TERA DONNELLY 35          100Fly    GROV  01/15  WVU    1:24.15
+TERA DONNELLY 35          200Fly    GROV  02/15  FRNK   3:11.70
+TERA DONNELLY 35          100IM     GROV  01/15  WVU    1:22.87
+TERA DONNELLY 35          200IM     GROV  12/14  SEWY   3:02.03
+TERA DONNELLY 35          400IM     GROV  11/14  CLFD   6:29.48
+TERA DONNELLY 35          25Free    GROV  03/15  EDIN     14.72
+TERA DONNELLY 35          50Free    GROV  02/15  FRNK     32.55
+TERA DONNELLY 35          100Free   GROV  02/15  FRNK   1:08.46
+TERA DONNELLY 35          200Free   GROV  01/15  WVU    2:32.80
+TERA DONNELLY 35          500Free   GROV  04/15  SPIR   6:43.97
+TERA DONNELLY 35          1650Free  GROV  03/15  MAIL  24:25.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELISSA KRENZER 38        25Brst    GROV  01/15  GROV     20.61
+MELISSA KRENZER 38        50Brst    GROV  02/15  CRAN     47.65
+MELISSA KRENZER 38        100Brst   GROV  12/14  SEWY   1:39.72
+MELISSA KRENZER 38        200Brst   GROV  09/14  BFY    3:32.67
+MELISSA KRENZER 38        25Free    GROV  04/15  SPIR     14.83
+MELISSA KRENZER 38        50Free    GROV  12/14  SEWY     34.53
+MELISSA KRENZER 38        100Free   GROV  12/14  SEWY   1:15.78
+MELISSA KRENZER 38        200Free   GROV  01/15  GROV   2:48.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERICA DAVIS 36            25Back    GROV  02/15  CRAN     22.36
+ERICA DAVIS 36            50Back    GROV  11/14  CLFD     49.54
+ERICA DAVIS 36            100Back   GROV  04/15  SPIR   1:50.19
+ERICA DAVIS 36            25Brst    GROV  11/14  CLFD     25.72
+ERICA DAVIS 36            25Free    GROV  04/15  SPIR     18.28
+ERICA DAVIS 36            50Free    GROV  02/15  CRAN     42.59
+ERICA DAVIS 36            200Free   GROV  04/15  SPIR   3:46.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HOLLY SCHUBERT 40         100Back   GROV  04/15  SPIR   1:28.48
+HOLLY SCHUBERT 40         200Back   GROV  04/15  SPIR   3:05.24
+HOLLY SCHUBERT 40         50Brst    GROV  04/15  SPIR     40.06
+HOLLY SCHUBERT 40         100Brst   GROV  04/15  SPIR   1:28.62
+HOLLY SCHUBERT 40         200Brst   GROV  04/15  SPIR   3:08.87
+HOLLY SCHUBERT 40         50Free    GROV  04/15  SPIR     31.93
+HOLLY SCHUBERT 40         100Free   GROV  12/14  SEWY   1:14.98
+HOLLY SCHUBERT 40         500Free   GROV  04/15  SPIR   7:09.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTA MENDOZA 42         25Back    GROV  02/15  CRAN     18.93
+KRISTA MENDOZA 42         25Brst    GROV  01/15  GROV     18.86
+KRISTA MENDOZA 42         25Fly     GROV  02/15  CRAN     14.70
+KRISTA MENDOZA 42         50Fly     GROV  01/15  GROV     34.11
+KRISTA MENDOZA 42         100IM     GROV  01/15  GROV   1:25.61
+KRISTA MENDOZA 42         25Free    GROV  04/15  SPIR     14.09
+KRISTA MENDOZA 42         50Free    GROV  02/15  CRAN     31.66
+KRISTA MENDOZA 42         100Free   GROV  02/15  CRAN   1:12.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY POWELL 47           25Back    GROV  04/15  SPIR     21.11
+TAMMY POWELL 47           25Fly     GROV  04/15  SPIR     17.92
+TAMMY POWELL 47           25Free    GROV  04/15  SPIR     16.32
+TAMMY POWELL 47           50Free    GROV  04/15  SPIR     36.18
+TAMMY POWELL 47           100Free   GROV  04/15  SPIR   1:20.55
+TAMMY POWELL 47           200Free   GROV  04/15  SPIR   3:06.71
+TAMMY POWELL 47           500Free   GROV  04/15  SPIR   7:54.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NATASHA AQUE 52           50Back    GROV  01/15  GROV     54.34
+NATASHA AQUE 52           100Back   GROV  09/14  BFY    1:52.47
+NATASHA AQUE 52           200Brst   GROV  09/14  BFY    3:53.88
+NATASHA AQUE 52           50Fly     GROV  09/14  BFY      55.69
+NATASHA AQUE 52           100Fly    GROV  01/15  GROV   2:05.99
+NATASHA AQUE 52           100IM     GROV  09/14  BFY    1:49.37
+NATASHA AQUE 52           400IM     GROV  01/15  GROV   8:39.20
+NATASHA AQUE 52           200Free   GROV  01/15  GROV   3:52.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHY MCGILL 50           50Back    GROV  01/15  GROV     43.01
+KATHY MCGILL 50           100Back   GROV  01/15  GROV   1:35.92
+KATHY MCGILL 50           25Brst    GROV  09/14  BFY      20.25
+KATHY MCGILL 50           25Free    GROV  09/14  BFY      15.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERRIL MCBRIDE 64         25Back    GROV  12/14  SEWY     21.61
+TERRIL MCBRIDE 64         25Brst    GROV  11/14  GRBG     28.37
+TERRIL MCBRIDE 64         25Fly     GROV  12/14  SEWY     19.44
+TERRIL MCBRIDE 64         25Free    GROV  11/14  GRBG     20.83
+TERRIL MCBRIDE 64         50Free    GROV  12/14  SEWY     41.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT DONNELLY 35          25Back    GROV  12/14  SEWY     23.16
+MATT DONNELLY 35          25Free    GROV  04/15  SPIR     15.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY KRENZER 39           50Back    GROV  09/14  BFY      37.92
+GARY KRENZER 39           25Brst    GROV  01/15  GROV     17.51
+GARY KRENZER 39           50Brst    GROV  12/14  SEWY     39.34
+GARY KRENZER 39           100Brst   GROV  12/14  SEWY   1:25.73
+GARY KRENZER 39           50Fly     GROV  01/15  GROV     28.25
+GARY KRENZER 39           100Fly    GROV  01/15  GROV   1:06.26
+GARY KRENZER 39           100IM     GROV  01/15  GROV   1:12.56
+GARY KRENZER 39           50Free    GROV  12/14  SEWY     28.09
+GARY KRENZER 39           100Free   GROV  02/15  CRAN     58.20
+GARY KRENZER 39           200Free   GROV  04/15  SPIR   2:15.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID ROTTHOFF 63         100Back   GROV  09/14  BFY    1:45.24
+DAVID ROTTHOFF 63         25Brst    GROV  04/15  SPIR     15.96
+DAVID ROTTHOFF 63         50Brst    GROV  10/14  INDY     35.45
+DAVID ROTTHOFF 63         100Brst   GROV  10/14  INDY   1:24.73
+DAVID ROTTHOFF 63         200Brst   GROV  04/15  SPIR   3:39.42
+DAVID ROTTHOFF 63         100Fly    GROV  09/14  BFY    1:43.01
+DAVID ROTTHOFF 63         400IM     GROV  09/14  BFY    7:57.54
+DAVID ROTTHOFF 63         100Free   GROV  10/14  INDY   1:28.03
+DAVID ROTTHOFF 63         500Free   GROV  10/14  INDY   8:24.95
+DAVID ROTTHOFF 63         1650Free  GROV  03/15  MAIL  27:13.23

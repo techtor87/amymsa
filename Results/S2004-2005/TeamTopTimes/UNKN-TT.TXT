@@ -1,0 +1,25 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY HOUSTON 28            25Brst    UNKN  03/05  CMU      17.30
+AMY HOUSTON 28            200Brst   UNKN  03/05  CMU    3:30.91
+AMY HOUSTON 28            100IM     UNKN  03/05  CMU    1:31.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAM KENT 53               50Back    UNKN  03/05  CMU    1:04.34
+PAM KENT 53               25Brst    UNKN  03/05  CMU      23.53
+PAM KENT 53               25Free    UNKN  03/05  CMU      18.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD HOUSTON 30           50Back    UNKN  03/05  CMU      33.38
+BRAD HOUSTON 30           25Brst    UNKN  03/05  CMU      17.21
+BRAD HOUSTON 30           100IM     UNKN  03/05  CMU    1:10.18
+BRAD HOUSTON 30           25Free    UNKN  03/05  CMU      12.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+THOMAS MASSEY 41          50Back    UNKN  03/05  CMU      38.78
+THOMAS MASSEY 41          25Free    UNKN  03/05  CMU      13.50
+THOMAS MASSEY 41          200Free   UNKN  03/05  CMU    2:38.35

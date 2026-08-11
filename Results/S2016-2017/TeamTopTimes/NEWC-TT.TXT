@@ -1,0 +1,77 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECCA GELLNER 38          25Back    NEWC  02/17  FRAN     18.00
+BECCA GELLNER 38          100Brst   NEWC  12/16  SEWY   1:33.01
+BECCA GELLNER 38          100IM     NEWC  01/17  GROV   1:20.63
+BECCA GELLNER 38          200IM     NEWC  02/17  FRAN   2:53.52
+BECCA GELLNER 38          25Free    NEWC  01/17  GROV     14.21
+BECCA GELLNER 38          50Free    NEWC  12/16  SEWY     30.62
+BECCA GELLNER 38          100Free   NEWC  12/16  SEWY   1:06.63
+BECCA GELLNER 38          500Free   NEWC  02/17  FRAN   6:49.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MONIQUE WESTREICH 43      25Brst    NEWC  09/16  BFY      19.66
+MONIQUE WESTREICH 43      50Brst    NEWC  02/17  FRAN     46.22
+MONIQUE WESTREICH 43      100Brst   NEWC  02/17  FRAN   1:43.41
+MONIQUE WESTREICH 43      200Brst   NEWC  01/17  DUQU   3:39.45
+MONIQUE WESTREICH 43      25Free    NEWC  11/16  CLFD     15.93
+MONIQUE WESTREICH 43      50Free    NEWC  04/17  SPIR     35.97
+MONIQUE WESTREICH 43      100Free   NEWC  04/17  SPIR   1:21.00
+MONIQUE WESTREICH 43      200Free   NEWC  04/17  SPIR   2:59.35
+MONIQUE WESTREICH 43      500Free   NEWC  04/17  SPIR   8:13.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY POWELL 49           25Free    NEWC  01/17  GROV     16.39
+TAMMY POWELL 49           50Free    NEWC  02/17  FRAN     36.87
+TAMMY POWELL 49           100Free   NEWC  02/17  FRAN   1:26.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATTY COLOMBO 54          50Back    NEWC  09/16  BFY      50.72
+PATTY COLOMBO 54          100Back   NEWC  09/16  BFY    1:54.06
+PATTY COLOMBO 54          200Back   NEWC  02/17  FRAN   4:01.09
+PATTY COLOMBO 54          50Brst    NEWC  12/16  SEWY     54.50
+PATTY COLOMBO 54          100Brst   NEWC  10/16  EDIN   2:03.13
+PATTY COLOMBO 54          200Brst   NEWC  11/16  CLFD   4:07.94
+PATTY COLOMBO 54          50Fly     NEWC  11/16  CLFD     55.75
+PATTY COLOMBO 54          100Fly    NEWC  11/16  CLFD   2:00.63
+PATTY COLOMBO 54          200Fly    NEWC  12/16  SEWY   4:14.81
+PATTY COLOMBO 54          100IM     NEWC  01/17  GROV   1:46.23
+PATTY COLOMBO 54          200IM     NEWC  10/16  EDIN   3:48.19
+PATTY COLOMBO 54          400IM     NEWC  11/16  CLFD   7:55.08
+PATTY COLOMBO 54          25Free    NEWC  01/17  GROV     17.00
+PATTY COLOMBO 54          50Free    NEWC  12/16  SEWY     39.42
+PATTY COLOMBO 54          100Free   NEWC  10/16  EDIN   1:31.09
+PATTY COLOMBO 54          200Free   NEWC  04/17  SPIR   3:03.81
+PATTY COLOMBO 54          500Free   NEWC  12/16  SEWY   8:32.94
+PATTY COLOMBO 54          1000Free  NEWC  04/17  SPIR  16:17.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK MCLAUGHLIN 57       25Brst    NEWC  09/16  BFY      26.03
+FRANK MCLAUGHLIN 57       25Free    NEWC  09/16  BFY      15.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 63               50Back    NEWC  01/17  GROV     58.01
+ED MOVIC 63               100Back   NEWC  01/17  GROV   2:04.65
+ED MOVIC 63               200Back   NEWC  12/16  SEWY   4:37.68
+ED MOVIC 63               50Brst    NEWC  10/16  EDIN     55.23
+ED MOVIC 63               100Brst   NEWC  02/17  FRAN   1:53.71
+ED MOVIC 63               200Brst   NEWC  01/17  DUQU   3:55.59
+ED MOVIC 63               50Fly     NEWC  09/16  BFY    1:17.82
+ED MOVIC 63               100Fly    NEWC  01/17  DUQU   2:38.59
+ED MOVIC 63               200Fly    NEWC  12/16  SEWY   6:12.11
+ED MOVIC 63               100IM     NEWC  09/16  BFY    1:57.25
+ED MOVIC 63               200IM     NEWC  10/16  EDIN   4:44.41
+ED MOVIC 63               400IM     NEWC  01/17  GROV   8:58.45
+ED MOVIC 63               25Free    NEWC  09/16  BFY      19.34
+ED MOVIC 63               50Free    NEWC  02/17  FRAN     37.92
+ED MOVIC 63               100Free   NEWC  02/17  FRAN   1:24.38
+ED MOVIC 63               200Free   NEWC  03/17  OILC   3:09.62
+ED MOVIC 63               500Free   NEWC  04/17  SPIR   8:30.69
+ED MOVIC 63               1000Free  NEWC  04/17  SPIR  18:30.07
+ED MOVIC 63               1650Free  NEWC  03/17  MAIL  34:20.00

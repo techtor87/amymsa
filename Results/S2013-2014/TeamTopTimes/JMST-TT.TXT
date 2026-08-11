@@ -1,0 +1,143 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GRETCHEN ELWELL 34        50Fly     JMST  02/14  FRNK     37.18
+GRETCHEN ELWELL 34        25Free    JMST  02/14  FRNK     15.05
+GRETCHEN ELWELL 34        50Free    JMST  01/14  GCY      31.99
+GRETCHEN ELWELL 34        100Free   JMST  03/14  EDIN   1:11.23
+GRETCHEN ELWELL 34        200Free   JMST  02/14  FRNK   2:43.84
+GRETCHEN ELWELL 34        500Free   JMST  03/14  EDIN   7:20.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY BATES 43            25Fly     JMST  11/13  CLFD     17.73
+KELLY BATES 43            50Fly     JMST  02/14  CRAN     41.35
+KELLY BATES 43            100Fly    JMST  02/14  CRAN   1:37.36
+KELLY BATES 43            200Fly    JMST  03/14  EDIN   3:39.61
+KELLY BATES 43            25Free    JMST  02/14  CRAN     15.54
+KELLY BATES 43            50Free    JMST  11/13  CLFD     35.07
+KELLY BATES 43            100Free   JMST  11/13  CLFD   1:18.60
+KELLY BATES 43            200Free   JMST  02/14  CRAN   2:53.13
+KELLY BATES 43            500Free   JMST  04/14  INDY   7:35.27
+KELLY BATES 43            1000Free  JMST  04/14  INDY  15:43.26
+KELLY BATES 43            1650Free  JMST  03/14  MAIL  25:52.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREA MOSHER 46          25Back    JMST  01/14  GCY      20.27
+ANDREA MOSHER 46          50Back    JMST  02/14  CRAN     43.21
+ANDREA MOSHER 46          100Back   JMST  02/14  CRAN   1:35.89
+ANDREA MOSHER 46          50Brst    JMST  04/14  INDY     49.11
+ANDREA MOSHER 46          100Brst   JMST  04/14  INDY   1:45.70
+ANDREA MOSHER 46          25Free    JMST  02/14  CRAN     15.48
+ANDREA MOSHER 46          100Free   JMST  04/14  INDY   1:17.95
+ANDREA MOSHER 46          200Free   JMST  02/14  CRAN   2:58.62
+ANDREA MOSHER 46          500Free   JMST  04/14  INDY   8:00.81
+ANDREA MOSHER 46          1000Free  JMST  04/14  INDY  16:27.89
+ANDREA MOSHER 46          1650Free  JMST  03/14  MAIL  32:48.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN WILLIAMS 53         25Back    JMST  01/14  GCY      19.88
+KAREN WILLIAMS 53         50Back    JMST  02/14  CRAN     43.73
+KAREN WILLIAMS 53         25Brst    JMST  02/14  FRNK     19.82
+KAREN WILLIAMS 53         50Brst    JMST  04/14  INDY     44.84
+KAREN WILLIAMS 53         25Fly     JMST  09/13  BFY      17.22
+KAREN WILLIAMS 53         50Fly     JMST  10/13  INDY     45.23
+KAREN WILLIAMS 53         100IM     JMST  10/13  INDY   1:31.61
+KAREN WILLIAMS 53         25Free    JMST  02/14  CRAN     14.30
+KAREN WILLIAMS 53         50Free    JMST  01/14  GCY      32.85
+KAREN WILLIAMS 53         100Free   JMST  01/14  GCY    1:14.80
+KAREN WILLIAMS 53         200Free   JMST  02/14  FRNK   2:52.47
+KAREN WILLIAMS 53         500Free   JMST  03/14  EDIN   7:53.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GAIL SAUNDERS 51          50Brst    JMST  03/14  EDIN     44.20
+GAIL SAUNDERS 51          25Fly     JMST  03/14  EDIN     18.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARA RUBIN 55             25Back    JMST  03/14  EDIN     19.80
+MARA RUBIN 55             50Back    JMST  02/14  FRNK     43.56
+MARA RUBIN 55             100Back   JMST  12/13  SEWY   1:37.85
+MARA RUBIN 55             200Back   JMST  09/13  BFY    3:34.30
+MARA RUBIN 55             25Brst    JMST  02/14  FRNK     21.79
+MARA RUBIN 55             50Brst    JMST  03/14  EDIN     49.74
+MARA RUBIN 55             25Fly     JMST  09/13  BFY      21.33
+MARA RUBIN 55             100IM     JMST  12/13  SEWY   1:42.86
+MARA RUBIN 55             50Free    JMST  03/14  EDIN     37.09
+MARA RUBIN 55             100Free   JMST  09/13  BFY    1:22.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 87             25Back    JMST  04/14  INDY     28.84
+JUDY YOUNG 87             50Back    JMST  02/14  FRNK   1:06.88
+JUDY YOUNG 87             100Back   JMST  02/14  FRNK   2:27.09
+JUDY YOUNG 87             200Back   JMST  01/14  GCY    4:55.92
+JUDY YOUNG 87             25Free    JMST  04/14  INDY     27.15
+JUDY YOUNG 87             50Free    JMST  01/14  GCY      59.80
+JUDY YOUNG 87             100Free   JMST  03/14  EDIN   2:10.00
+JUDY YOUNG 87             200Free   JMST  02/14  FRNK   5:02.63
+JUDY YOUNG 87             500Free   JMST  04/14  INDY  13:59.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALAN SILLIKER 63          25Back    JMST  04/14  INDY     19.37
+ALAN SILLIKER 63          50Back    JMST  02/14  CRAN     42.85
+ALAN SILLIKER 63          100Back   JMST  02/14  FRNK   1:36.61
+ALAN SILLIKER 63          50Brst    JMST  01/14  GCY      46.74
+ALAN SILLIKER 63          100Brst   JMST  01/14  GCY    1:46.00
+ALAN SILLIKER 63          25Fly     JMST  04/14  INDY     17.75
+ALAN SILLIKER 63          50Fly     JMST  02/14  FRNK     42.13
+ALAN SILLIKER 63          100Fly    JMST  04/14  INDY   1:45.12
+ALAN SILLIKER 63          100IM     JMST  02/14  FRNK   1:29.91
+ALAN SILLIKER 63          50Free    JMST  01/14  GCY      34.67
+ALAN SILLIKER 63          100Free   JMST  01/14  GCY    1:16.77
+ALAN SILLIKER 63          200Free   JMST  04/14  INDY   3:00.22
+ALAN SILLIKER 63          500Free   JMST  04/14  INDY   8:16.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID YOUNG 61            25Back    JMST  11/13  CLFD     16.92
+DAVID YOUNG 61            200Back   JMST  01/14  GCY    3:09.91
+DAVID YOUNG 61            200IM     JMST  01/14  GCY    3:30.37
+DAVID YOUNG 61            100Free   JMST  01/14  GCY    1:20.38
+DAVID YOUNG 61            500Free   JMST  11/13  CLFD   8:38.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK SIEGEL 61            50Back    JMST  10/13  INDY     49.51
+RICK SIEGEL 61            100Back   JMST  10/13  INDY   1:51.63
+RICK SIEGEL 61            50Brst    JMST  04/14  INDY     49.60
+RICK SIEGEL 61            100Brst   JMST  04/14  INDY   1:53.35
+RICK SIEGEL 61            200Brst   JMST  04/14  INDY   3:51.73
+RICK SIEGEL 61            25Fly     JMST  04/14  INDY     20.04
+RICK SIEGEL 61            100IM     JMST  10/13  INDY   1:30.84
+RICK SIEGEL 61            100Free   JMST  03/14  EDIN   1:24.29
+RICK SIEGEL 61            200Free   JMST  10/13  INDY   3:03.24
+RICK SIEGEL 61            500Free   JMST  04/14  INDY   8:09.40
+RICK SIEGEL 61            1000Free  JMST  04/14  INDY  17:26.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 65               25Back    JMST  09/13  BFY      17.21
+TOM MANN 65               25Brst    JMST  10/13  INDY     16.89
+TOM MANN 65               50Brst    JMST  01/14  GCY      40.42
+TOM MANN 65               200Brst   JMST  10/13  INDY   3:40.70
+TOM MANN 65               25Fly     JMST  09/13  BFY      14.50
+TOM MANN 65               400IM     JMST  10/13  INDY   7:35.77
+TOM MANN 65               25Free    JMST  10/13  INDY     13.47
+TOM MANN 65               50Free    JMST  01/14  GCY      33.12
+TOM MANN 65               500Free   JMST  09/13  BFY    8:16.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL RADACK 76            25Back    JMST  01/14  GCY      17.74
+BILL RADACK 76            50Back    JMST  10/13  INDY     40.72
+BILL RADACK 76            25Brst    JMST  10/13  INDY     19.62
+BILL RADACK 76            50Brst    JMST  01/14  GCY      44.40
+BILL RADACK 76            100Brst   JMST  11/13  CLFD   1:46.36
+BILL RADACK 76            25Free    JMST  10/13  INDY     14.57
+BILL RADACK 76            50Free    JMST  01/14  GCY      33.38
+BILL RADACK 76            100Free   JMST  01/14  GCY    1:18.66

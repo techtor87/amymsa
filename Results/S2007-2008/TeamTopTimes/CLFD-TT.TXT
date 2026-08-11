@@ -1,0 +1,31 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 46          50Back    CLFD  10/07  UNIO     41.56
+MARK KUCHERER 46          100Back   CLFD  02/08  FRNK   1:20.49
+MARK KUCHERER 46          200Back   CLFD  04/08  CLAR   2:57.21
+MARK KUCHERER 46          50Brst    CLFD  11/07  ERIE     45.62
+MARK KUCHERER 46          100Brst   CLFD  11/07  GRBG   1:38.34
+MARK KUCHERER 46          200Brst   CLFD  02/08  FRNK   3:24.36
+MARK KUCHERER 46          50Fly     CLFD  10/07  JMST     36.67
+MARK KUCHERER 46          100Fly    CLFD  12/07  BARL   1:26.75
+MARK KUCHERER 46          200Fly    CLFD  03/08  CAST   3:08.59
+MARK KUCHERER 46          100IM     CLFD  10/07  UNIO   1:24.48
+MARK KUCHERER 46          200IM     CLFD  09/07  SEWY   3:00.26
+MARK KUCHERER 46          400IM     CLFD  12/07  BARL   6:05.81
+MARK KUCHERER 46          50Free    CLFD  11/07  GRBG     32.82
+MARK KUCHERER 46          100Free   CLFD  11/07  ERIE   1:15.71
+MARK KUCHERER 46          200Free   CLFD  02/08  FRNK   2:30.83
+MARK KUCHERER 46          500Free   CLFD  11/07  GRBG   6:35.89
+MARK KUCHERER 46          1000Free  CLFD  04/08  CLAR  14:05.43
+MARK KUCHERER 46          1650Free  GRBG  03/08  MAIL  22:39.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM LESSER 57             25Back    CLFD  04/08  CLAR     17.84
+TOM LESSER 57             50Back    CLFD  02/08  HLBG     41.76
+TOM LESSER 57             25Brst    CLFD  02/08  HLBG     20.94
+TOM LESSER 57             50Brst    CLFD  03/08  CAST     45.90
+TOM LESSER 57             25Free    CLFD  02/08  FRNK     14.97
+TOM LESSER 57             50Free    CLFD  04/08  CLAR     37.76
+TOM LESSER 57             100Free   CLFD  04/08  CLAR   1:22.42

@@ -1,0 +1,175 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEANNA FALLON 25          25Brst    SEWY  11/12  GRBG     16.67
+DEANNA FALLON 25          100Brst   SEWY  12/12  SEWY   1:17.17
+DEANNA FALLON 25          50Fly     SEWY  11/12  GRBG     31.96
+DEANNA FALLON 25          100IM     SEWY  11/12  GRBG   1:10.57
+DEANNA FALLON 25          200IM     SEWY  12/12  SEWY   2:36.12
+DEANNA FALLON 25          25Free    SEWY  11/12  GRBG     13.75
+DEANNA FALLON 25          100Free   SEWY  12/12  SEWY   1:04.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATIE HOLZWORTH 25        50Brst    SEWY  02/13  CRAN     43.94
+KATIE HOLZWORTH 25        25Free    SEWY  01/13  GROV     14.53
+KATIE HOLZWORTH 25        50Free    SEWY  02/13  CRAN     30.41
+KATIE HOLZWORTH 25        100Free   SEWY  02/13  CRAN   1:06.54
+KATIE HOLZWORTH 25        200Free   SEWY  01/13  GROV   2:32.70
+KATIE HOLZWORTH 25        500Free   SEWY  02/13  CRAN   7:01.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STACY OGDEN 27            25Back    SEWY  12/12  SEWY     14.90
+STACY OGDEN 27            50Back    SEWY  01/13  AVY      30.48
+STACY OGDEN 27            200Back   SEWY  02/13  CRAN   2:28.23
+STACY OGDEN 27            25Fly     SEWY  12/12  SEWY     13.33
+STACY OGDEN 27            50Fly     SEWY  01/13  AVY      29.60
+STACY OGDEN 27            100IM     SEWY  01/13  AVY    1:08.92
+STACY OGDEN 27            200IM     SEWY  02/13  CRAN   2:29.18
+STACY OGDEN 27            25Free    SEWY  01/13  AVY      12.21
+STACY OGDEN 27            50Free    SEWY  02/13  CRAN     27.26
+STACY OGDEN 27            100Free   SEWY  02/13  CRAN     58.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOCELYN CORNMAN 33        50Free    SEWY  12/12  SEWY     31.40
+JOCELYN CORNMAN 33        100Free   SEWY  12/12  SEWY   1:09.80
+JOCELYN CORNMAN 33        500Free   SEWY  12/12  SEWY   6:39.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHERINE LONGWELL 41     100Back   SEWY  11/12  GRBG   1:28.98
+KATHERINE LONGWELL 41     200Brst   SEWY  11/12  GRBG   3:25.09
+KATHERINE LONGWELL 41     50Fly     SEWY  01/13  AVY      36.05
+KATHERINE LONGWELL 41     200Free   SEWY  01/13  AVY    2:34.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMY CORNMAN 33         25Fly     SEWY  12/12  SEWY     11.73
+JEREMY CORNMAN 33         50Free    SEWY  12/12  SEWY     23.84
+JEREMY CORNMAN 33         100Free   SEWY  12/12  SEWY     53.30
+JEREMY CORNMAN 33         500Free   SEWY  12/12  SEWY   5:46.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMAS KEREKJARTO 33       100Back   SEWY  03/13  IUP      53.37
+TAMAS KEREKJARTO 33       50Fly     SEWY  04/13  INDY     22.68
+TAMAS KEREKJARTO 33       100Fly    SEWY  04/13  INDY     49.98
+TAMAS KEREKJARTO 33       100IM     SEWY  04/13  INDY     51.67
+TAMAS KEREKJARTO 33       200IM     SEWY  02/13  CRAN   1:56.73
+TAMAS KEREKJARTO 33       400IM     SEWY  03/13  IUP    4:08.82
+TAMAS KEREKJARTO 33       50Free    SEWY  04/13  INDY     21.42
+TAMAS KEREKJARTO 33       100Free   SEWY  04/13  INDY     45.93
+TAMAS KEREKJARTO 33       200Free   SEWY  04/13  INDY   1:43.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN MAYHEW 37             25Back    SEWY  02/13  CRAN     14.16
+BEN MAYHEW 37             50Back    SEWY  04/13  INDY     29.71
+BEN MAYHEW 37             100Back   SEWY  11/12  GRBG   1:06.77
+BEN MAYHEW 37             200Back   SEWY  02/13  FRNK   2:38.70
+BEN MAYHEW 37             25Brst    SEWY  03/13  IUP      15.35
+BEN MAYHEW 37             100Brst   SEWY  12/12  SEWY   1:15.58
+BEN MAYHEW 37             200Brst   SEWY  01/13  AVY    2:51.91
+BEN MAYHEW 37             25Fly     SEWY  02/13  CRAN     13.29
+BEN MAYHEW 37             50Fly     SEWY  01/13  GROV     29.54
+BEN MAYHEW 37             100Fly    SEWY  01/13  GROV   1:09.32
+BEN MAYHEW 37             200Fly    SEWY  04/13  INDY   2:33.41
+BEN MAYHEW 37             100IM     SEWY  04/13  INDY   1:05.67
+BEN MAYHEW 37             200IM     SEWY  04/13  INDY   2:25.72
+BEN MAYHEW 37             400IM     SEWY  04/13  INDY   5:15.92
+BEN MAYHEW 37             50Free    SEWY  12/12  SEWY     26.50
+BEN MAYHEW 37             100Free   SEWY  02/13  FRNK   1:00.94
+BEN MAYHEW 37             200Free   SEWY  01/13  AVY    2:16.24
+BEN MAYHEW 37             500Free   SEWY  02/13  FRNK   6:23.92
+BEN MAYHEW 37             1000Free  SEWY  04/13  INDY  12:50.78
+BEN MAYHEW 37             1650Free  SEWY  03/13  MAIL  21:57.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRIS COLBURN 41          50Back    SEWY  01/13  AVY      29.49
+CHRIS COLBURN 41          25Brst    SEWY  11/12  GRBG     15.35
+CHRIS COLBURN 41          200Brst   SEWY  11/12  GRBG   3:00.61
+CHRIS COLBURN 41          50Fly     SEWY  01/13  AVY      28.16
+CHRIS COLBURN 41          25Free    SEWY  11/12  GRBG     12.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WHITE 42             50Back    SEWY  01/13  AVY      28.66
+BILL WHITE 42             100Back   SEWY  01/13  GROV   1:01.55
+BILL WHITE 42             200Back   SEWY  02/13  FRNK   2:20.54
+BILL WHITE 42             25Brst    SEWY  01/13  GROV     13.37
+BILL WHITE 42             50Brst    SEWY  02/13  CRAN     29.01
+BILL WHITE 42             100Brst   SEWY  02/13  CRAN   1:02.98
+BILL WHITE 42             200Brst   SEWY  01/13  GROV   2:20.66
+BILL WHITE 42             25Fly     SEWY  10/12  EDIN     12.27
+BILL WHITE 42             50Fly     SEWY  09/12  BFY      26.72
+BILL WHITE 42             100Fly    SEWY  11/12  GRBG     59.97
+BILL WHITE 42             200Fly    SEWY  02/13  FRNK   2:20.62
+BILL WHITE 42             100IM     SEWY  01/13  AVY      59.87
+BILL WHITE 42             200IM     SEWY  12/12  SEWY   2:12.43
+BILL WHITE 42             400IM     SEWY  01/13  AVY    4:43.50
+BILL WHITE 42             25Free    SEWY  09/12  BFY      10.85
+BILL WHITE 42             50Free    SEWY  12/12  SEWY     23.56
+BILL WHITE 42             100Free   SEWY  12/12  SEWY     52.00
+BILL WHITE 42             200Free   SEWY  01/13  GROV   1:59.86
+BILL WHITE 42             500Free   SEWY  02/13  FRNK   5:42.40
+BILL WHITE 42             1650Free  SEWY  03/13  MAIL  19:59.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK HANEY 44             25Brst    SEWY  09/12  BFY      16.24
+MARK HANEY 44             50Fly     SEWY  09/12  BFY      29.32
+MARK HANEY 44             25Free    SEWY  09/12  BFY      10.87
+MARK HANEY 44             200Free   SEWY  09/12  BFY    2:13.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD HOLEWINSKI 46        50Free    SEWY  12/12  SEWY     33.00
+BRAD HOLEWINSKI 46        100Free   SEWY  12/12  SEWY   1:17.46
+BRAD HOLEWINSKI 46        500Free   SEWY  12/12  SEWY   8:14.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY MCDONOUGH 48        25Back    SEWY  02/13  CRAN     19.08
+LARRY MCDONOUGH 48        50Back    SEWY  04/13  INDY     41.63
+LARRY MCDONOUGH 48        25Brst    SEWY  04/13  INDY     17.92
+LARRY MCDONOUGH 48        25Free    SEWY  01/13  GROV     13.63
+LARRY MCDONOUGH 48        50Free    SEWY  04/13  INDY     28.94
+LARRY MCDONOUGH 48        100Free   SEWY  04/13  INDY   1:03.60
+LARRY MCDONOUGH 48        200Free   SEWY  04/13  INDY   2:19.97
+LARRY MCDONOUGH 48        500Free   SEWY  04/13  INDY   6:31.58
+LARRY MCDONOUGH 48        1000Free  SEWY  04/13  INDY  13:46.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN NADLER 62             25Fly     SEWY  04/13  INDY     13.36
+DAN NADLER 62             50Fly     SEWY  01/13  GROV     31.68
+DAN NADLER 62             100IM     SEWY  01/13  GROV   1:17.31
+DAN NADLER 62             25Free    SEWY  09/12  BFY      12.65
+DAN NADLER 62             50Free    SEWY  04/13  INDY     28.12
+DAN NADLER 62             100Free   SEWY  02/13  CRAN   1:03.16
+DAN NADLER 62             200Free   SEWY  01/13  GROV   2:28.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM THORNTON 60           25Back    SEWY  12/12  SEWY     15.27
+JIM THORNTON 60           50Back    SEWY  01/13  AVY      31.99
+JIM THORNTON 60           100Back   SEWY  01/13  GROV   1:09.59
+JIM THORNTON 60           25Brst    SEWY  09/12  BFY      16.50
+JIM THORNTON 60           50Brst    SEWY  12/12  SEWY     36.94
+JIM THORNTON 60           100Brst   SEWY  12/12  SEWY   1:21.11
+JIM THORNTON 60           200Brst   SEWY  03/13  IUP    2:59.18
+JIM THORNTON 60           25Fly     SEWY  10/12  EDIN     12.81
+JIM THORNTON 60           50Fly     SEWY  03/13  IUP      28.61
+JIM THORNTON 60           100Fly    SEWY  01/13  GROV   1:05.26
+JIM THORNTON 60           100IM     SEWY  09/12  BFY    1:06.69
+JIM THORNTON 60           200IM     SEWY  04/13  INDY   2:20.74
+JIM THORNTON 60           400IM     SEWY  04/13  INDY   5:13.39
+JIM THORNTON 60           25Free    SEWY  01/13  AVY      11.65
+JIM THORNTON 60           50Free    SEWY  04/13  INDY     25.48
+JIM THORNTON 60           100Free   SEWY  04/13  INDY     54.59
+JIM THORNTON 60           200Free   SEWY  04/13  INDY   2:00.81
+JIM THORNTON 60           500Free   SEWY  04/13  INDY   5:37.57
+JIM THORNTON 60           1650Free  SEWY  03/13  MAIL  19:48.22

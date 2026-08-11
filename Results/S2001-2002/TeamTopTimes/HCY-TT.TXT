@@ -1,0 +1,30 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 73           25Back    HCY   11/01  GRBG     24.98
+PHYL CHARNES 73           50Brst    HCY   11/01  GRBG   1:13.20
+PHYL CHARNES 73           50Free    HCY   11/01  GRBG     58.09
+PHYL CHARNES 73           100Free   HCY   11/01  GRBG   2:25.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF DOWDELL 49           25Back    HCY   11/01  GRBG     16.96
+JEFF DOWDELL 49           200Back   HCY   11/01  GRBG   3:05.84
+JEFF DOWDELL 49           25Fly     HCY   11/01  GRBG     18.40
+JEFF DOWDELL 49           100Free   HCY   11/01  GRBG   1:19.95
+JEFF DOWDELL 49           1650Free  HCY   03/02  MAIL  30:24.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 47            50Brst    HCY   11/01  GRBG     34.10
+GARY ABBATE 47            100Brst   HCY   11/01  GRBG   1:16.30
+GARY ABBATE 47            25Fly     HCY   11/01  GRBG     14.04
+GARY ABBATE 47            200IM     HCY   11/01  GRBG   2:45.03
+GARY ABBATE 47            1650Free  HCY   03/02  MAIL  26:50.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 50          200Fly    HCY   11/01  GRBG   2:41.00
+LEE GUSTAFSON 50          50Free    HCY   11/01  GRBG     26.79
+LEE GUSTAFSON 50          100Free   HCY   11/01  GRBG     59.47
+LEE GUSTAFSON 50          1650Free  HCY   03/02  MAIL  23:25.11

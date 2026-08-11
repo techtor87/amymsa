@@ -1,0 +1,61 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MEREDITH KREJNY 31        50Back    CLFD  04/07  CLAR     38.51
+MEREDITH KREJNY 31        100Back   CLFD  11/06  GRBG   1:25.72
+MEREDITH KREJNY 31        200Back   CLFD  10/06  JMST   3:02.74
+MEREDITH KREJNY 31        50Brst    CLFD  10/06  UNIO     44.94
+MEREDITH KREJNY 31        100Brst   CLFD  10/06  UNIO   1:36.87
+MEREDITH KREJNY 31        200Brst   CLFD  04/07  CLAR   3:14.42
+MEREDITH KREJNY 31        50Fly     CLFD  04/07  CLAR     36.33
+MEREDITH KREJNY 31        100Fly    CLFD  09/06  SEWY   1:31.90
+MEREDITH KREJNY 31        200Fly    CLFD  10/06  JMST   3:28.37
+MEREDITH KREJNY 31        100IM     CLFD  04/07  CLAR   1:22.54
+MEREDITH KREJNY 31        200IM     CLFD  10/06  JMST   3:02.82
+MEREDITH KREJNY 31        400IM     CLFD  04/07  CLAR   6:21.83
+MEREDITH KREJNY 31        50Free    CLFD  10/06  JMST     31.70
+MEREDITH KREJNY 31        100Free   CLFD  10/06  UNIO   1:08.41
+MEREDITH KREJNY 31        200Free   CLFD  04/07  CLAR   2:36.95
+MEREDITH KREJNY 31        500Free   CLFD  10/06  UNIO   7:17.67
+MEREDITH KREJNY 31        1650Free  CLFD  03/07  MAIL  25:00.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PEG MENGES 80             50Back    SHY   09/06  SEWY   1:02.70
+PEG MENGES 80             100Back   SHY   09/06  SEWY   2:21.82
+PEG MENGES 80             200Back   SHY   10/06  UNIO   4:38.41
+PEG MENGES 80             50Brst    SHY   10/06  UNIO   1:14.67
+PEG MENGES 80             100Brst   SHY   12/06  ALGC   2:48.94
+PEG MENGES 80             200Brst   SHY   09/06  SEWY   5:58.03
+PEG MENGES 80             50Fly     SHY   11/06  GRBG   1:09.18
+PEG MENGES 80             100Fly    SHY   11/06  GRBG   2:57.95
+PEG MENGES 80             200Fly    SHY   12/06  ALGC   7:30.00
+PEG MENGES 80             100IM     SHY   09/06  SEWY   2:47.88
+PEG MENGES 80             200IM     SHY   10/06  UNIO   5:03.45
+PEG MENGES 80             400IM     SHY   11/06  GRBG  11:26.67
+PEG MENGES 80             50Free    SHY   12/06  ALGC     50.13
+PEG MENGES 80             100Free   SHY   12/06  ALGC   1:54.89
+PEG MENGES 80             200Free   SHY   11/06  GRBG   4:35.84
+PEG MENGES 80             500Free   SHY   10/06  UNIO  11:43.10
+PEG MENGES 80             1650Free  CLFD  03/07  MAIL  41:46.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 45          50Back    CLFD  11/06  GRBG     38.03
+MARK KUCHERER 45          100Back   CLFD  09/06  SEWY   1:21.39
+MARK KUCHERER 45          200Back   CLFD  02/07  JMST   2:51.46
+MARK KUCHERER 45          50Brst    CLFD  10/06  UNIO     42.19
+MARK KUCHERER 45          100Brst   CLFD  10/06  UNIO   1:34.34
+MARK KUCHERER 45          200Brst   CLFD  01/07  GROV   3:14.23
+MARK KUCHERER 45          50Fly     CLFD  11/06  GRBG     35.72
+MARK KUCHERER 45          100Fly    CLFD  01/07  GROV   1:25.98
+MARK KUCHERER 45          200Fly    CLFD  12/06  ALGC   3:03.67
+MARK KUCHERER 45          100IM     CLFD  11/06  ERIE   1:23.38
+MARK KUCHERER 45          200IM     CLFD  02/07  JMST   2:51.99
+MARK KUCHERER 45          400IM     CLFD  01/07  GROV   5:53.73
+MARK KUCHERER 45          50Free    CLFD  10/06  UNIO     30.73
+MARK KUCHERER 45          100Free   CLFD  10/06  JMST   1:12.73
+MARK KUCHERER 45          200Free   CLFD  01/07  GROV   2:31.35
+MARK KUCHERER 45          500Free   CLFD  10/06  JMST   6:31.29
+MARK KUCHERER 45          1000Free  CLFD  04/07  CLAR  13:17.08
+MARK KUCHERER 45          1650Free  CLFD  03/07  MAIL  22:50.55

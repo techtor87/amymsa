@@ -1,0 +1,233 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERA DONNELLY 38          25Back    GROV  04/18  SPIR     17.46
+TERA DONNELLY 38          50Back    GROV  02/18  CRAN     35.86
+TERA DONNELLY 38          100Back   GROV  04/18  SPIR   1:17.53
+TERA DONNELLY 38          200Back   GROV  04/18  SPIR   2:46.04
+TERA DONNELLY 38          50Brst    GROV  01/18  DUQU     47.92
+TERA DONNELLY 38          100Brst   GROV  01/18  GROV   1:41.20
+TERA DONNELLY 38          200Brst   GROV  02/18  CRAN   3:35.68
+TERA DONNELLY 38          25Fly     GROV  01/18  DUQU     15.52
+TERA DONNELLY 38          50Fly     GROV  10/17  CLFD     36.98
+TERA DONNELLY 38          100Fly    GROV  01/18  FRNK   1:19.56
+TERA DONNELLY 38          200Fly    GROV  01/18  DUQU   3:03.13
+TERA DONNELLY 38          100IM     GROV  12/17  SEWY   1:25.96
+TERA DONNELLY 38          200IM     GROV  04/18  SPIR   2:50.94
+TERA DONNELLY 38          400IM     GROV  01/18  FRNK   6:05.14
+TERA DONNELLY 38          25Free    GROV  01/18  FRNK     14.47
+TERA DONNELLY 38          50Free    GROV  03/18  OILC     32.51
+TERA DONNELLY 38          100Free   GROV  01/18  GROV   1:10.08
+TERA DONNELLY 38          200Free   GROV  02/18  CRAN   2:29.79
+TERA DONNELLY 38          500Free   GROV  04/18  SPIR   6:43.28
+TERA DONNELLY 38          1650Free  GROV  03/18  MAIL  23:35.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTINE O'BRIEN 37      25Back    GROV  01/18  GROV     20.29
+CHRISTINE O'BRIEN 37      50Back    GROV  01/18  FRNK     43.70
+CHRISTINE O'BRIEN 37      100Back   GROV  12/17  SEWY   1:36.76
+CHRISTINE O'BRIEN 37      200Back   GROV  01/18  DUQU   3:30.86
+CHRISTINE O'BRIEN 37      50Brst    GROV  01/18  GROV     52.71
+CHRISTINE O'BRIEN 37      100Brst   GROV  01/18  DUQU   1:51.53
+CHRISTINE O'BRIEN 37      200Brst   GROV  02/18  CRAN   4:08.18
+CHRISTINE O'BRIEN 37      25Fly     GROV  03/18  OILC     19.57
+CHRISTINE O'BRIEN 37      50Fly     GROV  01/18  FRNK     44.37
+CHRISTINE O'BRIEN 37      100Fly    GROV  02/18  CRAN   1:39.24
+CHRISTINE O'BRIEN 37      200Fly    GROV  03/18  OILC   3:54.49
+CHRISTINE O'BRIEN 37      100IM     GROV  04/18  SPIR   1:31.24
+CHRISTINE O'BRIEN 37      200IM     GROV  01/18  DUQU   3:29.73
+CHRISTINE O'BRIEN 37      400IM     GROV  12/17  SEWY   8:10.77
+CHRISTINE O'BRIEN 37      25Free    GROV  04/18  SPIR     16.58
+CHRISTINE O'BRIEN 37      50Free    GROV  04/18  SPIR     35.01
+CHRISTINE O'BRIEN 37      100Free   GROV  04/18  SPIR   1:18.42
+CHRISTINE O'BRIEN 37      200Free   GROV  01/18  FRNK   3:04.55
+CHRISTINE O'BRIEN 37      500Free   GROV  01/18  GROV   8:36.30
+CHRISTINE O'BRIEN 37      1000Free  GROV  04/18  SPIR  17:26.34
+CHRISTINE O'BRIEN 37      1650Free  GROV  03/18  MAIL  30:18.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELISSA KRENZER 41        25Back    GROV  04/18  SPIR     18.85
+MELISSA KRENZER 41        50Back    GROV  01/18  FRNK     41.78
+MELISSA KRENZER 41        25Brst    GROV  12/17  SEWY     20.84
+MELISSA KRENZER 41        50Brst    GROV  04/18  SPIR     44.28
+MELISSA KRENZER 41        100Brst   GROV  04/18  SPIR   1:34.97
+MELISSA KRENZER 41        25Free    GROV  12/17  SEWY     14.81
+MELISSA KRENZER 41        50Free    GROV  04/18  SPIR     32.91
+MELISSA KRENZER 41        100Free   GROV  04/18  SPIR   1:12.27
+MELISSA KRENZER 41        200Free   GROV  12/17  SEWY   2:53.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEPHANIE HERRON 41       25Back    GROV  09/17  BFY      22.09
+STEPHANIE HERRON 41       50Free    GROV  11/17  EDIN     41.44
+STEPHANIE HERRON 41       100Free   GROV  09/17  BFY    1:36.50
+STEPHANIE HERRON 41       500Free   GROV  09/17  BFY   10:12.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HOLLY SCHUBERT 43         100Back   GROV  04/18  SPIR   1:24.55
+HOLLY SCHUBERT 43         25Brst    GROV  12/17  SEWY     18.34
+HOLLY SCHUBERT 43         50Brst    GROV  04/18  SPIR     40.14
+HOLLY SCHUBERT 43         100Brst   GROV  04/18  SPIR   1:26.28
+HOLLY SCHUBERT 43         25Fly     GROV  11/17  EDIN     16.63
+HOLLY SCHUBERT 43         100IM     GROV  04/18  SPIR   1:19.44
+HOLLY SCHUBERT 43         50Free    GROV  11/17  EDIN     33.06
+HOLLY SCHUBERT 43         100Free   GROV  04/18  SPIR   1:11.25
+HOLLY SCHUBERT 43         200Free   GROV  12/17  SEWY   2:41.83
+HOLLY SCHUBERT 43         500Free   GROV  04/18  SPIR   7:08.71
+HOLLY SCHUBERT 43         1000Free  GROV  04/18  SPIR  14:39.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTA MENDOZA 45         25Back    GROV  04/18  SPIR     18.38
+KRISTA MENDOZA 45         25Brst    GROV  12/17  SEWY     18.78
+KRISTA MENDOZA 45         25Fly     GROV  01/18  DUQU     15.02
+KRISTA MENDOZA 45         50Fly     GROV  04/18  SPIR     33.72
+KRISTA MENDOZA 45         100IM     GROV  04/18  SPIR   1:23.20
+KRISTA MENDOZA 45         25Free    GROV  02/18  CRAN     14.46
+KRISTA MENDOZA 45         50Free    GROV  04/18  SPIR     30.73
+KRISTA MENDOZA 45         100Free   GROV  01/18  DUQU   1:09.69
+KRISTA MENDOZA 45         1650Free  GROV  03/18  MAIL  27:06.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELLEN BANICK KELLAR 45    25Brst    GROV  01/18  FRNK     18.38
+ELLEN BANICK KELLAR 45    50Brst    GROV  04/18  SPIR     41.07
+ELLEN BANICK KELLAR 45    100Brst   GROV  04/18  SPIR   1:29.35
+ELLEN BANICK KELLAR 45    200Brst   GROV  02/18  CRAN   3:10.68
+ELLEN BANICK KELLAR 45    25Free    GROV  01/18  FRNK     13.64
+ELLEN BANICK KELLAR 45    50Free    GROV  04/18  SPIR     31.55
+ELLEN BANICK KELLAR 45    100Free   GROV  01/18  DUQU   1:11.62
+ELLEN BANICK KELLAR 45    200Free   GROV  12/17  SEWY   2:48.72
+ELLEN BANICK KELLAR 45    500Free   GROV  11/17  EDIN   7:55.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NATASHA AQUE 55           50Back    GROV  01/18  FRNK     57.24
+NATASHA AQUE 55           100Back   GROV  01/18  FRNK   1:58.88
+NATASHA AQUE 55           200Back   GROV  09/17  BFY    4:18.75
+NATASHA AQUE 55           50Brst    GROV  04/18  SPIR     50.21
+NATASHA AQUE 55           100Brst   GROV  03/18  OILC   1:48.21
+NATASHA AQUE 55           200Brst   GROV  04/18  SPIR   3:53.17
+NATASHA AQUE 55           50Fly     GROV  01/18  FRNK     58.07
+NATASHA AQUE 55           100Fly    GROV  02/18  CRAN   2:09.45
+NATASHA AQUE 55           200Fly    GROV  11/17  EDIN   5:08.88
+NATASHA AQUE 55           100IM     GROV  04/18  SPIR   1:48.81
+NATASHA AQUE 55           200IM     GROV  11/17  EDIN   4:11.76
+NATASHA AQUE 55           400IM     GROV  01/18  FRNK   8:43.84
+NATASHA AQUE 55           50Free    GROV  03/18  OILC     44.28
+NATASHA AQUE 55           100Free   GROV  04/18  SPIR   1:40.32
+NATASHA AQUE 55           200Free   GROV  02/18  CRAN   3:51.84
+NATASHA AQUE 55           500Free   GROV  11/17  EDIN  10:11.10
+NATASHA AQUE 55           1650Free  GROV  03/18  MAIL  37:37.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GAIL STECK 60             25Back    GROV  03/18  OILC     31.03
+GAIL STECK 60             25Free    GROV  04/18  SPIR     21.12
+GAIL STECK 60             50Free    GROV  04/18  SPIR     50.05
+GAIL STECK 60             100Free   GROV  04/18  SPIR   1:55.57
+GAIL STECK 60             200Free   GROV  04/18  SPIR   4:10.18
+GAIL STECK 60             500Free   GROV  04/18  SPIR  11:00.93
+GAIL STECK 60             1000Free  GROV  04/18  SPIR  23:44.76
+GAIL STECK 60             1650Free  GROV  03/18  MAIL  41:11.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERRIL MCBRIDE 67         25Back    GROV  11/17  EDIN     19.52
+TERRIL MCBRIDE 67         50Back    GROV  10/17  CLFD     45.01
+TERRIL MCBRIDE 67         25Brst    GROV  10/17  CLFD     23.57
+TERRIL MCBRIDE 67         50Brst    GROV  09/17  BFY      51.81
+TERRIL MCBRIDE 67         25Fly     GROV  11/17  EDIN     16.31
+TERRIL MCBRIDE 67         50Fly     GROV  04/18  SPIR     42.46
+TERRIL MCBRIDE 67         25Free    GROV  10/17  CLFD     15.11
+TERRIL MCBRIDE 67         50Free    GROV  11/17  EDIN     34.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRIAN BELOWICH 35         50Brst    GROV  11/17  EDIN     32.30
+BRIAN BELOWICH 35         100Brst   GROV  01/18  GROV   1:08.27
+BRIAN BELOWICH 35         200Brst   GROV  12/17  SEWY   2:39.80
+BRIAN BELOWICH 35         25Fly     GROV  11/17  EDIN     12.53
+BRIAN BELOWICH 35         50Fly     GROV  12/17  SEWY     27.24
+BRIAN BELOWICH 35         200Fly    GROV  01/18  GROV   2:29.58
+BRIAN BELOWICH 35         100IM     GROV  12/17  SEWY   1:03.34
+BRIAN BELOWICH 35         200IM     GROV  01/18  GROV   2:17.72
+BRIAN BELOWICH 35         25Free    GROV  12/17  SEWY     11.84
+BRIAN BELOWICH 35         50Free    GROV  01/18  GROV     27.48
+BRIAN BELOWICH 35         500Free   GROV  11/17  EDIN   6:14.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT DONNELLY 38          25Back    GROV  01/18  GROV     23.48
+MATT DONNELLY 38          25Brst    GROV  01/18  FRNK     21.25
+MATT DONNELLY 38          25Free    GROV  01/18  FRNK     15.49
+MATT DONNELLY 38          50Free    GROV  11/17  GRBG     37.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CALEB O'BRIEN 39          25Back    GROV  03/18  OILC     23.40
+CALEB O'BRIEN 39          50Back    GROV  04/18  SPIR     58.97
+CALEB O'BRIEN 39          25Free    GROV  02/18  CRAN     16.78
+CALEB O'BRIEN 39          50Free    GROV  03/18  OILC     48.58
+CALEB O'BRIEN 39          100Free   GROV  01/18  GROV   2:02.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KYLE HERRON 41            25Back    GROV  11/17  EDIN     18.44
+KYLE HERRON 41            50Back    GROV  12/17  SEWY     41.74
+KYLE HERRON 41            50Brst    GROV  09/17  BFY      41.59
+KYLE HERRON 41            200Brst   GROV  12/17  SEWY   3:35.49
+KYLE HERRON 41            25Free    GROV  12/17  SEWY     14.03
+KYLE HERRON 41            50Free    GROV  01/18  GROV     30.25
+KYLE HERRON 41            200Free   GROV  12/17  SEWY   2:50.18
+KYLE HERRON 41            500Free   GROV  11/17  EDIN   7:38.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY KRENZER 42           25Back    GROV  04/18  SPIR     17.75
+GARY KRENZER 42           50Brst    GROV  09/17  BFY      38.28
+GARY KRENZER 42           100Brst   GROV  04/18  SPIR   1:24.72
+GARY KRENZER 42           25Fly     GROV  09/17  BFY      12.56
+GARY KRENZER 42           50Fly     GROV  12/17  SEWY     29.15
+GARY KRENZER 42           100Fly    GROV  01/18  FRNK   1:14.27
+GARY KRENZER 42           100IM     GROV  12/17  SEWY   1:15.43
+GARY KRENZER 42           200IM     GROV  04/18  SPIR   2:48.05
+GARY KRENZER 42           25Free    GROV  12/17  SEWY     13.83
+GARY KRENZER 42           50Free    GROV  04/18  SPIR     28.47
+GARY KRENZER 42           100Free   GROV  04/18  SPIR   1:00.29
+GARY KRENZER 42           200Free   GROV  01/18  FRNK   2:10.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRUCE WESTON 64           50Back    GROV  02/18  CRAN     41.03
+BRUCE WESTON 64           100Back   GROV  10/17  CLFD   1:30.96
+BRUCE WESTON 64           200Back   GROV  11/17  EDIN   3:15.70
+BRUCE WESTON 64           50Brst    GROV  01/18  GROV     42.16
+BRUCE WESTON 64           100Brst   GROV  11/17  EDIN   1:35.37
+BRUCE WESTON 64           25Fly     GROV  01/18  DUQU     14.64
+BRUCE WESTON 64           50Fly     GROV  02/18  CRAN     35.31
+BRUCE WESTON 64           100Fly    GROV  02/18  CRAN   1:37.64
+BRUCE WESTON 64           200Fly    GROV  01/18  DUQU   3:46.53
+BRUCE WESTON 64           100IM     GROV  02/18  CRAN   1:22.09
+BRUCE WESTON 64           200IM     GROV  11/17  EDIN   3:09.46
+BRUCE WESTON 64           50Free    GROV  01/18  DUQU     30.61
+BRUCE WESTON 64           100Free   GROV  01/18  GROV   1:10.74
+BRUCE WESTON 64           200Free   GROV  10/17  CLFD   2:57.30
+BRUCE WESTON 64           500Free   GROV  11/17  EDIN   7:56.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICHARD EPSTEIN 65        25Back    GROV  01/18  GROV     24.90
+RICHARD EPSTEIN 65        50Free    GROV  01/18  GROV     44.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOE TAYLOR 65             25Back    GROV  01/18  GROV     23.54
+JOE TAYLOR 65             50Back    GROV  02/18  CRAN     51.37
+JOE TAYLOR 65             25Free    GROV  02/18  CRAN     15.35
+JOE TAYLOR 65             50Free    GROV  01/18  GROV     40.00
+JOE TAYLOR 65             200Free   GROV  02/18  CRAN   3:20.78
+JOE TAYLOR 65             1650Free  GROV  03/18  MAIL  36:35.58

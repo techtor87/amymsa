@@ -1,0 +1,162 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELANIE VARNER 34         50Brst    BDFD  02-01  BRAD     37.01
+MELANIE VARNER 34         100Brst   BDFD  02-01  BRAD   1:22.44
+MELANIE VARNER 34         200Brst   BDFD  03-01  HLBG   3:01.41
+MELANIE VARNER 34         50Fly     BDFD  01-01  LIGV     33.34
+MELANIE VARNER 34         100IM     BDFD  03-01  HLBG   1:13.29
+MELANIE VARNER 34         25Free    BDFD  01-01  LIGV     12.60
+MELANIE VARNER 34         50Free    BDFD  02-01  BRAD     27.03
+MELANIE VARNER 34         100Free   BDFD  02-01  BRAD   1:00.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANGELA SORG 44            25Back    BDFD  10-00  JMST     21.72
+ANGELA SORG 44            25Fly     BDFD  02-01  BRAD     21.01
+ANGELA SORG 44            50Fly     BDFD  04-01  CLAR     54.64
+ANGELA SORG 44            100Fly    BDFD  04-01  CLAR   2:05.02
+ANGELA SORG 44            200Fly    BDFD  04-01  CLAR   4:40.22
+ANGELA SORG 44            25Free    BDFD  04-01  CLAR     18.08
+ANGELA SORG 44            50Free    BDFD  10-00  JMST     41.93
+ANGELA SORG 44            1650Free  BDFD  02-01  MAIL  38:10.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY BAKER 40             25Back    BDFD  02-01  BRAD     19.42
+JUDY BAKER 40             50Back    BDFD  01-01  MEAD     41.73
+JUDY BAKER 40             25Brst    BDFD  01-01  MEAD     19.04
+JUDY BAKER 40             50Brst    BDFD  04-01  CLAR     42.44
+JUDY BAKER 40             100Brst   BDFD  04-01  CLAR   1:33.25
+JUDY BAKER 40             25Fly     BDFD  10-00  JMST     17.97
+JUDY BAKER 40             50Fly     BDFD  01-01  MEAD     44.60
+JUDY BAKER 40             100IM     BDFD  11-00  ERIE   1:30.98
+JUDY BAKER 40             400IM     BDFD  04-01  CLAR   7:26.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LINDA BAKER 43            25Brst    BDFD  04-01  CLAR     17.39
+LINDA BAKER 43            50Brst    BDFD  04-01  CLAR     37.69
+LINDA BAKER 43            25Fly     BDFD  10-00  JMST     15.44
+LINDA BAKER 43            50Fly     BDFD  11-00  ERIE     37.06
+LINDA BAKER 43            100IM     BDFD  04-01  CLAR   1:18.61
+LINDA BAKER 43            400IM     BDFD  04-01  CLAR   6:42.84
+LINDA BAKER 43            25Free    BDFD  11-00  ERIE     13.93
+LINDA BAKER 43            50Free    BDFD  04-01  CLAR     29.74
+LINDA BAKER 43            200Free   BDFD  01-01  MEAD   2:44.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN PASCALE 47          25Back    BDFD  04-01  CLAR     24.67
+KAREN PASCALE 47          25Brst    BDFD  04-01  CLAR     27.84
+KAREN PASCALE 47          25Fly     BDFD  04-01  CLAR     20.11
+KAREN PASCALE 47          50Fly     BDFD  04-01  CLAR     53.78
+KAREN PASCALE 47          100IM     BDFD  04-01  CLAR   2:05.69
+KAREN PASCALE 47          25Free    BDFD  04-01  CLAR     16.44
+KAREN PASCALE 47          50Free    BDFD  04-01  CLAR     38.58
+KAREN PASCALE 47          1650Free  BDFD  02-01  MAIL  40:15.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTHA WILCOX 56          25Back    BDFD  10-00  JMST     27.09
+MARTHA WILCOX 56          50Back    BDFD  09-00  SEWY     59.91
+MARTHA WILCOX 56          25Brst    BDFD  01-01  MEAD     29.97
+MARTHA WILCOX 56          25Fly     BDFD  10-00  JMST     28.37
+MARTHA WILCOX 56          100IM     BDFD  11-00  ERIE   2:15.22
+MARTHA WILCOX 56          25Free    BDFD  01-01  MEAD     20.98
+MARTHA WILCOX 56          50Free    BDFD  12/00  GRBG     47.36
+MARTHA WILCOX 56          100Free   BDFD  10-00  JMST   1:48.00
+MARTHA WILCOX 56          1650Free  BDFD  02-01  MAIL  38:02.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRIAN EDMISTER 31         25Back    BDFD  02-01  BRAD     13.08
+BRIAN EDMISTER 31         50Back    BDFD  01-01  MEAD     28.37
+BRIAN EDMISTER 31         100Back   BDFD  04-01  CLAR     59.99
+BRIAN EDMISTER 31         200Back   BDFD  04-01  CLAR   2:20.55
+BRIAN EDMISTER 31         50Brst    BDFD  10-00  JMST     33.18
+BRIAN EDMISTER 31         200Brst   BDFD  04-01  CLAR   2:37.03
+BRIAN EDMISTER 31         25Fly     BDFD  10-00  JMST     11.97
+BRIAN EDMISTER 31         100IM     BDFD  04-01  CLAR     58.92
+BRIAN EDMISTER 31         25Free    BDFD  01-01  MEAD     11.24
+BRIAN EDMISTER 31         50Free    BDFD  02-01  BRAD     24.09
+BRIAN EDMISTER 31         100Free   BDFD  04-01  CLAR     52.47
+BRIAN EDMISTER 31         200Free   BDFD  04-01  CLAR   1:56.57
+BRIAN EDMISTER 31         500Free   BDFD  04-01  CLAR   5:29.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN CONFER 31             50Brst    BDFD  02-01  BRAD     33.03
+DAN CONFER 31             25Fly     BDFD  02-01  BRAD     11.80
+DAN CONFER 31             50Fly     BDFD  01-01  MEAD     26.82
+DAN CONFER 31             100IM     BDFD  01-01  MEAD   1:05.39
+DAN CONFER 31             25Free    BDFD  01-01  MEAD     10.88
+DAN CONFER 31             50Free    BDFD  02-01  BRAD     23.92
+DAN CONFER 31             100Free   BDFD  02-01  BRAD     55.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BUD BRAZINSKI 41          100Brst   BDFD  10-00  JMST   1:43.38
+BUD BRAZINSKI 41          50Free    BDFD  10-00  JMST     34.50
+BUD BRAZINSKI 41          100Free   BDFD  10-00  JMST   1:19.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEN FROMNECHT 51          50Back    BDFD  11-00  ERIE     46.29
+KEN FROMNECHT 51          100Back   BDFD  01-01  MEAD   1:45.44
+KEN FROMNECHT 51          200Back   BDFD  02-01  BRAD   3:38.45
+KEN FROMNECHT 51          100Brst   BDFD  02-01  BRAD   1:55.27
+KEN FROMNECHT 51          200Brst   BDFD  01-01  MEAD   3:59.12
+KEN FROMNECHT 51          100IM     BDFD  04-01  CLAR   1:44.73
+KEN FROMNECHT 51          200IM     BDFD  02-01  BRAD   3:56.80
+KEN FROMNECHT 51          400IM     BDFD  01-01  MEAD   8:45.16
+KEN FROMNECHT 51          200Free   BDFD  04-01  CLAR   3:00.33
+KEN FROMNECHT 51          500Free   BDFD  04-01  CLAR   8:22.12
+KEN FROMNECHT 51          1000Free  BDFD  04-01  CLAR  17:33.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE PASCALE 51           25Back    BDFD  10-00  JMST     27.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALAN SILLIKER 50          50Back    BDFD  11-00  ERIE     37.65
+ALAN SILLIKER 50          100Back   BDFD  11-00  ERIE   1:29.28
+ALAN SILLIKER 50          200Back   BDFD  02-01  BRAD   3:14.40
+ALAN SILLIKER 50          50Brst    BDFD  10-00  JMST     40.12
+ALAN SILLIKER 50          100Brst   BDFD  10-00  JMST   1:31.66
+ALAN SILLIKER 50          200Brst   BDFD  11-00  ERIE   3:19.41
+ALAN SILLIKER 50          50Fly     BDFD  01-01  MEAD     34.47
+ALAN SILLIKER 50          100Fly    BDFD  01-01  MEAD   1:20.99
+ALAN SILLIKER 50          200Fly    BDFD  02-01  BRAD   3:13.28
+ALAN SILLIKER 50          100IM     BDFD  01-01  MEAD   1:19.37
+ALAN SILLIKER 50          200IM     BDFD  02-01  BRAD   2:59.66
+ALAN SILLIKER 50          400IM     BDFD  01-01  MEAD   6:48.38
+ALAN SILLIKER 50          50Free    BDFD  02-01  BRAD     31.45
+ALAN SILLIKER 50          100Free   BDFD  10-00  JMST   1:09.50
+ALAN SILLIKER 50          200Free   BDFD  11-00  ERIE   2:41.29
+ALAN SILLIKER 50          500Free   BDFD  10-00  JMST   7:25.53
+ALAN SILLIKER 50          1650Free  SEWY  02-01  MAIL  28:21.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM ZELEHOSKI 51          25Back    BDFD  04-01  CLAR     20.44
+TOM ZELEHOSKI 51          25Brst    BDFD  04-01  CLAR     19.68
+TOM ZELEHOSKI 51          50Brst    BDFD  04-01  CLAR     42.78
+TOM ZELEHOSKI 51          100Brst   BDFD  10-00  JMST   1:42.19
+TOM ZELEHOSKI 51          25Free    BDFD  04-01  CLAR     14.43
+TOM ZELEHOSKI 51          50Free    BDFD  02-01  BRAD     31.30
+TOM ZELEHOSKI 51          100Free   BDFD  04-01  CLAR   1:14.41
+TOM ZELEHOSKI 51          200Free   BDFD  04-01  CLAR   3:00.04
+TOM ZELEHOSKI 51          500Free   BDFD  02-01  BRAD   8:31.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GUS DIEHL 71              25Back    BDFD  02-01  BRAD     19.42
+GUS DIEHL 71              50Back    BDFD  11-00  ERIE     40.91
+GUS DIEHL 71              100Back   BDFD  11-00  ERIE   1:32.73
+GUS DIEHL 71              200Back   BDFD  10-00  JMST   3:24.62
+GUS DIEHL 71              100IM     BDFD  11-00  ERIE   1:31.64
+GUS DIEHL 71              50Free    BDFD  04-01  CLAR     30.97
+GUS DIEHL 71              100Free   BDFD  04-01  CLAR   1:15.40
+GUS DIEHL 71              200Free   BDFD  04-01  CLAR   3:10.45

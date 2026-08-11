@@ -1,0 +1,87 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICAH METZEL 19           50Back    LHY   02/06  SEWY     31.56
+MICAH METZEL 19           100Back   LHY   04/06  CLAR   1:13.20
+MICAH METZEL 19           25Brst    LHY   02/06  SEWY     14.94
+MICAH METZEL 19           100Brst   LHY   01/06  AVY    1:13.43
+MICAH METZEL 19           200Brst   LHY   02/06  SEWY   2:40.06
+MICAH METZEL 19           50Fly     LHY   12/05  MDVL     30.01
+MICAH METZEL 19           100Fly    LHY   04/06  CLAR   1:18.18
+MICAH METZEL 19           100IM     LHY   12/05  MDVL   1:05.44
+MICAH METZEL 19           200IM     LHY   01/06  AVY    2:30.70
+MICAH METZEL 19           25Free    LHY   02/06  SEWY     11.59
+MICAH METZEL 19           100Free   LHY   01/06  AVY      57.59
+MICAH METZEL 19           200Free   LHY   12/05  MDVL   2:11.88
+MICAH METZEL 19           500Free   LHY   04/06  CLAR   6:24.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KEISTER 33           25Back    LHY   04/06  CLAR     14.41
+MARK KEISTER 33           50Back    LHY   04/06  CLAR     32.06
+MARK KEISTER 33           100Back   LHY   04/06  CLAR   1:11.38
+MARK KEISTER 33           200Back   LHY   01/06  GROV   2:43.67
+MARK KEISTER 33           100IM     LHY   04/06  CLAR   1:17.54
+MARK KEISTER 33           200IM     LHY   01/06  AVY    2:49.96
+MARK KEISTER 33           50Free    LHY   01/06  GROV     29.67
+MARK KEISTER 33           100Free   LHY   04/06  CLAR   1:07.16
+MARK KEISTER 33           200Free   LHY   04/06  CLAR   2:27.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 54          50Back    LHY   02/06  SEWY     32.64
+STEVE MUTHLER 54          100Back   LHY   02/06  SEWY   1:11.67
+STEVE MUTHLER 54          200Back   LHY   01/06  AVY    2:30.64
+STEVE MUTHLER 54          25Brst    LHY   04/06  CLAR     15.72
+STEVE MUTHLER 54          50Brst    LHY   01/06  GROV     36.35
+STEVE MUTHLER 54          100Brst   LHY   01/06  AVY    1:20.65
+STEVE MUTHLER 54          200Brst   LHY   12/05  MDVL   3:06.82
+STEVE MUTHLER 54          25Fly     LHY   04/06  CLAR     12.84
+STEVE MUTHLER 54          50Fly     LHY   02/06  HLBG     28.40
+STEVE MUTHLER 54          100Fly    LHY   10/05  JMST   1:18.45
+STEVE MUTHLER 54          200Fly    LHY   04/06  CLAR   3:09.01
+STEVE MUTHLER 54          100IM     LHY   04/06  CLAR   1:06.29
+STEVE MUTHLER 54          200IM     LHY   11/05  ERIE   2:38.10
+STEVE MUTHLER 54          400IM     LHY   02/06  SEWY   5:52.98
+STEVE MUTHLER 54          25Free    LHY   02/06  HLBG     11.40
+STEVE MUTHLER 54          50Free    LHY   01/06  GROV     27.08
+STEVE MUTHLER 54          100Free   LHY   01/06  AVY      58.91
+STEVE MUTHLER 54          200Free   LHY   10/05  JMST   2:28.92
+STEVE MUTHLER 54          500Free   LHY   01/06  GROV   6:35.99
+STEVE MUTHLER 54          1650Free  LHY   03/06  MAIL  23:52.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 56          25Back    LHY   01/06  GROV     15.62
+MIKE CAMPBELL 56          50Back    LHY   10/05  JMST     34.31
+MIKE CAMPBELL 56          100Back   LHY   10/05  GROV   1:17.11
+MIKE CAMPBELL 56          200Back   LHY   01/06  GROV   2:48.18
+MIKE CAMPBELL 56          25Brst    LHY   02/06  HLBG     15.86
+MIKE CAMPBELL 56          50Brst    LHY   11/05  GRBG     35.98
+MIKE CAMPBELL 56          100Brst   LHY   04/06  CLAR   1:15.30
+MIKE CAMPBELL 56          200Brst   LHY   10/05  GROV   2:49.69
+MIKE CAMPBELL 56          25Fly     LHY   01/06  GROV     12.82
+MIKE CAMPBELL 56          50Fly     LHY   04/06  CLAR     28.46
+MIKE CAMPBELL 56          100Fly    LHY   04/06  CLAR   1:07.64
+MIKE CAMPBELL 56          200Fly    LHY   01/06  AVY    3:00.96
+MIKE CAMPBELL 56          100IM     LHY   04/06  CLAR   1:07.50
+MIKE CAMPBELL 56          200IM     LHY   04/06  CLAR   2:30.64
+MIKE CAMPBELL 56          400IM     LHY   10/05  JMST   5:41.05
+MIKE CAMPBELL 56          25Free    LHY   02/06  HLBG     11.38
+MIKE CAMPBELL 56          50Free    LHY   04/06  CLAR     26.17
+MIKE CAMPBELL 56          100Free   LHY   04/06  CLAR     56.64
+MIKE CAMPBELL 56          200Free   LHY   02/06  HLBG   2:09.11
+MIKE CAMPBELL 56          500Free   LHY   11/05  GRBG   6:00.89
+MIKE CAMPBELL 56          1650Free  LHY   03/06  MAIL  20:56.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+OLIVER GOODMAN 77         25Brst    LHY   04/06  CLAR     23.13
+OLIVER GOODMAN 77         50Brst    LHY   04/06  CLAR     52.41
+OLIVER GOODMAN 77         100Brst   LHY   04/06  CLAR   2:04.05
+OLIVER GOODMAN 77         200Brst   LHY   04/06  CLAR   4:42.71
+OLIVER GOODMAN 77         25Free    LHY   02/06  HLBG     19.47
+OLIVER GOODMAN 77         50Free    LHY   04/06  CLAR     42.84
+OLIVER GOODMAN 77         100Free   LHY   01/06  AVY    1:43.48
+OLIVER GOODMAN 77         200Free   LHY   10/05  GROV   4:06.21
+OLIVER GOODMAN 77         500Free   LHY   04/06  CLAR  10:06.72

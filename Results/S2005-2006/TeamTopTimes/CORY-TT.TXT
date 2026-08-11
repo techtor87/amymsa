@@ -1,0 +1,17 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETH HAYES 27             100Brst   CORY  11/05  ERIE   1:26.94
+BETH HAYES 27             100Free   CORY  11/05  ERIE   1:09.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 35         100Fly    CORY  12/05  MDVL   1:12.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH ZARGER 46            100IM     CORY  10/05  JMST   1:34.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 59          25Free    CORY  10/05  JMST     18.02

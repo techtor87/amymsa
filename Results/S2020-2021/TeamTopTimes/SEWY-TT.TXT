@@ -1,0 +1,102 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMBER MILLER 26           50Free    SEWY  12/20  VIR1     28.84
+AMBER MILLER 26           100Free   SEWY  12/20  VIR1   1:02.16
+AMBER MILLER 26           500Free   SEWY  12/20  VIR1   5:58.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY BARRON 42             50Back    SEWY  11/21  VIR1     43.09
+AMY BARRON 42             100Back   SEWY  09/20  VIR1   1:26.60
+AMY BARRON 42             200Back   SEWY  10/20  VIR1   3:16.51
+AMY BARRON 42             50Brst    SEWY  12/20  VIR1     44.78
+AMY BARRON 42             100Brst   SEWY  10/20  VIR1   1:37.06
+AMY BARRON 42             200Brst   SEWY  11/21  VIR1   3:23.33
+AMY BARRON 42             50Fly     SEWY  11/21  VIR1     38.65
+AMY BARRON 42             100Fly    SEWY  09/20  VIR1   1:25.84
+AMY BARRON 42             200Fly    SEWY  12/20  VIR1   3:21.94
+AMY BARRON 42             100IM     SEWY  09/20  VIR1   1:20.95
+AMY BARRON 42             200IM     SEWY  10/20  VIR1   3:05.61
+AMY BARRON 42             400IM     SEWY  11/21  VIR1   6:36.40
+AMY BARRON 42             50Free    SEWY  12/20  VIR1     32.62
+AMY BARRON 42             100Free   SEWY  10/20  VIR1   1:09.87
+AMY BARRON 42             200Free   SEWY  09/20  VIR1   2:37.15
+AMY BARRON 42             500Free   SEWY  12/20  VIR1   6:57.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SEAN BELOWICH 40          25Back    SEWY  10/20  VIR1     13.53
+SEAN BELOWICH 40          50Back    SEWY  09/20  VIR1     29.01
+SEAN BELOWICH 40          25Brst    SEWY  09/20  VIR1     15.81
+SEAN BELOWICH 40          100Brst   SEWY  12/20  VIR1   1:14.25
+SEAN BELOWICH 40          25Fly     SEWY  10/20  VIR1     12.68
+SEAN BELOWICH 40          50Fly     SEWY  09/20  VIR1     27.36
+SEAN BELOWICH 40          200IM     SEWY  10/20  VIR1   2:31.74
+SEAN BELOWICH 40          25Free    SEWY  09/20  VIR1     11.62
+SEAN BELOWICH 40          50Free    SEWY  10/20  VIR1     24.79
+SEAN BELOWICH 40          100Free   SEWY  12/20  VIR1     56.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN MAYHEW 45             25Back    SEWY  12/20  VIR1     15.78
+BEN MAYHEW 45             50Back    SEWY  11/21  VIR1     35.71
+BEN MAYHEW 45             100Back   SEWY  11/21  VIR1   1:22.22
+BEN MAYHEW 45             50Brst    SEWY  12/20  VIR1     36.66
+BEN MAYHEW 45             100Brst   SEWY  12/20  VIR1   1:23.00
+BEN MAYHEW 45             200Brst   SEWY  11/21  VIR1   3:07.17
+BEN MAYHEW 45             25Fly     SEWY  12/20  VIR1     15.06
+BEN MAYHEW 45             100IM     SEWY  11/21  VIR1   1:17.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WHITE 50             50Back    SEWY  09/20  VIR1     29.70
+BILL WHITE 50             100Back   SEWY  09/20  VIR1   1:03.70
+BILL WHITE 50             200Back   SEWY  12/20  VIR1   2:27.65
+BILL WHITE 50             25Brst    SEWY  09/20  VIR1     13.80
+BILL WHITE 50             50Brst    SEWY  10/20  VIR1     30.50
+BILL WHITE 50             100Brst   SEWY  10/20  VIR1   1:03.74
+BILL WHITE 50             200Brst   SEWY  09/20  VIR1   2:23.37
+BILL WHITE 50             25Fly     SEWY  12/20  VIR1     12.46
+BILL WHITE 50             50Fly     SEWY  11/21  VIR1     27.17
+BILL WHITE 50             100Fly    SEWY  11/21  VIR1   1:00.37
+BILL WHITE 50             200Fly    SEWY  12/20  VIR1   2:18.65
+BILL WHITE 50             100IM     SEWY  11/21  VIR1   1:01.13
+BILL WHITE 50             200IM     SEWY  12/20  VIR1   2:15.06
+BILL WHITE 50             400IM     SEWY  11/21  VIR1   5:11.89
+BILL WHITE 50             100Free   SEWY  10/20  VIR1     51.25
+BILL WHITE 50             500Free   SEWY  10/20  VIR1   5:32.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN GALLANT 60           25Back    SEWY  10/20  VIR1     15.74
+JOHN GALLANT 60           25Brst    SEWY  09/20  VIR1     16.21
+JOHN GALLANT 60           50Brst    SEWY  12/20  VIR1     35.72
+JOHN GALLANT 60           25Fly     SEWY  12/20  VIR1     12.81
+JOHN GALLANT 60           50Fly     SEWY  09/20  VIR1     28.59
+JOHN GALLANT 60           100IM     SEWY  09/20  VIR1   1:07.53
+JOHN GALLANT 60           200IM     SEWY  10/20  VIR1   2:27.93
+JOHN GALLANT 60           25Free    SEWY  09/20  VIR1     12.65
+JOHN GALLANT 60           50Free    SEWY  10/20  VIR1     36.45
+JOHN GALLANT 60           100Free   SEWY  12/20  VIR1     59.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM THORNTON 68           25Back    SEWY  12/20  VIR1     15.44
+JIM THORNTON 68           25Brst    SEWY  11/21  VIR1     16.35
+JIM THORNTON 68           50Brst    SEWY  10/20  VIR1     36.80
+JIM THORNTON 68           25Fly     SEWY  10/20  VIR1     13.25
+JIM THORNTON 68           50Fly     SEWY  09/20  VIR1     29.34
+JIM THORNTON 68           100IM     SEWY  09/20  VIR1   1:10.27
+JIM THORNTON 68           200IM     SEWY  12/20  VIR1   2:27.65
+JIM THORNTON 68           25Free    SEWY  09/20  VIR1     12.72
+JIM THORNTON 68           50Free    SEWY  12/20  VIR1     26.28
+JIM THORNTON 68           100Free   SEWY  12/20  VIR1     57.00
+JIM THORNTON 68           200Free   SEWY  11/21  VIR1   2:07.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN NADLER 70             25Brst    SEWY  09/20  VIR1     20.53
+DAN NADLER 70             50Fly     SEWY  09/20  VIR1     38.04
+DAN NADLER 70             100IM     SEWY  09/20  VIR1   1:28.28
+DAN NADLER 70             25Free    SEWY  09/20  VIR1     15.01

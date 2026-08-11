@@ -1,0 +1,170 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MOLLY PRO 19              200Back   MVY   09/13  BFY    3:51.73
+MOLLY PRO 19              50Brst    MVY   11/13  GRBG   1:38.62
+MOLLY PRO 19              100Brst   MVY   09/13  BFY    1:57.11
+MOLLY PRO 19              100Free   MVY   09/13  BFY    1:19.04
+MOLLY PRO 19              500Free   MVY   11/13  GRBG   8:55.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ASHLEY KRIEG 20           200Back   MVY   09/13  BFY    2:49.71
+ASHLEY KRIEG 20           100Brst   MVY   04/14  INDY   1:27.05
+ASHLEY KRIEG 20           50Fly     MVY   04/14  INDY     32.15
+ASHLEY KRIEG 20           100Fly    MVY   04/14  INDY   1:12.25
+ASHLEY KRIEG 20           100IM     MVY   04/14  INDY   1:15.00
+ASHLEY KRIEG 20           200IM     MVY   04/14  INDY   2:47.15
+ASHLEY KRIEG 20           100Free   MVY   09/13  BFY    1:08.79
+ASHLEY KRIEG 20           200Free   MVY   04/14  INDY   2:32.27
+ASHLEY KRIEG 20           500Free   MVY   11/13  GRBG   6:57.49
+ASHLEY KRIEG 20           1000Free  MVY   04/14  INDY  14:11.78
+ASHLEY KRIEG 20           1650Free  MVY   03/14  MAIL  23:55.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAITLYN SIPPEL 23         25Brst    MVY   10/13  INDY     20.70
+KAITLYN SIPPEL 23         25Fly     MVY   01/14  GCY      17.29
+KAITLYN SIPPEL 23         25Free    MVY   10/13  INDY     13.97
+KAITLYN SIPPEL 23         50Free    MVY   01/14  GCY      31.04
+KAITLYN SIPPEL 23         100Free   MVY   11/13  GRBG   1:13.66
+KAITLYN SIPPEL 23         200Free   MVY   10/13  INDY   2:51.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY DUNAY 28              25Back    MVY   09/13  BFY      18.33
+AMY DUNAY 28              50Back    MVY   10/13  INDY     40.65
+AMY DUNAY 28              100Back   MVY   04/14  INDY   1:31.64
+AMY DUNAY 28              25Fly     MVY   01/14  GCY      15.77
+AMY DUNAY 28              50Fly     MVY   10/13  INDY     35.25
+AMY DUNAY 28              100Fly    MVY   04/14  INDY   1:29.93
+AMY DUNAY 28              100IM     MVY   10/13  INDY   1:23.67
+AMY DUNAY 28              200IM     MVY   11/13  GRBG   3:12.71
+AMY DUNAY 28              50Free    MVY   01/14  GCY      30.73
+AMY DUNAY 28              100Free   MVY   04/14  INDY   1:11.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARCY SARBER 41           25Brst    MVY   04/14  INDY     20.78
+MARCY SARBER 41           50Brst    MVY   11/13  CLFD     45.75
+MARCY SARBER 41           100Brst   MVY   04/14  INDY   1:37.91
+MARCY SARBER 41           200Brst   MVY   12/13  SEWY   3:29.98
+MARCY SARBER 41           25Fly     MVY   11/13  CLFD     21.92
+MARCY SARBER 41           100IM     MVY   12/13  SEWY   1:39.80
+MARCY SARBER 41           25Free    MVY   04/14  INDY     17.46
+MARCY SARBER 41           50Free    MVY   01/14  AVY      40.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MAUREEN PATTON 64         25Back    MVY   01/14  GCY      24.41
+MAUREEN PATTON 64         50Back    MVY   10/13  INDY     53.83
+MAUREEN PATTON 64         100Back   MVY   12/13  SEWY   2:03.74
+MAUREEN PATTON 64         25Brst    MVY   10/13  HLBG     24.60
+MAUREEN PATTON 64         50Brst    MVY   01/14  AVY      55.22
+MAUREEN PATTON 64         25Fly     MVY   01/14  GCY      25.84
+MAUREEN PATTON 64         25Free    MVY   10/13  HLBG     18.67
+MAUREEN PATTON 64         50Free    MVY   01/14  AVY      44.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELSIE REEBY 73            25Back    MVY   01/14  AVY      34.37
+ELSIE REEBY 73            50Back    MVY   10/13  HLBG   1:12.34
+ELSIE REEBY 73            100Back   MVY   02/14  CRAN   2:46.69
+ELSIE REEBY 73            25Brst    MVY   10/13  HLBG     30.60
+ELSIE REEBY 73            50Brst    MVY   11/13  CLFD   1:12.44
+ELSIE REEBY 73            100Brst   MVY   09/13  BFY    2:13.92
+ELSIE REEBY 73            200Brst   MVY   10/13  INDY   5:12.01
+ELSIE REEBY 73            25Fly     MVY   11/13  CLFD     38.73
+ELSIE REEBY 73            100IM     MVY   02/14  CRAN   2:35.53
+ELSIE REEBY 73            25Free    MVY   10/13  HLBG     24.98
+ELSIE REEBY 73            50Free    MVY   11/13  GRBG     54.31
+ELSIE REEBY 73            100Free   MVY   09/13  BFY    1:57.81
+ELSIE REEBY 73            200Free   MVY   10/13  HLBG   4:12.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROB MARRA 23              25Fly     MVY   09/13  BFY      13.90
+ROB MARRA 23              50Free    MVY   09/13  BFY      27.88
+ROB MARRA 23              100Free   MVY   09/13  BFY    1:01.47
+ROB MARRA 23              500Free   MVY   09/13  BFY    7:05.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DILLON SPENCER 21         25Back    MVY   01/14  GCY      18.93
+DILLON SPENCER 21         100Brst   MVY   01/14  GCY    1:30.07
+DILLON SPENCER 21         50Free    MVY   01/14  GCY      41.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MILLER 48            25Brst    MVY   02/14  CRAN     20.99
+MARK MILLER 48            100IM     MVY   02/14  CRAN   1:39.15
+MARK MILLER 48            25Free    MVY   02/14  CRAN     13.53
+MARK MILLER 48            200Free   MVY   02/14  CRAN   3:10.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEAN SIMPSON 51           25Back    MVY   11/13  GRBG     17.05
+DEAN SIMPSON 51           50Brst    MVY   01/14  GCY      43.04
+DEAN SIMPSON 51           25Fly     MVY   11/13  GRBG     15.29
+DEAN SIMPSON 51           50Free    MVY   01/14  GCY      27.11
+DEAN SIMPSON 51           100Free   MVY   01/14  GCY    1:00.86
+DEAN SIMPSON 51           500Free   MVY   01/14  GCY    6:28.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK WESLAGER 57          25Back    MVY   09/13  BFY      17.92
+RICK WESLAGER 57          50Back    MVY   02/14  CRAN     42.28
+RICK WESLAGER 57          25Brst    MVY   02/14  CRAN     22.40
+RICK WESLAGER 57          50Brst    MVY   11/13  GRBG     50.75
+RICK WESLAGER 57          25Fly     MVY   04/14  INDY     18.14
+RICK WESLAGER 57          50Fly     MVY   04/14  INDY     45.89
+RICK WESLAGER 57          25Free    MVY   02/14  CRAN     13.99
+RICK WESLAGER 57          50Free    MVY   04/14  INDY     31.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARNHART 67          25Back    GRBG  01/14  GCY      25.44
+MARK BARNHART 67          50Back    GRBG  10/13  HLBG     54.12
+MARK BARNHART 67          100Back   GRBG  10/13  INDY   2:04.84
+MARK BARNHART 67          200Back   GRBG  11/13  CLFD   4:03.20
+MARK BARNHART 67          50Brst    GRBG  11/13  CLFD     53.04
+MARK BARNHART 67          100Brst   GRBG  01/14  GCY    2:02.46
+MARK BARNHART 67          200Brst   GRBG  10/13  INDY   4:13.68
+MARK BARNHART 67          50Fly     GRBG  10/13  INDY   1:02.45
+MARK BARNHART 67          100Fly    GRBG  10/13  HLBG   2:13.08
+MARK BARNHART 67          200Fly    GRBG  11/13  GRBG   5:00.95
+MARK BARNHART 67          100IM     GRBG  12/13  SEWY   2:05.50
+MARK BARNHART 67          200IM     GRBG  11/13  CLFD   4:13.29
+MARK BARNHART 67          400IM     GRBG  10/13  HLBG   9:01.66
+MARK BARNHART 67          50Free    GRBG  11/13  GRBG     48.16
+MARK BARNHART 67          100Free   GRBG  11/13  GRBG   1:48.38
+MARK BARNHART 67          200Free   GRBG  10/13  HLBG   3:54.57
+MARK BARNHART 67          500Free   GRBG  11/13  CLFD  10:04.83
+MARK BARNHART 67          1650Free  MVY   03/14  MAIL  38:25.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EDWARD BISHOP 73          25Back    MVY   11/13  GRBG     18.21
+EDWARD BISHOP 73          50Back    MVY   12/13  SEWY     45.59
+EDWARD BISHOP 73          100Back   MVY   04/14  INDY   1:41.66
+EDWARD BISHOP 73          25Brst    MVY   10/13  INDY     20.32
+EDWARD BISHOP 73          50Brst    MVY   09/13  BFY      45.94
+EDWARD BISHOP 73          25Fly     MVY   04/14  INDY     18.06
+EDWARD BISHOP 73          100IM     MVY   04/14  INDY   1:35.90
+EDWARD BISHOP 73          25Free    MVY   12/13  SEWY     14.78
+EDWARD BISHOP 73          50Free    MVY   01/14  AVY      33.58
+EDWARD BISHOP 73          100Free   MVY   04/14  INDY   1:17.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICHARD DICK 70           25Back    MVY   01/14  AVY      19.00
+RICHARD DICK 70           50Back    MVY   10/13  INDY     49.61
+RICHARD DICK 70           25Brst    MVY   04/14  INDY     17.29
+RICHARD DICK 70           50Brst    MVY   04/14  INDY     40.69
+RICHARD DICK 70           100Brst   MVY   04/14  INDY   1:37.89
+RICHARD DICK 70           200Brst   MVY   04/14  INDY   3:51.16
+RICHARD DICK 70           25Fly     MVY   04/14  INDY     18.18
+RICHARD DICK 70           25Free    MVY   04/14  INDY     15.00
+RICHARD DICK 70           50Free    MVY   04/14  INDY     36.99
+RICHARD DICK 70           100Free   MVY   01/14  GCY    1:43.82
+RICHARD DICK 70           1650Free  MVY   03/14  MAIL  33:24.77

@@ -1,0 +1,18 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTINA CONLIN 23       50Back    SEA   11/04  GRBG     52.21
+CHRISTINA CONLIN 23       25Brst    SEA   03/05  CMU      22.88
+CHRISTINA CONLIN 23       100IM     SEA   11/04  GRBG   1:51.49
+CHRISTINA CONLIN 23       25Free    SEA   03/05  CMU      16.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LINDA BENEDICT 48         25Brst    SEA   11/04  GRBG     27.62
+LINDA BENEDICT 48         25Free    SEA   11/04  GRBG     21.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNE THOMAS 47          50Back    SEA   11/04  GRBG   1:04.77
+JOANNE THOMAS 47          25Brst    SEA   11/04  GRBG     28.60
+JOANNE THOMAS 47          25Free    SEA   11/04  GRBG     24.41

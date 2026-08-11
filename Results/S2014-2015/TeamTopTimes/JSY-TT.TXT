@@ -1,0 +1,55 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AARON STEHMAN 33          25Back    JSY   04/15  SPIR     14.81
+AARON STEHMAN 33          50Back    JSY   11/14  CLFD     31.64
+AARON STEHMAN 33          25Fly     JSY   04/15  SPIR     14.72
+AARON STEHMAN 33          50Fly     JSY   04/15  SPIR     30.99
+AARON STEHMAN 33          100IM     JSY   11/14  GRBG   1:09.79
+AARON STEHMAN 33          200IM     JSY   02/15  FRNK   2:47.05
+AARON STEHMAN 33          25Free    JSY   04/15  SPIR     12.71
+AARON STEHMAN 33          50Free    JSY   02/15  FRNK     27.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 63          50Back    JSY   09/14  BFY      36.41
+STEVE MUTHLER 63          100Back   JSY   04/15  SPIR   1:11.07
+STEVE MUTHLER 63          200Back   JSY   04/15  SPIR   2:44.09
+STEVE MUTHLER 63          25Brst    JSY   03/15  EDIN     16.44
+STEVE MUTHLER 63          50Brst    JSY   12/14  SEWY     37.14
+STEVE MUTHLER 63          100Brst   JSY   02/15  FRNK   1:23.58
+STEVE MUTHLER 63          200Brst   JSY   04/15  SPIR   3:02.27
+STEVE MUTHLER 63          25Fly     JSY   04/15  SPIR     13.63
+STEVE MUTHLER 63          50Fly     JSY   03/15  EDIN     30.24
+STEVE MUTHLER 63          100Fly    JSY   11/14  CLFD   1:17.68
+STEVE MUTHLER 63          200Fly    JSY   12/14  SEWY   3:18.00
+STEVE MUTHLER 63          100IM     JSY   03/15  EDIN   1:10.82
+STEVE MUTHLER 63          200IM     JSY   02/15  FRNK   2:42.57
+STEVE MUTHLER 63          400IM     JSY   09/14  BFY    6:05.09
+STEVE MUTHLER 63          25Free    JSY   01/15  WVU      12.50
+STEVE MUTHLER 63          50Free    JSY   12/14  SEWY     27.90
+STEVE MUTHLER 63          100Free   JSY   02/15  FRNK   1:01.94
+STEVE MUTHLER 63          200Free   JSY   11/14  CLFD   2:26.54
+STEVE MUTHLER 63          500Free   JSY   12/14  SEWY   6:45.23
+STEVE MUTHLER 63          1650Free  JSY   03/15  MAIL  25:57.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 65          25Back    JSY   02/15  FRNK     16.76
+MIKE CAMPBELL 65          50Back    JSY   01/15  WVU      36.39
+MIKE CAMPBELL 65          100Back   JSY   01/15  WVU    1:23.24
+MIKE CAMPBELL 65          25Brst    JSY   11/14  CLFD     16.49
+MIKE CAMPBELL 65          50Brst    JSY   02/15  FRNK     36.46
+MIKE CAMPBELL 65          100Brst   JSY   02/15  FRNK   1:22.95
+MIKE CAMPBELL 65          200Brst   JSY   11/14  CLFD   3:05.78
+MIKE CAMPBELL 65          25Fly     JSY   02/15  FRNK     13.33
+MIKE CAMPBELL 65          50Fly     JSY   09/14  BFY      30.72
+MIKE CAMPBELL 65          100Fly    JSY   11/14  GRBG   1:23.26
+MIKE CAMPBELL 65          100IM     JSY   09/14  BFY    1:13.93
+MIKE CAMPBELL 65          200IM     JSY   10/14  HAHS   2:50.68
+MIKE CAMPBELL 65          400IM     JSY   11/14  CLFD   6:15.60
+MIKE CAMPBELL 65          25Free    JSY   01/15  WVU      12.20
+MIKE CAMPBELL 65          50Free    JSY   10/14  HAHS     27.44
+MIKE CAMPBELL 65          100Free   JSY   10/14  HAHS   1:02.98
+MIKE CAMPBELL 65          200Free   JSY   09/14  BFY    2:26.04
+MIKE CAMPBELL 65          500Free   JSY   10/14  HAHS   6:44.00

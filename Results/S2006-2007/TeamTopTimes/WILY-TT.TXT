@@ -1,0 +1,78 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNE THOMAS 49          25Back    WILY  10/06  UNIO     30.21
+JOANNE THOMAS 49          50Back    WILY  04/07  CLAR   1:02.70
+JOANNE THOMAS 49          100Back   WILY  04/07  CLAR   2:19.68
+JOANNE THOMAS 49          25Brst    WILY  09/06  SEWY     28.05
+JOANNE THOMAS 49          50Brst    WILY  04/07  CLAR     59.28
+JOANNE THOMAS 49          50Fly     WILY  03/07  NEWC   1:05.10
+JOANNE THOMAS 49          100IM     WILY  03/07  NEWC   2:08.20
+JOANNE THOMAS 49          25Free    WILY  03/07  NEWC     21.59
+JOANNE THOMAS 49          50Free    WILY  04/07  CLAR     49.47
+JOANNE THOMAS 49          100Free   WILY  04/07  CLAR   1:51.22
+JOANNE THOMAS 49          200Free   WILY  11/06  GRBG   4:11.64
+JOANNE THOMAS 49          1650Free  WILY  03/07  MAIL  36:45.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DARLENE RUBLE 56          25Back    WILY  12/06  ALGC     22.90
+DARLENE RUBLE 56          50Brst    WILY  10/06  UNIO     57.09
+DARLENE RUBLE 56          100Brst   WILY  12/06  ALGC   1:59.24
+DARLENE RUBLE 56          50Free    WILY  12/06  ALGC     42.29
+DARLENE RUBLE 56          100Free   WILY  12/06  ALGC   1:36.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+VICTOR CORDER 26          25Back    WILY  04/07  CLAR     14.91
+VICTOR CORDER 26          50Back    WILY  04/07  CLAR     30.65
+VICTOR CORDER 26          100Back   WILY  04/07  CLAR   1:05.37
+VICTOR CORDER 26          200Back   WILY  02/07  HLBG   2:29.84
+VICTOR CORDER 26          25Fly     WILY  12/06  ALGC     14.21
+VICTOR CORDER 26          50Fly     WILY  03/07  NEWC     32.26
+VICTOR CORDER 26          100IM     WILY  04/07  CLAR   1:07.61
+VICTOR CORDER 26          200IM     WILY  02/07  HLBG   2:29.80
+VICTOR CORDER 26          25Free    WILY  01/07  AVY      12.18
+VICTOR CORDER 26          50Free    WILY  04/07  CLAR     25.97
+VICTOR CORDER 26          100Free   WILY  04/07  CLAR     58.87
+VICTOR CORDER 26          200Free   WILY  01/07  GROV   2:20.44
+VICTOR CORDER 26          1650Free  WILY  03/07  MAIL  22:27.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENNIS MOFFAT 35          50Back    WILY  11/06  GRBG     33.07
+DENNIS MOFFAT 35          100Back   WILY  11/06  GRBG   1:17.02
+DENNIS MOFFAT 35          200Back   WILY  02/07  JMST   2:51.91
+DENNIS MOFFAT 35          25Brst    WILY  11/06  ERIE     14.81
+DENNIS MOFFAT 35          50Brst    WILY  10/06  JMST     33.15
+DENNIS MOFFAT 35          100Brst   WILY  12/06  ALGC   1:15.03
+DENNIS MOFFAT 35          200Brst   WILY  11/06  ERIE   2:46.12
+DENNIS MOFFAT 35          25Fly     WILY  02/07  JMST     13.43
+DENNIS MOFFAT 35          50Fly     WILY  09/06  SEWY     30.88
+DENNIS MOFFAT 35          100Fly    WILY  04/07  CLAR   1:10.51
+DENNIS MOFFAT 35          200Fly    WILY  02/07  HLBG   3:08.88
+DENNIS MOFFAT 35          100IM     WILY  04/07  CLAR   1:06.50
+DENNIS MOFFAT 35          200IM     WILY  12/06  ALGC   2:41.99
+DENNIS MOFFAT 35          400IM     WILY  03/07  NEWC   6:06.62
+DENNIS MOFFAT 35          25Free    WILY  03/07  NEWC     12.31
+DENNIS MOFFAT 35          50Free    WILY  02/07  HLBG     26.76
+DENNIS MOFFAT 35          100Free   WILY  04/07  CLAR     58.89
+DENNIS MOFFAT 35          200Free   WILY  11/06  ERIE   2:29.48
+DENNIS MOFFAT 35          500Free   WILY  10/06  UNIO   7:21.53
+DENNIS MOFFAT 35          1650Free  WILY  03/07  MAIL  27:32.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM BOSSE 56              25Back    WILY  02/07  HLBG     19.67
+TIM BOSSE 56              50Back    WILY  03/07  NEWC     43.01
+TIM BOSSE 56              100Back   WILY  03/07  NEWC   1:42.98
+TIM BOSSE 56              25Brst    WILY  01/07  AVY      19.17
+TIM BOSSE 56              50Brst    WILY  04/07  CLAR     44.66
+TIM BOSSE 56              100Brst   WILY  12/06  ALGC   1:38.29
+TIM BOSSE 56              200Brst   WILY  04/07  CLAR   3:45.46
+TIM BOSSE 56              25Free    WILY  09/06  SEWY     15.40
+TIM BOSSE 56              50Free    WILY  12/06  ALGC     32.81
+TIM BOSSE 56              100Free   WILY  04/07  CLAR   1:13.20
+TIM BOSSE 56              200Free   WILY  04/07  CLAR   2:51.12
+TIM BOSSE 56              500Free   WILY  12/06  ALGC   7:55.70
+TIM BOSSE 56              1650Free  WILY  03/07  MAIL  27:29.30

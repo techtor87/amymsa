@@ -1,0 +1,35 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SAMANTHA PIEZA 19         50Brst    NKEN  01/04  AVY      39.50
+SAMANTHA PIEZA 19         25Fly     NKEN  11/03  GRBG     13.18
+SAMANTHA PIEZA 19         50Free    NKEN  01/04  AVY      26.87
+SAMANTHA PIEZA 19         100Free   NKEN  11/03  GRBG     59.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 53         25Back    NKEN  04/04  CLAR     18.62
+KATHLEEN ALTER 53         50Brst    NKEN  01/04  AVY      46.79
+KATHLEEN ALTER 53         25Fly     NKEN  04/04  CLAR     15.63
+KATHLEEN ALTER 53         50Free    NKEN  04/04  CLAR     34.48
+KATHLEEN ALTER 53         100Free   NKEN  11/03  GRBG   1:25.43
+KATHLEEN ALTER 53         500Free   NKEN  11/03  GRBG  11:37.40
+KATHLEEN ALTER 53         1650Free  NKEN  03/04  MAIL  34:17.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAY SLUSS 48              25Fly     NKEN  01/04  AVY      15.14
+JAY SLUSS 48              50Free    NKEN  01/04  AVY      28.84
+JAY SLUSS 48              100Free   NKEN  01/04  AVY    1:07.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BUD LEISENRING 71         25Back    NKEN  01/04  AVY      19.61
+BUD LEISENRING 71         200Back   NKEN  04/04  CLAR   4:02.38
+BUD LEISENRING 71         25Fly     NKEN  01/04  AVY      18.72
+BUD LEISENRING 71         50Fly     NKEN  02/04  ALGC     46.91
+BUD LEISENRING 71         100IM     NKEN  02/04  ALGC   1:35.17
+BUD LEISENRING 71         200IM     NKEN  01/04  AVY    3:52.68
+BUD LEISENRING 71         50Free    NKEN  04/04  CLAR     35.06
+BUD LEISENRING 71         100Free   NKEN  04/04  CLAR   1:20.28
+BUD LEISENRING 71         1650Free  NKEN  03/04  MAIL  31:33.41

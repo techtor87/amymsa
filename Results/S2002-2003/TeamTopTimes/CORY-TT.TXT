@@ -1,0 +1,59 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ZARGER 39            25Brst    CORY  04/03  CLAR     16.43
+JEAN ZARGER 39            50Brst    CORY  04/03  CLAR     37.19
+JEAN ZARGER 39            25Fly     CORY  04/03  CLAR     13.82
+JEAN ZARGER 39            50Fly     CORY  04/03  CLAR     30.88
+JEAN ZARGER 39            100Fly    CORY  04/03  CLAR   1:12.45
+JEAN ZARGER 39            100IM     CORY  04/03  CLAR   1:13.63
+JEAN ZARGER 39            25Free    CORY  04/03  CLAR     13.09
+JEAN ZARGER 39            100Free   CORY  02/03  JMST   1:08.09
+JEAN ZARGER 39            1650Free  CORY  03/03  MAIL  25:40.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANE MCINTYRE 33         25Back    CORY  04/03  CLAR     14.98
+SHANE MCINTYRE 33         50Back    CORY  04/03  CLAR     32.32
+SHANE MCINTYRE 33         100Back   CORY  04/03  CLAR   1:10.57
+SHANE MCINTYRE 33         50Fly     CORY  04/03  CLAR     29.25
+SHANE MCINTYRE 33         100IM     CORY  04/03  CLAR   1:11.79
+SHANE MCINTYRE 33         100Free   CORY  04/03  CLAR     59.10
+SHANE MCINTYRE 33         1650Free  CORY  03/03  MAIL  25:02.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 32         25Back    CORY  04/03  CLAR     14.53
+LARRY LABOWSKI 32         50Back    CORY  04/03  CLAR     30.58
+LARRY LABOWSKI 32         100Back   CORY  04/03  CLAR   1:08.96
+LARRY LABOWSKI 32         200Back   CORY  04/03  CLAR   2:31.04
+LARRY LABOWSKI 32         50Fly     CORY  04/03  CLAR     28.45
+LARRY LABOWSKI 32         100IM     CORY  04/03  CLAR   1:07.02
+LARRY LABOWSKI 32         200IM     CORY  04/03  CLAR   2:29.32
+LARRY LABOWSKI 32         100Free   CORY  02/03  JMST   1:01.05
+LARRY LABOWSKI 32         1650Free  CORY  03/03  MAIL  27:16.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE ZARGER 42            200Brst   CORY  11/02  ERIE   3:01.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH ZARGER 43            25Free    CORY  04/03  CLAR     14.76
+RICH ZARGER 43            100Free   CORY  02/03  JMST   1:17.99
+RICH ZARGER 43            1650Free  CORY  03/03  MAIL  32:27.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN HARKLESS 53           100Free   CORY  02/03  JMST   1:27.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 56          25Brst    CORY  04/03  CLAR     15.97
+JACK MCINTYRE 56          50Brst    CORY  02/03  JMST     36.33
+JACK MCINTYRE 56          100Brst   CORY  04/03  CLAR   1:25.80
+JACK MCINTYRE 56          25Fly     CORY  04/03  CLAR     15.20
+JACK MCINTYRE 56          50Fly     CORY  04/03  CLAR     38.59
+JACK MCINTYRE 56          100Fly    CORY  04/03  CLAR   1:26.48
+JACK MCINTYRE 56          100IM     CORY  04/03  CLAR   1:30.75
+JACK MCINTYRE 56          1650Free  CORY  03/03  MAIL  30:02.64

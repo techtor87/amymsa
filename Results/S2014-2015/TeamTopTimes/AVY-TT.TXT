@@ -1,0 +1,74 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA RADIO 36             25Back    AVY   02/15  FRNK     17.40
+LISA RADIO 36             50Back    AVY   09/14  BFY      37.14
+LISA RADIO 36             100Back   AVY   11/14  CLFD   1:20.91
+LISA RADIO 36             200Back   AVY   10/14  HAHS   3:01.53
+LISA RADIO 36             25Brst    AVY   04/15  SPIR     16.96
+LISA RADIO 36             50Brst    AVY   04/15  SPIR     38.06
+LISA RADIO 36             100Brst   AVY   10/14  HAHS   1:26.88
+LISA RADIO 36             200Brst   AVY   11/14  CLFD   3:07.24
+LISA RADIO 36             25Fly     AVY   02/15  FRNK     14.87
+LISA RADIO 36             50Fly     AVY   09/14  BFY      34.34
+LISA RADIO 36             100Fly    AVY   11/14  CLFD   1:23.29
+LISA RADIO 36             200Fly    AVY   02/15  FRNK   3:22.55
+LISA RADIO 36             100IM     AVY   04/15  SPIR   1:15.89
+LISA RADIO 36             200IM     AVY   12/14  SEWY   2:47.45
+LISA RADIO 36             400IM     AVY   11/14  CLFD   6:00.00
+LISA RADIO 36             25Free    AVY   04/15  SPIR     13.00
+LISA RADIO 36             50Free    AVY   04/15  SPIR     28.81
+LISA RADIO 36             100Free   AVY   04/15  SPIR   1:04.82
+LISA RADIO 36             200Free   AVY   09/14  BFY    2:28.55
+LISA RADIO 36             500Free   AVY   12/14  SEWY   6:38.73
+LISA RADIO 36             1000Free  AVY   04/15  SPIR  13:59.26
+LISA RADIO 36             1650Free  AVY   03/15  MAIL  23:54.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICOLE SASINOSKI 36       25Back    AVY   12/14  SEWY     23.42
+NICOLE SASINOSKI 36       50Back    AVY   11/14  GRBG     50.90
+NICOLE SASINOSKI 36       25Brst    AVY   11/14  GRBG     22.47
+NICOLE SASINOSKI 36       50Brst    AVY   12/14  SEWY     49.13
+NICOLE SASINOSKI 36       100IM     AVY   11/14  GRBG   1:46.18
+NICOLE SASINOSKI 36       25Free    AVY   11/14  GRBG     17.37
+NICOLE SASINOSKI 36       50Free    AVY   02/15  CRAN     38.40
+NICOLE SASINOSKI 36       100Free   AVY   12/14  SEWY   1:29.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY YOHE 57             25Back    AVY   12/14  SEWY     22.17
+TAMMY YOHE 57             50Back    AVY   01/15  GROV     46.68
+TAMMY YOHE 57             25Brst    AVY   11/14  GRBG     26.72
+TAMMY YOHE 57             25Free    AVY   11/14  GRBG     17.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 78         25Back    AVY   12/14  SEWY     39.81
+ODESSA GARLITZ 78         50Free    AVY   12/14  SEWY   1:21.10
+ODESSA GARLITZ 78         100Free   AVY   12/14  SEWY   3:05.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK RADIO 36             50Back    AVY   11/14  CLFD     34.67
+NICK RADIO 36             100Back   AVY   01/15  GROV   1:13.91
+NICK RADIO 36             100IM     AVY   01/15  GROV   1:09.83
+NICK RADIO 36             200IM     AVY   12/14  SEWY   2:42.03
+NICK RADIO 36             25Free    AVY   04/15  SPIR     11.23
+NICK RADIO 36             50Free    AVY   04/15  SPIR     26.21
+NICK RADIO 36             100Free   AVY   04/15  SPIR     58.42
+NICK RADIO 36             200Free   AVY   04/15  SPIR   2:16.30
+NICK RADIO 36             500Free   AVY   04/15  SPIR   6:25.11
+NICK RADIO 36             1000Free  AVY   04/15  SPIR  13:32.68
+NICK RADIO 36             1650Free  AVY   03/15  MAIL  23:26.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 47             25Back    AVY   12/14  SEWY     16.95
+BRAD SLUSS 47             50Back    AVY   01/15  GROV     34.59
+BRAD SLUSS 47             50Brst    AVY   12/14  SEWY     37.95
+BRAD SLUSS 47             50Fly     AVY   01/15  GROV     30.91
+BRAD SLUSS 47             100IM     AVY   01/15  GROV   1:14.93
+BRAD SLUSS 47             25Free    AVY   01/15  GROV     13.41
+BRAD SLUSS 47             50Free    AVY   12/14  SEWY     30.71
+BRAD SLUSS 47             100Free   AVY   12/14  SEWY   1:06.63

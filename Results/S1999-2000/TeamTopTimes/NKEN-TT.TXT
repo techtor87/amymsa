@@ -1,0 +1,199 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTIE CHAPMAN 22       25Back    NKEN  09-99  SEWY     20.58
+CHRISTIE CHAPMAN 22       50Back    NKEN  02-00  PITT     46.06
+CHRISTIE CHAPMAN 22       100Back   NKEN  12-99  SRU    1:47.04
+CHRISTIE CHAPMAN 22       200Back   NKEN  01-00  LGVY   3:50.93
+CHRISTIE CHAPMAN 22       25Brst    NKEN  02-00  PITT     19.41
+CHRISTIE CHAPMAN 22       50Brst    NKEN  11-99  GRBG     41.95
+CHRISTIE CHAPMAN 22       100Brst   NKEN  11-99  GRBG   1:31.43
+CHRISTIE CHAPMAN 22       200Brst   NKEN  12-99  SRU    3:21.18
+CHRISTIE CHAPMAN 22       25Fly     NKEN  09-99  SEWY     17.90
+CHRISTIE CHAPMAN 22       50Fly     NKEN  02-00  BDFD     44.90
+CHRISTIE CHAPMAN 22       100Fly    NKEN  02-00  BDFD   1:48.69
+CHRISTIE CHAPMAN 22       200Fly    NKEN  01-00  LGVY   3:57.38
+CHRISTIE CHAPMAN 22       100IM     NKEN  12-99  SRU    1:37.30
+CHRISTIE CHAPMAN 22       200IM     NKEN  09-99  SEWY   3:39.13
+CHRISTIE CHAPMAN 22       400IM     NKEN  02-00  PITT   7:36.88
+CHRISTIE CHAPMAN 22       25Free    NKEN  02-00  PITT     16.91
+CHRISTIE CHAPMAN 22       50Free    NKEN  11-99  GRBG     34.55
+CHRISTIE CHAPMAN 22       100Free   NKEN  11-99  ERIE   1:21.68
+CHRISTIE CHAPMAN 22       200Free   NKEN  12-99  SRU    3:26.53
+CHRISTIE CHAPMAN 22       500Free   NKEN  11-99  ERIE   9:08.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAUNA ZUKOWSKI 29        25Back    NKEN  01-00  LGVY     16.44
+SHAUNA ZUKOWSKI 29        50Back    NKEN  10-99  CUMB     34.98
+SHAUNA ZUKOWSKI 29        25Brst    NKEN  02-00  PITT     16.84
+SHAUNA ZUKOWSKI 29        50Brst    NKEN  04-00  CLAR     37.67
+SHAUNA ZUKOWSKI 29        25Fly     NKEN  09-99  SEWY     14.77
+SHAUNA ZUKOWSKI 29        50Fly     NKEN  12-99  SRU      33.53
+SHAUNA ZUKOWSKI 29        100IM     NKEN  10-99  CUMB   1:13.19
+SHAUNA ZUKOWSKI 29        25Free    NKEN  10-99  JMST     12.69
+SHAUNA ZUKOWSKI 29        50Free    NKEN  01-00  MDVL     27.91
+SHAUNA ZUKOWSKI 29        100Free   NKEN  11-99  GRBG   1:02.09
+SHAUNA ZUKOWSKI 29        200Free   NKEN  04-00  CLAR   2:20.67
+SHAUNA ZUKOWSKI 29        500Free   NKEN  01-00  LGVY   6:23.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY ROSS 28             100Brst   NKEN  09-99  SEWY   1:22.80
+BECKY ROSS 28             200IM     NKEN  09-99  SEWY   2:42.79
+BECKY ROSS 28             100Free   NKEN  09-99  SEWY   1:04.84
+BECKY ROSS 28             500Free   NKEN  09-99  SEWY   6:44.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WYNNE EVERETT 30          25Back    NKEN  04-00  CLAR     19.69
+WYNNE EVERETT 30          50Back    NKEN  12-99  SRU      41.48
+WYNNE EVERETT 30          100Back   NKEN  04-00  CLAR   1:30.56
+WYNNE EVERETT 30          25Brst    NKEN  12-99  SRU      18.11
+WYNNE EVERETT 30          50Brst    NKEN  11-99  GRBG     43.15
+WYNNE EVERETT 30          100Brst   NKEN  11-99  GRBG   1:33.47
+WYNNE EVERETT 30          25Fly     NKEN  11-99  GRBG     17.65
+WYNNE EVERETT 30          100IM     NKEN  04-00  CLAR   1:17.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUE JEFFRIES 39           25Back    NKEN  01-00  LGVY     17.53
+SUE JEFFRIES 39           50Back    NKEN  12-99  SRU      41.09
+SUE JEFFRIES 39           25Brst    NKEN  12-99  SRU      19.14
+SUE JEFFRIES 39           50Brst    NKEN  01-00  LGVY     42.10
+SUE JEFFRIES 39           100Brst   NKEN  01-00  LGVY   1:39.41
+SUE JEFFRIES 39           25Fly     NKEN  01-00  LGVY     16.12
+SUE JEFFRIES 39           100IM     NKEN  12-99  SRU    1:31.38
+SUE JEFFRIES 39           25Free    NKEN  12-99  SRU      13.87
+SUE JEFFRIES 39           50Free    NKEN  11-99  GRBG     32.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MAR GALISZEWSKI 35        25Back    NKEN  09-99  SEWY     17.51
+MAR GALISZEWSKI 35        25Fly     NKEN  09-99  SEWY     15.72
+MAR GALISZEWSKI 35        50Free    NKEN  09-99  SEWY     33.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELISSA SHAW 42           50Back    NKEN  12-99  SRU      41.86
+MELISSA SHAW 42           100Back   NKEN  12-99  SRU    1:33.86
+MELISSA SHAW 42           200Back   NKEN  11-99  GRBG   3:20.56
+MELISSA SHAW 42           50Brst    NKEN  09-99  SEWY     47.74
+MELISSA SHAW 42           100Brst   NKEN  04-00  CLAR   1:36.47
+MELISSA SHAW 42           200Brst   NKEN  12-99  SRU    3:40.41
+MELISSA SHAW 42           50Fly     NKEN  04-00  CLAR     36.89
+MELISSA SHAW 42           100Fly    NKEN  02-00  BDFD   1:32.10
+MELISSA SHAW 42           200Fly    NKEN  01-00  LGVY   3:33.82
+MELISSA SHAW 42           100IM     NKEN  04-00  CLAR   1:25.14
+MELISSA SHAW 42           200IM     NKEN  11-99  GRBG   3:10.48
+MELISSA SHAW 42           400IM     NKEN  02-00  BDFD   7:00.90
+MELISSA SHAW 42           50Free    NKEN  11-99  GRBG     32.52
+MELISSA SHAW 42           100Free   NKEN  04-00  CLAR   1:14.70
+MELISSA SHAW 42           200Free   NKEN  02-00  PITT   2:49.55
+MELISSA SHAW 42           500Free   NKEN  09-99  SEWY   7:42.01
+MELISSA SHAW 42           1650Free  NKEN  02-00  MAIL  27:51.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 49         25Back    NKEN  03-00  HLBG     18.31
+KATHLEEN ALTER 49         50Back    NKEN  10-99  CUMB     39.84
+KATHLEEN ALTER 49         100Back   NKEN  10-99  CUMB   1:41.61
+KATHLEEN ALTER 49         200Back   NKEN  01-00  MDVL   3:37.09
+KATHLEEN ALTER 49         25Brst    NKEN  12-99  SRU      20.52
+KATHLEEN ALTER 49         50Brst    NKEN  03-00  HLBG     44.45
+KATHLEEN ALTER 49         100Brst   NKEN  01-00  MDVL   1:39.88
+KATHLEEN ALTER 49         200Brst   NKEN  10-99  CUMB   3:46.35
+KATHLEEN ALTER 49         25Fly     NKEN  03-00  HLBG     15.91
+KATHLEEN ALTER 49         50Fly     NKEN  02-00  BDFD     37.44
+KATHLEEN ALTER 49         100Fly    NKEN  12-99  SRU    1:40.22
+KATHLEEN ALTER 49         200Fly    NKEN  01-00  MDVL   4:05.10
+KATHLEEN ALTER 49         100IM     NKEN  10-99  JMST   1:29.31
+KATHLEEN ALTER 49         200IM     NKEN  01-00  MDVL   3:24.48
+KATHLEEN ALTER 49         400IM     NKEN  12-99  SRU    7:29.01
+KATHLEEN ALTER 49         25Free    NKEN  10-99  JMST     15.37
+KATHLEEN ALTER 49         50Free    NKEN  03-00  HLBG     34.48
+KATHLEEN ALTER 49         100Free   NKEN  11-99  GRBG   1:52.05
+KATHLEEN ALTER 49         200Free   NKEN  12-99  SRU    3:08.09
+KATHLEEN ALTER 49         500Free   NKEN  11-99  GRBG   9:15.22
+KATHLEEN ALTER 49         1650Free  NKEN  02-00  MAIL  31:35.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 68            25Back    NKEN  11-99  GRBG     21.13
+ALICE SLUSS 68            50Back    NKEN  10-99  CUMB     46.38
+ALICE SLUSS 68            25Brst    NKEN  12-99  SRU      28.49
+ALICE SLUSS 68            25Fly     NKEN  11-99  GRBG     18.96
+ALICE SLUSS 68            50Fly     NKEN  10-99  CUMB     39.17
+ALICE SLUSS 68            25Free    NKEN  10-99  CUMB     15.57
+ALICE SLUSS 68            50Free    NKEN  11-99  ERIE     36.93
+ALICE SLUSS 68            100Free   NKEN  11-99  ERIE   1:29.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CARRIE PLUMBO 68          25Back    NKEN  11-99  GRBG     28.47
+CARRIE PLUMBO 68          50Back    NKEN  12-99  SRU    1:04.58
+CARRIE PLUMBO 68          100Back   NKEN  04-00  CLAR   2:27.64
+CARRIE PLUMBO 68          200Back   NKEN  03-00  HLBG   5:23.58
+CARRIE PLUMBO 68          25Brst    NKEN  12-99  SRU      32.36
+CARRIE PLUMBO 68          50Brst    NKEN  09-99  SEWY     56.95
+CARRIE PLUMBO 68          100Brst   NKEN  01-00  MDVL   2:48.75
+CARRIE PLUMBO 68          25Free    NKEN  04-00  CLAR     22.88
+CARRIE PLUMBO 68          50Free    NKEN  09-99  SEWY     56.94
+CARRIE PLUMBO 68          100Free   NKEN  09-99  SEWY   2:13.80
+CARRIE PLUMBO 68          200Free   NKEN  12-99  SRU    4:55.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD ZUKOWSKI 29          25Back    NKEN  01-00  LGVY     14.68
+BRAD ZUKOWSKI 29          25Brst    NKEN  02-00  PITT     14.97
+BRAD ZUKOWSKI 29          25Fly     NKEN  01-00  LGVY     11.78
+BRAD ZUKOWSKI 29          50Fly     NKEN  04-00  CLAR     25.35
+BRAD ZUKOWSKI 29          100IM     NKEN  04-00  CLAR     59.54
+BRAD ZUKOWSKI 29          25Free    NKEN  04-00  CLAR     10.56
+BRAD ZUKOWSKI 29          50Free    NKEN  04-00  CLAR     23.27
+BRAD ZUKOWSKI 29          100Free   NKEN  04-00  CLAR     50.39
+BRAD ZUKOWSKI 29          200Free   NKEN  04-00  CLAR   1:55.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 32             100Back   NKEN  04-00  CLAR   1:04.50
+BRAD SLUSS 32             25Brst    NKEN  02-00  PITT     15.27
+BRAD SLUSS 32             50Brst    NKEN  01-00  LGVY     32.72
+BRAD SLUSS 32             100Brst   NKEN  11-99  ERIE   1:14.25
+BRAD SLUSS 32             25Fly     NKEN  11-99  ERIE     12.31
+BRAD SLUSS 32             50Fly     NKEN  02-00  PITT     26.82
+BRAD SLUSS 32             100Fly    NKEN  02-00  PITT   1:01.64
+BRAD SLUSS 32             100IM     NKEN  12-99  SRU    1:02.91
+BRAD SLUSS 32             50Free    NKEN  09-99  SEWY     26.35
+BRAD SLUSS 32             100Free   NKEN  04-00  CLAR     56.28
+BRAD SLUSS 32             200Free   NKEN  12-99  SRU    2:07.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY CAMPANA 40          25Back    NKEN  11-99  GRBG     17.33
+RANDY CAMPANA 40          50Back    NKEN  04-00  CLAR     38.98
+RANDY CAMPANA 40          25Brst    NKEN  02-00  PITT     19.19
+RANDY CAMPANA 40          25Free    NKEN  04-00  CLAR     13.03
+RANDY CAMPANA 40          50Free    NKEN  01-00  MDVL     29.65
+RANDY CAMPANA 40          100Free   NKEN  01-00  MDVL   1:07.65
+RANDY CAMPANA 40          200Free   NKEN  02-00  PITT   2:36.14
+RANDY CAMPANA 40          500Free   NKEN  04-00  CLAR   7:02.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK CONRY 73             25Back    NKEN  01-00  LGVY     29.16
+JACK CONRY 73             50Back    NKEN  02-00  PITT   1:01.43
+JACK CONRY 73             25Brst    NKEN  02-00  PITT     24.21
+JACK CONRY 73             50Brst    NKEN  01-00  MDVL     56.78
+JACK CONRY 73             100Brst   NKEN  04-00  CLAR   2:16.77
+JACK CONRY 73             25Free    NKEN  02-00  PITT     19.81
+JACK CONRY 73             50Free    NKEN  01-00  MDVL     46.52
+JACK CONRY 73             100Free   NKEN  04-00  CLAR   1:48.28
+JACK CONRY 73             200Free   NKEN  04-00  CLAR   4:10.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE PLUMBO 71          25Brst    NKEN  12-99  SRU      28.04
+GEORGE PLUMBO 71          50Brst    NKEN  11-99  GRBG   1:06.67
+GEORGE PLUMBO 71          25Free    NKEN  12-99  SRU      21.79
+GEORGE PLUMBO 71          50Free    NKEN  11-99  GRBG     53.14

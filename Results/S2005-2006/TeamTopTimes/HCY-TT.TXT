@@ -1,0 +1,36 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 77           25Back    HCY   11/05  GRBG     23.17
+PHYL CHARNES 77           200Back   HCY   01/06  AVY    4:38.71
+PHYL CHARNES 77           50Brst    HCY   11/05  GRBG   1:06.83
+PHYL CHARNES 77           50Free    HCY   01/06  AVY      52.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG LEE 47               1650Free  HCY   03/06  MAIL  33:44.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 54          50Brst    HCY   01/06  AVY      42.08
+LEE GUSTAFSON 54          50Fly     HCY   04/06  CLAR     28.98
+LEE GUSTAFSON 54          100Fly    HCY   04/06  CLAR   1:09.03
+LEE GUSTAFSON 54          200Fly    HCY   04/06  CLAR   2:43.57
+LEE GUSTAFSON 54          200IM     HCY   11/05  GRBG   2:40.88
+LEE GUSTAFSON 54          50Free    HCY   04/06  CLAR     26.31
+LEE GUSTAFSON 54          100Free   HCY   04/06  CLAR     58.87
+LEE GUSTAFSON 54          200Free   HCY   04/06  CLAR   2:15.71
+LEE GUSTAFSON 54          500Free   HCY   04/06  CLAR   6:11.20
+LEE GUSTAFSON 54          1650Free  HCY   03/06  MAIL  22:51.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 51            25Brst    HCY   04/06  CLAR     15.53
+GARY ABBATE 51            50Brst    HCY   11/05  GRBG     35.38
+GARY ABBATE 51            100Brst   HCY   11/05  GRBG   1:19.77
+GARY ABBATE 51            200Brst   HCY   04/06  CLAR   2:52.88
+GARY ABBATE 51            25Fly     HCY   04/06  CLAR     14.38
+GARY ABBATE 51            100IM     HCY   04/06  CLAR   1:12.41
+GARY ABBATE 51            200IM     HCY   11/05  GRBG   2:52.31
+GARY ABBATE 51            25Free    HCY   04/06  CLAR     13.46
+GARY ABBATE 51            1650Free  HCY   03/06  MAIL  27:20.04

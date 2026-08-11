@@ -1,0 +1,12 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BANDEMER 49          25Back    LHRY  10/06  UNIO     16.33
+JOHN BANDEMER 49          50Back    LHRY  09/06  SEWY     36.03
+JOHN BANDEMER 49          100Back   LHRY  09/06  SEWY   1:25.25
+JOHN BANDEMER 49          25Brst    LHRY  09/06  SEWY     16.56
+JOHN BANDEMER 49          50Brst    LHRY  10/06  UNIO     38.28
+JOHN BANDEMER 49          100Brst   LHRY  02/07  HLBG   1:31.73
+JOHN BANDEMER 49          25Fly     LHRY  10/06  UNIO     14.93
+JOHN BANDEMER 49          100IM     LHRY  01/07  AVY    1:19.87
+JOHN BANDEMER 49          50Free    LHRY  10/06  UNIO     28.80

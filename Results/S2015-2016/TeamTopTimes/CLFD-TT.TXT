@@ -1,0 +1,91 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMMA DAGHIR 19            50Brst    CLFD  04/16  SPIR     32.09
+EMMA DAGHIR 19            100Brst   CLFD  04/16  SPIR   1:10.91
+EMMA DAGHIR 19            200Brst   CLFD  04/16  SPIR   2:41.84
+EMMA DAGHIR 19            50Fly     CLFD  02/16  FRNK     31.23
+EMMA DAGHIR 19            100IM     CLFD  02/16  FRNK   1:11.55
+EMMA DAGHIR 19            25Free    CLFD  04/16  SPIR     12.02
+EMMA DAGHIR 19            50Free    CLFD  04/16  SPIR     26.04
+EMMA DAGHIR 19            100Free   CLFD  04/16  SPIR     56.93
+EMMA DAGHIR 19            200Free   CLFD  04/16  SPIR   2:11.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KYLEE PROUDFIT 20         100Back   CLFD  02/16  FRNK   1:13.19
+KYLEE PROUDFIT 20         200Back   CLFD  01/16  GROV   2:38.56
+KYLEE PROUDFIT 20         50Brst    CLFD  11/15  CLFD     35.04
+KYLEE PROUDFIT 20         100Brst   CLFD  04/16  SPIR   1:15.16
+KYLEE PROUDFIT 20         200Brst   CLFD  04/16  SPIR   2:43.88
+KYLEE PROUDFIT 20         50Fly     CLFD  02/16  CRAN     31.28
+KYLEE PROUDFIT 20         100Fly    CLFD  02/16  CRAN   1:09.73
+KYLEE PROUDFIT 20         200IM     CLFD  11/15  CLFD   2:32.85
+KYLEE PROUDFIT 20         100Free   CLFD  04/16  SPIR   1:02.11
+KYLEE PROUDFIT 20         200Free   CLFD  04/16  SPIR   2:20.80
+KYLEE PROUDFIT 20         500Free   CLFD  11/15  CLFD   6:26.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CONNER SHIREY 22          25Back    CLFD  11/15  CLFD     13.65
+CONNER SHIREY 22          50Back    CLFD  02/16  CRAN     31.12
+CONNER SHIREY 22          100Back   CLFD  02/16  CRAN   1:10.48
+CONNER SHIREY 22          50Brst    CLFD  04/16  SPIR     32.66
+CONNER SHIREY 22          25Fly     CLFD  04/16  SPIR     11.89
+CONNER SHIREY 22          50Fly     CLFD  04/16  SPIR     26.73
+CONNER SHIREY 22          100IM     CLFD  02/16  CRAN   1:06.84
+CONNER SHIREY 22          25Free    CLFD  04/16  SPIR     11.25
+CONNER SHIREY 22          50Free    CLFD  11/15  CLFD     25.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BODLE 27             25Brst    CLFD  10/15  INDY     15.37
+JOHN BODLE 27             25Fly     CLFD  03/16  FRNK     12.89
+JOHN BODLE 27             50Fly     CLFD  04/16  SPIR     27.21
+JOHN BODLE 27             100Fly    CLFD  04/16  SPIR   1:01.33
+JOHN BODLE 27             200Fly    CLFD  03/16  FRNK   2:34.97
+JOHN BODLE 27             100IM     CLFD  04/16  SPIR   1:03.42
+JOHN BODLE 27             200IM     CLFD  11/15  CLFD   2:20.65
+JOHN BODLE 27             400IM     CLFD  10/15  GRBG   5:04.69
+JOHN BODLE 27             50Free    CLFD  11/15  CLFD     25.91
+JOHN BODLE 27             100Free   CLFD  11/15  CLFD     56.83
+JOHN BODLE 27             200Free   CLFD  04/16  SPIR   2:04.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM QUICK 44              50Back    CLFD  10/15  INDY     55.45
+JIM QUICK 44              100Back   CLFD  10/15  GRBG   2:06.73
+JIM QUICK 44              200Back   CLFD  11/15  CLFD   4:05.04
+JIM QUICK 44              50Brst    CLFD  11/15  CLFD     54.66
+JIM QUICK 44              100Brst   CLFD  11/15  GRBG   2:04.83
+JIM QUICK 44              200Brst   CLFD  10/15  INDY   4:29.50
+JIM QUICK 44              50Fly     CLFD  10/15  GRBG     49.64
+JIM QUICK 44              100Fly    CLFD  10/15  GRBG   1:55.16
+JIM QUICK 44              100IM     CLFD  10/15  INDY   1:51.07
+JIM QUICK 44              200IM     CLFD  11/15  GRBG   4:10.17
+JIM QUICK 44              400IM     CLFD  10/15  INDY   8:48.10
+JIM QUICK 44              50Free    CLFD  09/15  BFY      40.77
+JIM QUICK 44              100Free   CLFD  11/15  GRBG   1:29.07
+JIM QUICK 44              200Free   CLFD  10/15  GRBG   5:32.27
+JIM QUICK 44              500Free   CLFD  11/15  CLFD   9:18.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 54          50Back    CLFD  10/15  INDY     46.63
+MARK KUCHERER 54          100Back   CLFD  10/15  GRBG   1:36.19
+MARK KUCHERER 54          200Back   CLFD  01/16  GROV   3:07.06
+MARK KUCHERER 54          50Brst    CLFD  11/15  CLFD     47.62
+MARK KUCHERER 54          100Brst   CLFD  04/16  SPIR   1:44.98
+MARK KUCHERER 54          200Brst   CLFD  02/16  FRNK   3:33.58
+MARK KUCHERER 54          50Fly     CLFD  10/15  INDY     41.47
+MARK KUCHERER 54          100Fly    CLFD  10/15  GRBG   1:42.99
+MARK KUCHERER 54          200Fly    CLFD  01/16  GROV   3:36.03
+MARK KUCHERER 54          100IM     CLFD  02/16  FRNK   1:31.41
+MARK KUCHERER 54          200IM     CLFD  01/16  GROV   3:09.41
+MARK KUCHERER 54          400IM     CLFD  10/15  GRBG   6:44.82
+MARK KUCHERER 54          50Free    CLFD  11/15  CLFD     33.82
+MARK KUCHERER 54          100Free   CLFD  04/16  SPIR   1:19.82
+MARK KUCHERER 54          200Free   CLFD  02/16  FRNK   2:39.77
+MARK KUCHERER 54          500Free   CLFD  11/15  CLFD   7:02.29
+MARK KUCHERER 54          1000Free  CLFD  04/16  SPIR  14:43.60
+MARK KUCHERER 54          1650Free  CLFD  03/16  03/16 25:34.13

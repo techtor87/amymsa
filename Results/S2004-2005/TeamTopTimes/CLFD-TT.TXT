@@ -1,0 +1,44 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MEREDITH KREJNY 29        25Back    CLFD  04/05  CLAR     18.22
+MEREDITH KREJNY 29        50Back    CLFD  01/05  GCY      42.64
+MEREDITH KREJNY 29        50Brst    CLFD  02/05  HLBG     51.55
+MEREDITH KREJNY 29        100Brst   CLFD  02/05  HLBG   1:47.25
+MEREDITH KREJNY 29        200Brst   CLFD  04/05  CLAR   3:30.57
+MEREDITH KREJNY 29        25Free    CLFD  01/05  GCY      16.38
+MEREDITH KREJNY 29        50Free    CLFD  02/05  HLBG     36.37
+MEREDITH KREJNY 29        100Free   CLFD  04/05  CLAR   1:12.63
+MEREDITH KREJNY 29        200Free   CLFD  04/05  CLAR   2:53.22
+MEREDITH KREJNY 29        500Free   CLFD  04/05  CLAR   7:43.91
+MEREDITH KREJNY 29        1000Free  CLFD  04/05  CLAR  15:47.27
+MEREDITH KREJNY 29        1650Free  CLFD  03/05  MAIL  28:06.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHRYN ROGERS 40         50Brst    CLFD  02/05  HLBG     33.71
+KATHRYN ROGERS 40         25Fly     CLFD  02/05  HLBG     12.89
+KATHRYN ROGERS 40         50Free    CLFD  02/05  HLBG     26.54
+KATHRYN ROGERS 40         100Free   CLFD  10/04  CUMB   1:04.65
+KATHRYN ROGERS 40         1650Free  CLFD  03/05  MAIL  31:04.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 43          50Back    CLFD  11/04  ERIE     36.87
+MARK KUCHERER 43          100Back   CLFD  01/05  GCY    1:20.75
+MARK KUCHERER 43          200Back   CLFD  10/04  CUMB   2:48.72
+MARK KUCHERER 43          50Brst    CLFD  10/04  JMST     47.22
+MARK KUCHERER 43          100Brst   CLFD  10/04  CUMB   1:34.15
+MARK KUCHERER 43          200Brst   CLFD  01/05  GCY    3:15.80
+MARK KUCHERER 43          50Fly     CLFD  09/04  SEWY     37.73
+MARK KUCHERER 43          100Fly    CLFD  11/04  ERIE   1:22.38
+MARK KUCHERER 43          200Fly    CLFD  02/05  HLBG   2:58.52
+MARK KUCHERER 43          100IM     CLFD  09/04  SEWY   1:23.96
+MARK KUCHERER 43          200IM     CLFD  12/04  MDVL   2:48.32
+MARK KUCHERER 43          400IM     CLFD  01/05  GCY    5:55.86
+MARK KUCHERER 43          50Free    CLFD  10/04  JMST     35.42
+MARK KUCHERER 43          100Free   CLFD  10/04  JMST   1:14.13
+MARK KUCHERER 43          200Free   CLFD  01/05  GCY    2:23.02
+MARK KUCHERER 43          500Free   CLFD  12/04  MDVL   6:38.56
+MARK KUCHERER 43          1000Free  CLFD  04/05  CLAR  13:18.72
+MARK KUCHERER 43          1650Free  CLFD  03/05  MAIL  22:22.63

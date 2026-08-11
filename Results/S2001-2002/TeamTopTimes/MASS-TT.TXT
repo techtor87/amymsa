@@ -1,0 +1,12 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH MAZAN 52             100IM     MASS  02/02  ALDC   1:42.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM SMITH 61              50Brst    MASS  09/01  SEWY     43.07
+TOM SMITH 61              100Brst   MASS  09/01  SEWY   1:38.27
+TOM SMITH 61              100IM     MASS  02/02  ALDC   1:35.11
+TOM SMITH 61              50Free    MASS  09/01  SEWY     30.37
+TOM SMITH 61              100Free   MASS  09/01  SEWY   1:12.29

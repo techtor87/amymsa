@@ -1,0 +1,20 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HELEN PERILLOUX 41        100IM     DOWN  09/10  BFY    1:35.38
+HELEN PERILLOUX 41        25Free    DOWN  09/10  BFY      15.18
+HELEN PERILLOUX 41        50Free    DOWN  12/10  CORA     32.96
+HELEN PERILLOUX 41        100Free   DOWN  12/10  CORA   1:14.44
+HELEN PERILLOUX 41        200Free   DOWN  09/10  BFY    2:51.44
+HELEN PERILLOUX 41        500Free   DOWN  12/10  CORA   7:32.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN FLEENER 44           25Brst    DOWN  09/10  BFY      16.47
+JOHN FLEENER 44           50Brst    DOWN  12/10  CORA     34.90
+JOHN FLEENER 44           100Brst   DOWN  12/10  CORA   1:17.78
+JOHN FLEENER 44           50Fly     DOWN  09/10  BFY      31.31
+JOHN FLEENER 44           100IM     DOWN  09/10  BFY    1:10.87
+JOHN FLEENER 44           100Free   DOWN  12/10  CORA   1:00.11
+JOHN FLEENER 44           200Free   DOWN  09/10  BFY    2:16.50
+JOHN FLEENER 44           500Free   DOWN  12/10  CORA   6:11.53

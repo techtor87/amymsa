@@ -1,0 +1,24 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRIAN EDMISTER 32         25Back    SHY   04/02  CLAR     12.82
+BRIAN EDMISTER 32         50Back    BDFD  10-01  CORY     28.15
+BRIAN EDMISTER 32         100Back   SHY   04/02  CLAR   1:01.22
+BRIAN EDMISTER 32         100Brst   SHY   04/02  CLAR   1:08.24
+BRIAN EDMISTER 32         200Brst   SHY   04/02  CLAR   2:33.21
+BRIAN EDMISTER 32         100IM     SHY   04/02  CLAR   1:00.29
+BRIAN EDMISTER 32         100Free   SHY   04/02  CLAR     53.55
+BRIAN EDMISTER 32         500Free   SHY   04/02  CLAR   5:31.02
+BRIAN EDMISTER 32         1650Free  CORY  03/02  MAIL  18:38.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE CONFER 40            25Brst    BDFD  10-01  CORY     16.50
+DAVE CONFER 40            50Brst    CORY  11-01  ERIE     37.01
+DAVE CONFER 40            25Fly     SHY   04/02  CLAR     12.50
+DAVE CONFER 40            50Fly     SHY   04/02  CLAR     28.30
+DAVE CONFER 40            100Fly    SHY   04/02  CLAR   1:08.83
+DAVE CONFER 40            100IM     SHY   04/02  CLAR   1:11.83
+DAVE CONFER 40            25Free    CORY  02/02  JMST     11.80
+DAVE CONFER 40            50Free    SHY   04/02  CLAR     25.20
+DAVE CONFER 40            100Free   SHY   04/02  CLAR     58.12

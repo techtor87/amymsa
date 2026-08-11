@@ -1,0 +1,12 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE MILLER 25           200Back   CUMB  09/05  UNIO   2:43.62
+JAMIE MILLER 25           50Brst    CUMB  09/05  UNIO     36.28
+JAMIE MILLER 25           100Brst   CUMB  11/05  GRBG   1:20.00
+JAMIE MILLER 25           200Fly    CUMB  11/05  GRBG   2:40.10
+JAMIE MILLER 25           200IM     CUMB  11/05  GRBG   2:38.25
+JAMIE MILLER 25           50Free    CUMB  09/05  UNIO     29.11
+JAMIE MILLER 25           100Free   CUMB  09/05  UNIO   1:04.57
+JAMIE MILLER 25           500Free   CUMB  11/05  GRBG   6:26.18
+JAMIE MILLER 25           1650Free  CUMB  03/06  MAIL  22:08.29

@@ -1,0 +1,131 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA RADIO 35             25Back    AVY   03/14  EDIN     16.01
+LISA RADIO 35             50Back    AVY   02/14  FRNK     38.04
+LISA RADIO 35             100Back   AVY   02/14  FRNK   1:19.65
+LISA RADIO 35             200Back   AVY   11/13  CLFD   2:56.65
+LISA RADIO 35             25Brst    AVY   04/14  INDY     16.23
+LISA RADIO 35             50Brst    AVY   11/13  CLFD     37.95
+LISA RADIO 35             100Brst   AVY   01/14  AVY    1:24.77
+LISA RADIO 35             200Brst   AVY   12/13  SEWY   3:09.41
+LISA RADIO 35             25Fly     AVY   11/13  CLFD     14.63
+LISA RADIO 35             50Fly     AVY   02/14  FRNK     35.94
+LISA RADIO 35             100Fly    AVY   12/13  SEWY   1:25.10
+LISA RADIO 35             200Fly    AVY   11/13  GRBG   3:15.72
+LISA RADIO 35             100IM     AVY   02/14  CRAN   1:16.66
+LISA RADIO 35             200IM     AVY   09/13  BFY    2:52.82
+LISA RADIO 35             400IM     AVY   02/14  CRAN   6:08.37
+LISA RADIO 35             25Free    AVY   04/14  INDY     13.06
+LISA RADIO 35             50Free    AVY   09/13  BFY      29.60
+LISA RADIO 35             100Free   AVY   03/14  EDIN   1:05.35
+LISA RADIO 35             200Free   AVY   04/14  INDY   2:24.23
+LISA RADIO 35             500Free   AVY   01/14  AVY    6:52.69
+LISA RADIO 35             1000Free  AVY   04/14  INDY  13:30.06
+LISA RADIO 35             1650Free  AVY   03/14  MAIL  23:43.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRENDA FREEMAN 48         25Back    AVY   09/13  BFY      16.58
+BRENDA FREEMAN 48         50Back    AVY   04/14  INDY     36.44
+BRENDA FREEMAN 48         100Back   AVY   04/14  INDY   1:18.32
+BRENDA FREEMAN 48         200Back   AVY   11/13  GRBG   2:56.72
+BRENDA FREEMAN 48         50Brst    AVY   01/14  AVY      39.99
+BRENDA FREEMAN 48         100Brst   AVY   01/14  AVY    1:27.70
+BRENDA FREEMAN 48         200Brst   AVY   12/13  SEWY   3:10.48
+BRENDA FREEMAN 48         50Fly     AVY   12/13  SEWY     33.17
+BRENDA FREEMAN 48         200Fly    AVY   11/13  GRBG   3:14.82
+BRENDA FREEMAN 48         100IM     AVY   12/13  SEWY   1:16.01
+BRENDA FREEMAN 48         200IM     AVY   09/13  BFY    2:47.37
+BRENDA FREEMAN 48         50Free    AVY   01/14  AVY      27.91
+BRENDA FREEMAN 48         100Free   AVY   09/13  BFY    1:01.87
+BRENDA FREEMAN 48         500Free   AVY   11/13  GRBG   6:57.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NATASHA AQUE 51           25Back    GROV  03/14  EDIN     24.12
+NATASHA AQUE 51           50Back    GROV  02/14  CRAN     51.31
+NATASHA AQUE 51           100Back   GROV  12/13  SEWY   1:56.23
+NATASHA AQUE 51           200Back   GROV  09/13  BFY    4:09.48
+NATASHA AQUE 51           50Brst    GROV  04/14  INDY     48.47
+NATASHA AQUE 51           100Brst   GROV  04/14  INDY   1:42.63
+NATASHA AQUE 51           200Brst   GROV  04/14  INDY   3:46.80
+NATASHA AQUE 51           50Fly     GROV  02/14  CRAN     52.68
+NATASHA AQUE 51           100Fly    GROV  12/13  SEWY   1:59.92
+NATASHA AQUE 51           200Fly    GROV  01/14  GCY    4:53.63
+NATASHA AQUE 51           100IM     GROV  02/14  CRAN   1:44.27
+NATASHA AQUE 51           200IM     GROV  09/13  BFY    3:58.06
+NATASHA AQUE 51           400IM     GROV  12/13  SEWY   8:25.71
+NATASHA AQUE 51           50Free    GROV  04/14  INDY     40.57
+NATASHA AQUE 51           100Free   GROV  03/14  EDIN   1:10.89
+NATASHA AQUE 51           200Free   GROV  12/13  SEWY   3:35.70
+NATASHA AQUE 51           500Free   GROV  09/13  BFY   10:12.46
+NATASHA AQUE 51           1650Free  AVY   03/14  MAIL  35:00.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY YOHE 56             25Back    AVY   01/14  GCY      20.60
+TAMMY YOHE 56             50Back    AVY   12/13  SEWY     46.03
+TAMMY YOHE 56             25Brst    AVY   10/13  HLBG     24.24
+TAMMY YOHE 56             50Brst    AVY   01/14  GCY      54.57
+TAMMY YOHE 56             25Free    AVY   10/13  HLBG     16.45
+TAMMY YOHE 56             50Free    AVY   01/14  AVY      37.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 77         25Back    AVY   01/14  AVY      39.72
+ODESSA GARLITZ 77         50Back    AVY   02/14  CRAN   1:25.30
+ODESSA GARLITZ 77         100Back   AVY   02/14  CRAN   3:07.74
+ODESSA GARLITZ 77         25Free    AVY   02/14  CRAN     32.48
+ODESSA GARLITZ 77         50Free    AVY   09/13  BFY    1:12.90
+ODESSA GARLITZ 77         100Free   AVY   09/13  BFY    2:45.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 82            50Back    AVY   10/13  HLBG   1:04.03
+ALICE SLUSS 82            100Back   AVY   10/13  HLBG   2:19.12
+ALICE SLUSS 82            200Back   AVY   11/13  CLFD   5:00.05
+ALICE SLUSS 82            25Brst    AVY   10/13  HLBG     38.58
+ALICE SLUSS 82            25Fly     AVY   11/13  CLFD     26.23
+ALICE SLUSS 82            100IM     AVY   12/13  SEWY   3:02.37
+ALICE SLUSS 82            25Free    AVY   10/13  INDY     21.63
+ALICE SLUSS 82            50Free    AVY   11/13  GRBG     50.11
+ALICE SLUSS 82            100Free   AVY   11/13  GRBG   2:05.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID NATHANIEL 24        25Back    GJYM  11/13  GRBG     16.60
+DAVID NATHANIEL 24        50Back    GJYM  02/14  CRAN     39.17
+DAVID NATHANIEL 24        100Back   GJYM  02/14  CRAN   1:26.69
+DAVID NATHANIEL 24        25Fly     GJYM  11/13  GRBG     18.17
+DAVID NATHANIEL 24        25Free    GJYM  02/14  CRAN     14.50
+DAVID NATHANIEL 24        50Free    GJYM  11/13  GRBG     30.28
+DAVID NATHANIEL 24        1650Free  AVY   03/14  MAIL  36:42.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK RADIO 35             25Back    AVY   09/13  BFY      15.38
+NICK RADIO 35             100Back   AVY   02/14  CRAN   1:15.25
+NICK RADIO 35             200Back   AVY   01/14  AVY    2:49.27
+NICK RADIO 35             50Brst    AVY   01/14  AVY      39.44
+NICK RADIO 35             100IM     AVY   04/14  INDY   1:09.38
+NICK RADIO 35             200IM     AVY   04/14  INDY   2:39.21
+NICK RADIO 35             400IM     AVY   04/14  INDY   6:01.78
+NICK RADIO 35             25Free    AVY   02/14  CRAN     11.58
+NICK RADIO 35             50Free    AVY   03/14  EDIN     25.97
+NICK RADIO 35             100Free   AVY   04/14  INDY     59.18
+NICK RADIO 35             200Free   AVY   02/14  CRAN   2:16.89
+NICK RADIO 35             500Free   AVY   04/14  INDY   6:22.31
+NICK RADIO 35             1650Free  AVY   03/14  MAIL  27:14.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 46             25Back    AVY   01/14  GCY      15.79
+BRAD SLUSS 46             50Back    AVY   02/14  CRAN     33.16
+BRAD SLUSS 46             50Brst    AVY   11/13  GRBG     35.16
+BRAD SLUSS 46             25Fly     AVY   11/13  GRBG     13.60
+BRAD SLUSS 46             50Fly     AVY   02/14  CRAN     30.03
+BRAD SLUSS 46             100IM     AVY   12/13  SEWY   1:10.75
+BRAD SLUSS 46             25Free    AVY   10/13  HLBG     13.02
+BRAD SLUSS 46             50Free    AVY   11/13  GRBG     27.82
+BRAD SLUSS 46             100Free   AVY   01/14  GCY    1:03.56

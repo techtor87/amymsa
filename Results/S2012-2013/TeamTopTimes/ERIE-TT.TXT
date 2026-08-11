@@ -1,0 +1,262 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELANIE READE 28          50Back    ERIE  09/12  BFY      38.28
+MELANIE READE 28          100Back   ERIE  11/12  GRBG   1:17.88
+MELANIE READE 28          200Back   ERIE  10/12  EDIN   2:43.53
+MELANIE READE 28          50Brst    ERIE  10/12  EDIN     43.56
+MELANIE READE 28          100Brst   ERIE  10/12  EDIN   1:35.58
+MELANIE READE 28          200Brst   ERIE  09/12  BFY    3:15.03
+MELANIE READE 28          50Fly     ERIE  09/12  BFY      36.63
+MELANIE READE 28          100Fly    ERIE  11/12  GRBG   1:24.57
+MELANIE READE 28          200Fly    ERIE  12/12  SEWY   3:14.06
+MELANIE READE 28          100IM     ERIE  11/12  GRBG   1:18.97
+MELANIE READE 28          200IM     ERIE  10/12  EDIN   2:45.82
+MELANIE READE 28          400IM     ERIE  11/12  GRBG   5:50.41
+MELANIE READE 28          50Free    ERIE  12/12  SEWY     28.36
+MELANIE READE 28          100Free   ERIE  12/12  SEWY   1:01.31
+MELANIE READE 28          200Free   ERIE  09/12  BFY    2:11.31
+MELANIE READE 28          500Free   ERIE  12/12  SEWY   5:53.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BROOK KRAMER 31           25Back    ERIE  10/12  EDIN     23.31
+BROOK KRAMER 31           50Back    ERIE  09/12  BFY      54.97
+BROOK KRAMER 31           100Back   ERIE  09/12  BFY    2:05.22
+BROOK KRAMER 31           50Brst    ERIE  10/12  EDIN     54.37
+BROOK KRAMER 31           25Free    ERIE  09/12  BFY      18.81
+BROOK KRAMER 31           50Free    ERIE  10/12  EDIN     41.55
+BROOK KRAMER 31           100Free   ERIE  10/12  EDIN   1:30.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CINDY NELSON 31           100Back   ERIE  01/13  GROV   1:15.40
+CINDY NELSON 31           200Back   ERIE  10/12  EDIN   2:42.97
+CINDY NELSON 31           25Fly     ERIE  12/12  SEWY     13.86
+CINDY NELSON 31           200Fly    ERIE  10/12  EDIN   2:53.73
+CINDY NELSON 31           100IM     ERIE  01/13  GROV   1:12.64
+CINDY NELSON 31           200IM     ERIE  12/12  SEWY   2:36.50
+CINDY NELSON 31           400IM     ERIE  01/13  GROV   5:30.66
+CINDY NELSON 31           50Free    ERIE  12/12  SEWY     29.18
+CINDY NELSON 31           100Free   ERIE  10/12  EDIN   1:03.35
+CINDY NELSON 31           200Free   ERIE  01/13  GROV   2:13.28
+CINDY NELSON 31           500Free   ERIE  12/12  SEWY   5:53.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY CRONK 38              50Back    ERIE  04/13  INDY     40.65
+AMY CRONK 38              100Back   ERIE  04/13  INDY   1:28.28
+AMY CRONK 38              25Brst    ERIE  04/13  INDY     23.37
+AMY CRONK 38              50Brst    ERIE  10/12  EDIN     48.26
+AMY CRONK 38              100Brst   ERIE  10/12  EDIN   1:42.18
+AMY CRONK 38              50Fly     ERIE  04/13  INDY     42.98
+AMY CRONK 38              100IM     ERIE  04/13  INDY   1:30.25
+AMY CRONK 38              25Free    ERIE  04/13  INDY     16.31
+AMY CRONK 38              50Free    ERIE  10/12  EDIN     35.68
+AMY CRONK 38              100Free   ERIE  10/12  EDIN   1:18.66
+AMY CRONK 38              200Free   ERIE  04/13  INDY   2:57.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEANINE TIMON 43          25Back    ERIE  10/12  EDIN     22.35
+JEANINE TIMON 43          50Back    ERIE  01/13  GROV     54.66
+JEANINE TIMON 43          100Back   ERIE  11/12  GRBG   1:56.56
+JEANINE TIMON 43          200Back   ERIE  12/12  SEWY   4:11.71
+JEANINE TIMON 43          50Brst    ERIE  10/12  EDIN     51.38
+JEANINE TIMON 43          100Brst   ERIE  02/13  CRAN   1:56.23
+JEANINE TIMON 43          200Brst   ERIE  11/12  GRBG   4:11.22
+JEANINE TIMON 43          50Fly     ERIE  11/12  GRBG     50.66
+JEANINE TIMON 43          100Fly    ERIE  01/13  GROV   2:03.88
+JEANINE TIMON 43          200Fly    ERIE  02/13  FRNK   4:28.94
+JEANINE TIMON 43          100IM     ERIE  11/12  GRBG   1:44.60
+JEANINE TIMON 43          200IM     ERIE  12/12  SEWY   3:58.03
+JEANINE TIMON 43          400IM     ERIE  01/13  GROV   8:28.69
+JEANINE TIMON 43          50Free    ERIE  10/12  EDIN     36.07
+JEANINE TIMON 43          100Free   ERIE  02/13  CRAN   1:20.93
+JEANINE TIMON 43          200Free   ERIE  01/13  GROV   3:11.71
+JEANINE TIMON 43          500Free   ERIE  10/12  EDIN   8:47.32
+JEANINE TIMON 43          1650Free  ERIE  03/13  MAIL  29:57.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY SCHMIDT 43           50Back    ERIE  01/13  GROV     37.28
+MARY SCHMIDT 43           100Back   ERIE  01/13  GROV   1:22.55
+MARY SCHMIDT 43           50Brst    ERIE  10/12  EDIN     44.10
+MARY SCHMIDT 43           200Brst   ERIE  01/13  GROV   3:16.23
+MARY SCHMIDT 43           25Fly     ERIE  10/12  EDIN     15.47
+MARY SCHMIDT 43           50Fly     ERIE  09/12  BFY      35.68
+MARY SCHMIDT 43           100Fly    ERIE  09/12  BFY    1:24.31
+MARY SCHMIDT 43           100IM     ERIE  09/12  BFY    1:20.90
+MARY SCHMIDT 43           25Free    ERIE  01/13  GROV     14.24
+MARY SCHMIDT 43           50Free    ERIE  10/12  EDIN     30.92
+MARY SCHMIDT 43           100Free   ERIE  10/12  EDIN   1:09.86
+MARY SCHMIDT 43           200Free   ERIE  09/12  BFY    2:35.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LIZ BUGBEE 40             50Back    ERIE  09/12  BFY      38.91
+LIZ BUGBEE 40             100Back   ERIE  09/12  BFY    1:22.66
+LIZ BUGBEE 40             25Brst    ERIE  01/13  GROV     16.94
+LIZ BUGBEE 40             50Brst    ERIE  10/12  EDIN     40.52
+LIZ BUGBEE 40             100Brst   ERIE  10/12  EDIN   1:23.92
+LIZ BUGBEE 40             200Brst   ERIE  01/13  GROV   3:03.02
+LIZ BUGBEE 40             50Fly     ERIE  01/13  GROV     35.55
+LIZ BUGBEE 40             100IM     ERIE  09/12  BFY    1:20.15
+LIZ BUGBEE 40             200IM     ERIE  10/12  EDIN   2:50.94
+LIZ BUGBEE 40             100Free   ERIE  10/12  EDIN   1:08.18
+LIZ BUGBEE 40             200Free   ERIE  01/13  GROV   2:30.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHY SCHRECKENGOST 64    50Back    ERIE  01/13  GROV     55.09
+KATHY SCHRECKENGOST 64    100Back   ERIE  11/12  GRBG   1:58.32
+KATHY SCHRECKENGOST 64    200Back   ERIE  12/12  SEWY   4:14.31
+KATHY SCHRECKENGOST 64    50Brst    ERIE  02/13  FRNK     55.97
+KATHY SCHRECKENGOST 64    100Brst   ERIE  12/12  SEWY   2:03.12
+KATHY SCHRECKENGOST 64    200Brst   ERIE  01/13  AVY    4:21.50
+KATHY SCHRECKENGOST 64    25Fly     ERIE  02/13  CRAN     23.48
+KATHY SCHRECKENGOST 64    50Fly     ERIE  01/13  AVY      51.92
+KATHY SCHRECKENGOST 64    100Fly    ERIE  01/13  GROV   2:03.28
+KATHY SCHRECKENGOST 64    200Fly    ERIE  02/13  FRNK   4:43.27
+KATHY SCHRECKENGOST 64    100IM     ERIE  01/13  AVY    1:50.22
+KATHY SCHRECKENGOST 64    200IM     ERIE  12/12  SEWY   4:03.59
+KATHY SCHRECKENGOST 64    400IM     ERIE  01/13  GROV   8:45.84
+KATHY SCHRECKENGOST 64    25Free    ERIE  01/13  AVY      17.40
+KATHY SCHRECKENGOST 64    50Free    ERIE  02/13  FRNK     39.47
+KATHY SCHRECKENGOST 64    100Free   ERIE  02/13  CRAN   1:30.66
+KATHY SCHRECKENGOST 64    200Free   ERIE  01/13  GROV   3:34.73
+KATHY SCHRECKENGOST 64    500Free   ERIE  12/12  SEWY   9:20.73
+KATHY SCHRECKENGOST 64    1650Free  ERIE  03/13  MAIL  31:12.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELAINE KUZMA 75           25Back    ERIE  10/12  HLBG     34.86
+ELAINE KUZMA 75           50Back    ERIE  11/12  CLFD   1:17.15
+ELAINE KUZMA 75           100Back   ERIE  11/12  GRBG   2:39.03
+ELAINE KUZMA 75           200Back   ERIE  12/12  SEWY   5:42.06
+ELAINE KUZMA 75           25Brst    ERIE  03/13  IUP      47.81
+ELAINE KUZMA 75           50Brst    ERIE  10/12  HLBG   1:40.50
+ELAINE KUZMA 75           100Brst   ERIE  02/13  FRNK   3:32.62
+ELAINE KUZMA 75           200Brst   ERIE  11/12  CLFD   7:11.20
+ELAINE KUZMA 75           25Fly     ERIE  12/12  SEWY     35.78
+ELAINE KUZMA 75           50Fly     ERIE  09/12  BFY    1:40.80
+ELAINE KUZMA 75           100Fly    ERIE  11/12  CLFD   4:18.29
+ELAINE KUZMA 75           200Fly    ERIE  10/12  EDIN   8:53.20
+ELAINE KUZMA 75           100IM     ERIE  04/13  INDY   2:59.30
+ELAINE KUZMA 75           200IM     ERIE  12/12  SEWY   6:24.73
+ELAINE KUZMA 75           400IM     ERIE  09/12  BFY   13:27.94
+ELAINE KUZMA 75           25Free    ERIE  11/12  GRBG     28.11
+ELAINE KUZMA 75           50Free    ERIE  10/12  HLBG   1:01.15
+ELAINE KUZMA 75           100Free   ERIE  10/12  EDIN   2:12.19
+ELAINE KUZMA 75           200Free   ERIE  09/12  BFY    4:50.37
+ELAINE KUZMA 75           500Free   ERIE  12/12  SEWY  12:22.86
+ELAINE KUZMA 75           1650Free  ERIE  03/13  MAIL  40:34.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROLINE MORROW 81        25Back    ERIE  10/12  EDIN     42.81
+CAROLINE MORROW 81        50Brst    ERIE  12/12  SEWY   2:01.40
+CAROLINE MORROW 81        100Brst   ERIE  12/12  SEWY   4:20.45
+CAROLINE MORROW 81        50Free    ERIE  10/12  EDIN   1:28.54
+CAROLINE MORROW 81        100Free   ERIE  10/12  EDIN   3:16.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM NICKOU 36             50Back    ERIE  11/12  GRBG     42.02
+TOM NICKOU 36             25Brst    ERIE  11/12  GRBG     17.01
+TOM NICKOU 36             50Brst    ERIE  12/12  SEWY     37.01
+TOM NICKOU 36             100Brst   ERIE  12/12  SEWY   1:24.12
+TOM NICKOU 36             200Brst   ERIE  09/12  BFY    3:04.82
+TOM NICKOU 36             25Fly     ERIE  12/12  SEWY     15.52
+TOM NICKOU 36             50Fly     ERIE  09/12  BFY      34.81
+TOM NICKOU 36             25Free    ERIE  11/12  GRBG     14.29
+TOM NICKOU 36             50Free    ERIE  12/12  SEWY     28.43
+TOM NICKOU 36             200Free   ERIE  09/12  BFY    2:27.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NATHA ZIMMERMAN 38        50Fly     ERIE  09/12  BFY      33.72
+NATHA ZIMMERMAN 38        100IM     ERIE  09/12  BFY    1:26.78
+NATHA ZIMMERMAN 38        25Free    ERIE  09/12  BFY      13.46
+NATHA ZIMMERMAN 38        200Free   ERIE  09/12  BFY    2:36.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE SMITH 48             100Back   ERIE  01/13  GROV   1:15.20
+MIKE SMITH 48             50Fly     ERIE  01/13  GROV     28.67
+MIKE SMITH 48             100IM     ERIE  01/13  GROV   1:07.54
+MIKE SMITH 48             200Free   ERIE  01/13  GROV   2:20.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE GENZ 54              50Back    ERIE  01/13  AVY      38.04
+MIKE GENZ 54              100Back   ERIE  09/12  BFY    1:27.18
+MIKE GENZ 54              200Back   ERIE  12/12  SEWY   3:03.24
+MIKE GENZ 54              25Brst    ERIE  01/13  AVY      16.93
+MIKE GENZ 54              50Brst    ERIE  02/13  FRNK     37.95
+MIKE GENZ 54              100Brst   ERIE  12/12  SEWY   1:25.96
+MIKE GENZ 54              200Brst   ERIE  01/13  GROV   3:08.86
+MIKE GENZ 54              25Fly     ERIE  02/13  CRAN     15.12
+MIKE GENZ 54              50Fly     ERIE  01/13  AVY      34.07
+MIKE GENZ 54              100Fly    ERIE  01/13  GROV   1:25.07
+MIKE GENZ 54              200Fly    ERIE  02/13  FRNK   3:24.33
+MIKE GENZ 54              100IM     ERIE  04/13  INDY   1:17.68
+MIKE GENZ 54              200IM     ERIE  10/12  EDIN   2:51.06
+MIKE GENZ 54              400IM     ERIE  09/12  BFY    6:10.44
+MIKE GENZ 54              25Free    ERIE  01/13  AVY      12.90
+MIKE GENZ 54              50Free    ERIE  02/13  CRAN     28.16
+MIKE GENZ 54              100Free   ERIE  02/13  CRAN   1:02.50
+MIKE GENZ 54              200Free   ERIE  09/12  BFY    2:25.46
+MIKE GENZ 54              500Free   ERIE  12/12  SEWY   6:24.43
+MIKE GENZ 54              1650Free  ERIE  03/13  MAIL  22:46.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN CUSSEN 58            25Brst    ERIE  09/12  BFY      26.62
+JOHN CUSSEN 58            200Brst   ERIE  09/12  BFY    3:37.78
+JOHN CUSSEN 58            25Free    ERIE  09/12  BFY      18.69
+JOHN CUSSEN 58            50Free    ERIE  10/12  EDIN     40.09
+JOHN CUSSEN 58            100Free   ERIE  10/12  EDIN   1:30.82
+JOHN CUSSEN 58            200Free   ERIE  09/12  BFY    3:37.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL KANNENBERG 73        50Back    ERIE  09/12  BFY    1:05.62
+PHIL KANNENBERG 73        100Back   ERIE  11/12  CLFD   3:07.48
+PHIL KANNENBERG 73        200Back   ERIE  10/12  EDIN   5:21.19
+PHIL KANNENBERG 73        50Brst    ERIE  10/12  HLBG     58.64
+PHIL KANNENBERG 73        100Brst   ERIE  10/12  EDIN   2:24.15
+PHIL KANNENBERG 73        200Brst   ERIE  11/12  CLFD   5:58.89
+PHIL KANNENBERG 73        50Fly     ERIE  09/12  BFY    1:16.87
+PHIL KANNENBERG 73        100Fly    ERIE  11/12  CLFD   3:29.64
+PHIL KANNENBERG 73        100IM     ERIE  09/12  BFY    2:28.44
+PHIL KANNENBERG 73        200IM     ERIE  10/12  EDIN   5:33.83
+PHIL KANNENBERG 73        400IM     ERIE  11/12  CLFD  11:33.13
+PHIL KANNENBERG 73        50Free    ERIE  10/12  HLBG     52.23
+PHIL KANNENBERG 73        100Free   ERIE  10/12  HLBG   2:08.06
+PHIL KANNENBERG 73        200Free   ERIE  09/12  BFY    5:29.90
+PHIL KANNENBERG 73        500Free   ERIE  10/12  EDIN  15:06.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK KUZMA 80            25Back    ERIE  10/12  HLBG     28.07
+FRANK KUZMA 80            50Back    ERIE  11/12  CLFD   1:07.63
+FRANK KUZMA 80            100Back   ERIE  11/12  GRBG   2:31.31
+FRANK KUZMA 80            200Back   ERIE  10/12  HLBG   5:15.81
+FRANK KUZMA 80            25Brst    ERIE  04/13  INDY     34.64
+FRANK KUZMA 80            50Brst    ERIE  12/12  SEWY   1:11.09
+FRANK KUZMA 80            100Brst   ERIE  10/12  EDIN   2:50.60
+FRANK KUZMA 80            200Brst   ERIE  11/12  CLFD   5:31.23
+FRANK KUZMA 80            25Fly     ERIE  12/12  SEWY     46.67
+FRANK KUZMA 80            50Fly     ERIE  09/12  BFY    1:52.00
+FRANK KUZMA 80            100Fly    ERIE  11/12  CLFD   4:18.82
+FRANK KUZMA 80            200Fly    ERIE  10/12  EDIN   8:17.85
+FRANK KUZMA 80            100IM     ERIE  11/12  CLFD   2:50.30
+FRANK KUZMA 80            200IM     ERIE  12/12  SEWY   6:00.43
+FRANK KUZMA 80            400IM     ERIE  09/12  BFY   13:07.91
+FRANK KUZMA 80            25Free    ERIE  04/13  INDY     27.44
+FRANK KUZMA 80            50Free    ERIE  10/12  HLBG     57.70
+FRANK KUZMA 80            100Free   ERIE  10/12  HLBG   2:07.54
+FRANK KUZMA 80            200Free   ERIE  03/13  IUP    5:02.50
+FRANK KUZMA 80            500Free   ERIE  10/12  EDIN  12:57.97
+FRANK KUZMA 80            1650Free  ERIE  03/13  MAIL  38:20.19

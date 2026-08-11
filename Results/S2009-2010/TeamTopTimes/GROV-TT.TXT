@@ -1,0 +1,317 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MANDY ELDER 27            25Back    GROV  03/10  CORN     16.16
+MANDY ELDER 27            50Back    GROV  02/10  FRKN     36.09
+MANDY ELDER 27            100Back   GROV  02/10  FRKN   1:16.88
+MANDY ELDER 27            200Back   GROV  10/09  ERIE   2:50.20
+MANDY ELDER 27            50Brst    GROV  03/10  CORN     42.15
+MANDY ELDER 27            100Brst   GROV  09/09  BFY    1:29.90
+MANDY ELDER 27            200Brst   GROV  02/10  CRAN   3:22.30
+MANDY ELDER 27            50Fly     GROV  02/10  CRAN     38.25
+MANDY ELDER 27            100Fly    GROV  02/10  CRAN   1:29.96
+MANDY ELDER 27            200Fly    GROV  03/10  CORN   3:18.84
+MANDY ELDER 27            100IM     GROV  04/10  CLAR   1:18.05
+MANDY ELDER 27            200IM     GROV  03/10  CORN   2:54.62
+MANDY ELDER 27            400IM     GROV  02/10  FRKN   6:29.42
+MANDY ELDER 27            50Free    GROV  10/09  ERIE     31.27
+MANDY ELDER 27            100Free   GROV  09/09  BFY    1:11.28
+MANDY ELDER 27            200Free   GROV  02/10  CRAN   2:43.84
+MANDY ELDER 27            500Free   GROV  10/10  AVY    7:34.58
+MANDY ELDER 27            1650Free  GROV  03/10  MAIL  25:54.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE BUCHANAN 29         25Back    GROV  01/10  GROV     22.92
+JAMIE BUCHANAN 29         50Back    GROV  02/10  FRKN     54.20
+JAMIE BUCHANAN 29         25Brst    GROV  02/10  FRKN     24.19
+JAMIE BUCHANAN 29         50Brst    GROV  10/10  AVY      53.98
+JAMIE BUCHANAN 29         25Free    GROV  02/10  FRKN     16.88
+JAMIE BUCHANAN 29         50Free    GROV  10/10  AVY      37.93
+JAMIE BUCHANAN 29         500Free   GROV  10/10  AVY   10:04.31
+JAMIE BUCHANAN 29         1650Free  GROV  03/10  MAIL  34:44.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTINE O'BRIEN 29      25Back    GROV  01/10  GROV     18.27
+CHRISTINE O'BRIEN 29      50Back    GROV  02/10  CRAN     41.21
+CHRISTINE O'BRIEN 29      100Back   GROV  02/10  CRAN   1:28.33
+CHRISTINE O'BRIEN 29      25Brst    GROV  02/10  FRKN     23.35
+CHRISTINE O'BRIEN 29      50Brst    GROV  01/10  GROV     51.39
+CHRISTINE O'BRIEN 29      25Fly     GROV  10/09  ERIE     19.05
+CHRISTINE O'BRIEN 29      100IM     GROV  02/10  CRAN   1:30.48
+CHRISTINE O'BRIEN 29      200IM     GROV  01/10  GROV   3:24.70
+CHRISTINE O'BRIEN 29      25Free    GROV  02/10  CRAN     15.29
+CHRISTINE O'BRIEN 29      50Free    GROV  10/09  ERIE     33.33
+CHRISTINE O'BRIEN 29      100Free   GROV  10/09  ERIE   1:17.10
+CHRISTINE O'BRIEN 29      200Free   GROV  02/10  FRKN   2:49.74
+CHRISTINE O'BRIEN 29      500Free   GROV  01/10  GROV   8:01.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMANDA SMITH 25           200Back   GROV  10/09  ERIE   2:34.68
+AMANDA SMITH 25           100Brst   GROV  10/09  ERIE   1:18.34
+AMANDA SMITH 25           100Free   GROV  10/09  ERIE   1:02.65
+AMANDA SMITH 25           500Free   GROV  10/09  ERIE   6:18.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELISSA KRENZER 33        50Back    GROV  12/09  SEWY     37.95
+MELISSA KRENZER 33        100Back   GROV  02/10  CRAN   1:21.13
+MELISSA KRENZER 33        200Back   GROV  03/10  CORN   2:55.74
+MELISSA KRENZER 33        25Free    GROV  02/10  CRAN     14.38
+MELISSA KRENZER 33        50Free    GROV  04/10  CLAR     31.94
+MELISSA KRENZER 33        100Free   GROV  03/10  CORN   1:08.69
+MELISSA KRENZER 33        200Free   GROV  04/10  CLAR   2:30.59
+MELISSA KRENZER 33        500Free   GROV  04/10  CLAR   6:41.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LIDIA GRAY 30             25Back    GROV  10/09  ERIE     22.06
+LIDIA GRAY 30             50Brst    GROV  10/09  ERIE     52.78
+LIDIA GRAY 30             100Brst   GROV  10/09  ERIE   1:50.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HOLLY SCHUBERT 35         200Back   GROV  04/10  CLAR   2:58.34
+HOLLY SCHUBERT 35         50Brst    GROV  10/09  ERIE     37.63
+HOLLY SCHUBERT 35         100Brst   GROV  04/10  CLAR   1:24.59
+HOLLY SCHUBERT 35         200Brst   GROV  02/10  FRKN   2:56.73
+HOLLY SCHUBERT 35         25Fly     GROV  04/10  CLAR     14.97
+HOLLY SCHUBERT 35         50Fly     GROV  02/10  FRKN     33.42
+HOLLY SCHUBERT 35         200Fly    GROV  04/10  CLAR   2:56.38
+HOLLY SCHUBERT 35         200IM     GROV  10/09  ERIE   2:46.99
+HOLLY SCHUBERT 35         400IM     GROV  02/10  FRKN   5:56.99
+HOLLY SCHUBERT 35         100Free   GROV  10/09  ERIE   1:08.59
+HOLLY SCHUBERT 35         200Free   GROV  02/10  FRKN   2:35.63
+HOLLY SCHUBERT 35         500Free   GROV  10/09  ERIE   6:44.93
+HOLLY SCHUBERT 35         1000Free  GROV  04/10  CLAR  13:41.86
+HOLLY SCHUBERT 35         1650Free  GROV  03/10  MAIL  23:23.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NATASHA AQUE 47           50Back    GROV  12/09  SEWY     54.26
+NATASHA AQUE 47           100Back   GROV  12/09  SEWY   1:52.53
+NATASHA AQUE 47           200Back   GROV  09/09  BFY    4:00.26
+NATASHA AQUE 47           25Brst    GROV  04/10  CLAR     21.10
+NATASHA AQUE 47           50Brst    GROV  04/10  CLAR     45.33
+NATASHA AQUE 47           100Brst   GROV  09/09  BFY    1:39.04
+NATASHA AQUE 47           200Brst   GROV  04/10  CLAR   3:35.11
+NATASHA AQUE 47           50Fly     GROV  02/10  FRKN     51.92
+NATASHA AQUE 47           100Fly    GROV  02/10  FRKN   1:57.32
+NATASHA AQUE 47           200Fly    GROV  10/09  ERIE   4:31.25
+NATASHA AQUE 47           100IM     GROV  02/10  FRKN   1:43.01
+NATASHA AQUE 47           200IM     GROV  01/10  GROV   3:44.37
+NATASHA AQUE 47           400IM     GROV  12/09  SEWY   8:07.56
+NATASHA AQUE 47           50Free    GROV  03/10  CORN     39.58
+NATASHA AQUE 47           100Free   GROV  03/10  CORN   1:26.80
+NATASHA AQUE 47           200Free   GROV  12/09  SEWY   3:29.33
+NATASHA AQUE 47           500Free   GROV  10/09  ERIE   9:30.62
+NATASHA AQUE 47           1650Free  GROV  03/10  MAIL  34:27.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANE GREGG 48             25Back    GROV  03/10  CORN     18.16
+JANE GREGG 48             50Back    GROV  04/10  CLAR     42.55
+JANE GREGG 48             100Back   GROV  02/10  FRKN   1:30.63
+JANE GREGG 48             200Back   GROV  03/10  CORN   3:23.84
+JANE GREGG 48             25Brst    GROV  12/09  SEWY     21.92
+JANE GREGG 48             50Brst    GROV  01/10  GROV     48.07
+JANE GREGG 48             100Brst   GROV  10/09  ERIE   1:45.54
+JANE GREGG 48             25Fly     GROV  01/10  GROV     17.70
+JANE GREGG 48             100IM     GROV  02/10  FRKN   1:30.63
+JANE GREGG 48             25Free    GROV  02/10  FRKN     16.07
+JANE GREGG 48             50Free    GROV  04/10  CLAR     33.98
+JANE GREGG 48             100Free   GROV  04/10  CLAR   1:18.24
+JANE GREGG 48             200Free   GROV  12/09  SEWY   3:09.21
+JANE GREGG 48             50MBack   GROV  10/09  WRRN     46.41 SCM
+JANE GREGG 48             100MBack  GROV  10/09  WRRN   1:45.35 SCM
+JANE GREGG 48             200MBrst  GROV  10/09  WRRN   4:33.84 SCM
+JANE GREGG 48             25MFree   GROV  10/09  WRRN     17.22 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATTY BROWN 52            25Back    GROV  01/10  GROV     23.75
+PATTY BROWN 52            50Back    GROV  04/10  CLAR     53.63
+PATTY BROWN 52            100Back   GROV  04/10  CLAR   1:50.20
+PATTY BROWN 52            200Back   GROV  09/09  BFY    4:01.65
+PATTY BROWN 52            25Brst    GROV  04/10  CLAR     22.16
+PATTY BROWN 52            50Brst    GROV  10/09  ERIE     48.41
+PATTY BROWN 52            100Brst   GROV  09/09  BFY    1:45.65
+PATTY BROWN 52            50Fly     GROV  04/10  CLAR     46.26
+PATTY BROWN 52            100Fly    GROV  04/10  CLAR   1:48.71
+PATTY BROWN 52            200Fly    GROV  10/09  ERIE   4:08.37
+PATTY BROWN 52            100IM     GROV  02/10  CRAN   1:43.69
+PATTY BROWN 52            200IM     GROV  09/09  BFY    3:43.28
+PATTY BROWN 52            400IM     GROV  02/10  FRKN   8:07.05
+PATTY BROWN 52            25Free    GROV  02/10  CRAN     16.76
+PATTY BROWN 52            50Free    GROV  10/09  ERIE     38.23
+PATTY BROWN 52            100Free   GROV  09/09  BFY    1:31.56
+PATTY BROWN 52            200Free   GROV  02/10  FRKN   3:32.94
+PATTY BROWN 52            500Free   GROV  10/09  ERIE   9:17.89
+PATTY BROWN 52            1650Free  GROV  03/10  MAIL  33:19.00
+PATTY BROWN 52            50MBack   GROV  10/09  WRRN     57.81 SCM
+PATTY BROWN 52            100MBack  GROV  10/09  WRRN   2:07.92 SCM
+PATTY BROWN 52            200MBrst  GROV  10/09  WRRN   4:04.56 SCM
+PATTY BROWN 52            100MIM    GROV  10/09  WRRN   1:54.36 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANA BERNER 62           25Back    GROV  03/10  CORN     20.56
+DIANA BERNER 62           50Back    GROV  02/10  CRAN     48.77
+DIANA BERNER 62           25Brst    GROV  02/10  CRAN     21.27
+DIANA BERNER 62           50Brst    GROV  10/09  ERIE     48.20
+DIANA BERNER 62           100Brst   GROV  04/10  CLAR   1:47.59
+DIANA BERNER 62           200Brst   GROV  02/10  CRAN   3:56.50
+DIANA BERNER 62           25Free    GROV  12/09  SEWY     16.93
+DIANA BERNER 62           50Free    GROV  03/10  CORN     39.65
+DIANA BERNER 62           100Free   GROV  10/09  ERIE   1:32.69
+DIANA BERNER 62           200Free   GROV  12/09  SEWY   3:33.78
+DIANA BERNER 62           500Free   GROV  04/10  CLAR   9:24.91
+DIANA BERNER 62           1000Free  GROV  04/10  CLAR  19:18.66
+DIANA BERNER 62           1650Free  GROV  03/10  MAIL  32:25.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARYLEE MEDVE 74          25Back    GROV  04/10  CLAR     26.02
+MARYLEE MEDVE 74          200Back   GROV  01/10  GROV   4:16.06
+MARYLEE MEDVE 74          50Brst    GROV  10/09  ERIE   1:03.34
+MARYLEE MEDVE 74          100Brst   GROV  10/09  ERIE   2:28.67
+MARYLEE MEDVE 74          25Fly     GROV  04/10  CLAR     32.25
+MARYLEE MEDVE 74          50Free    GROV  04/10  CLAR     51.30
+MARYLEE MEDVE 74          100Free   GROV  01/10  GROV   1:50.85
+MARYLEE MEDVE 74          1650Free  GROV  03/10  MAIL  37:41.00
+MARYLEE MEDVE 74          100MBack  GROV  10/09  WRRN   2:17.00 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM LAWTON 23             200Back   GROV  10/09  ERIE   2:36.17
+TOM LAWTON 23             100Fly    GROV  12/09  SEWY   1:16.31
+TOM LAWTON 23             100IM     GROV  12/09  SEWY   1:09.51
+TOM LAWTON 23             200IM     GROV  01/10  GROV   2:32.29
+TOM LAWTON 23             400IM     GROV  02/10  FRKN   5:42.26
+TOM LAWTON 23             25Free    GROV  02/10  FRKN     11.62
+TOM LAWTON 23             50Free    GROV  01/10  GROV     26.60
+TOM LAWTON 23             100Free   GROV  01/10  GROV     59.94
+TOM LAWTON 23             200Free   GROV  02/10  FRKN   2:11.28
+TOM LAWTON 23             500Free   GROV  01/10  GROV   6:20.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIMMY HOLL 24             25Back    GROV  01/10  GROV     12.75
+JIMMY HOLL 24             25Fly     GROV  01/10  GROV     10.89
+JIMMY HOLL 24             50Free    GROV  01/10  GROV     23.21
+JIMMY HOLL 24             100Free   GROV  01/10  GROV     52.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY KRENZER 34           50Brst    GROV  04/10  CLAR     37.22
+GARY KRENZER 34           100Brst   GROV  04/10  CLAR   1:21.84
+GARY KRENZER 34           50Fly     GROV  02/10  CRAN     30.19
+GARY KRENZER 34           100Fly    GROV  12/09  SEWY   1:08.88
+GARY KRENZER 34           100IM     GROV  02/10  CRAN   1:12.36
+GARY KRENZER 34           50Free    GROV  09/09  BFY      27.67
+GARY KRENZER 34           100Free   GROV  04/10  CLAR     59.48
+GARY KRENZER 34           200Free   GROV  04/10  CLAR   2:17.36
+GARY KRENZER 34           500Free   GROV  03/10  CORN   6:23.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL STITH 37          25Brst    GROV  04/10  CLAR     15.92
+MICHAEL STITH 37          50Brst    GROV  04/10  CLAR     36.35
+MICHAEL STITH 37          100Brst   GROV  09/09  BFY    1:24.95
+MICHAEL STITH 37          25Fly     GROV  04/10  CLAR     13.68
+MICHAEL STITH 37          50Fly     GROV  04/10  CLAR     31.27
+MICHAEL STITH 37          100Fly    GROV  12/09  SEWY   1:19.07
+MICHAEL STITH 37          25Free    GROV  04/10  CLAR     12.87
+MICHAEL STITH 37          50Free    GROV  10/09  ERIE     28.03
+MICHAEL STITH 37          100Free   GROV  10/09  ERIE   1:06.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE GARROW 50          25Back    GROV  11/09  GRBG     19.35
+GEORGE GARROW 50          50Back    GROV  02/10  FRKN     43.70
+GEORGE GARROW 50          25Brst    GROV  04/10  CLAR     18.27
+GEORGE GARROW 50          50Brst    GROV  04/10  CLAR     42.16
+GEORGE GARROW 50          25Fly     GROV  04/10  CLAR     14.96
+GEORGE GARROW 50          25Free    GROV  04/10  CLAR     13.21
+GEORGE GARROW 50          50Free    GROV  04/10  CLAR     29.67
+GEORGE GARROW 50          100Free   GROV  10/09  ERIE   1:07.62
+GEORGE GARROW 50          200Free   GROV  04/10  CLAR   2:31.69
+GEORGE GARROW 50          500Free   GROV  09/09  BFY    7:03.26
+GEORGE GARROW 50          50MBack   GROV  10/09  WRRN     48.35 SCM
+GEORGE GARROW 50          25MBrst   GROV  10/09  WRRN     21.22 SCM
+GEORGE GARROW 50          25MFree   GROV  10/09  WRRN     14.81 SCM
+GEORGE GARROW 50          200MFree  GROV  10/09  WRRN   2:52.27 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CARL WALTER 50            25Brst    GROV  04/10  CLAR     16.14
+CARL WALTER 50            50Brst    GROV  04/10  CLAR     36.48
+CARL WALTER 50            100Brst   GROV  04/10  CLAR   1:21.30
+CARL WALTER 50            200Brst   GROV  04/10  CLAR   3:06.91
+CARL WALTER 50            25Fly     GROV  04/10  CLAR     17.17
+CARL WALTER 50            100IM     GROV  04/10  CLAR   1:24.03
+CARL WALTER 50            400IM     GROV  04/10  CLAR   7:26.78
+CARL WALTER 50            1650Free  GROV  03/10  MAIL  30:10.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RONALD TURNEY 53          25Back    GROV  03/10  CORN     15.61
+RONALD TURNEY 53          50Back    GROV  12/09  SEWY     34.01
+RONALD TURNEY 53          100Back   GROV  12/09  SEWY   1:14.88
+RONALD TURNEY 53          200Back   GROV  09/09  BFY    2:45.31
+RONALD TURNEY 53          50Brst    GROV  10/09  ERIE     35.08
+RONALD TURNEY 53          100Brst   GROV  09/09  BFY    1:18.73
+RONALD TURNEY 53          200Fly    GROV  10/09  ERIE   2:55.02
+RONALD TURNEY 53          100IM     GROV  12/09  SEWY   1:09.02
+RONALD TURNEY 53          200IM     GROV  04/10  CLAR   2:34.40
+RONALD TURNEY 53          400IM     GROV  12/09  SEWY   5:34.42
+RONALD TURNEY 53          50Free    GROV  10/09  ERIE     26.02
+RONALD TURNEY 53          100Free   GROV  03/10  CORN     58.66
+RONALD TURNEY 53          500Free   GROV  04/10  CLAR   6:24.47
+RONALD TURNEY 53          1000Free  GROV  04/10  CLAR  13:34.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID ROTTHOFF 58         25Brst    GROV  04/10  CLAR     15.25
+DAVID ROTTHOFF 58         50Brst    GROV  10/09  ERIE     33.62
+DAVID ROTTHOFF 58         100Brst   GROV  01/10  GROV   1:18.97
+DAVID ROTTHOFF 58         200Brst   GROV  04/10  CLAR   3:24.43
+DAVID ROTTHOFF 58         25Fly     GROV  01/10  GROV     13.98
+DAVID ROTTHOFF 58         25Free    GROV  04/10  CLAR     13.11
+DAVID ROTTHOFF 58         50Free    GROV  10/09  ERIE     28.02
+DAVID ROTTHOFF 58         100Free   GROV  10/09  ERIE   1:08.06
+DAVID ROTTHOFF 58         1650Free  GROV  03/10  MAIL  23:57.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WAYNE BISSELL 60          100Back   GROV  12/09  SEWY   1:13.53
+WAYNE BISSELL 60          200Back   GROV  10/09  ERIE   2:43.12
+WAYNE BISSELL 60          100Free   GROV  10/09  ERIE   1:00.99
+WAYNE BISSELL 60          200Free   GROV  12/09  SEWY   2:16.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM STITH 64              25Back    GROV  01/10  GROV     21.58
+TIM STITH 64              50Back    GROV  12/09  SEWY     47.91
+TIM STITH 64              100Back   GROV  04/10  CLAR   1:34.07
+TIM STITH 64              200Back   GROV  04/10  CLAR   3:18.85
+TIM STITH 64              25Brst    GROV  02/10  CRAN     20.57
+TIM STITH 64              50Brst    GROV  03/10  CORN     49.00
+TIM STITH 64              100Brst   GROV  03/10  CORN   1:48.67
+TIM STITH 64              200Brst   GROV  12/09  SEWY   4:01.40
+TIM STITH 64              25Fly     GROV  10/10  AVY      18.42
+TIM STITH 64              50Fly     GROV  02/10  FRKN     43.72
+TIM STITH 64              100Fly    GROV  12/09  SEWY   1:47.40
+TIM STITH 64              200Fly    GROV  10/09  ERIE   4:10.47
+TIM STITH 64              100IM     GROV  02/10  FRKN   1:34.67
+TIM STITH 64              200IM     GROV  04/10  CLAR   3:16.39
+TIM STITH 64              400IM     GROV  04/10  CLAR   7:05.40
+TIM STITH 64              25Free    GROV  02/10  CRAN     16.69
+TIM STITH 64              50Free    GROV  11/09  GRBG     38.05
+TIM STITH 64              100Free   GROV  03/10  CORN   1:19.27
+TIM STITH 64              200Free   GROV  04/10  CLAR   2:50.18
+TIM STITH 64              500Free   GROV  03/10  CORN   7:18.17
+TIM STITH 64              1000Free  GROV  04/10  CLAR  15:29.60
+TIM STITH 64              1650Free  GROV  03/10  MAIL  25:39.83

@@ -1,0 +1,91 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RACHEL LABOWSKI 20        25Back    CORY  02/17  FRAN     18.44
+RACHEL LABOWSKI 20        50Back    CORY  04/17  SPIR     36.56
+RACHEL LABOWSKI 20        100Back   CORY  04/17  SPIR   1:19.93
+RACHEL LABOWSKI 20        200Back   CORY  10/16  EDIN   3:08.07
+RACHEL LABOWSKI 20        50Brst    CORY  04/17  SPIR     40.53
+RACHEL LABOWSKI 20        100Brst   CORY  04/17  SPIR   1:27.00
+RACHEL LABOWSKI 20        50Fly     CORY  04/17  SPIR     34.07
+RACHEL LABOWSKI 20        100IM     CORY  03/17  OILC   1:17.03
+RACHEL LABOWSKI 20        200IM     CORY  10/16  EDIN   2:53.05
+RACHEL LABOWSKI 20        50Free    CORY  04/17  SPIR     30.79
+RACHEL LABOWSKI 20        100Free   CORY  04/17  SPIR   1:07.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIELLE HARTMAN 33       50Back    CORY  01/17  GROV     38.14
+DANIELLE HARTMAN 33       100IM     CORY  03/17  OILC   1:20.84
+DANIELLE HARTMAN 33       25Free    CORY  01/17  GROV     14.91
+DANIELLE HARTMAN 33       50Free    CORY  02/17  FRAN     32.48
+DANIELLE HARTMAN 33       100Free   CORY  02/17  FRAN   1:10.42
+DANIELLE HARTMAN 33       500Free   CORY  02/17  FRAN   7:22.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUSTIN AMY 34             25Back    CORY  04/17  SPIR     18.29
+JUSTIN AMY 34             25Brst    CORY  01/17  GROV     19.75
+JUSTIN AMY 34             25Fly     CORY  04/17  SPIR     16.54
+JUSTIN AMY 34             25Free    CORY  03/17  OILC     12.84
+JUSTIN AMY 34             50Free    CORY  02/17  FRAN     30.43
+JUSTIN AMY 34             100Free   CORY  02/17  FRAN   1:19.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG GEROULD 31           50Back    CORY  01/17  GROV     31.66
+DOUG GEROULD 31           25Brst    CORY  01/17  GROV     13.85
+DOUG GEROULD 31           50Brst    CORY  02/17  FRAN     31.43
+DOUG GEROULD 31           100Brst   CORY  02/17  FRAN   1:09.85
+DOUG GEROULD 31           200Brst   CORY  01/17  GROV   2:38.88
+DOUG GEROULD 31           25Fly     CORY  02/17  CRAN     12.79
+DOUG GEROULD 31           50Fly     CORY  01/17  GROV     29.56
+DOUG GEROULD 31           200IM     CORY  02/17  FRAN   2:51.07
+DOUG GEROULD 31           50Free    CORY  02/17  FRAN     26.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KURTIS AMY 31             25Back    CORY  04/17  SPIR     16.22
+KURTIS AMY 31             25Brst    CORY  01/17  GROV     18.76
+KURTIS AMY 31             25Fly     CORY  04/17  SPIR     16.87
+KURTIS AMY 31             25Free    CORY  04/17  SPIR     12.30
+KURTIS AMY 31             50Free    CORY  04/17  SPIR     28.40
+KURTIS AMY 31             100Free   CORY  04/17  SPIR   1:07.15
+KURTIS AMY 31             200Free   CORY  04/17  SPIR   2:47.44
+KURTIS AMY 31             500Free   CORY  02/17  FRAN   8:13.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JT COLWELL 40             50Back    CORY  01/17  GROV     45.73
+JT COLWELL 40             50Brst    CORY  04/17  SPIR     39.33
+JT COLWELL 40             50Fly     CORY  04/17  SPIR     37.17
+JT COLWELL 40             100IM     CORY  04/17  SPIR   1:22.27
+JT COLWELL 40             50Free    CORY  02/17  CRAN     29.50
+JT COLWELL 40             100Free   CORY  02/17  CRAN   1:08.16
+JT COLWELL 40             200Free   CORY  01/17  GROV   2:36.31
+JT COLWELL 40             500Free   CORY  02/17  CRAN   7:14.88
+JT COLWELL 40             1650Free  CORY  03/17  MAIL  25:15.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 46         50Back    CORY  04/17  SPIR     32.18
+LARRY LABOWSKI 46         100Back   CORY  04/17  SPIR   1:13.37
+LARRY LABOWSKI 46         200Back   CORY  10/16  EDIN   2:56.46
+LARRY LABOWSKI 46         50Brst    CORY  02/17  FRAN     37.18
+LARRY LABOWSKI 46         100Brst   CORY  10/16  EDIN   1:27.44
+LARRY LABOWSKI 46         200Brst   CORY  01/17  GROV   3:08.43
+LARRY LABOWSKI 46         50Fly     CORY  04/17  SPIR     29.86
+LARRY LABOWSKI 46         100Fly    CORY  01/17  GROV   1:21.78
+LARRY LABOWSKI 46         200Fly    CORY  02/17  FRAN   3:12.33
+LARRY LABOWSKI 46         100IM     CORY  04/17  SPIR   1:10.45
+LARRY LABOWSKI 46         200IM     CORY  04/17  SPIR   2:43.20
+LARRY LABOWSKI 46         400IM     CORY  03/17  OILC   6:15.72
+LARRY LABOWSKI 46         50Free    CORY  04/17  SPIR     26.94
+LARRY LABOWSKI 46         100Free   CORY  04/17  SPIR   1:01.69
+LARRY LABOWSKI 46         200Free   CORY  01/17  GROV   2:38.48
+LARRY LABOWSKI 46         500Free   CORY  02/17  FRAN   7:46.08
+LARRY LABOWSKI 46         1650Free  CORY  03/17  MAIL  29:20.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 70          50Brst    CORY  02/17  FRAN     52.40

@@ -1,0 +1,311 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTIN OWENS 24          25Back    ERIE  02/19  FRNK     18.53
+KRISTIN OWENS 24          25Brst    ERIE  11/18  EDIN     18.81
+KRISTIN OWENS 24          50Brst    ERIE  10/18  OCY      40.50
+KRISTIN OWENS 24          100Brst   ERIE  02/19  FRNK   1:28.05
+KRISTIN OWENS 24          25Fly     ERIE  10/18  OCY      15.06
+KRISTIN OWENS 24          100Fly    ERIE  11/18  EDIN   1:24.85
+KRISTIN OWENS 24          200Fly    ERIE  10/18  CRAN   3:00.90
+KRISTIN OWENS 24          100IM     ERIE  01/19  GROV   1:28.71
+KRISTIN OWENS 24          200IM     ERIE  10/18  OCY    2:52.83
+KRISTIN OWENS 24          400IM     ERIE  11/18  EDIN   6:12.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANA MILLER 24            50Fly     ERIE  01/19  GROV     32.23
+DANA MILLER 24            100IM     ERIE  01/19  GROV   1:11.86
+DANA MILLER 24            200IM     ERIE  02/19  FRNK   2:47.23
+DANA MILLER 24            25Free    ERIE  01/19  GROV     12.55
+DANA MILLER 24            50Free    ERIE  02/19  FRNK     28.84
+DANA MILLER 24            100Free   ERIE  02/19  FRNK   1:03.43
+DANA MILLER 24            200Free   ERIE  01/19  GROV   2:13.46
+DANA MILLER 24            500Free   ERIE  02/19  FRNK   6:31.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BREANNE HILLEN 39         50Back    ERIE  11/18  EDIN     41.75
+BREANNE HILLEN 39         25Brst    ERIE  11/18  EDIN     19.87
+BREANNE HILLEN 39         50Fly     ERIE  11/18  EDIN     38.81
+BREANNE HILLEN 39         100IM     ERIE  11/18  EDIN   1:26.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CARRIE SWAIN 38           50Back    ERIE  11/18  EDIN     33.75
+CARRIE SWAIN 38           100Back   ERIE  04/19  SPIR   1:14.59
+CARRIE SWAIN 38           25Brst    ERIE  01/19  GROV     18.07
+CARRIE SWAIN 38           100Brst   ERIE  02/19  FRNK   1:31.77
+CARRIE SWAIN 38           50Fly     ERIE  01/19  GROV     33.26
+CARRIE SWAIN 38           100Fly    ERIE  04/19  SPIR   1:22.18
+CARRIE SWAIN 38           100IM     ERIE  04/19  SPIR   1:13.75
+CARRIE SWAIN 38           200IM     ERIE  02/19  FRNK   2:55.97
+CARRIE SWAIN 38           25Free    ERIE  01/19  GROV     13.56
+CARRIE SWAIN 38           50Free    ERIE  02/19  FRNK     30.68
+CARRIE SWAIN 38           100Free   ERIE  02/19  FRNK   1:07.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY CRONK 44              25Back    ERIE  12/18  SEWY     21.04
+AMY CRONK 44              50Back    ERIE  01/19  GROV     42.10
+AMY CRONK 44              100Back   ERIE  11/18  EDIN   1:29.24
+AMY CRONK 44              50Brst    ERIE  10/18  OCY      46.88
+AMY CRONK 44              100Brst   ERIE  04/19  SPIR   1:42.64
+AMY CRONK 44              25Fly     ERIE  10/18  OCY      19.46
+AMY CRONK 44              100IM     ERIE  01/19  GROV   1:33.62
+AMY CRONK 44              25Free    ERIE  11/18  EDIN     17.36
+AMY CRONK 44              50Free    ERIE  12/18  SEWY     36.06
+AMY CRONK 44              100Free   ERIE  02/19  FRNK   1:19.96
+AMY CRONK 44              200Free   ERIE  11/18  EDIN   2:56.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEANINE TIMON 49          50Back    ERIE  01/19  GROV     50.64
+JEANINE TIMON 49          100Back   ERIE  09/18  BFY    1:53.00
+JEANINE TIMON 49          200Back   ERIE  10/18  OCY    4:07.40
+JEANINE TIMON 49          25Brst    ERIE  01/19  GROV     23.07
+JEANINE TIMON 49          50Brst    ERIE  10/18  OCY      50.81
+JEANINE TIMON 49          100Brst   ERIE  10/18  CRAN   1:50.84
+JEANINE TIMON 49          200Brst   ERIE  09/18  BFY    4:03.47
+JEANINE TIMON 49          50Fly     ERIE  11/18  GRBG     51.89
+JEANINE TIMON 49          100Fly    ERIE  11/18  GRBG   2:01.15
+JEANINE TIMON 49          200Fly    ERIE  10/18  CRAN   5:08.88
+JEANINE TIMON 49          100IM     ERIE  01/19  GROV   1:42.85
+JEANINE TIMON 49          200IM     ERIE  10/18  OCY    3:48.68
+JEANINE TIMON 49          400IM     ERIE  11/18  GRBG   8:27.44
+JEANINE TIMON 49          25Free    ERIE  01/19  GROV     16.28
+JEANINE TIMON 49          50Free    ERIE  10/18  CRAN     37.87
+JEANINE TIMON 49          100Free   ERIE  10/18  CRAN   1:22.54
+JEANINE TIMON 49          200Free   ERIE  09/18  BFY    3:04.53
+JEANINE TIMON 49          500Free   ERIE  10/18  OCY    8:21.23
+JEANINE TIMON 49          1650Free  ERIE  03/19  MAIL  32:22.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TRISHA SCHREIBER 45       50Back    ERIE  01/19  GROV     50.03
+TRISHA SCHREIBER 45       100Back   ERIE  11/18  EDIN   1:47.40
+TRISHA SCHREIBER 45       25Brst    ERIE  01/19  GROV     23.01
+TRISHA SCHREIBER 45       50Brst    ERIE  02/19  FRNK     48.06
+TRISHA SCHREIBER 45       200Brst   ERIE  04/19  SPIR   3:44.71
+TRISHA SCHREIBER 45       25Fly     ERIE  02/19  FRNK     23.47
+TRISHA SCHREIBER 45       100IM     ERIE  11/18  EDIN   1:46.76
+TRISHA SCHREIBER 45       200IM     ERIE  02/19  FRNK   3:40.50
+TRISHA SCHREIBER 45       400IM     ERIE  04/19  SPIR   7:17.05
+TRISHA SCHREIBER 45       25Free    ERIE  11/18  EDIN     17.37
+TRISHA SCHREIBER 45       200Free   ERIE  04/19  SPIR   3:02.16
+TRISHA SCHREIBER 45       500Free   ERIE  02/19  FRNK   7:56.26
+TRISHA SCHREIBER 45       1000Free  ERIE  04/19  SPIR  16:39.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TANIA BOGATOVA 45         25Back    ERIE  12/18  SEWY     18.57
+TANIA BOGATOVA 45         50Back    ERIE  11/18  EDIN     41.42
+TANIA BOGATOVA 45         100Back   ERIE  09/18  BFY    1:36.78
+TANIA BOGATOVA 45         200Back   ERIE  10/18  OCY    3:32.18
+TANIA BOGATOVA 45         50Brst    ERIE  02/19  FRNK     48.60
+TANIA BOGATOVA 45         100Brst   ERIE  12/18  SEWY   1:47.37
+TANIA BOGATOVA 45         200Brst   ERIE  09/18  BFY    4:09.35
+TANIA BOGATOVA 45         50Fly     ERIE  11/18  EDIN     43.30
+TANIA BOGATOVA 45         100Fly    ERIE  11/18  EDIN   1:44.04
+TANIA BOGATOVA 45         200Fly    ERIE  10/18  CRAN   3:54.00
+TANIA BOGATOVA 45         100IM     ERIE  09/18  BFY    1:37.81
+TANIA BOGATOVA 45         200IM     ERIE  10/18  OCY    3:34.05
+TANIA BOGATOVA 45         400IM     ERIE  11/18  EDIN   8:05.76
+TANIA BOGATOVA 45         50Free    ERIE  10/18  CRAN     33.96
+TANIA BOGATOVA 45         100Free   ERIE  10/18  CRAN   1:17.21
+TANIA BOGATOVA 45         200Free   ERIE  09/18  BFY    3:17.07
+TANIA BOGATOVA 45         500Free   ERIE  10/18  OCY    8:35.69
+TANIA BOGATOVA 45         1650Free  ERIE  03/19  MAIL  29:26.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TINA FUHRMAN 50           25Back    ERIE  02/19  FRNK     17.25
+TINA FUHRMAN 50           50Back    ERIE  11/18  EDIN     36.65
+TINA FUHRMAN 50           100Back   ERIE  11/18  EDIN   1:21.43
+TINA FUHRMAN 50           25Brst    ERIE  01/19  GROV     18.41
+TINA FUHRMAN 50           50Fly     ERIE  01/19  GROV     40.20
+TINA FUHRMAN 50           100IM     ERIE  01/19  GROV   1:22.85
+TINA FUHRMAN 50           200IM     ERIE  02/19  FRNK   3:06.44
+TINA FUHRMAN 50           25Free    ERIE  01/19  GROV     13.95
+TINA FUHRMAN 50           50Free    ERIE  02/19  FRNK     30.93
+TINA FUHRMAN 50           100Free   ERIE  02/19  FRNK   1:10.51
+TINA FUHRMAN 50           200Free   ERIE  11/18  EDIN   2:43.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE OWENS 55            25Back    ERIE  10/18  CRAN     21.59
+JULIE OWENS 55            50Back    ERIE  11/18  EDIN     59.36
+JULIE OWENS 55            100Back   ERIE  01/19  GROV   1:45.00
+JULIE OWENS 55            200Back   ERIE  10/18  CRAN   3:55.21
+JULIE OWENS 55            50Brst    ERIE  10/18  OCY      54.51
+JULIE OWENS 55            100Brst   ERIE  10/18  CRAN   1:56.28
+JULIE OWENS 55            25Fly     ERIE  10/18  OCY      18.96
+JULIE OWENS 55            50Fly     ERIE  04/19  SPIR     42.89
+JULIE OWENS 55            100Fly    ERIE  04/19  SPIR   1:51.18
+JULIE OWENS 55            200Fly    ERIE  02/19  FRNK   4:08.68
+JULIE OWENS 55            100IM     ERIE  01/19  GROV   1:39.64
+JULIE OWENS 55            200IM     ERIE  04/19  SPIR   3:41.61
+JULIE OWENS 55            400IM     ERIE  04/19  SPIR   7:54.17
+JULIE OWENS 55            50Free    ERIE  04/19  SPIR     35.93
+JULIE OWENS 55            100Free   ERIE  02/19  FRNK   1:21.52
+JULIE OWENS 55            1000Free  ERIE  04/19  SPIR  17:18.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELAINE ROHRBACH 57        50Back    ERIE  04/19  SPIR     50.45
+ELAINE ROHRBACH 57        100Back   ERIE  09/18  BFY    1:52.03
+ELAINE ROHRBACH 57        200Back   ERIE  10/18  OCY    3:57.83
+ELAINE ROHRBACH 57        25Brst    ERIE  04/19  SPIR     23.08
+ELAINE ROHRBACH 57        50Brst    ERIE  10/18  OCY      53.39
+ELAINE ROHRBACH 57        100Brst   ERIE  10/18  CRAN   1:54.75
+ELAINE ROHRBACH 57        200Brst   ERIE  09/18  BFY    4:11.84
+ELAINE ROHRBACH 57        50Fly     ERIE  04/19  SPIR     56.26
+ELAINE ROHRBACH 57        100Fly    ERIE  11/18  EDIN   2:12.32
+ELAINE ROHRBACH 57        200Fly    ERIE  10/18  CRAN   4:39.94
+ELAINE ROHRBACH 57        100IM     ERIE  04/19  SPIR   1:46.12
+ELAINE ROHRBACH 57        200IM     ERIE  10/18  OCY    3:55.87
+ELAINE ROHRBACH 57        400IM     ERIE  04/19  SPIR   8:00.88
+ELAINE ROHRBACH 57        25Free    ERIE  04/19  SPIR     19.33
+ELAINE ROHRBACH 57        50Free    ERIE  10/18  CRAN     39.31
+ELAINE ROHRBACH 57        100Free   ERIE  10/18  CRAN   1:32.82
+ELAINE ROHRBACH 57        200Free   ERIE  11/18  EDIN   3:20.17
+ELAINE ROHRBACH 57        500Free   ERIE  10/18  OCY    8:59.88
+ELAINE ROHRBACH 57        1650Free  ERIE  03/19  MAIL  31:50.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LORETTA NELSON 59         50Back    ERIE  11/18  EDIN     43.35
+LORETTA NELSON 59         100Back   ERIE  01/19  GROV   1:34.62
+LORETTA NELSON 59         200Back   ERIE  10/18  OCY    3:28.02
+LORETTA NELSON 59         50Brst    ERIE  10/18  OCY      47.40
+LORETTA NELSON 59         100Brst   ERIE  10/18  CRAN   1:43.46
+LORETTA NELSON 59         200Brst   ERIE  01/19  GROV   3:46.78
+LORETTA NELSON 59         50Fly     ERIE  01/19  GROV     41.09
+LORETTA NELSON 59         100Fly    ERIE  11/18  EDIN   1:44.32
+LORETTA NELSON 59         200Fly    ERIE  10/18  CRAN   3:44.72
+LORETTA NELSON 59         100IM     ERIE  01/19  GROV   1:32.24
+LORETTA NELSON 59         200IM     ERIE  10/18  OCY    3:21.53
+LORETTA NELSON 59         400IM     ERIE  11/18  EDIN   7:11.52
+LORETTA NELSON 59         50Free    ERIE  10/18  CRAN     32.40
+LORETTA NELSON 59         100Free   ERIE  10/18  CRAN   1:14.68
+LORETTA NELSON 59         200Free   ERIE  11/18  EDIN   2:47.11
+LORETTA NELSON 59         500Free   ERIE  10/18  OCY    7:53.07
+LORETTA NELSON 59         1650Free  ERIE  03/19  MAIL  29:46.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LIBBY KELLY 60            50Back    ERIE  03/19  FRAN     48.50
+LIBBY KELLY 60            100Back   ERIE  03/19  FRAN   1:48.39
+LIBBY KELLY 60            200Back   ERIE  02/19  FRNK   3:46.32
+LIBBY KELLY 60            50Brst    ERIE  02/19  FRNK     51.48
+LIBBY KELLY 60            100Brst   ERIE  10/18  CRAN   1:48.42
+LIBBY KELLY 60            200Brst   ERIE  11/18  EDIN   3:50.82
+LIBBY KELLY 60            50Fly     ERIE  03/19  FRAN     47.79
+LIBBY KELLY 60            100Fly    ERIE  11/18  EDIN   1:52.52
+LIBBY KELLY 60            200Fly    ERIE  10/18  CRAN   4:00.69
+LIBBY KELLY 60            100IM     ERIE  03/19  FRAN   1:37.86
+LIBBY KELLY 60            200IM     ERIE  02/19  FRNK   3:38.68
+LIBBY KELLY 60            400IM     ERIE  11/18  EDIN   7:35.36
+LIBBY KELLY 60            50Free    ERIE  10/18  CRAN     35.64
+LIBBY KELLY 60            100Free   ERIE  10/18  CRAN   1:20.42
+LIBBY KELLY 60            200Free   ERIE  11/18  EDIN   2:59.27
+LIBBY KELLY 60            500Free   ERIE  02/19  FRNK   8:13.95
+LIBBY KELLY 60            1650Free  ERIE  03/19  MAIL  33:58.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHY SCHRECKENGOST 70    50Back    ERIE  04/19  SPIR     50.57
+KATHY SCHRECKENGOST 70    100Back   ERIE  09/18  BFY    1:53.50
+KATHY SCHRECKENGOST 70    200Back   ERIE  10/18  CRAN   4:18.81
+KATHY SCHRECKENGOST 70    25Brst    ERIE  04/19  SPIR     24.54
+KATHY SCHRECKENGOST 70    50Brst    ERIE  02/19  AVY    1:00.17
+KATHY SCHRECKENGOST 70    100Brst   ERIE  10/18  CRAN   2:09.41
+KATHY SCHRECKENGOST 70    200Brst   ERIE  11/18  GRBG   4:43.84
+KATHY SCHRECKENGOST 70    25Fly     ERIE  02/19  AVY      25.04
+KATHY SCHRECKENGOST 70    50Fly     ERIE  04/19  SPIR     56.73
+KATHY SCHRECKENGOST 70    100Fly    ERIE  09/18  BFY    2:11.47
+KATHY SCHRECKENGOST 70    100IM     ERIE  04/19  SPIR   1:53.87
+KATHY SCHRECKENGOST 70    400IM     ERIE  11/18  GRBG   9:25.64
+KATHY SCHRECKENGOST 70    25Free    ERIE  04/19  SPIR     18.70
+KATHY SCHRECKENGOST 70    50Free    ERIE  10/18  CRAN     42.28
+KATHY SCHRECKENGOST 70    100Free   ERIE  10/18  CRAN   1:37.74
+KATHY SCHRECKENGOST 70    200Free   ERIE  04/19  SPIR   3:45.45
+KATHY SCHRECKENGOST 70    1000Free  ERIE  04/19  SPIR  20:41.32
+KATHY SCHRECKENGOST 70    1650Free  ERIE  03/19  MAIL  35:31.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROLYN RUTH 77           50Back    ERIE  04/19  SPIR   1:12.97
+CAROLYN RUTH 77           100Back   ERIE  11/18  EDIN   2:48.25
+CAROLYN RUTH 77           200Back   ERIE  02/19  FRNK   6:01.01
+CAROLYN RUTH 77           25Brst    ERIE  11/18  EDIN     42.51
+CAROLYN RUTH 77           50Brst    ERIE  10/18  OCY    1:33.09
+CAROLYN RUTH 77           100Brst   ERIE  02/19  FRNK   3:22.81
+CAROLYN RUTH 77           200Brst   ERIE  01/19  GROV   7:13.22
+CAROLYN RUTH 77           25Fly     ERIE  10/18  OCY      50.22
+CAROLYN RUTH 77           100IM     ERIE  11/18  EDIN   3:25.05
+CAROLYN RUTH 77           25Free    ERIE  01/19  GROV     38.56
+CAROLYN RUTH 77           100Free   ERIE  02/19  FRNK   2:55.56
+CAROLYN RUTH 77           200Free   ERIE  01/19  GROV   6:39.64
+CAROLYN RUTH 77           500Free   ERIE  04/19  SPIR  14:25.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELAINE KUZMA 81           25Back    ERIE  04/19  SPIR     37.03
+ELAINE KUZMA 81           50Back    ERIE  04/19  SPIR   1:10.32
+ELAINE KUZMA 81           100Back   ERIE  04/19  SPIR   2:53.39
+ELAINE KUZMA 81           200Back   ERIE  10/18  CRAN   6:37.32
+ELAINE KUZMA 81           50Brst    ERIE  10/18  OCY    1:59.81
+ELAINE KUZMA 81           100Brst   ERIE  10/18  CRAN   4:04.55
+ELAINE KUZMA 81           200Brst   ERIE  01/19  GROV   8:42.78
+ELAINE KUZMA 81           25Fly     ERIE  10/18  OCY      57.88
+ELAINE KUZMA 81           50Fly     ERIE  01/19  GROV   2:12.37
+ELAINE KUZMA 81           100Fly    ERIE  11/18  EDIN   4:53.21
+ELAINE KUZMA 81           200Fly    ERIE  10/18  CRAN   9:56.56
+ELAINE KUZMA 81           100IM     ERIE  04/19  SPIR   3:28.39
+ELAINE KUZMA 81           200IM     ERIE  10/18  OCY    7:52.26
+ELAINE KUZMA 81           400IM     ERIE  11/18  EDIN  15:46.60
+ELAINE KUZMA 81           25Free    ERIE  04/19  SPIR     32.19
+ELAINE KUZMA 81           50Free    ERIE  04/19  SPIR   1:11.41
+ELAINE KUZMA 81           100Free   ERIE  04/19  SPIR   2:30.89
+ELAINE KUZMA 81           200Free   ERIE  11/18  EDIN   5:54.20
+ELAINE KUZMA 81           500Free   ERIE  10/18  OCY   16:06.57
+ELAINE KUZMA 81           1650Free  ERIE  03/19  MAIL  48:21.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE DRUSHEL 56         25Back    ERIE  02/19  AVY      15.10
+GEORGE DRUSHEL 56         25Fly     ERIE  02/19  AVY      14.02
+GEORGE DRUSHEL 56         50Free    ERIE  02/19  AVY      26.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM MEYER 60              50Fly     ERIE  01/19  GROV     56.97
+TIM MEYER 60              100IM     ERIE  01/19  GROV   1:54.33
+TIM MEYER 60              25Free    ERIE  03/19  FRAN     17.10
+TIM MEYER 60              200Free   ERIE  03/19  FRAN   3:34.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHARLIE DAILEY 61         25Back    ERIE  02/19  FRNK     15.01
+CHARLIE DAILEY 61         50Back    ERIE  03/19  FRAN     32.27
+CHARLIE DAILEY 61         25Brst    ERIE  03/19  FRAN     15.69
+CHARLIE DAILEY 61         50Brst    ERIE  02/19  AVY      36.14
+CHARLIE DAILEY 61         25Fly     ERIE  02/19  AVY      14.38
+CHARLIE DAILEY 61         50Fly     ERIE  03/19  FRAN     35.22
+CHARLIE DAILEY 61         25Free    ERIE  04/19  SPIR     12.39
+CHARLIE DAILEY 61         50Free    ERIE  02/19  AVY      26.26
+CHARLIE DAILEY 61         100Free   ERIE  02/19  FRNK   1:01.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK KUZMA 86            25Back    ERIE  04/19  SPIR     33.40
+FRANK KUZMA 86            50Back    ERIE  04/19  SPIR   1:19.01
+FRANK KUZMA 86            100Back   ERIE  04/19  SPIR   2:58.11
+FRANK KUZMA 86            25Brst    ERIE  04/19  SPIR     50.20
+FRANK KUZMA 86            50Brst    ERIE  04/19  SPIR   1:38.93
+FRANK KUZMA 86            100Brst   ERIE  02/19  FRNK   3:38.36
+FRANK KUZMA 86            100IM     ERIE  01/19  GROV   3:42.55
+FRANK KUZMA 86            25Free    ERIE  04/19  SPIR     30.15
+FRANK KUZMA 86            50Free    ERIE  04/19  SPIR   1:07.34
+FRANK KUZMA 86            100Free   ERIE  10/18  CRAN   3:44.33

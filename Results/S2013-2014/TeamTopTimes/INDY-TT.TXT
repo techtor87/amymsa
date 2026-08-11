@@ -1,0 +1,107 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACKIE HYNSON 23          100Back   INDY  10/13  INDY   1:01.09
+JACKIE HYNSON 23          50Fly     INDY  10/13  INDY     27.10
+JACKIE HYNSON 23          100Fly    INDY  10/13  INDY   1:11.41
+JACKIE HYNSON 23          100IM     INDY  10/13  INDY   1:02.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+OWEN EDWARDS 22           50Back    INDY  10/13  INDY     33.41
+OWEN EDWARDS 22           200Back   INDY  09/13  BFY    2:37.00
+OWEN EDWARDS 22           25Brst    INDY  10/13  INDY     15.37
+OWEN EDWARDS 22           100Brst   INDY  09/13  BFY    1:18.32
+OWEN EDWARDS 22           50Fly     INDY  10/13  INDY     27.66
+OWEN EDWARDS 22           100IM     INDY  10/13  INDY   1:08.08
+OWEN EDWARDS 22           200IM     INDY  09/13  BFY    2:35.09
+OWEN EDWARDS 22           100Free   INDY  09/13  BFY      56.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK DELLOBUONO 22        50Back    INDY  10/13  INDY     33.74
+NICK DELLOBUONO 22        50Fly     INDY  10/13  INDY     33.30
+NICK DELLOBUONO 22        100IM     INDY  10/13  INDY   1:08.88
+NICK DELLOBUONO 22        25Free    INDY  10/13  INDY     11.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DON GIBBON 49             25Back    INDY  04/14  INDY     17.78
+DON GIBBON 49             25Free    INDY  10/13  INDY     12.68
+DON GIBBON 49             50Free    INDY  04/14  INDY     28.89
+DON GIBBON 49             100Free   INDY  04/14  INDY   1:05.84
+DON GIBBON 49             200Free   INDY  02/14  CRAN   2:26.01
+DON GIBBON 49             500Free   INDY  04/14  INDY   6:56.19
+DON GIBBON 49             1000Free  INDY  04/14  INDY  14:12.14
+DON GIBBON 49             1650Free  INDY  03/14  MAIL  24:40.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MUSTAG SYED 48            25Free    INDY  10/13  INDY     17.91
+MUSTAG SYED 48            50Free    INDY  11/13  CLFD     38.93
+MUSTAG SYED 48            100Free   INDY  11/13  CLFD   1:36.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH NORRIS 46            25Back    INDY  04/14  INDY     16.03
+RICH NORRIS 46            50Back    INDY  10/13  INDY     36.92
+RICH NORRIS 46            100Back   INDY  02/14  FRNK   1:23.90
+RICH NORRIS 46            25Brst    INDY  02/14  CRAN     17.13
+RICH NORRIS 46            50Brst    INDY  04/14  INDY     37.04
+RICH NORRIS 46            100Brst   INDY  11/13  GRBG   1:27.15
+RICH NORRIS 46            200Brst   INDY  02/14  FRNK   3:11.19
+RICH NORRIS 46            25Fly     INDY  11/13  CLFD     14.18
+RICH NORRIS 46            50Fly     INDY  04/14  INDY     31.98
+RICH NORRIS 46            100IM     INDY  12/13  SEWY   1:17.58
+RICH NORRIS 46            200IM     INDY  11/13  GRBG   3:04.23
+RICH NORRIS 46            25Free    INDY  02/14  CRAN     11.84
+RICH NORRIS 46            50Free    INDY  01/14  GCY      28.79
+RICH NORRIS 46            100Free   INDY  01/14  GCY    1:07.56
+RICH NORRIS 46            200Free   INDY  02/14  CRAN   2:31.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 46          25Back    INDY  01/14  AVY      17.13
+GIAN PAGNUCCI 46          50Back    INDY  10/13  HLBG     38.84
+GIAN PAGNUCCI 46          100Back   INDY  02/14  CRAN   1:26.18
+GIAN PAGNUCCI 46          200Back   INDY  11/13  GRBG   3:06.39
+GIAN PAGNUCCI 46          25Brst    INDY  12/13  SEWY     18.20
+GIAN PAGNUCCI 46          50Brst    INDY  01/14  GCY      39.80
+GIAN PAGNUCCI 46          100Brst   INDY  04/14  INDY   1:28.50
+GIAN PAGNUCCI 46          200Brst   INDY  12/13  SEWY   3:17.33
+GIAN PAGNUCCI 46          25Fly     INDY  01/14  AVY      14.28
+GIAN PAGNUCCI 46          50Fly     INDY  04/14  INDY     31.64
+GIAN PAGNUCCI 46          100Fly    INDY  02/14  CRAN   1:15.98
+GIAN PAGNUCCI 46          200Fly    INDY  01/14  AVY    3:03.99
+GIAN PAGNUCCI 46          100IM     INDY  04/14  INDY   1:16.49
+GIAN PAGNUCCI 46          200IM     INDY  01/14  AVY    2:50.01
+GIAN PAGNUCCI 46          400IM     INDY  10/13  HLBG   6:28.25
+GIAN PAGNUCCI 46          25Free    INDY  12/13  SEWY     13.03
+GIAN PAGNUCCI 46          50Free    INDY  01/14  GCY      28.85
+GIAN PAGNUCCI 46          100Free   INDY  11/13  GRBG   1:06.27
+GIAN PAGNUCCI 46          200Free   INDY  12/13  SEWY   2:24.67
+GIAN PAGNUCCI 46          500Free   INDY  04/14  INDY   6:29.84
+GIAN PAGNUCCI 46          1000Free  INDY  04/14  INDY  13:36.40
+GIAN PAGNUCCI 46          1650Free  INDY  03/14  MAIL  26:03.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTY KESSLER 56          50Back    INDY  10/13  HLBG     54.29
+MARTY KESSLER 56          25Brst    INDY  10/13  HLBG     18.66
+MARTY KESSLER 56          50Brst    INDY  11/13  CLFD     44.23
+MARTY KESSLER 56          100Brst   INDY  11/13  CLFD   1:52.06
+MARTY KESSLER 56          25Fly     INDY  11/13  CLFD     19.74
+MARTY KESSLER 56          25Free    INDY  10/13  HLBG     17.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAYMOND REINBOLD 61       25Back    INDY  04/14  INDY     14.30
+RAYMOND REINBOLD 61       50Back    INDY  04/14  INDY     32.66
+RAYMOND REINBOLD 61       100Back   INDY  04/14  INDY   1:13.51
+RAYMOND REINBOLD 61       200Back   INDY  04/14  INDY   2:39.27
+RAYMOND REINBOLD 61       25Fly     INDY  03/14  EDIN     16.82
+RAYMOND REINBOLD 61       100IM     INDY  02/14  FRNK   1:24.71
+RAYMOND REINBOLD 61       25Free    INDY  02/14  FRNK     12.81
+RAYMOND REINBOLD 61       50Free    INDY  11/13  CLFD     29.01
+RAYMOND REINBOLD 61       100Free   INDY  09/13  BFY    1:10.14
+RAYMOND REINBOLD 61       500Free   INDY  03/14  EDIN   7:48.02

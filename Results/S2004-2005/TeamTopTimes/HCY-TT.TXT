@@ -1,0 +1,33 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 76           25Back    HCY   02/05  UNIO     25.38
+PHYL CHARNES 76           50Back    HCY   03/05  CMU      54.08
+PHYL CHARNES 76           100Back   HCY   11/04  GRBG   1:55.24
+PHYL CHARNES 76           200Back   HCY   02/05  UNIO   4:46.85
+PHYL CHARNES 76           25Brst    HCY   11/04  GRBG     30.86
+PHYL CHARNES 76           25Free    HCY   03/05  CMU      23.08
+PHYL CHARNES 76           50Free    HCY   02/05  UNIO   1:00.84
+PHYL CHARNES 76           100Free   HCY   02/05  UNIO   2:29.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 53          50Brst    HCY   10/04  CUMB     38.44
+LEE GUSTAFSON 53          50Fly     HCY   11/04  GRBG     35.73
+LEE GUSTAFSON 53          100Fly    HCY   11/04  GRBG   1:07.41
+LEE GUSTAFSON 53          200Fly    HCY   02/05  UNIO   2:43.34
+LEE GUSTAFSON 53          100IM     HCY   11/04  GRBG   1:16.14
+LEE GUSTAFSON 53          200IM     HCY   10/04  CUMB   2:38.95
+LEE GUSTAFSON 53          50Free    HCY   10/04  CUMB     27.29
+LEE GUSTAFSON 53          100Free   HCY   02/05  UNIO   1:00.97
+LEE GUSTAFSON 53          200Free   HCY   11/04  GRBG   2:15.34
+LEE GUSTAFSON 53          500Free   HCY   02/05  UNIO   6:14.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 50            25Brst    HCY   11/04  GRBG     15.64
+GARY ABBATE 50            50Brst    HCY   10/04  CUMB     34.84
+GARY ABBATE 50            100Brst   HCY   10/04  CUMB   1:17.50
+GARY ABBATE 50            200Brst   HCY   11/04  GRBG   2:59.79
+GARY ABBATE 50            25Fly     HCY   02/05  UNIO     14.33
+GARY ABBATE 50            50Free    HCY   02/05  UNIO     31.04

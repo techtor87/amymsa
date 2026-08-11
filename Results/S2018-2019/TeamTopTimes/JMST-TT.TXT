@@ -1,0 +1,80 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN WILLIAMS 58         50Back    JMST  11/18  EDIN     43.55
+KAREN WILLIAMS 58         100Back   JMST  09/18  BFY    1:37.53
+KAREN WILLIAMS 58         200Back   JMST  12/18  SEWY   3:33.75
+KAREN WILLIAMS 58         25Brst    JMST  04/19  SPIR     20.06
+KAREN WILLIAMS 58         50Brst    JMST  12/18  SEWY     47.41
+KAREN WILLIAMS 58         100Brst   JMST  04/19  SPIR   1:42.19
+KAREN WILLIAMS 58         200Brst   JMST  11/18  EDIN   3:45.56
+KAREN WILLIAMS 58         25Fly     JMST  10/18  OCY      17.16
+KAREN WILLIAMS 58         50Fly     JMST  11/18  EDIN     40.27
+KAREN WILLIAMS 58         100Fly    JMST  01/19  GROV   1:39.69
+KAREN WILLIAMS 58         200Fly    JMST  02/19  FRNK   4:00.73
+KAREN WILLIAMS 58         100IM     JMST  04/19  SPIR   1:31.36
+KAREN WILLIAMS 58         200IM     JMST  10/18  OCY    3:26.33
+KAREN WILLIAMS 58         400IM     JMST  03/19  FRAN   7:30.51
+KAREN WILLIAMS 58         25Free    JMST  04/19  SPIR     14.89
+KAREN WILLIAMS 58         50Free    JMST  02/19  FRNK     34.81
+KAREN WILLIAMS 58         100Free   JMST  12/18  SEWY   1:17.13
+KAREN WILLIAMS 58         200Free   JMST  01/19  GROV   3:02.61
+KAREN WILLIAMS 58         500Free   JMST  09/18  BFY    8:17.56
+KAREN WILLIAMS 58         1650Free  JMST  03/19  MAIL  28:50.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GAIL SAUNDERS 57          25Brst    JMST  01/19  GROV     19.13
+GAIL SAUNDERS 57          50Brst    JMST  02/19  FRNK     42.97
+GAIL SAUNDERS 57          100Brst   JMST  02/19  FRNK   1:32.73
+GAIL SAUNDERS 57          200Brst   JMST  03/19  FRAN   3:19.50
+GAIL SAUNDERS 57          25Fly     JMST  02/19  FRNK     18.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 92             25Back    JMST  04/19  SPIR     34.24
+JUDY YOUNG 92             50Back    JMST  04/19  SPIR   1:17.67
+JUDY YOUNG 92             100Back   JMST  11/18  EDIN   2:47.26
+JUDY YOUNG 92             25Free    JMST  04/19  SPIR     31.06
+JUDY YOUNG 92             50Free    JMST  10/18  CRAN   1:12.69
+JUDY YOUNG 92             100Free   JMST  02/19  FRNK   2:32.29
+JUDY YOUNG 92             200Free   JMST  03/19  FRAN   5:46.45
+JUDY YOUNG 92             500Free   JMST  09/18  BFY   14:21.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRIS MEEKINS 59           25Back    JMST  10/18  CRAN     19.39
+KRIS MEEKINS 59           50Back    JMST  03/19  FRAN     40.96
+KRIS MEEKINS 59           100Back   JMST  04/19  SPIR   1:26.62
+KRIS MEEKINS 59           200Back   JMST  10/18  OCY    3:05.02
+KRIS MEEKINS 59           25Brst    JMST  11/18  GRBG     23.54
+KRIS MEEKINS 59           50Brst    JMST  10/18  OCY      47.64
+KRIS MEEKINS 59           100Brst   JMST  02/19  AVY    1:41.75
+KRIS MEEKINS 59           200Brst   JMST  03/19  FRAN   3:48.26
+KRIS MEEKINS 59           25Fly     JMST  02/19  FRNK     17.33
+KRIS MEEKINS 59           50Fly     JMST  04/19  SPIR     38.86
+KRIS MEEKINS 59           100Fly    JMST  04/19  SPIR   1:35.71
+KRIS MEEKINS 59           200Fly    JMST  02/19  AVY    3:30.88
+KRIS MEEKINS 59           100IM     JMST  01/19  GROV   1:27.53
+KRIS MEEKINS 59           200IM     JMST  04/19  SPIR   3:17.06
+KRIS MEEKINS 59           400IM     JMST  03/19  FRAN   7:20.68
+KRIS MEEKINS 59           25Free    JMST  11/18  EDIN     12.56
+KRIS MEEKINS 59           50Free    JMST  12/18  SEWY     30.62
+KRIS MEEKINS 59           100Free   JMST  10/18  OCY    1:09.55
+KRIS MEEKINS 59           200Free   JMST  01/19  GROV   2:41.08
+KRIS MEEKINS 59           500Free   JMST  04/19  SPIR   7:45.64
+KRIS MEEKINS 59           1650Free  JMST  03/19  MAIL  27:45.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 70               50Back    JMST  09/18  BFY      46.50
+TOM MANN 70               100Back   JMST  09/18  BFY    1:45.97
+TOM MANN 70               25Brst    JMST  09/18  BFY      19.66
+TOM MANN 70               25Free    JMST  09/18  BFY      15.34
+TOM MANN 70               500Free   JMST  09/18  BFY    9:10.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL RADACK 81            50Back    JMST  11/18  EDIN     45.18
+BILL RADACK 81            25Brst    JMST  11/18  EDIN     21.42
+BILL RADACK 81            25Free    JMST  11/18  EDIN     16.53

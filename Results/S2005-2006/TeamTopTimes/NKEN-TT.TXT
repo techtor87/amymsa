@@ -1,0 +1,14 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 55         25Back    NKEN  01/06  AVY      19.15
+KATHLEEN ALTER 55         50Back    NKEN  02/06  SEWY     43.95
+KATHLEEN ALTER 55         25Brst    NKEN  02/06  SEWY     22.40
+KATHLEEN ALTER 55         50Brst    NKEN  01/06  AVY      47.95
+KATHLEEN ALTER 55         100Brst   NKEN  04/06  CLAR   1:46.12
+KATHLEEN ALTER 55         25Fly     NKEN  01/06  AVY      16.86
+KATHLEEN ALTER 55         50Fly     NKEN  02/06  SEWY     40.24
+KATHLEEN ALTER 55         200IM     NKEN  04/06  CLAR   3:42.94
+KATHLEEN ALTER 55         25Free    NKEN  02/06  SEWY     16.28
+KATHLEEN ALTER 55         50Free    NKEN  01/06  AVY      35.60
+KATHLEEN ALTER 55         100Free   NKEN  04/06  CLAR   1:30.04

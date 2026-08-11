@@ -1,0 +1,206 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KARIN STAMFORD 37         25Back    GRBG  04/14  INDY     17.28
+KARIN STAMFORD 37         50Back    GRBG  12/13  SEWY     38.17
+KARIN STAMFORD 37         25Fly     GRBG  09/13  BFY      14.81
+KARIN STAMFORD 37         50Fly     GRBG  04/14  INDY     32.35
+KARIN STAMFORD 37         100Fly    GRBG  12/13  SEWY   1:12.72
+KARIN STAMFORD 37         100IM     GRBG  04/14  INDY   1:17.59
+KARIN STAMFORD 37         200IM     GRBG  09/13  BFY    2:48.28
+KARIN STAMFORD 37         400IM     GRBG  12/13  SEWY   6:14.34
+KARIN STAMFORD 37         25Free    GRBG  04/14  INDY     13.79
+KARIN STAMFORD 37         50Free    GRBG  09/13  BFY      29.37
+KARIN STAMFORD 37         500Free   GRBG  11/13  GRBG   6:29.83
+KARIN STAMFORD 37         1650Free  GRBG  03/14  MAIL  22:10.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SALLY HARVEY 51           25Back    GRBG  11/13  GRBG     22.75
+SALLY HARVEY 51           50Free    GRBG  11/13  GRBG     38.32
+SALLY HARVEY 51           100Free   GRBG  11/13  GRBG   1:24.22
+SALLY HARVEY 51           1650Free  GRBG  03/14  MAIL  33:19.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NORA ANDRUS 58            50Back    GRBG  12/13  SEWY     59.37
+NORA ANDRUS 58            100Back   GRBG  02/14  CRAN   2:10.52
+NORA ANDRUS 58            200Back   GRBG  09/13  BFY    4:38.30
+NORA ANDRUS 58            50Brst    GRBG  11/13  CLFD   1:12.76
+NORA ANDRUS 58            100Brst   GRBG  03/14  EDIN   2:31.93
+NORA ANDRUS 58            200Brst   GRBG  02/14  CRAN   5:15.03
+NORA ANDRUS 58            50Fly     GRBG  10/13  INDY   1:09.46
+NORA ANDRUS 58            100Fly    GRBG  10/13  HLBG   2:31.82
+NORA ANDRUS 58            200Fly    GRBG  01/14  GCY    6:52.08
+NORA ANDRUS 58            100IM     GRBG  12/13  SEWY   2:10.18
+NORA ANDRUS 58            200IM     GRBG  01/14  AVY    4:51.09
+NORA ANDRUS 58            400IM     GRBG  10/13  INDY  10:48.71
+NORA ANDRUS 58            50Free    GRBG  01/14  GCY      49.36
+NORA ANDRUS 58            100Free   GRBG  09/13  BFY    1:52.67
+NORA ANDRUS 58            200Free   GRBG  10/13  HLBG   4:10.27
+NORA ANDRUS 58            500Free   GRBG  11/13  CLFD  11:00.56
+NORA ANDRUS 58            1000Free  GRBG  04/14  INDY  23:28.42
+NORA ANDRUS 58            1650Free  GRBG  03/14  MAIL  42:54.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM GOLDSTROHM 56         25Back    GRBG  04/14  INDY     18.74
+KIM GOLDSTROHM 56         50Back    GRBG  12/13  SEWY     48.53
+KIM GOLDSTROHM 56         100Back   GRBG  10/13  INDY   1:31.98
+KIM GOLDSTROHM 56         200Back   GRBG  09/13  BFY    3:19.11
+KIM GOLDSTROHM 56         50Brst    GRBG  11/13  GRBG     47.39
+KIM GOLDSTROHM 56         100Brst   GRBG  09/13  BFY    1:51.48
+KIM GOLDSTROHM 56         200Brst   GRBG  10/13  INDY   3:43.35
+KIM GOLDSTROHM 56         25Fly     GRBG  04/14  INDY     15.60
+KIM GOLDSTROHM 56         50Fly     GRBG  10/13  INDY     37.03
+KIM GOLDSTROHM 56         100Fly    GRBG  12/13  SEWY   1:54.32
+KIM GOLDSTROHM 56         200Fly    GRBG  11/13  GRBG   3:48.44
+KIM GOLDSTROHM 56         100IM     GRBG  04/14  INDY   1:26.90
+KIM GOLDSTROHM 56         200IM     GRBG  09/13  BFY    3:14.03
+KIM GOLDSTROHM 56         400IM     GRBG  12/13  SEWY   6:45.40
+KIM GOLDSTROHM 56         25Free    GRBG  04/14  INDY     13.65
+KIM GOLDSTROHM 56         50Free    GRBG  04/14  INDY     30.67
+KIM GOLDSTROHM 56         100Free   GRBG  04/14  INDY   1:12.30
+KIM GOLDSTROHM 56         200Free   GRBG  12/13  SEWY   3:48.69
+KIM GOLDSTROHM 56         500Free   GRBG  11/13  GRBG   7:12.40
+KIM GOLDSTROHM 56         1650Free  GRBG  03/14  MAIL  26:03.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JON BALKO 36              50Fly     GRBG  10/13  INDY     27.85
+JON BALKO 36              100IM     GRBG  10/13  INDY   1:06.18
+JON BALKO 36              25Free    GRBG  10/13  INDY     11.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM KELLAM 39             25Back    GRBG  01/14  AVY      16.50
+JIM KELLAM 39             50Back    GRBG  02/14  FRNK     36.84
+JIM KELLAM 39             100Back   GRBG  02/14  CRAN   1:19.92
+JIM KELLAM 39             200Back   GRBG  11/13  CLFD   3:08.00
+JIM KELLAM 39             25Brst    GRBG  02/14  CRAN     17.04
+JIM KELLAM 39             50Brst    GRBG  09/13  BFY      37.34
+JIM KELLAM 39             100Brst   GRBG  03/14  EDIN   1:25.40
+JIM KELLAM 39             25Fly     GRBG  09/13  BFY      13.74
+JIM KELLAM 39             50Fly     GRBG  02/14  FRNK     32.32
+JIM KELLAM 39             100Fly    GRBG  04/14  INDY   1:21.00
+JIM KELLAM 39             100IM     GRBG  02/14  CRAN   1:13.76
+JIM KELLAM 39             200IM     GRBG  04/14  INDY   2:52.30
+JIM KELLAM 39             50Free    GRBG  01/14  GCY      28.98
+JIM KELLAM 39             100Free   GRBG  01/14  AVY    1:05.94
+JIM KELLAM 39             200Free   GRBG  02/14  CRAN   2:33.10
+JIM KELLAM 39             500Free   GRBG  11/13  CLFD   7:09.82
+JIM KELLAM 39             1650Free  GRBG  03/14  MAIL  24:53.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN KUZMKOWSKI 59        25Back    GRBG  01/14  AVY      20.31
+JOHN KUZMKOWSKI 59        50Back    GRBG  10/13  HLBG     44.11
+JOHN KUZMKOWSKI 59        100Back   GRBG  10/13  INDY   1:31.63
+JOHN KUZMKOWSKI 59        200Back   GRBG  09/13  BFY    3:22.42
+JOHN KUZMKOWSKI 59        25Brst    GRBG  12/13  SEWY     17.53
+JOHN KUZMKOWSKI 59        50Brst    GRBG  11/13  CLFD     39.27
+JOHN KUZMKOWSKI 59        100Brst   GRBG  01/14  GCY    1:28.69
+JOHN KUZMKOWSKI 59        200Brst   GRBG  10/13  INDY   3:13.17
+JOHN KUZMKOWSKI 59        50Fly     GRBG  10/13  INDY     40.40
+JOHN KUZMKOWSKI 59        100Fly    GRBG  10/13  HLBG   1:42.09
+JOHN KUZMKOWSKI 59        200Fly    GRBG  09/13  BFY    3:32.80
+JOHN KUZMKOWSKI 59        100IM     GRBG  12/13  SEWY   1:24.73
+JOHN KUZMKOWSKI 59        200IM     GRBG  01/14  AVY    3:08.72
+JOHN KUZMKOWSKI 59        400IM     GRBG  10/13  HLBG   6:27.44
+JOHN KUZMKOWSKI 59        25Free    GRBG  12/13  SEWY     14.12
+JOHN KUZMKOWSKI 59        50Free    GRBG  01/14  GCY      31.06
+JOHN KUZMKOWSKI 59        100Free   GRBG  11/13  CLFD   1:08.40
+JOHN KUZMKOWSKI 59        200Free   GRBG  10/13  HLBG   2:35.69
+JOHN KUZMKOWSKI 59        500Free   GRBG  04/14  INDY   6:44.64
+JOHN KUZMKOWSKI 59        1000Free  GRBG  04/14  INDY  13:54.45
+JOHN KUZMKOWSKI 59        1650Free  GRBG  03/14  MAIL  22:47.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG HAGY 57              25Fly     GRBG  01/14  AVY      15.94
+DOUG HAGY 57              50Fly     GRBG  02/14  CRAN     36.89
+DOUG HAGY 57              100Fly    GRBG  02/14  CRAN   1:30.15
+DOUG HAGY 57              25Free    GRBG  02/14  FRNK     12.94
+DOUG HAGY 57              50Free    GRBG  01/14  AVY      29.84
+DOUG HAGY 57              100Free   GRBG  01/14  AVY    1:10.62
+DOUG HAGY 57              200Free   GRBG  02/14  CRAN   2:45.36
+DOUG HAGY 57              500Free   GRBG  04/14  INDY   7:55.54
+DOUG HAGY 57              1000Free  GRBG  04/14  INDY  16:39.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARNHART 67          25Back    GRBG  01/14  GCY      25.44
+MARK BARNHART 67          50Back    GRBG  10/13  HLBG     54.12
+MARK BARNHART 67          100Back   GRBG  10/13  INDY   2:04.84
+MARK BARNHART 67          200Back   GRBG  11/13  CLFD   4:03.20
+MARK BARNHART 67          50Brst    GRBG  11/13  CLFD     53.04
+MARK BARNHART 67          100Brst   GRBG  01/14  GCY    2:02.46
+MARK BARNHART 67          200Brst   GRBG  10/13  INDY   4:13.68
+MARK BARNHART 67          50Fly     GRBG  10/13  INDY   1:02.45
+MARK BARNHART 67          100Fly    GRBG  10/13  HLBG   2:13.08
+MARK BARNHART 67          200Fly    GRBG  11/13  GRBG   5:00.95
+MARK BARNHART 67          100IM     GRBG  12/13  SEWY   2:05.50
+MARK BARNHART 67          200IM     GRBG  11/13  CLFD   4:13.29
+MARK BARNHART 67          400IM     GRBG  10/13  HLBG   9:01.66
+MARK BARNHART 67          50Free    GRBG  11/13  GRBG     48.16
+MARK BARNHART 67          100Free   GRBG  11/13  GRBG   1:48.38
+MARK BARNHART 67          200Free   GRBG  10/13  HLBG   3:54.57
+MARK BARNHART 67          500Free   GRBG  11/13  CLFD  10:04.83
+MARK BARNHART 67          1650Free  MVY   03/14  MAIL  38:25.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALLEN RAY 66              25Back    GRBG  01/14  GCY      23.60
+ALLEN RAY 66              50Back    GRBG  10/13  HLBG     58.06
+ALLEN RAY 66              100Back   GRBG  10/13  HLBG   2:31.02
+ALLEN RAY 66              25Brst    GRBG  12/13  SEWY     25.47
+ALLEN RAY 66              50Brst    GRBG  01/14  GCY    1:03.41
+ALLEN RAY 66              25Fly     GRBG  09/13  BFY      27.67
+ALLEN RAY 66              50Fly     GRBG  02/14  FRNK   1:05.19
+ALLEN RAY 66              25Free    GRBG  02/14  CRAN     16.82
+ALLEN RAY 66              50Free    GRBG  03/14  EDIN     38.09
+ALLEN RAY 66              100Free   GRBG  09/13  BFY    1:39.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GREG BELL 65              25Back    SHY   11/13  GRBG     18.69
+GREG BELL 65              25Brst    SHY   10/13  INDY     18.98
+GREG BELL 65              50Brst    SHY   11/13  GRBG     43.80
+GREG BELL 65              100IM     SHY   10/13  INDY   1:30.19
+GREG BELL 65              25Free    SHY   10/13  INDY     14.87
+GREG BELL 65              50Free    SHY   11/13  GRBG     33.70
+GREG BELL 65              1650Free  GRBG  03/14  MAIL  31:14.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN ANDRUS 65             50Back    GRBG  10/13  HLBG     47.77
+DAN ANDRUS 65             100Back   GRBG  10/13  HLBG   1:46.76
+DAN ANDRUS 65             200Back   GRBG  11/13  CLFD   4:13.47
+DAN ANDRUS 65             25Brst    GRBG  04/14  INDY     16.57
+DAN ANDRUS 65             50Brst    GRBG  01/14  AVY      39.46
+DAN ANDRUS 65             100Brst   GRBG  11/13  GRBG   1:33.97
+DAN ANDRUS 65             200Brst   GRBG  02/14  CRAN   3:37.40
+DAN ANDRUS 65             25Fly     GRBG  03/14  EDIN     17.38
+DAN ANDRUS 65             50Fly     GRBG  10/13  INDY     39.57
+DAN ANDRUS 65             100Fly    GRBG  02/14  FRNK   1:37.37
+DAN ANDRUS 65             200Fly    GRBG  01/14  GCY    3:41.25
+DAN ANDRUS 65             100IM     GRBG  10/13  INDY   1:32.97
+DAN ANDRUS 65             200IM     GRBG  11/13  CLFD   3:37.04
+DAN ANDRUS 65             400IM     GRBG  10/13  HLBG   7:35.16
+DAN ANDRUS 65             25Free    GRBG  12/13  SEWY     15.25
+DAN ANDRUS 65             50Free    GRBG  11/13  CLFD     36.13
+DAN ANDRUS 65             100Free   GRBG  11/13  CLFD   1:29.25
+DAN ANDRUS 65             200Free   GRBG  10/13  INDY   3:18.66
+DAN ANDRUS 65             500Free   GRBG  11/13  GRBG   9:02.78
+DAN ANDRUS 65             1000Free  GRBG  04/14  INDY  17:20.30
+DAN ANDRUS 65             1650Free  SHY   03/14  MAIL  29:17.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID ROBINSON 73         25Back    GRBG  04/14  INDY     18.50
+DAVID ROBINSON 73         50Back    GRBG  04/14  INDY     43.79
+DAVID ROBINSON 73         100Back   GRBG  04/14  INDY   1:45.99
+DAVID ROBINSON 73         200Back   GRBG  04/14  INDY   4:03.27
+DAVID ROBINSON 73         25Free    GRBG  04/14  INDY     18.15
+DAVID ROBINSON 73         50Free    GRBG  04/14  INDY     43.67
+DAVID ROBINSON 73         100Free   GRBG  04/14  INDY   1:47.22

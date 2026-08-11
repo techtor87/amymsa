@@ -1,0 +1,75 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LORI LAWRENCE 44          50Free    MDVL  01-00  MDVL     43.13
+LORI LAWRENCE 44          100Free   MDVL  01-00  MDVL   1:54.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHERRY MASON 47           100Brst   MDVL  01-00  MDVL   1:45.56
+SHERRY MASON 47           200IM     MDVL  01-00  MDVL   3:41.00
+SHERRY MASON 47           50Free    MDVL  01-00  MDVL     37.56
+SHERRY MASON 47           100Free   MDVL  01-00  MDVL   1:26.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANNE HOTCHKISS 50         25Back    MDVL  01-00  MDVL     22.58
+ANNE HOTCHKISS 50         50Free    MDVL  01-00  MDVL     37.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DON EARDLEY 36            25Back    MDVL  01-00  MDVL     18.23
+DON EARDLEY 36            50Free    MDVL  01-00  MDVL     29.75
+DON EARDLEY 36            100Free   MDVL  01-00  MDVL   1:07.69
+DON EARDLEY 36            500Free   MDVL  01-00  MDVL   7:12.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CLIFF WELSH 36            50Brst    MDVL  01-00  MDVL     44.82
+CLIFF WELSH 36            50Free    MDVL  01-00  MDVL     34.98
+CLIFF WELSH 36            100Free   MDVL  01-00  MDVL   1:22.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF LANG 44              25Back    MDVL  01-00  MDVL     15.79
+JEFF LANG 44              25Fly     MDVL  01-00  MDVL     14.39
+JEFF LANG 44              50Free    MDVL  01-00  MDVL     30.89
+JEFF LANG 44              100Free   MDVL  01-00  MDVL   1:17.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB BOSWELL 49            50Free    MDVL  01-00  MDVL     39.07
+BOB BOSWELL 49            100Free   MDVL  01-00  MDVL   1:33.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 47          50Back    MDVL  04-00  CLAR     35.47
+BILL LAWRENCE 47          100Back   MDVL  04-00  CLAR   1:16.49
+BILL LAWRENCE 47          25Brst    MDVL  04-00  CLAR     15.61
+BILL LAWRENCE 47          100Brst   MDVL  01-00  MDVL   1:18.07
+BILL LAWRENCE 47          50Fly     MDVL  04-00  CLAR     32.23
+BILL LAWRENCE 47          100IM     MDVL  02-00  PITT   1:09.31
+BILL LAWRENCE 47          200IM     MDVL  01-00  MDVL   2:48.81
+BILL LAWRENCE 47          25Free    MDVL  02-00  BDFD     12.24
+BILL LAWRENCE 47          50Free    MDVL  01-00  MDVL     27.30
+BILL LAWRENCE 47          100Free   MDVL  01-00  MDVL   1:02.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE HALL 49             50Brst    MDVL  01-00  MDVL     36.44
+STEVE HALL 49             100Brst   MDVL  01-00  MDVL   1:20.63
+STEVE HALL 49             50Free    MDVL  01-00  MDVL     32.04
+STEVE HALL 49             100Free   MDVL  01-00  MDVL   1:12.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK MCCUNE 50            50Free    MDVL  01-00  MDVL     49.91
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL KENNEDY 72           25Back    MDVL  01-00  MDVL     30.06
+BILL KENNEDY 72           50Back    MDVL  12-99  SRU    1:09.18
+BILL KENNEDY 72           50Brst    MDVL  01-00  MDVL     52.66
+BILL KENNEDY 72           100Brst   MDVL  01-00  MDVL   2:20.50
+BILL KENNEDY 72           100IM     MDVL  12-99  SRU    2:19.35
+BILL KENNEDY 72           50Free    MDVL  01-00  MDVL     46.34

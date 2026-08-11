@@ -1,0 +1,195 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ASHLEY VRANICK 27         50Back    SEWY  04/15  SPIR     47.50
+ASHLEY VRANICK 27         100Back   SEWY  09/14  BFY    1:39.47
+ASHLEY VRANICK 27         25Brst    SEWY  09/14  BFY      20.62
+ASHLEY VRANICK 27         50Brst    SEWY  10/14  HAHS     46.49
+ASHLEY VRANICK 27         100Brst   SEWY  04/15  SPIR   1:35.10
+ASHLEY VRANICK 27         200Brst   SEWY  01/15  WVU    3:23.76
+ASHLEY VRANICK 27         25Fly     SEWY  10/14  HAHS     16.18
+ASHLEY VRANICK 27         50Fly     SEWY  04/15  SPIR     38.52
+ASHLEY VRANICK 27         100Fly    SEWY  01/15  WVU    1:24.78
+ASHLEY VRANICK 27         100IM     SEWY  04/15  SPIR   1:27.17
+ASHLEY VRANICK 27         200IM     SEWY  12/14  SEWY   3:14.75
+ASHLEY VRANICK 27         25Free    SEWY  09/14  BFY      14.35
+ASHLEY VRANICK 27         50Free    SEWY  10/14  HAHS     32.87
+ASHLEY VRANICK 27         100Free   SEWY  04/15  SPIR   1:12.84
+ASHLEY VRANICK 27         200Free   SEWY  01/15  WVU    2:43.75
+ASHLEY VRANICK 27         500Free   SEWY  04/15  SPIR   7:26.76
+ASHLEY VRANICK 27         1650Free  SEWY  03/15  MAIL  26:11.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURA VALENCIA 28         50Back    SEWY  01/15  GROV   1:00.67
+LAURA VALENCIA 28         50Brst    SEWY  12/14  SEWY     51.76
+LAURA VALENCIA 28         100Brst   SEWY  04/15  SPIR   1:55.99
+LAURA VALENCIA 28         200Brst   SEWY  01/15  GROV   4:04.64
+LAURA VALENCIA 28         50Fly     SEWY  04/15  SPIR     54.45
+LAURA VALENCIA 28         100IM     SEWY  03/15  EDIN   1:52.35
+LAURA VALENCIA 28         25Free    SEWY  04/15  SPIR     19.12
+LAURA VALENCIA 28         50Free    SEWY  12/14  SEWY     40.40
+LAURA VALENCIA 28         100Free   SEWY  04/15  SPIR   1:34.13
+LAURA VALENCIA 28         200Free   SEWY  03/15  EDIN   3:31.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JODI BAILEY 33            25Back    SEWY  10/14  HAHS     19.68
+JODI BAILEY 33            50Back    SEWY  01/15  GROV     46.93
+JODI BAILEY 33            100Back   SEWY  01/15  WVU    1:46.66
+JODI BAILEY 33            25Free    SEWY  04/15  SPIR     14.61
+JODI BAILEY 33            50Free    SEWY  10/14  HAHS     34.04
+JODI BAILEY 33            100Free   SEWY  12/14  SEWY   1:20.29
+JODI BAILEY 33            200Free   SEWY  04/15  SPIR   3:05.27
+JODI BAILEY 33            500Free   SEWY  04/15  SPIR   8:19.58
+JODI BAILEY 33            1650Free  SEWY  03/15  MAIL  30:10.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOCELYN CORNMAN 35        100Free   SEWY  12/14  SEWY   1:09.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHERINE LONGWELL 43     50Back    SEWY  01/15  GROV     38.60
+KATHERINE LONGWELL 43     50Brst    SEWY  12/14  SEWY     43.85
+KATHERINE LONGWELL 43     50Fly     SEWY  04/15  SPIR     34.87
+KATHERINE LONGWELL 43     25Free    SEWY  01/15  GROV     14.24
+KATHERINE LONGWELL 43     50Free    SEWY  04/15  SPIR     31.40
+KATHERINE LONGWELL 43     100Free   SEWY  04/15  SPIR   1:07.50
+KATHERINE LONGWELL 43     200Free   SEWY  04/15  SPIR   2:26.90
+KATHERINE LONGWELL 43     500Free   SEWY  04/15  SPIR   6:32.81
+KATHERINE LONGWELL 43     1000Free  SEWY  04/15  SPIR  13:28.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LESLIE LIVINGSTON 52      25Back    SEWY  12/14  SEWY     12.93
+LESLIE LIVINGSTON 52      50Brst    SEWY  12/14  SEWY     34.83
+LESLIE LIVINGSTON 52      25Fly     SEWY  12/14  SEWY     12.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MINDY HAMWAY 55           50Back    SEWY  09/14  BFY      43.49
+MINDY HAMWAY 55           25Brst    SEWY  09/14  BFY      22.69
+MINDY HAMWAY 55           25Free    SEWY  09/14  BFY      15.94
+MINDY HAMWAY 55           200Free   SEWY  09/14  BFY    2:50.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SEAN GUTHRIE 21           200IM     SEWY  12/14  SEWY   2:23.80
+SEAN GUTHRIE 21           50Free    SEWY  12/14  SEWY     24.53
+SEAN GUTHRIE 21           100Free   SEWY  12/14  SEWY     55.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMY CORNMAN 35         25Fly     SEWY  12/14  SEWY     12.38
+JEREMY CORNMAN 35         50Fly     SEWY  09/14  BFY      26.74
+JEREMY CORNMAN 35         100Fly    SEWY  09/14  BFY    1:03.51
+JEREMY CORNMAN 35         100IM     SEWY  09/14  BFY    1:02.50
+JEREMY CORNMAN 35         200IM     SEWY  12/14  SEWY   2:18.05
+JEREMY CORNMAN 35         25Free    SEWY  09/14  BFY      10.82
+JEREMY CORNMAN 35         50Free    SEWY  12/14  SEWY     24.17
+JEREMY CORNMAN 35         100Free   SEWY  10/14  INDY     54.70
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN MAYHEW 39             25Back    SEWY  04/15  SPIR     14.07
+BEN MAYHEW 39             50Back    SEWY  04/15  SPIR     30.80
+BEN MAYHEW 39             100Back   SEWY  04/15  SPIR   1:08.49
+BEN MAYHEW 39             200Back   SEWY  12/14  SEWY   2:40.39
+BEN MAYHEW 39             50Brst    SEWY  10/14  INDY     35.05
+BEN MAYHEW 39             100Brst   SEWY  04/15  SPIR   1:14.56
+BEN MAYHEW 39             200Brst   SEWY  09/14  BFY    2:50.50
+BEN MAYHEW 39             50Fly     SEWY  09/14  BFY      30.49
+BEN MAYHEW 39             100Fly    SEWY  11/14  GRBG   1:13.26
+BEN MAYHEW 39             200Fly    SEWY  12/14  SEWY   2:47.91
+BEN MAYHEW 39             100IM     SEWY  01/15  GROV   1:08.24
+BEN MAYHEW 39             200IM     SEWY  04/15  SPIR   2:29.70
+BEN MAYHEW 39             400IM     SEWY  04/15  SPIR   5:26.15
+BEN MAYHEW 39             50Free    SEWY  10/14  INDY     27.07
+BEN MAYHEW 39             100Free   SEWY  10/14  INDY   1:00.50
+BEN MAYHEW 39             200Free   SEWY  11/14  GRBG   2:26.26
+BEN MAYHEW 39             500Free   SEWY  10/14  INDY   6:28.14
+BEN MAYHEW 39             1650Free  SEWY  03/15  MAIL  22:27.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WHITE 44             25Back    SEWY  02/15  CRAN     13.98
+BILL WHITE 44             50Back    SEWY  09/14  BFY      29.70
+BILL WHITE 44             100Back   SEWY  11/14  GRBG   1:01.44
+BILL WHITE 44             200Back   SEWY  02/15  CRAN   2:14.98
+BILL WHITE 44             50Brst    SEWY  04/15  SPIR     28.92
+BILL WHITE 44             100Brst   SEWY  04/15  SPIR   1:02.22
+BILL WHITE 44             200Brst   SEWY  04/15  SPIR   2:24.51
+BILL WHITE 44             50Fly     SEWY  09/14  BFY      25.75
+BILL WHITE 44             100Fly    SEWY  04/15  SPIR     57.46
+BILL WHITE 44             200Fly    SEWY  02/15  CRAN   2:13.35
+BILL WHITE 44             100IM     SEWY  01/15  WVU      58.54
+BILL WHITE 44             200IM     SEWY  02/15  FRNK   2:12.73
+BILL WHITE 44             400IM     SEWY  04/15  SPIR   4:41.88
+BILL WHITE 44             25Free    SEWY  01/15  WVU      11.09
+BILL WHITE 44             50Free    SEWY  04/15  SPIR     23.18
+BILL WHITE 44             100Free   SEWY  02/15  FRNK     51.52
+BILL WHITE 44             200Free   SEWY  01/15  WVU    1:56.16
+BILL WHITE 44             500Free   SEWY  12/14  SEWY   5:39.43
+BILL WHITE 44             1000Free  SEWY  04/15  SPIR  11:19.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK HANEY 46             50Free    SEWY  12/14  SEWY     26.44
+MARK HANEY 46             100Free   SEWY  12/14  SEWY   1:00.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN GALLANT 54           25Back    SEWY  12/14  SEWY     13.21
+JOHN GALLANT 54           50Back    SEWY  01/15  GROV     29.70
+JOHN GALLANT 54           25Brst    SEWY  04/15  SPIR     14.74
+JOHN GALLANT 54           50Brst    SEWY  12/14  SEWY     33.88
+JOHN GALLANT 54           25Fly     SEWY  04/15  SPIR     11.53
+JOHN GALLANT 54           50Fly     SEWY  01/15  GROV     26.37
+JOHN GALLANT 54           100Fly    SEWY  04/15  SPIR     58.48
+JOHN GALLANT 54           200Fly    SEWY  04/15  SPIR   2:17.78
+JOHN GALLANT 54           100IM     SEWY  11/14  CLFD   1:02.60
+JOHN GALLANT 54           200IM     SEWY  02/15  CRAN   2:15.65
+JOHN GALLANT 54           400IM     SEWY  11/14  CLFD   4:58.89
+JOHN GALLANT 54           25Free    SEWY  11/14  CLFD     11.54
+JOHN GALLANT 54           50Free    SEWY  02/15  CRAN     25.30
+JOHN GALLANT 54           200Free   SEWY  09/14  BFY    2:09.42
+JOHN GALLANT 54           500Free   SEWY  10/14  INDY   5:32.20
+JOHN GALLANT 54           1650Free  SEWY  03/15  MAIL  19:03.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM THORNTON 62           25Back    SEWY  12/14  SEWY     15.89
+JIM THORNTON 62           25Brst    SEWY  01/15  GROV     16.34
+JIM THORNTON 62           50Brst    SEWY  12/14  SEWY     37.79
+JIM THORNTON 62           25Fly     SEWY  12/14  SEWY     13.50
+JIM THORNTON 62           50Fly     SEWY  09/14  BFY      29.22
+JIM THORNTON 62           100Fly    SEWY  09/14  BFY    1:04.86
+JIM THORNTON 62           200Fly    SEWY  12/14  SEWY   2:33.39
+JIM THORNTON 62           100IM     SEWY  09/14  BFY    1:06.97
+JIM THORNTON 62           200IM     SEWY  04/15  SPIR   2:21.12
+JIM THORNTON 62           400IM     SEWY  09/14  BFY    5:22.17
+JIM THORNTON 62           25Free    SEWY  04/15  SPIR     11.56
+JIM THORNTON 62           50Free    SEWY  04/15  SPIR     24.76
+JIM THORNTON 62           100Free   SEWY  04/15  SPIR     53.48
+JIM THORNTON 62           200Free   SEWY  04/15  SPIR   1:58.80
+JIM THORNTON 62           500Free   SEWY  04/15  SPIR   5:28.76
+JIM THORNTON 62           1000Free  SEWY  04/15  SPIR  11:33.35
+JIM THORNTON 62           1650Free  SEWY  03/15  MAIL  19:46.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN NADLER 64             25Brst    SEWY  01/15  GROV     18.44
+DAN NADLER 64             25Fly     SEWY  04/15  SPIR     13.83
+DAN NADLER 64             50Fly     SEWY  04/15  SPIR     32.26
+DAN NADLER 64             100IM     SEWY  04/15  SPIR   1:18.32
+DAN NADLER 64             25Free    SEWY  01/15  GROV     12.57
+DAN NADLER 64             50Free    SEWY  04/15  SPIR     28.18
+DAN NADLER 64             100Free   SEWY  04/15  SPIR   1:04.80
+DAN NADLER 64             200Free   SEWY  04/15  SPIR   2:29.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDRE WEISBROD 65         25Back    SEWY  12/14  SEWY     15.65
+ANDRE WEISBROD 65         25Fly     SEWY  12/14  SEWY     14.87
+ANDRE WEISBROD 65         50Free    SEWY  12/14  SEWY     30.39

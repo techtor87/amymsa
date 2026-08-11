@@ -1,0 +1,102 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHY KANE 57             50Free    SAMP  10/18  OCY    1:05.12
+KATHY KANE 57             100Free   SAMP  02/19  AVY    2:05.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NORA ANDRUS 63            50Back    SAMP  01/19  GROV   1:05.97
+NORA ANDRUS 63            100Back   SAMP  03/19  FRAN   2:30.32
+NORA ANDRUS 63            200Back   SAMP  12/18  SEWY   5:03.52
+NORA ANDRUS 63            50Brst    SAMP  12/18  SEWY   1:19.28
+NORA ANDRUS 63            100Brst   SAMP  12/18  SEWY   2:50.42
+NORA ANDRUS 63            200Brst   SAMP  11/18  GRBG   6:27.02
+NORA ANDRUS 63            25Fly     SAMP  10/18  OCY      39.81
+NORA ANDRUS 63            100IM     SAMP  01/19  GROV   2:35.37
+NORA ANDRUS 63            25Free    SAMP  11/18  EDIN     29.30
+NORA ANDRUS 63            50Free    SAMP  02/19  AVY    1:00.58
+NORA ANDRUS 63            100Free   SAMP  02/19  AVY    2:07.75
+NORA ANDRUS 63            200Free   SAMP  11/18  GRBG   4:43.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNE THOMAS 61          25Back    SAMP  10/18  CRAN     31.85
+JOANNE THOMAS 61          50Brst    SAMP  10/18  CRAN   1:20.10
+JOANNE THOMAS 61          50Free    SAMP  10/18  CRAN     59.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HELEN BUSH 73             25Back    SAMP  02/19  AVY      35.44
+HELEN BUSH 73             50Back    SAMP  11/18  GRBG   1:16.89
+HELEN BUSH 73             25Free    SAMP  11/18  GRBG     24.91
+HELEN BUSH 73             50Free    SAMP  02/19  AVY    1:02.12
+HELEN BUSH 73             100Free   SAMP  02/19  AVY    2:19.03
+HELEN BUSH 73             200Free   SAMP  11/18  GRBG   4:55.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARRON 32            200Back   SAMP  10/18  OCY    2:28.99
+MARK BARRON 32            200Brst   SAMP  11/18  EDIN   2:32.37
+MARK BARRON 32            200Fly    SAMP  10/18  OCY    2:29.31
+MARK BARRON 32            100IM     SAMP  11/18  EDIN   1:03.29
+MARK BARRON 32            200IM     SAMP  10/18  OCY    2:20.40
+MARK BARRON 32            400IM     SAMP  09/18  BFY    5:09.81
+MARK BARRON 32            25Free    SAMP  11/18  EDIN     11.00
+MARK BARRON 32            200Free   SAMP  11/18  EDIN   2:00.94
+MARK BARRON 32            500Free   SAMP  10/18  OCY    5:30.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN PRUZINSKY 43          50Back    SAMP  11/18  EDIN     38.54
+DAN PRUZINSKY 43          100Back   SAMP  11/18  EDIN   1:28.36
+DAN PRUZINSKY 43          200Back   SAMP  10/18  CRAN   3:20.21
+DAN PRUZINSKY 43          25Brst    SAMP  09/18  BFY      15.93
+DAN PRUZINSKY 43          50Brst    SAMP  04/19  SPIR     34.62
+DAN PRUZINSKY 43          100Brst   SAMP  02/19  AVY    1:21.63
+DAN PRUZINSKY 43          200Brst   SAMP  11/18  EDIN   3:07.24
+DAN PRUZINSKY 43          25Fly     SAMP  10/18  CRAN     13.78
+DAN PRUZINSKY 43          50Fly     SAMP  04/19  SPIR     29.60
+DAN PRUZINSKY 43          100Fly    SAMP  11/18  EDIN   1:34.46
+DAN PRUZINSKY 43          200Fly    SAMP  12/18  SEWY   3:33.07
+DAN PRUZINSKY 43          100IM     SAMP  04/19  SPIR   1:11.83
+DAN PRUZINSKY 43          200IM     SAMP  10/18  OCY    2:50.02
+DAN PRUZINSKY 43          400IM     SAMP  11/18  GRBG   6:32.48
+DAN PRUZINSKY 43          25Free    SAMP  01/19  GROV     11.86
+DAN PRUZINSKY 43          50Free    SAMP  04/19  SPIR     25.90
+DAN PRUZINSKY 43          100Free   SAMP  04/19  SPIR   1:00.53
+DAN PRUZINSKY 43          200Free   SAMP  04/19  SPIR   2:26.50
+DAN PRUZINSKY 43          500Free   SAMP  10/18  OCY    7:12.01
+DAN PRUZINSKY 43          1650Free  SAMP  03/19  MAIL  28:03.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHAD KAMMERER 55          25Back    SAMP  12/18  SEWY     16.73
+CHAD KAMMERER 55          25Brst    SAMP  11/18  GRBG     16.28
+CHAD KAMMERER 55          50Brst    SAMP  10/18  CRAN     36.85
+CHAD KAMMERER 55          25Fly     SAMP  02/19  AVY      13.28
+CHAD KAMMERER 55          25Free    SAMP  11/18  GRBG     12.66
+CHAD KAMMERER 55          50Free    SAMP  10/18  CRAN     27.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN ANDRUS 70             50Back    SAMP  01/19  GROV     55.91
+DAN ANDRUS 70             100Back   SAMP  11/18  EDIN   2:17.88
+DAN ANDRUS 70             200Back   SAMP  12/18  SEWY   5:16.46
+DAN ANDRUS 70             25Brst    SAMP  09/18  BFY      19.12
+DAN ANDRUS 70             50Brst    SAMP  10/18  CRAN     48.02
+DAN ANDRUS 70             100Brst   SAMP  02/19  FRNK   1:57.14
+DAN ANDRUS 70             200Brst   SAMP  11/18  EDIN   4:42.66
+DAN ANDRUS 70             25Fly     SAMP  02/19  AVY      21.43
+DAN ANDRUS 70             50Fly     SAMP  01/19  GROV     53.07
+DAN ANDRUS 70             100Fly    SAMP  09/18  BFY    2:05.88
+DAN ANDRUS 70             200Fly    SAMP  12/18  SEWY   4:59.06
+DAN ANDRUS 70             100IM     SAMP  11/18  EDIN   1:58.66
+DAN ANDRUS 70             200IM     SAMP  12/18  SEWY   4:54.58
+DAN ANDRUS 70             400IM     SAMP  11/18  EDIN   9:16.27
+DAN ANDRUS 70             25Free    SAMP  03/19  FRAN     18.21
+DAN ANDRUS 70             50Free    SAMP  02/19  FRNK     41.78
+DAN ANDRUS 70             100Free   SAMP  02/19  FRNK   1:39.36
+DAN ANDRUS 70             200Free   SAMP  09/18  BFY    3:55.78
+DAN ANDRUS 70             500Free   SAMP  12/18  SEWY  10:18.85
+DAN ANDRUS 70             1650Free  SAMP  03/19  MAIL  34:30.27

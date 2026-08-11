@@ -1,0 +1,14 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANET FEROCE 46           25Back    VPY   09/07  SEWY     35.10
+JANET FEROCE 46           50Free    VPY   09/07  SEWY     52.81
+JANET FEROCE 46           100Free   VPY   09/07  SEWY   2:23.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 57         25Back    VPY   09/07  SEWY     19.03
+KATHLEEN ALTER 57         50Brst    VPY   09/07  SEWY     49.72
+KATHLEEN ALTER 57         25Fly     VPY   01/08  AVY      17.68
+KATHLEEN ALTER 57         50Free    VPY   09/07  SEWY     36.72
+KATHLEEN ALTER 57         100Free   VPY   04/08  CLAR   1:40.59

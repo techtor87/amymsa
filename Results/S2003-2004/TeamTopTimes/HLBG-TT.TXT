@@ -1,0 +1,116 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALEXIS GLUNT 24           25Fly     HLBG  03/04  ALTN     14.56
+ALEXIS GLUNT 24           200IM     HLBG  03/04  ALTN   2:39.53
+ALEXIS GLUNT 24           50Free    HLBG  03/04  ALTN     27.49
+ALEXIS GLUNT 24           100Free   HLBG  03/04  ALTN   1:00.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATY POPE 21              200IM     HLBG  03/04  ALTN   2:57.70
+KATY POPE 21              50Free    HLBG  03/04  ALTN     30.84
+KATY POPE 21              100Free   HLBG  03/04  ALTN   1:06.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NANETTE CUMMINGS 39       25Back    HLBG  03/04  ALTN     16.86
+NANETTE CUMMINGS 39       50Brst    HLBG  03/04  ALTN     41.15
+NANETTE CUMMINGS 39       25Fly     HLBG  03/04  ALTN     16.75
+NANETTE CUMMINGS 39       50Free    HLBG  03/04  ALTN     32.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEB SOLOMON 39            200Back   HLBG  03/04  ALTN   3:03.73
+DEB SOLOMON 39            25Fly     HLBG  03/04  ALTN     15.42
+DEB SOLOMON 39            200IM     HLBG  03/04  ALTN   3:05.12
+DEB SOLOMON 39            100Free   HLBG  03/04  ALTN   1:16.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SANDI WILD 39             25Fly     HLBG  11/03  GRBG     15.93
+SANDI WILD 39             200IM     HLBG  11/03  GRBG   2:55.06
+SANDI WILD 39             50Free    HLBG  11/03  GRBG     31.36
+SANDI WILD 39             100Free   HLBG  11/03  GRBG   1:08.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TINA JOHNSTON 39          100Back   HLBG  10/03  CUMB   1:32.65
+TINA JOHNSTON 39          50Brst    HLBG  03/04  ALTN     40.54
+TINA JOHNSTON 39          100Brst   HLBG  03/04  ALTN   1:25.82
+TINA JOHNSTON 39          200Brst   HLBG  10/03  CUMB   3:04.01
+TINA JOHNSTON 39          50Fly     HLBG  10/03  CUMB     37.00
+TINA JOHNSTON 39          100IM     HLBG  10/03  CUMB   1:22.85
+TINA JOHNSTON 39          200IM     HLBG  03/04  ALTN   2:52.95
+TINA JOHNSTON 39          500Free   HLBG  03/04  ALTN   6:46.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEB HOLSINGER 49          25Back    HLBG  03/04  ALTN     50.09
+DEB HOLSINGER 49          50Brst    HLBG  03/04  ALTN   1:52.85
+DEB HOLSINGER 49          50Free    HLBG  03/04  ALTN   1:15.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG CHADBOURN 37         25Back    HLBG  03/04  ALTN     13.91
+DOUG CHADBOURN 37         50Free    HLBG  03/04  ALTN     25.24
+DOUG CHADBOURN 37         100Free   HLBG  03/04  ALTN     59.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LOREN HERSHBERGER 47      50Back    HLBG  10/03  CUMB     35.08
+LOREN HERSHBERGER 47      100Back   HLBG  10/03  CUMB   1:21.25
+LOREN HERSHBERGER 47      200Back   HLBG  09/03  SEWY   3:00.20
+LOREN HERSHBERGER 47      25Brst    HLBG  04/04  CLAR     15.02
+LOREN HERSHBERGER 47      50Brst    HLBG  04/04  CLAR     32.85
+LOREN HERSHBERGER 47      100Brst   HLBG  04/04  CLAR   1:14.03
+LOREN HERSHBERGER 47      200Brst   HLBG  04/04  CLAR   2:48.08
+LOREN HERSHBERGER 47      25Fly     HLBG  01/04  AVY      13.17
+LOREN HERSHBERGER 47      50Fly     HLBG  02/04  ALGC     31.97
+LOREN HERSHBERGER 47      100Fly    HLBG  02/04  ALGC   1:14.96
+LOREN HERSHBERGER 47      200Fly    HLBG  03/04  ALTN   2:58.02
+LOREN HERSHBERGER 47      100IM     HLBG  02/04  UNIO   1:09.17
+LOREN HERSHBERGER 47      200IM     HLBG  04/04  CLAR   2:42.46
+LOREN HERSHBERGER 47      400IM     HLBG  10/03  CUMB   6:09.85
+LOREN HERSHBERGER 47      50Free    HLBG  09/03  SEWY     27.61
+LOREN HERSHBERGER 47      100Free   HLBG  09/03  SEWY   1:03.74
+LOREN HERSHBERGER 47      200Free   HLBG  02/04  ALGC   2:30.83
+LOREN HERSHBERGER 47      500Free   HLBG  11/03  GRBG   7:31.90
+LOREN HERSHBERGER 47      1650Free  HLBG  03/04  MAIL  24:24.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM LONG 45               25Back    HLBG  03/04  ALTN     17.89
+TIM LONG 45               25Fly     HLBG  03/04  ALTN     15.71
+TIM LONG 45               50Free    HLBG  03/04  ALTN     29.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE GORMAN 45            50Back    HLBG  10/03  CUMB     34.73
+DAVE GORMAN 45            100Back   HLBG  10/03  CUMB   1:13.77
+DAVE GORMAN 45            200Back   HLBG  11/03  GRBG   2:35.05
+DAVE GORMAN 45            25Fly     HLBG  03/04  ALTN     15.15
+DAVE GORMAN 45            200Fly    HLBG  01/04  AVY    2:59.32
+DAVE GORMAN 45            25Free    HLBG  10/03  CUMB     12.83
+DAVE GORMAN 45            50Free    HLBG  11/03  GRBG     28.37
+DAVE GORMAN 45            100Free   HLBG  01/04  AVY    1:04.94
+DAVE GORMAN 45            200Free   HLBG  10/03  CUMB   2:23.58
+DAVE GORMAN 45            500Free   HLBG  11/03  GRBG   6:12.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RON JOHNSTON 49           200Back   HLBG  03/04  ALTN   3:00.81
+RON JOHNSTON 49           200IM     HLBG  03/04  ALTN   3:06.22
+RON JOHNSTON 49           100Free   HLBG  03/04  ALTN   1:05.77
+RON JOHNSTON 49           500Free   HLBG  03/04  ALTN   6:41.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK HARTYE 55           25Fly     HLBG  03/04  ALTN     11.96
+FRANK HARTYE 55           50Fly     HLBG  10/03  CUMB     27.38
+FRANK HARTYE 55           200Fly    HLBG  01/04  AVY    2:41.15
+FRANK HARTYE 55           25Free    HLBG  10/03  CUMB     11.91
+FRANK HARTYE 55           50Free    HLBG  01/04  AVY      24.85
+FRANK HARTYE 55           100Free   HLBG  11/03  GRBG     54.55
+FRANK HARTYE 55           200Free   HLBG  10/03  CUMB   2:05.43
+FRANK HARTYE 55           500Free   HLBG  11/03  GRBG   5:50.38

@@ -1,0 +1,51 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAWN BRENNAN 38           25Back    AVY   10/18  CRAN     19.23
+DAWN BRENNAN 38           200Back   AVY   10/18  CRAN   3:12.44
+DAWN BRENNAN 38           50Brst    AVY   10/18  OCY      47.28
+DAWN BRENNAN 38           100Brst   AVY   10/18  OCY    1:45.82
+DAWN BRENNAN 38           200IM     AVY   10/18  CRAN   3:19.63
+DAWN BRENNAN 38           50Free    AVY   10/18  OCY      35.09
+DAWN BRENNAN 38           100Free   AVY   10/18  CRAN   1:17.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA RADIO 40             200Back   AVY   10/18  OCY    3:12.20
+LISA RADIO 40             50Brst    AVY   10/18  CRAN     39.67
+LISA RADIO 40             100Brst   AVY   10/18  CRAN   1:26.63
+LISA RADIO 40             200IM     AVY   10/18  OCY    2:55.31
+LISA RADIO 40             50Free    AVY   10/18  CRAN     30.31
+LISA RADIO 40             100Free   AVY   10/18  CRAN   1:07.46
+LISA RADIO 40             500Free   AVY   09/18  BFY    6:54.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK RADIO 40             200IM     AVY   02/19  AVY    2:52.39
+NICK RADIO 40             50Free    AVY   02/19  AVY      26.71
+NICK RADIO 40             100Free   AVY   02/19  AVY      58.87
+NICK RADIO 40             500Free   AVY   02/19  AVY    6:40.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS HASSLER 47           25Back    AVY   02/19  AVY      16.31
+ROSS HASSLER 47           50Back    AVY   04/19  SPIR     35.59
+ROSS HASSLER 47           100Back   AVY   03/19  FRAN   1:18.43
+ROSS HASSLER 47           200Back   AVY   02/19  AVY    3:05.53
+ROSS HASSLER 47           25Brst    AVY   01/19  GROV     15.12
+ROSS HASSLER 47           50Brst    AVY   12/18  SEWY     36.59
+ROSS HASSLER 47           100Brst   AVY   04/19  SPIR   1:17.59
+ROSS HASSLER 47           200Brst   AVY   04/19  SPIR   2:56.80
+ROSS HASSLER 47           25Fly     AVY   02/19  FRNK     13.14
+ROSS HASSLER 47           50Fly     AVY   04/19  SPIR     29.39
+ROSS HASSLER 47           100Fly    AVY   01/19  GROV   1:15.89
+ROSS HASSLER 47           200Fly    AVY   02/19  FRNK   3:16.46
+ROSS HASSLER 47           100IM     AVY   11/18  GRBG   1:14.68
+ROSS HASSLER 47           200IM     AVY   02/19  FRNK   2:54.62
+ROSS HASSLER 47           400IM     AVY   03/19  FRAN   6:33.45
+ROSS HASSLER 47           25Free    AVY   01/19  GROV     11.50
+ROSS HASSLER 47           50Free    AVY   12/18  SEWY     27.58
+ROSS HASSLER 47           100Free   AVY   04/19  SPIR   1:01.65
+ROSS HASSLER 47           200Free   AVY   03/19  FRAN   2:35.93
+ROSS HASSLER 47           500Free   AVY   02/19  AVY    7:36.84
+ROSS HASSLER 47           1650Free  AVY   03/19  MAIL  27:22.04

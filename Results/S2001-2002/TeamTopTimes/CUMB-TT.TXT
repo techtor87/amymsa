@@ -1,0 +1,69 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHAR ST.AMAND 64          25Back    CUMB  11/01  GRBG     27.12
+CHAR ST.AMAND 64          50Back    CUMB  10/01  CUMB     57.39
+CHAR ST.AMAND 64          100Back   CUMB  10/01  CUMB   2:03.25
+CHAR ST.AMAND 64          200Back   CUMB  11/01  GRBG   4:27.99
+CHAR ST.AMAND 64          100IM     CUMB  10/01  CUMB   2:08.97
+CHAR ST.AMAND 64          25Free    CUMB  10/01  CUMB     23.16
+CHAR ST.AMAND 64          50Free    CUMB  11/01  GRBG     51.71
+CHAR ST.AMAND 64          100Free   CUMB  11/01  GRBG   1:55.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY WORKMAN 60            25Back    CUMB  11/01  GRBG     22.35
+AMY WORKMAN 60            100Back   CUMB  10/01  CUMB   1:49.20
+AMY WORKMAN 60            50Brst    CUMB  11/01  GRBG     55.35
+AMY WORKMAN 60            100IM     CUMB  10/01  CUMB   1:39.71
+AMY WORKMAN 60            25Free    CUMB  10/01  CUMB     18.06
+AMY WORKMAN 60            50Free    CUMB  11/01  GRBG     39.06
+AMY WORKMAN 60            100Free   CUMB  11/01  GRBG   1:28.12
+AMY WORKMAN 60            200Free   CUMB  10/01  CUMB   3:15.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETTY ROBINSON 79         100IM     CUMB  10/01  CUMB   2:52.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMY CHRONISTER 22      100Back   CUMB  10/01  CUMB   1:06.61
+JEREMY CHRONISTER 22      200Brst   CUMB  10/01  CUMB   2:32.55
+JEREMY CHRONISTER 22      100Fly    CUMB  10/01  CUMB   1:11.46
+JEREMY CHRONISTER 22      100IM     CUMB  10/01  CUMB   1:04.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS MONROE 38            200Brst   CUMB  10/01  CUMB   2:59.02
+ROSS MONROE 38            100IM     CUMB  10/01  CUMB   1:16.77
+ROSS MONROE 38            25Free    CUMB  10/01  CUMB     13.12
+ROSS MONROE 38            200Free   CUMB  10/01  CUMB   2:25.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK PARRILL 45           50Fly     CUMB  10/01  CUMB     29.45
+JACK PARRILL 45           100IM     CUMB  10/01  CUMB   1:18.69
+JACK PARRILL 45           25Free    CUMB  10/01  CUMB     13.05
+JACK PARRILL 45           200Free   CUMB  10/01  CUMB   2:22.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WORKMAN 60           50Back    CUMB  10/01  CUMB     59.57
+BILL WORKMAN 60           50Brst    CUMB  11/01  GRBG     49.40
+BILL WORKMAN 60           100Brst   CUMB  11/01  GRBG   1:49.90
+BILL WORKMAN 60           200Brst   CUMB  10/01  CUMB   4:01.00
+BILL WORKMAN 60           100IM     CUMB  10/01  CUMB   1:53.72
+BILL WORKMAN 60           50Free    CUMB  11/01  GRBG     44.91
+BILL WORKMAN 60           100Free   CUMB  11/01  GRBG   1:43.79
+BILL WORKMAN 60           200Free   CUMB  10/01  CUMB   3:54.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB GARDNER 60            50Back    CUMB  10/01  CUMB     36.47
+BOB GARDNER 60            100Back   CUMB  10/01  CUMB   1:23.90
+BOB GARDNER 60            200Back   CUMB  11/01  GRBG   3:08.29
+BOB GARDNER 60            100IM     CUMB  10/01  CUMB   1:22.00
+BOB GARDNER 60            200IM     CUMB  11/01  GRBG   3:04.46
+BOB GARDNER 60            400IM     CUMB  10/01  CUMB   6:43.23
+BOB GARDNER 60            50Free    CUMB  11/01  GRBG     31.55
+BOB GARDNER 60            100Free   CUMB  11/01  GRBG   1:11.40

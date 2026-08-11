@@ -1,0 +1,104 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURA BROCKENBROUGH 32    50Back    ESPY  04/03  CLAR     30.94
+LAURA BROCKENBROUGH 32    100Back   ESPY  04/03  CLAR   1:07.34
+LAURA BROCKENBROUGH 32    200Back   ESPY  04/03  CLAR   2:29.35
+LAURA BROCKENBROUGH 32    100IM     ESPY  04/03  CLAR   1:07.84
+LAURA BROCKENBROUGH 32    200IM     ESPY  04/03  CLAR   2:29.08
+LAURA BROCKENBROUGH 32    400IM     ESPY  04/03  CLAR   5:25.24
+LAURA BROCKENBROUGH 32    50Free    ESPY  04/03  CLAR     27.09
+LAURA BROCKENBROUGH 32    200Free   ESPY  01/03  AVY    2:16.52
+LAURA BROCKENBROUGH 32    1650Free  ESPY  03/03  MAIL  21:15.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWN MODAR 25            50Brst    ESPY  04/03  CLAR     37.15
+SHAWN MODAR 25            50Fly     ESPY  04/03  CLAR     28.57
+SHAWN MODAR 25            100Fly    ESPY  03/03  HLBG   1:07.56
+SHAWN MODAR 25            100IM     ESPY  04/03  CLAR   1:07.69
+SHAWN MODAR 25            200IM     ESPY  12/02  GCAC   2:33.27
+SHAWN MODAR 25            50Free    ESPY  12/02  GCAC     25.14
+SHAWN MODAR 25            100Free   ESPY  04/03  CLAR     56.40
+SHAWN MODAR 25            200Free   ESPY  04/03  CLAR   2:07.94
+SHAWN MODAR 25            500Free   ESPY  04/03  CLAR   5:54.98
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRIS OSKIN 33            25Back    ESPY  12/02  GCAC     14.46
+CHRIS OSKIN 33            25Brst    ESPY  04/03  CLAR     14.35
+CHRIS OSKIN 33            50Brst    ESPY  12/02  GCAC     32.23
+CHRIS OSKIN 33            100Brst   ESPY  04/03  CLAR   1:10.74
+CHRIS OSKIN 33            200Brst   ESPY  04/03  CLAR   2:34.91
+CHRIS OSKIN 33            50Fly     ESPY  11/02  GRBG     29.77
+CHRIS OSKIN 33            100IM     ESPY  09/02  SEWY   1:02.41
+CHRIS OSKIN 33            25Free    ESPY  09/02  SEWY     11.37
+CHRIS OSKIN 33            50Free    ESPY  12/02  GCAC     25.23
+CHRIS OSKIN 33            100Free   ESPY  12/02  GCAC     55.34
+CHRIS OSKIN 33            200Free   ESPY  09/02  SEWY   2:01.93
+CHRIS OSKIN 33            500Free   ESPY  04/03  CLAR   5:32.15
+CHRIS OSKIN 33            1000Free  ESPY  04/03  CLAR  11:37.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL POWERS 38            50Back    ESPY  11/02  ERIE     30.34
+BILL POWERS 38            100Back   ESPY  11/02  ERIE   1:07.62
+BILL POWERS 38            200Back   ESPY  12/02  GCAC   2:36.13
+BILL POWERS 38            25Brst    ESPY  01/03  MEAD     13.53
+BILL POWERS 38            50Brst    ESPY  02/03  JMST     30.78
+BILL POWERS 38            100Brst   ESPY  02/03  JMST   1:05.77
+BILL POWERS 38            200Brst   ESPY  01/03  MEAD   2:25.06
+BILL POWERS 38            50Fly     ESPY  04/03  CLAR     26.44
+BILL POWERS 38            100Fly    ESPY  04/03  CLAR     57.99
+BILL POWERS 38            200Fly    ESPY  04/03  CLAR   2:13.13
+BILL POWERS 38            100IM     ESPY  01/03  AVY    1:01.62
+BILL POWERS 38            200IM     ESPY  12/02  GCAC   2:19.15
+BILL POWERS 38            400IM     ESPY  11/02  ERIE   5:05.57
+BILL POWERS 38            25Free    ESPY  01/03  AVY      11.35
+BILL POWERS 38            50Free    ESPY  12/02  GCAC     24.83
+BILL POWERS 38            100Free   ESPY  02/03  JMST     53.75
+BILL POWERS 38            200Free   ESPY  01/03  AVY    1:58.88
+BILL POWERS 38            500Free   ESPY  04/03  CLAR   5:20.70
+BILL POWERS 38            1000Free  ESPY  04/03  CLAR  11:06.92
+BILL POWERS 38            1650Free  ESPY  03/03  MAIL  18:37.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BROCKENBROUGH 44     100Back   ESPY  11/02  GRBG   1:17.52
+JOHN BROCKENBROUGH 44     25Brst    ESPY  04/03  CLAR     16.50
+JOHN BROCKENBROUGH 44     50Brst    ESPY  04/03  CLAR     37.73
+JOHN BROCKENBROUGH 44     100Brst   ESPY  04/03  CLAR   1:21.95
+JOHN BROCKENBROUGH 44     200Brst   ESPY  04/03  CLAR   2:59.33
+JOHN BROCKENBROUGH 44     100Fly    ESPY  11/02  GRBG   1:26.96
+JOHN BROCKENBROUGH 44     100IM     ESPY  11/02  GRBG   1:14.31
+JOHN BROCKENBROUGH 44     400IM     ESPY  04/03  CLAR   5:34.27
+JOHN BROCKENBROUGH 44     200Free   ESPY  11/02  GRBG   2:15.51
+JOHN BROCKENBROUGH 44     500Free   ESPY  04/03  CLAR   5:44.67
+JOHN BROCKENBROUGH 44     1000Free  ESPY  04/03  CLAR  11:54.24
+JOHN BROCKENBROUGH 44     1650Free  ESPY  03/03  MAIL  25:19.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KYLE KIMES 50             25Brst    ESPY  04/03  CLAR     17.82
+KYLE KIMES 50             100Brst   ESPY  10/02  BUTL   1:44.48
+KYLE KIMES 50             25Fly     ESPY  04/03  CLAR     18.01
+KYLE KIMES 50             50Fly     ESPY  03/03  HLBG     44.07
+KYLE KIMES 50             100IM     ESPY  04/03  CLAR   1:31.57
+KYLE KIMES 50             25Free    ESPY  09/02  SEWY     13.37
+KYLE KIMES 50             50Free    ESPY  04/03  CLAR     33.62
+KYLE KIMES 50             100Free   ESPY  04/03  CLAR   1:21.88
+KYLE KIMES 50             200Free   ESPY  11/02  GRBG   3:11.98
+KYLE KIMES 50             1650Free  ESPY  03/03  MAIL  28:50.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER BROCKENBROUGH 69    25Brst    ESPY  01/03  AVY      25.20
+ROGER BROCKENBROUGH 69    100Brst   ESPY  04/03  CLAR   2:03.55
+ROGER BROCKENBROUGH 69    200Brst   ESPY  04/03  CLAR   4:09.57
+ROGER BROCKENBROUGH 69    25Free    ESPY  01/03  AVY      18.93
+ROGER BROCKENBROUGH 69    50Free    ESPY  04/03  CLAR     43.06
+ROGER BROCKENBROUGH 69    100Free   ESPY  04/03  CLAR   1:39.26
+ROGER BROCKENBROUGH 69    200Free   ESPY  01/03  AVY    3:32.72
+ROGER BROCKENBROUGH 69    500Free   ESPY  04/03  CLAR   9:42.66
+ROGER BROCKENBROUGH 69    1000Free  ESPY  04/03  CLAR  19:56.42
+ROGER BROCKENBROUGH 69    1650Free  ESPY  03/03  MAIL  34:35.45

@@ -1,0 +1,12 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHERYL KINNEY 35          50Fly     SPY   04-01  CLAR     56.50
+CHERYL KINNEY 35          100Fly    SPY   04-01  CLAR   2:15.04
+CHERYL KINNEY 35          100IM     SPY   04-01  CLAR   1:53.85
+CHERYL KINNEY 35          50Free    SPY   10-00  CUMB     44.68
+CHERYL KINNEY 35          100Free   SPY   10-00  CUMB   1:40.74
+CHERYL KINNEY 35          200Free   SPY   09-00  SEWY   3:44.22
+CHERYL KINNEY 35          500Free   SPY   10-00  CUMB  10:33.53
+CHERYL KINNEY 35          1000Free  SPY   04-01  CLAR  20:55.27
+CHERYL KINNEY 35          1650Free  SPY   02-01  MAIL  37:20.94

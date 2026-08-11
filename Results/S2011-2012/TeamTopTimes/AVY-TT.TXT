@@ -1,0 +1,81 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRENDA FREEMAN 46         25Back    AVY   09/11  BFY      16.44
+BRENDA FREEMAN 46         50Back    AVY   02/12  CRAN     35.79
+BRENDA FREEMAN 46         100Back   AVY   02/12  CRAN   1:22.60
+BRENDA FREEMAN 46         200Back   AVY   11/11  GRBG   3:00.67
+BRENDA FREEMAN 46         50Brst    AVY   01/12  AVY      39.13
+BRENDA FREEMAN 46         100Brst   AVY   11/11  GRBG   1:28.83
+BRENDA FREEMAN 46         200Brst   AVY   02/12  CRAN   3:10.20
+BRENDA FREEMAN 46         25Fly     AVY   03/12  DUQN     15.32
+BRENDA FREEMAN 46         50Fly     AVY   12/11  SEWY     33.84
+BRENDA FREEMAN 46         100Fly    AVY   12/11  SEWY   1:23.32
+BRENDA FREEMAN 46         200Fly    AVY   01/12  AVY    3:20.52
+BRENDA FREEMAN 46         100IM     AVY   12/11  SEWY   1:19.92
+BRENDA FREEMAN 46         200IM     AVY   01/12  GROV   2:56.67
+BRENDA FREEMAN 46         400IM     AVY   12/11  SEWY   6:14.10
+BRENDA FREEMAN 46         50Free    AVY   04/12  CLAR     28.02
+BRENDA FREEMAN 46         100Free   AVY   04/12  CLAR   1:03.94
+BRENDA FREEMAN 46         200Free   AVY   02/12  CRAN   2:32.17
+BRENDA FREEMAN 46         500Free   AVY   03/12  DUQN   6:42.87
+BRENDA FREEMAN 46         1650Free  AVY   03/12  MAIL  24:05.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY YOHE 54             25Back    AVY   03/12  DUQN     22.58
+TAMMY YOHE 54             50Back    AVY   12/11  SEWY     50.08
+TAMMY YOHE 54             25Brst    AVY   10/11  HLBG     27.82
+TAMMY YOHE 54             50Brst    AVY   01/12  GROV   1:00.24
+TAMMY YOHE 54             25Free    AVY   10/11  HLBG     18.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NANCY DAYLIDA 75          25Back    AVY   04/12  CLAR     41.70
+NANCY DAYLIDA 75          50Back    AVY   10/11  HLBG   1:35.52
+NANCY DAYLIDA 75          100Back   AVY   10/11  HLBG   3:26.55
+NANCY DAYLIDA 75          25Brst    AVY   10/11  HLBG     49.77
+NANCY DAYLIDA 75          50Brst    AVY   11/11  ERIE   1:59.03
+NANCY DAYLIDA 75          100Brst   AVY   11/11  GRBG   4:13.00
+NANCY DAYLIDA 75          25Free    AVY   04/12  CLAR     34.34
+NANCY DAYLIDA 75          50Free    AVY   11/11  ERIE   1:17.32
+NANCY DAYLIDA 75          100Free   AVY   11/11  ERIE   2:51.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 75         25Back    AVY   03/12  DUQN     35.19
+ODESSA GARLITZ 75         50Back    AVY   02/12  CRAN   1:14.87
+ODESSA GARLITZ 75         100Back   AVY   02/12  CRAN   2:45.99
+ODESSA GARLITZ 75         200Back   AVY   03/12  DUQN   5:51.65
+ODESSA GARLITZ 75         25Free    AVY   02/12  CRAN     35.24
+ODESSA GARLITZ 75         50Free    AVY   01/12  AVY    1:10.59
+ODESSA GARLITZ 75         100Free   AVY   11/11  GRBG   2:39.82
+ODESSA GARLITZ 75         200Free   AVY   12/11  SEWY   6:19.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 80            25Back    AVY   09/11  BFY      27.81
+ALICE SLUSS 80            50Back    AVY   12/11  SEWY     57.93
+ALICE SLUSS 80            100Back   AVY   12/11  SEWY   2:08.77
+ALICE SLUSS 80            200Back   AVY   11/11  ERIE   4:33.53
+ALICE SLUSS 80            25Brst    AVY   10/11  JMST     36.35
+ALICE SLUSS 80            25Fly     AVY   09/11  BFY      23.56
+ALICE SLUSS 80            50Fly     AVY   10/11  JMST   1:03.10
+ALICE SLUSS 80            100IM     AVY   10/11  HLBG   2:21.99
+ALICE SLUSS 80            50Free    AVY   11/11  ERIE     46.64
+ALICE SLUSS 80            100Free   AVY   11/11  GRBG   1:53.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 44             25Back    AVY   03/12  DUQN     15.34
+BRAD SLUSS 44             50Back    AVY   10/11  JMST     33.14
+BRAD SLUSS 44             50Brst    AVY   03/12  DUQN     35.81
+BRAD SLUSS 44             50Fly     AVY   04/12  CLAR     29.35
+BRAD SLUSS 44             100IM     AVY   04/12  CLAR   1:09.25
+BRAD SLUSS 44             25Free    AVY   04/12  CLAR     12.75
+BRAD SLUSS 44             50Free    AVY   01/12  GROV     27.46
+BRAD SLUSS 44             100Free   AVY   04/12  CLAR   1:02.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAT CICIARELLI 70         25Free    AVY   12/11  SEWY     22.27

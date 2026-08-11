@@ -1,0 +1,70 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRITTANY ZASTAWNIAK 23    50Back    NEWC  04/19  SPIR     38.33
+BRITTANY ZASTAWNIAK 23    25Brst    NEWC  01/19  GROV     22.86
+BRITTANY ZASTAWNIAK 23    50Brst    NEWC  04/19  SPIR     47.72
+BRITTANY ZASTAWNIAK 23    25Fly     NEWC  02/19  AVY      16.06
+BRITTANY ZASTAWNIAK 23    50Fly     NEWC  04/19  SPIR     38.30
+BRITTANY ZASTAWNIAK 23    100IM     NEWC  04/19  SPIR   1:23.63
+BRITTANY ZASTAWNIAK 23    25Free    NEWC  01/19  GROV     16.05
+BRITTANY ZASTAWNIAK 23    50Free    NEWC  04/19  SPIR     34.55
+BRITTANY ZASTAWNIAK 23    100Free   NEWC  04/19  SPIR   1:17.58
+BRITTANY ZASTAWNIAK 23    1650Free  NEWC  03/19  MAIL  32:44.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECCA GELLNER 40          25Back    NEWC  04/19  SPIR     18.32
+BECCA GELLNER 40          200Back   NEWC  12/18  SEWY   3:02.95
+BECCA GELLNER 40          50Brst    NEWC  10/18  CRAN     43.19
+BECCA GELLNER 40          100Brst   NEWC  12/18  SEWY   1:34.88
+BECCA GELLNER 40          25Fly     NEWC  04/19  SPIR     16.87
+BECCA GELLNER 40          200IM     NEWC  04/19  SPIR   2:58.21
+BECCA GELLNER 40          50Free    NEWC  04/19  SPIR     30.94
+BECCA GELLNER 40          100Free   NEWC  04/19  SPIR   1:06.96
+BECCA GELLNER 40          500Free   NEWC  04/19  SPIR   6:41.96
+BECCA GELLNER 40          1650Free  NEWC  03/19  MAIL  26:01.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MONIQUE WESTREICH 45      25Brst    NEWC  01/19  GROV     21.60
+MONIQUE WESTREICH 45      50Brst    NEWC  10/18  CRAN     47.85
+MONIQUE WESTREICH 45      100Brst   NEWC  10/18  CRAN   1:43.77
+MONIQUE WESTREICH 45      200Brst   NEWC  11/18  EDIN   3:57.39
+MONIQUE WESTREICH 45      25Free    NEWC  01/19  GROV     17.59
+MONIQUE WESTREICH 45      50Free    NEWC  10/18  CRAN     37.90
+MONIQUE WESTREICH 45      200Free   NEWC  11/18  EDIN   3:14.94
+MONIQUE WESTREICH 45      500Free   NEWC  10/18  CRAN   9:00.77
+MONIQUE WESTREICH 45      1650Free  NEWC  03/19  MAIL  32:36.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JODY STYER 51             25Back    NEWC  02/19  AVY      21.47
+JODY STYER 51             50Back    NEWC  04/19  SPIR     48.94
+JODY STYER 51             25Brst    NEWC  04/19  SPIR     24.78
+JODY STYER 51             50Brst    NEWC  04/19  SPIR     53.83
+JODY STYER 51             100Brst   NEWC  02/19  FRNK   2:05.92
+JODY STYER 51             25Free    NEWC  03/19  FRAN     16.64
+JODY STYER 51             50Free    NEWC  04/19  SPIR     37.30
+JODY STYER 51             100Free   NEWC  04/19  SPIR   1:30.80
+JODY STYER 51             200Free   NEWC  03/19  FRAN   3:47.71
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 65               50Back    NEWC  04/19  SPIR     53.79
+ED MOVIC 65               100Back   NEWC  04/19  SPIR   2:01.91
+ED MOVIC 65               200Back   NEWC  10/18  CRAN   5:28.85
+ED MOVIC 65               50Brst    NEWC  04/19  SPIR     44.96
+ED MOVIC 65               100Brst   NEWC  04/19  SPIR   1:45.63
+ED MOVIC 65               200Brst   NEWC  01/19  GROV   4:09.77
+ED MOVIC 65               50Fly     NEWC  11/18  GRBG   1:08.37
+ED MOVIC 65               100Fly    NEWC  11/18  EDIN   2:30.22
+ED MOVIC 65               200Fly    NEWC  12/18  SEWY   5:35.05
+ED MOVIC 65               100IM     NEWC  04/19  SPIR   1:57.45
+ED MOVIC 65               200IM     NEWC  02/19  FRNK   4:23.25
+ED MOVIC 65               400IM     NEWC  01/19  GROV   9:07.28
+ED MOVIC 65               50Free    NEWC  02/19  FRNK     41.66
+ED MOVIC 65               100Free   NEWC  04/19  SPIR   1:33.48
+ED MOVIC 65               200Free   NEWC  04/19  SPIR   3:30.74
+ED MOVIC 65               500Free   NEWC  09/18  BFY    9:11.34
+ED MOVIC 65               1650Free  NEWC  03/19  MAIL  41:12.21

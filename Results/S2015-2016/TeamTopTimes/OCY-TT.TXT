@@ -1,0 +1,136 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTY SABO 22            25Back    OCY   04/16  SPIR     18.32
+KRISTY SABO 22            25Brst    OCY   12/15  SEWY     17.72
+KRISTY SABO 22            50Brst    OCY   04/16  SPIR     40.29
+KRISTY SABO 22            100Brst   OCY   04/16  SPIR   1:30.20
+KRISTY SABO 22            200Brst   OCY   10/15  INDY   3:16.37
+KRISTY SABO 22            25Fly     OCY   04/16  SPIR     15.20
+KRISTY SABO 22            50Fly     OCY   10/15  GRBG     34.82
+KRISTY SABO 22            100IM     OCY   10/15  GRBG   1:20.81
+KRISTY SABO 22            25Free    OCY   10/15  GRBG     13.78
+KRISTY SABO 22            50Free    OCY   04/16  SPIR     32.11
+KRISTY SABO 22            100Free   OCY   04/16  SPIR   1:16.35
+KRISTY SABO 22            200Free   OCY   12/15  SEWY   2:53.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAYLOR SNYDER 22          50Brst    OCY   03/16  FRNK     38.45
+TAYLOR SNYDER 22          25Fly     OCY   04/16  SPIR     12.45
+TAYLOR SNYDER 22          50Fly     OCY   04/16  SPIR     27.99
+TAYLOR SNYDER 22          100Fly    OCY   04/16  SPIR   1:04.68
+TAYLOR SNYDER 22          100IM     OCY   02/16  FRNK   1:11.92
+TAYLOR SNYDER 22          25Free    OCY   02/16  FRNK     11.12
+TAYLOR SNYDER 22          50Free    OCY   04/16  SPIR     24.65
+TAYLOR SNYDER 22          100Free   OCY   04/16  SPIR     54.87
+TAYLOR SNYDER 22          1000Free  OCY   04/16  SPIR  12:22.72
+TAYLOR SNYDER 22          1650Free  OCY   03/16  03/16 23:00.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMILY REISER 28           50Back    OCY   10/15  INDY     40.27
+EMILY REISER 28           25Brst    OCY   12/15  SEWY     20.93
+EMILY REISER 28           25Fly     OCY   01/16  GROV     17.11
+EMILY REISER 28           50Fly     OCY   10/15  GRBG     36.12
+EMILY REISER 28           100IM     OCY   10/15  INDY   1:22.47
+EMILY REISER 28           25Free    OCY   12/15  SEWY     14.82
+EMILY REISER 28           50Free    OCY   01/16  GROV     33.69
+EMILY REISER 28           100Free   OCY   01/16  GROV   1:16.69
+EMILY REISER 28           200Free   OCY   10/15  GRBG   2:46.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JESSICA YOUNG 27          25Back    OCY   01/16  GROV     20.42
+JESSICA YOUNG 27          50Back    OCY   12/15  SEWY     44.97
+JESSICA YOUNG 27          25Brst    OCY   04/16  SPIR     19.03
+JESSICA YOUNG 27          50Brst    OCY   04/16  SPIR     41.32
+JESSICA YOUNG 27          100Brst   OCY   04/16  SPIR   1:28.03
+JESSICA YOUNG 27          200Brst   OCY   02/16  FRNK   3:08.59
+JESSICA YOUNG 27          25Fly     OCY   04/16  SPIR     16.52
+JESSICA YOUNG 27          100IM     OCY   04/16  SPIR   1:24.37
+JESSICA YOUNG 27          25Free    OCY   02/16  FRNK     15.52
+JESSICA YOUNG 27          100Free   OCY   01/16  GROV   1:16.14
+JESSICA YOUNG 27          200Free   OCY   10/15  INDY   2:52.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIA BECKER 30           25Back    OCY   01/16  DUQN     22.07
+JULIA BECKER 30           100Back   OCY   10/15  INDY   1:54.12
+JULIA BECKER 30           200Back   OCY   11/15  GRBG   4:14.20
+JULIA BECKER 30           25Brst    OCY   10/15  INDY     23.17
+JULIA BECKER 30           50Brst    OCY   01/16  DUQN     55.46
+JULIA BECKER 30           100Brst   OCY   11/15  GRBG   1:58.30
+JULIA BECKER 30           25Free    OCY   10/15  INDY     17.26
+JULIA BECKER 30           50Free    OCY   01/16  DUQN     38.56
+JULIA BECKER 30           100Free   OCY   11/15  GRBG   1:26.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNA SUTLEY 30           25Brst    OCY   12/15  SEWY     17.40
+JENNA SUTLEY 30           50Brst    OCY   04/16  SPIR     38.30
+JENNA SUTLEY 30           100Brst   OCY   04/16  SPIR   1:21.89
+JENNA SUTLEY 30           25Fly     OCY   11/15  GRBG     15.62
+JENNA SUTLEY 30           50Fly     OCY   04/16  SPIR     33.24
+JENNA SUTLEY 30           100IM     OCY   04/16  SPIR   1:13.31
+JENNA SUTLEY 30           25Free    OCY   02/16  FRNK     13.23
+JENNA SUTLEY 30           50Free    OCY   04/16  SPIR     29.61
+JENNA SUTLEY 30           100Free   OCY   04/16  SPIR   1:04.97
+JENNA SUTLEY 30           200Free   OCY   04/16  SPIR   2:27.47
+JENNA SUTLEY 30           1650Free  OCY   03/16  03/16 24:57.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNIFER KISSELL-DUDEK 35 25Back    OCY   01/16  DUQN     16.11
+JENNIFER KISSELL-DUDEK 35 50Back    OCY   10/15  GRBG     33.78
+JENNIFER KISSELL-DUDEK 35 100Back   OCY   12/15  SEWY   1:15.69
+JENNIFER KISSELL-DUDEK 35 200Back   OCY   01/16  DUQN   2:40.99
+JENNIFER KISSELL-DUDEK 35 25Brst    OCY   04/16  SPIR     15.50
+JENNIFER KISSELL-DUDEK 35 50Brst    OCY   04/16  SPIR     35.50
+JENNIFER KISSELL-DUDEK 35 100Brst   OCY   01/16  DUQN   1:20.11
+JENNIFER KISSELL-DUDEK 35 200Brst   OCY   02/16  FRNK   2:56.25
+JENNIFER KISSELL-DUDEK 35 25Fly     OCY   03/16  FRNK     13.32
+JENNIFER KISSELL-DUDEK 35 50Fly     OCY   04/16  SPIR     30.40
+JENNIFER KISSELL-DUDEK 35 100Fly    OCY   02/16  FRNK   1:15.09
+JENNIFER KISSELL-DUDEK 35 200Fly    OCY   01/16  GROV   3:04.24
+JENNIFER KISSELL-DUDEK 35 100IM     OCY   04/16  SPIR   1:08.37
+JENNIFER KISSELL-DUDEK 35 200IM     OCY   04/16  SPIR   2:30.07
+JENNIFER KISSELL-DUDEK 35 400IM     OCY   12/15  SEWY   5:55.55
+JENNIFER KISSELL-DUDEK 35 25Free    OCY   10/15  INDY     12.66
+JENNIFER KISSELL-DUDEK 35 50Free    OCY   04/16  SPIR     27.18
+JENNIFER KISSELL-DUDEK 35 100Free   OCY   04/16  SPIR     59.33
+JENNIFER KISSELL-DUDEK 35 200Free   OCY   10/15  GRBG   2:23.35
+JENNIFER KISSELL-DUDEK 35 500Free   OCY   01/16  DUQN   6:29.69
+JENNIFER KISSELL-DUDEK 35 1650Free  OCY   03/16  03/16 24:30.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SETH COME 24              25Back    OCY   04/16  SPIR     13.32
+SETH COME 24              50Back    OCY   04/16  SPIR     28.69
+SETH COME 24              100Back   OCY   04/16  SPIR   1:02.87
+SETH COME 24              200Back   OCY   04/16  SPIR   2:26.02
+SETH COME 24              100IM     OCY   04/16  SPIR   1:05.40
+SETH COME 24              200IM     OCY   04/16  SPIR   2:28.85
+SETH COME 24              25Free    OCY   02/16  FRNK     11.03
+SETH COME 24              50Free    OCY   03/16  FRNK     25.85
+SETH COME 24              100Free   OCY   04/16  SPIR     55.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN MILLER 39             25Brst    OCY   02/16  CRAN     15.06
+BEN MILLER 39             50Brst    OCY   04/16  SPIR     34.20
+BEN MILLER 39             100Brst   OCY   04/16  SPIR   1:16.02
+BEN MILLER 39             200Brst   OCY   04/16  SPIR   2:53.73
+BEN MILLER 39             25Free    OCY   04/16  SPIR     12.44
+BEN MILLER 39             50Free    OCY   04/16  SPIR     28.43
+BEN MILLER 39             100Free   OCY   04/16  SPIR   1:02.59
+BEN MILLER 39             200Free   OCY   02/16  CRAN   2:27.60
+BEN MILLER 39             1650Free  OCY   03/16  03/16 29:13.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TONY SAKOLOUSKY 52        25Free    OCY   02/16  FRNK     19.42
+TONY SAKOLOUSKY 52        50Free    OCY   03/16  FRNK     43.92
+TONY SAKOLOUSKY 52        100Free   OCY   03/16  FRNK   1:46.16
+TONY SAKOLOUSKY 52        200Free   OCY   02/16  FRNK   3:58.18
+TONY SAKOLOUSKY 52        500Free   OCY   03/16  FRNK  10:22.62

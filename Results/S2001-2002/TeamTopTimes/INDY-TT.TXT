@@ -1,0 +1,15 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAY JACOBS 40             25Back    INDY  01/02  AVY      15.61
+JAY JACOBS 40             50Back    INDY  12/01  GROV     34.52
+JAY JACOBS 40             25Brst    INDY  10/01  CUMB     14.49
+JAY JACOBS 40             50Brst    INDY  11-01  ERIE     33.60
+JAY JACOBS 40             100Brst   INDY  01/02  MDVL   1:21.82
+JAY JACOBS 40             200Brst   INDY  12/01  GROV   3:12.56
+JAY JACOBS 40             25Fly     INDY  11-01  ERIE     12.69
+JAY JACOBS 40             50Fly     INDY  10/01  CUMB     29.66
+JAY JACOBS 40             25Free    INDY  10/01  CUMB     11.46
+JAY JACOBS 40             50Free    INDY  11/01  GRBG     25.13
+JAY JACOBS 40             100Free   INDY  09/01  SEWY   1:00.23
+JAY JACOBS 40             1650Free  INDY  03/02  MAIL  30:09.25

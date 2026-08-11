@@ -1,0 +1,26 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 55          50Back    MDVL  02/08  HLBG     37.94
+BILL LAWRENCE 55          100Back   MDVL  02/08  HLBG   1:21.89
+BILL LAWRENCE 55          200Back   MDVL  04/08  CLAR   3:02.00
+BILL LAWRENCE 55          50Brst    MDVL  01/08  AVY      35.59
+BILL LAWRENCE 55          100Brst   MDVL  04/08  CLAR   1:22.27
+BILL LAWRENCE 55          200Brst   MDVL  02/08  FRNK   3:06.03
+BILL LAWRENCE 55          50Fly     MDVL  02/08  FRNK     36.76
+BILL LAWRENCE 55          100Fly    MDVL  12/07  BARL   1:29.37
+BILL LAWRENCE 55          200Fly    MDVL  01/08  AVY    3:28.58
+BILL LAWRENCE 55          100IM     MDVL  10/07  JMST   1:22.44
+BILL LAWRENCE 55          200IM     MDVL  11/07  GRBG   2:57.15
+BILL LAWRENCE 55          400IM     MDVL  02/08  FRNK   6:22.79
+BILL LAWRENCE 55          25Free    MDVL  02/08  HLBG     12.54
+BILL LAWRENCE 55          50Free    MDVL  01/08  GROV     29.27
+BILL LAWRENCE 55          100Free   MDVL  11/07  GRBG   1:06.22
+BILL LAWRENCE 55          200Free   MDVL  12/07  BARL   2:38.50
+BILL LAWRENCE 55          500Free   MDVL  01/08  AVY    7:19.48
+BILL LAWRENCE 55          1650Free  MDVL  03/08  MAIL  24:53.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL KENNEDY 80           100Brst   MDVL  11/07  ERIE   2:50.44
+BILL KENNEDY 80           50Free    MDVL  11/07  ERIE   1:07.97

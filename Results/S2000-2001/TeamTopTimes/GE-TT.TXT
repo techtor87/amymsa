@@ -1,0 +1,69 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JESSICA PLATZ 24          50Fly     GE    11-00  ERIE     30.48
+JESSICA PLATZ 24          100IM     GE    11-00  ERIE   1:14.46
+JESSICA PLATZ 24          25Free    GE    01-01  MEAD     12.90
+JESSICA PLATZ 24          200Free   GE    11-00  ERIE   2:19.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GRACE BOJARSKI 40         25Back    GE    10-00  JMST     18.07
+GRACE BOJARSKI 40         50Back    ERIE  03-01  HLBG     38.98
+GRACE BOJARSKI 40         100Back   GE    01-01  MEAD   1:23.72
+GRACE BOJARSKI 40         200Back   GE    10-00  JMST   3:04.56
+GRACE BOJARSKI 40         50Brst    GE    02-01  CMU      41.59
+GRACE BOJARSKI 40         100Brst   GE    02-01  CMU    1:33.37
+GRACE BOJARSKI 40         200Brst   ERIE  03-01  HLBG   3:22.67
+GRACE BOJARSKI 40         25Fly     GE    02-01  BRAD     15.70
+GRACE BOJARSKI 40         50Fly     GE    01-01  MEAD     34.76
+GRACE BOJARSKI 40         100Fly    ERIE  03-01  HLBG   1:21.98
+GRACE BOJARSKI 40         200Fly    GE    02-01  CMU    3:07.87
+GRACE BOJARSKI 40         100IM     GE    01-01  MEAD   1:21.44
+GRACE BOJARSKI 40         200IM     ERIE  04-01  CLAR   2:56.07
+GRACE BOJARSKI 40         400IM     ERIE  03-01  HLBG   6:18.92
+GRACE BOJARSKI 40         50Free    GE    02-01  BRAD     30.70
+GRACE BOJARSKI 40         100Free   GE    02-01  BRAD   1:08.47
+GRACE BOJARSKI 40         200Free   ERIE  04-01  CLAR   2:31.09
+GRACE BOJARSKI 40         500Free   GE    02-01  CMU    6:38.23
+GRACE BOJARSKI 40         1000Free  ERIE  04-01  CLAR  13:49.82
+GRACE BOJARSKI 40         1650Free  GE    02-01  MAIL  24:29.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WAYNE PARMENTER 37        25Fly     GE    10-00  JMST     12.25
+WAYNE PARMENTER 37        50Fly     GE    11-00  ERIE     26.63
+WAYNE PARMENTER 37        100IM     GE    11-00  ERIE   1:04.26
+WAYNE PARMENTER 37        25Free    GE    11-00  ERIE     10.95
+WAYNE PARMENTER 37        50Free    GE    10-00  JMST     24.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHUCK THROOP 45           50Back    GE    11-00  ERIE     35.64
+CHUCK THROOP 45           25Brst    GE    11-00  ERIE     15.93
+CHUCK THROOP 45           50Fly     GE    11-00  ERIE     31.63
+CHUCK THROOP 45           25Free    GE    11-00  ERIE     12.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STAN PRAZER 72            25Brst    GE    04-01  CLAR     18.81
+STAN PRAZER 72            50Brst    GE    10-00  JMST     44.41
+STAN PRAZER 72            100Brst   GE    02-01  BRAD   1:46.52
+STAN PRAZER 72            25Fly     GE    10-00  JMST     16.19
+STAN PRAZER 72            50Fly     GE    04-01  CLAR     41.94
+STAN PRAZER 72            100IM     GE    11-00  ERIE   1:32.78
+STAN PRAZER 72            25Free    GE    04-01  CLAR     15.21
+STAN PRAZER 72            100Free   GE    10-00  JMST   1:26.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL HOGENMILLER 77       25Back    GE    10-00  JMST     26.81
+BILL HOGENMILLER 77       50Back    GE    11-00  ERIE     58.17
+BILL HOGENMILLER 77       100Back   GE    11-00  ERIE   2:14.70
+BILL HOGENMILLER 77       25Brst    GE    11-00  ERIE     22.94
+BILL HOGENMILLER 77       50Brst    GE    02-01  BRAD     52.72
+BILL HOGENMILLER 77       25Fly     GE    02-01  BRAD     26.03
+BILL HOGENMILLER 77       100IM     GE    01-01  MEAD   1:57.08
+BILL HOGENMILLER 77       50Free    GE    02-01  BRAD     37.03
+BILL HOGENMILLER 77       100Free   GE    02-01  BRAD   1:29.19
+BILL HOGENMILLER 77       200Free   GE    01-01  MEAD   3:37.25

@@ -1,0 +1,103 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AUDRA FONTANA 26          100Back   GRBG  10/15  GRBG   1:11.61
+AUDRA FONTANA 26          100IM     GRBG  10/15  GRBG   1:14.84
+AUDRA FONTANA 26          200Free   GRBG  10/15  GRBG   2:21.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNAN KELLAM 41         50Back    GRBG  10/15  GRBG     46.71
+SHANNAN KELLAM 41         100Back   GRBG  02/16  CRAN   1:44.38
+SHANNAN KELLAM 41         200Back   GRBG  01/16  DUQN   3:35.47
+SHANNAN KELLAM 41         25Brst    GRBG  02/16  FRNK     31.73
+SHANNAN KELLAM 41         50Brst    GRBG  09/15  BFY      58.08
+SHANNAN KELLAM 41         100Brst   GRBG  09/15  BFY    2:07.09
+SHANNAN KELLAM 41         200Brst   GRBG  10/15  GRBG   4:12.48
+SHANNAN KELLAM 41         50Fly     GRBG  10/15  GRBG     50.32
+SHANNAN KELLAM 41         100Fly    GRBG  04/16  SPIR   1:51.89
+SHANNAN KELLAM 41         200Fly    GRBG  04/16  SPIR   3:57.93
+SHANNAN KELLAM 41         100IM     GRBG  12/15  SEWY   1:47.84
+SHANNAN KELLAM 41         200IM     GRBG  01/16  DUQN   3:42.01
+SHANNAN KELLAM 41         400IM     GRBG  02/16  CRAN   7:41.40
+SHANNAN KELLAM 41         25Free    GRBG  02/16  FRNK     22.42
+SHANNAN KELLAM 41         50Free    GRBG  09/15  BFY      41.59
+SHANNAN KELLAM 41         100Free   GRBG  09/15  BFY    1:32.35
+SHANNAN KELLAM 41         200Free   GRBG  02/16  CRAN   3:18.71
+SHANNAN KELLAM 41         500Free   GRBG  04/16  SPIR   8:13.23
+SHANNAN KELLAM 41         1000Free  GRBG  04/16  SPIR  17:12.46
+SHANNAN KELLAM 41         1650Free  GRBG  03/16  03/16 28:51.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM KELLAM 41             50Back    GRBG  02/16  FRNK     36.02
+JIM KELLAM 41             25Brst    GRBG  02/16  FRNK     17.43
+JIM KELLAM 41             50Brst    GRBG  11/15  GRBG     39.19
+JIM KELLAM 41             100Brst   GRBG  04/16  SPIR   1:19.86
+JIM KELLAM 41             25Fly     GRBG  11/15  GRBG     14.98
+JIM KELLAM 41             50Fly     GRBG  04/16  SPIR     32.22
+JIM KELLAM 41             200Fly    GRBG  11/15  GRBG   3:19.57
+JIM KELLAM 41             100IM     GRBG  04/16  SPIR   1:13.90
+JIM KELLAM 41             200IM     GRBG  04/16  SPIR   2:48.62
+JIM KELLAM 41             25Free    GRBG  02/16  FRNK     12.85
+JIM KELLAM 41             50Free    GRBG  04/16  SPIR     28.38
+JIM KELLAM 41             100Free   GRBG  01/16  DUQN   1:05.64
+JIM KELLAM 41             200Free   GRBG  02/16  CRAN   2:28.45
+JIM KELLAM 41             500Free   GRBG  04/16  SPIR   7:04.36
+JIM KELLAM 41             1650Free  GRBG  03/16  03/16 24:48.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+COREY CASSIDY 41          25Back    GRBG  03/16  FRNK     17.12
+COREY CASSIDY 41          50Back    GRBG  12/15  SEWY     38.41
+COREY CASSIDY 41          25Brst    GRBG  02/16  CRAN     17.22
+COREY CASSIDY 41          50Brst    GRBG  03/16  FRNK     38.96
+COREY CASSIDY 41          25Fly     GRBG  03/16  FRNK     16.33
+COREY CASSIDY 41          100IM     GRBG  12/15  SEWY   1:20.59
+COREY CASSIDY 41          25Free    GRBG  12/15  SEWY     13.67
+COREY CASSIDY 41          50Free    GRBG  03/16  FRNK     30.59
+COREY CASSIDY 41          100Free   GRBG  01/16  GROV   1:09.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG HAGY 59              50Back    GRBG  02/16  FRNK     47.35
+DOUG HAGY 59              100Back   GRBG  10/15  GRBG   1:44.86
+DOUG HAGY 59              200Back   GRBG  11/15  CLFD   4:07.10
+DOUG HAGY 59              50Brst    GRBG  01/16  DUQN     48.41
+DOUG HAGY 59              100Brst   GRBG  04/16  SPIR   1:47.15
+DOUG HAGY 59              200Brst   GRBG  10/15  GRBG   4:04.11
+DOUG HAGY 59              25Fly     GRBG  01/16  DUQN     18.58
+DOUG HAGY 59              50Fly     GRBG  02/16  CRAN     37.73
+DOUG HAGY 59              100Fly    GRBG  04/16  SPIR   1:36.25
+DOUG HAGY 59              200Fly    GRBG  04/16  SPIR   3:56.48
+DOUG HAGY 59              100IM     GRBG  04/16  SPIR   1:30.07
+DOUG HAGY 59              200IM     GRBG  04/16  SPIR   3:34.24
+DOUG HAGY 59              400IM     GRBG  10/15  INDY   8:15.89
+DOUG HAGY 59              50Free    GRBG  01/16  DUQN     32.09
+DOUG HAGY 59              100Free   GRBG  01/16  DUQN   1:13.76
+DOUG HAGY 59              200Free   GRBG  10/15  GRBG   2:59.10
+DOUG HAGY 59              500Free   GRBG  11/15  CLFD   8:14.11
+DOUG HAGY 59              1650Free  GRBG  03/16  03/16 29:43.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM KUCHERER 60           1650Free  GRBG  03/16  03/16 30:38.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARNHART 69          100Back   GRBG  12/15  SEWY   2:05.07
+MARK BARNHART 69          200Brst   GRBG  12/15  SEWY   4:54.45
+MARK BARNHART 69          200Free   GRBG  10/15  GRBG   4:44.54
+MARK BARNHART 69          500Free   GRBG  11/15  GRBG  12:03.05
+MARK BARNHART 69          1650Free  GRBG  03/16  03/16 41:42.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID ROBINSON 75         25Back    GRBG  11/15  GRBG     19.02
+DAVID ROBINSON 75         50Back    GRBG  10/15  GRBG     44.00
+DAVID ROBINSON 75         100Back   GRBG  10/15  GRBG   1:53.07
+DAVID ROBINSON 75         200Back   GRBG  11/15  GRBG   4:24.06
+DAVID ROBINSON 75         25Free    GRBG  10/15  GRBG     19.10
+DAVID ROBINSON 75         50Free    GRBG  11/15  GRBG     45.30
+DAVID ROBINSON 75         100Free   GRBG  11/15  GRBG   1:50.32
+DAVID ROBINSON 75         200Free   GRBG  10/15  GRBG   5:16.24

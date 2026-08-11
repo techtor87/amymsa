@@ -1,0 +1,10 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTTY CASTEEL 25         25Back    UNIO  04-01  CLAR     29.91
+SCOTTY CASTEEL 25         50Back    UNIO  04-01  CLAR   1:03.50
+SCOTTY CASTEEL 25         25Brst    UNIO  04-01  CLAR     29.52
+SCOTTY CASTEEL 25         25Free    UNIO  04-01  CLAR     16.68
+SCOTTY CASTEEL 25         50Free    UNIO  04-01  CLAR     37.93
+SCOTTY CASTEEL 25         100Free   UNIO  04-01  CLAR   1:26.03
+SCOTTY CASTEEL 25         1650Free  UNIO  02-01  MAIL  31:16.61

@@ -1,0 +1,45 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARISA KLINGENSMITH 18    25Back    UNIO  11/07  GRBG     17.83
+LARISA KLINGENSMITH 18    50Back    UNIO  10/07  UNIO     39.30
+LARISA KLINGENSMITH 18    50Brst    UNIO  11/07  GRBG     43.88
+LARISA KLINGENSMITH 18    25Fly     UNIO  11/07  GRBG     15.29
+LARISA KLINGENSMITH 18    50Fly     UNIO  10/07  UNIO     34.69
+LARISA KLINGENSMITH 18    100Fly    UNIO  10/07  UNIO   1:24.39
+LARISA KLINGENSMITH 18    100IM     UNIO  10/07  UNIO   1:20.33
+LARISA KLINGENSMITH 18    500Free   UNIO  11/07  GRBG   7:36.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETTY ZAJAC 52            50Back    UNIO  10/07  UNIO     53.88
+BETTY ZAJAC 52            25Brst    UNIO  10/07  UNIO     27.92
+BETTY ZAJAC 52            25Free    UNIO  10/07  UNIO     27.81
+BETTY ZAJAC 52            200Free   UNIO  10/07  UNIO   3:30.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIEL BIRD 19            25Back    UNIO  11/07  GRBG     21.31
+DANIEL BIRD 19            50Back    UNIO  10/07  UNIO     44.83
+DANIEL BIRD 19            25Brst    UNIO  10/07  UNIO     20.79
+DANIEL BIRD 19            50Brst    UNIO  11/07  GRBG     47.18
+DANIEL BIRD 19            25Fly     UNIO  01/08  AVY      18.81
+DANIEL BIRD 19            50Fly     UNIO  12/07  BARL     44.13
+DANIEL BIRD 19            100IM     UNIO  10/07  UNIO   1:32.47
+DANIEL BIRD 19            200IM     UNIO  01/08  AVY    3:18.10
+DANIEL BIRD 19            25Free    UNIO  12/07  BARL     15.98
+DANIEL BIRD 19            50Free    UNIO  01/08  AVY      34.92
+DANIEL BIRD 19            100Free   UNIO  01/08  AVY    1:17.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTTY CASTEEL 32         25Brst    UNIO  10/07  UNIO     21.21
+SCOTTY CASTEEL 32         25Free    UNIO  10/07  UNIO     16.39
+SCOTTY CASTEEL 32         50Free    UNIO  09/07  SEWY     37.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DONNIE WILLIAMS 41        25Back    UNIO  01/08  AVY      38.34
+DONNIE WILLIAMS 41        25Brst    UNIO  10/07  UNIO     42.25
+DONNIE WILLIAMS 41        25Fly     UNIO  01/08  AVY      43.11
+DONNIE WILLIAMS 41        25Free    UNIO  12/07  BARL     28.89

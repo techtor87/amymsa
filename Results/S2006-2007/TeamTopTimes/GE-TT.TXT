@@ -1,0 +1,36 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY BAKER 46             25Back    UNKN  10/06  JMST     19.27
+JUDY BAKER 46             50Back    ECYM  01/07  GROV     45.53
+JUDY BAKER 46             100Back   ECYM  01/07  GROV   1:42.95
+JUDY BAKER 46             200Back   UNKN  10/06  JMST   3:41.53
+JUDY BAKER 46             50Brst    UNKN  10/06  JMST     44.72
+JUDY BAKER 46             200Brst   ERIE  11/06  ERIE   3:38.74
+JUDY BAKER 46             50Fly     ERIE  11/06  ERIE     47.81
+JUDY BAKER 46             100Fly    ERIE  11/06  ERIE   1:50.58
+JUDY BAKER 46             100IM     ECYM  01/07  GROV   1:38.74
+JUDY BAKER 46             200IM     UNKN  10/06  JMST   3:27.24
+JUDY BAKER 46             400IM     ECYM  01/07  GROV   7:37.02
+JUDY BAKER 46             50Free    GE    12/06  ALGC     39.36
+JUDY BAKER 46             100Free   GE    12/06  ALGC   1:31.24
+JUDY BAKER 46             200Free   ERIE  11/06  ERIE   3:16.53
+JUDY BAKER 46             500Free   GE    12/06  ALGC   8:54.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LINDA FEDERICI 49         50Back    ECYM  01/07  GROV     39.76
+LINDA FEDERICI 49         100Back   ERIE  11/06  ERIE   1:33.51
+LINDA FEDERICI 49         200Back   UNKN  10/06  JMST   3:27.64
+LINDA FEDERICI 49         100Brst   GE    12/06  ALGC   1:37.16
+LINDA FEDERICI 49         200Brst   ECYM  01/07  GROV   3:33.27
+LINDA FEDERICI 49         25Fly     GE    12/06  ALGC     16.86
+LINDA FEDERICI 49         50Fly     ECYM  01/07  GROV     39.95
+LINDA FEDERICI 49         100Fly    ERIE  11/06  ERIE   1:43.86
+LINDA FEDERICI 49         100IM     ERIE  11/06  ERIE   1:30.41
+LINDA FEDERICI 49         200IM     UNKN  10/06  JMST   3:19.18
+LINDA FEDERICI 49         400IM     ECYM  01/07  GROV   7:02.10
+LINDA FEDERICI 49         50Free    UNKN  10/06  JMST     33.39
+LINDA FEDERICI 49         100Free   GE    12/06  ALGC   1:18.22
+LINDA FEDERICI 49         200Free   ERIE  11/06  ERIE   2:54.40
+LINDA FEDERICI 49         500Free   GE    12/06  ALGC   8:07.38

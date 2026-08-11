@@ -1,0 +1,13 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 56         25Back    VPY   12/06  ALGC     19.33
+KATHLEEN ALTER 56         50Back    VPY   04/07  CLAR     43.52
+KATHLEEN ALTER 56         100Back   VPY   04/07  CLAR   1:43.08
+KATHLEEN ALTER 56         25Brst    VPY   01/07  AVY      21.59
+KATHLEEN ALTER 56         100Brst   VPY   12/06  ALGC   1:54.49
+KATHLEEN ALTER 56         50Fly     VPY   01/07  AVY      38.72
+KATHLEEN ALTER 56         100IM     VPY   04/07  CLAR   1:35.67
+KATHLEEN ALTER 56         25Free    VPY   01/07  AVY      15.56
+KATHLEEN ALTER 56         50Free    VPY   12/06  ALGC     35.68
+KATHLEEN ALTER 56         100Free   VPY   12/06  ALGC   1:34.31

@@ -1,0 +1,78 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTINA BOBURBKA 19      100Back   BCY   04/13  INDY   1:17.73
+KRISTINA BOBURBKA 19      50Brst    BCY   02/13  CRAN     37.33
+KRISTINA BOBURBKA 19      100Brst   BCY   02/13  CRAN   1:21.39
+KRISTINA BOBURBKA 19      200Brst   BCY   04/13  INDY   2:58.71
+KRISTINA BOBURBKA 19      100IM     BCY   04/13  INDY   1:14.83
+KRISTINA BOBURBKA 19      200IM     BCY   02/13  CRAN   2:43.37
+KRISTINA BOBURBKA 19      50Free    BCY   04/13  INDY     30.92
+KRISTINA BOBURBKA 19      100Free   BCY   02/13  CRAN   1:06.35
+KRISTINA BOBURBKA 19      200Free   BCY   04/13  INDY   2:28.78
+KRISTINA BOBURBKA 19      1650Free  BCY   03/13  MAIL  22:34.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 30          100Back   BCY   09/12  BFY    1:27.28
+JULIE RONCONE 30          25Brst    BCY   04/13  INDY     17.22
+JULIE RONCONE 30          50Brst    BCY   02/13  CRAN     39.69
+JULIE RONCONE 30          100Brst   BCY   04/13  INDY   1:22.48
+JULIE RONCONE 30          200Brst   BCY   04/13  INDY   2:58.87
+JULIE RONCONE 30          200Fly    BCY   04/13  INDY   3:18.78
+JULIE RONCONE 30          100IM     BCY   09/12  BFY    1:20.65
+JULIE RONCONE 30          25Free    BCY   09/12  BFY      14.96
+JULIE RONCONE 30          50Free    BCY   12/12  SEWY     31.83
+JULIE RONCONE 30          100Free   BCY   02/13  CRAN   1:09.52
+JULIE RONCONE 30          200Free   BCY   04/13  INDY   2:21.66
+JULIE RONCONE 30          500Free   BCY   04/13  INDY   6:13.25
+JULIE RONCONE 30          1000Free  BCY   04/13  INDY  12:37.69
+JULIE RONCONE 30          1650Free  BCY   03/13  MAIL  21:20.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICHOLE CAIN 31           50Back    BCY   01/13  GROV     43.49
+NICHOLE CAIN 31           100Back   BCY   09/12  BFY    1:35.53
+NICHOLE CAIN 31           200Back   BCY   02/13  FRNK   3:47.60
+NICHOLE CAIN 31           50Brst    BCY   02/13  FRNK     50.24
+NICHOLE CAIN 31           200Brst   BCY   01/13  GROV   3:57.70
+NICHOLE CAIN 31           50Fly     BCY   01/13  GROV     46.42
+NICHOLE CAIN 31           100Fly    BCY   09/12  BFY    1:48.37
+NICHOLE CAIN 31           100IM     BCY   09/12  BFY    1:32.56
+NICHOLE CAIN 31           200IM     BCY   02/13  FRNK   3:32.89
+NICHOLE CAIN 31           400IM     BCY   01/13  GROV   7:52.25
+NICHOLE CAIN 31           200Free   BCY   09/12  BFY    3:12.94
+NICHOLE CAIN 31           500Free   BCY   02/13  FRNK   9:03.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY ANN MILLER 40        25Back    BCY   02/13  CRAN     22.80
+MARY ANN MILLER 40        50Brst    BCY   02/13  CRAN     50.63
+MARY ANN MILLER 40        25Fly     BCY   02/13  CRAN     20.51
+MARY ANN MILLER 40        50Free    BCY   02/13  CRAN     39.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 47          50Brst    BCY   12/12  SEWY     36.03
+PHIL THOMPSON 47          100Brst   BCY   12/12  SEWY   1:18.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 48            25Back    BCY   12/12  SEWY     18.03
+MARK MURTHA 48            50Back    BCY   09/12  BFY      40.72
+MARK MURTHA 48            25Brst    BCY   04/13  INDY     18.49
+MARK MURTHA 48            200Brst   BCY   04/13  INDY   3:22.20
+MARK MURTHA 48            100IM     BCY   09/12  BFY    1:20.16
+MARK MURTHA 48            25Free    BCY   01/13  GROV     12.04
+MARK MURTHA 48            50Free    BCY   12/12  SEWY     29.45
+MARK MURTHA 48            100Free   BCY   12/12  SEWY   1:07.21
+MARK MURTHA 48            200Free   BCY   01/13  GROV   2:31.85
+MARK MURTHA 48            500Free   BCY   12/12  SEWY   7:05.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM FETKOVICH 45          25Back    BCY   02/13  CRAN     16.01
+TOM FETKOVICH 45          25Fly     BCY   02/13  CRAN     13.54
+TOM FETKOVICH 45          50Free    BCY   02/13  CRAN     27.87
+TOM FETKOVICH 45          100Free   BCY   02/13  CRAN   1:02.09
+TOM FETKOVICH 45          500Free   BCY   02/13  FRNK   6:38.15

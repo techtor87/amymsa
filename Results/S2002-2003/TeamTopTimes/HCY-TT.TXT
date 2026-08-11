@@ -1,0 +1,45 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STACY BERRY 43            25Back    HCY   10/02  CUMB     18.87
+STACY BERRY 43            50Back    HCY   11/02  GRBG     42.35
+STACY BERRY 43            25Brst    HCY   11/02  GRBG     18.87
+STACY BERRY 43            50Brst    HCY   10/02  CUMB     42.17
+STACY BERRY 43            25Fly     HCY   10/02  CUMB     16.56
+STACY BERRY 43            100IM     HCY   11/02  GRBG   1:26.80
+STACY BERRY 43            25Free    HCY   11/02  GRBG     14.68
+STACY BERRY 43            50Free    HCY   10/02  CUMB     33.70
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 48            50Brst    HCY   10/02  CUMB     33.81
+GARY ABBATE 48            100Brst   HCY   10/02  CUMB   1:15.63
+GARY ABBATE 48            25Fly     HCY   10/02  CUMB     13.51
+GARY ABBATE 48            50Free    HCY   10/02  CUMB     30.27
+GARY ABBATE 48            1650Free  HCY   03/03  MAIL  26:46.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH FERRO 53             25Brst    HCY   09/02  SEWY     17.31
+RICH FERRO 53             50Brst    HCY   10/02  CUMB     39.71
+RICH FERRO 53             200Brst   HCY   11/02  GRBG   3:28.65
+RICH FERRO 53             25Free    HCY   09/02  SEWY     12.44
+RICH FERRO 53             50Free    HCY   10/02  CUMB     29.57
+RICH FERRO 53             100Free   HCY   10/02  CUMB   1:12.29
+RICH FERRO 53             200Free   HCY   09/02  SEWY   2:53.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 51          1650Free  HCY   03/03  MAIL  23:23.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF DOWDELL 50           25Back    HCY   10/02  CUMB     17.03
+JEFF DOWDELL 50           50Back    HCY   09/02  SEWY     38.30
+JEFF DOWDELL 50           100Back   HCY   09/02  SEWY   1:24.82
+JEFF DOWDELL 50           200Back   HCY   10/02  CUMB   2:59.80
+JEFF DOWDELL 50           25Brst    HCY   09/02  SEWY     19.53
+JEFF DOWDELL 50           50Brst    HCY   10/02  CUMB     43.75
+JEFF DOWDELL 50           25Fly     HCY   10/02  CUMB     18.50
+JEFF DOWDELL 50           100IM     HCY   09/02  SEWY   1:26.48
+JEFF DOWDELL 50           1650Free  HCY   03/03  MAIL  31:35.00

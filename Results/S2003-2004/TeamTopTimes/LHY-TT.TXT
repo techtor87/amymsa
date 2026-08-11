@@ -1,0 +1,64 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOSH WOLFE 25             100Back   LHY   02/04  ALGC   1:06.19
+JOSH WOLFE 25             100IM     LHY   02/04  ALGC   1:06.21
+JOSH WOLFE 25             25Free    LHY   02/04  ALGC     11.78
+JOSH WOLFE 25             200Free   LHY   02/04  ALGC   2:11.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KEISTER 31           50Back    LHY   02/04  ALGC     31.46
+MARK KEISTER 31           100Back   LHY   02/04  ALGC   1:12.64
+MARK KEISTER 31           100IM     LHY   02/04  ALGC   1:13.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BART GARLICK 42           25Brst    LHY   04/04  CLAR     14.49
+BART GARLICK 42           50Brst    LHY   04/04  CLAR     31.86
+BART GARLICK 42           100Brst   LHY   04/04  CLAR   1:10.44
+BART GARLICK 42           25Fly     LHY   04/04  CLAR     12.47
+BART GARLICK 42           50Fly     LHY   04/04  CLAR     29.21
+BART GARLICK 42           100IM     LHY   04/04  CLAR   1:07.04
+BART GARLICK 42           25Free    LHY   04/04  CLAR     11.94
+BART GARLICK 42           50Free    LHY   03/04  ALTN     26.81
+BART GARLICK 42           1650Free  LHY   03/04  MAIL  27:44.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE BROOKENS 41          25Brst    LHY   04/04  CLAR     13.99
+DAVE BROOKENS 41          50Brst    LHY   04/04  CLAR     32.79
+DAVE BROOKENS 41          100Brst   LHY   04/04  CLAR   1:12.45
+DAVE BROOKENS 41          25Fly     LHY   03/04  ALTN     13.07
+DAVE BROOKENS 41          50Fly     LHY   04/04  CLAR     28.27
+DAVE BROOKENS 41          100Fly    LHY   04/04  CLAR   1:06.41
+DAVE BROOKENS 41          100IM     LHY   04/04  CLAR   1:04.55
+DAVE BROOKENS 41          200IM     LHY   04/04  CLAR   2:22.40
+DAVE BROOKENS 41          400IM     LHY   02/04  UNIO   5:42.46
+DAVE BROOKENS 41          25Free    LHY   02/04  UNIO     12.17
+DAVE BROOKENS 41          1650Free  LHY   03/04  MAIL  21:46.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 52          100Back   LHY   04/04  CLAR   1:06.63
+STEVE MUTHLER 52          200Back   LHY   04/04  CLAR   2:27.38
+STEVE MUTHLER 52          25Brst    LHY   04/04  CLAR     15.46
+STEVE MUTHLER 52          200Brst   LHY   02/04  UNIO   2:54.89
+STEVE MUTHLER 52          25Fly     LHY   04/04  CLAR     12.41
+STEVE MUTHLER 52          200Fly    LHY   04/04  CLAR   2:50.36
+STEVE MUTHLER 52          100IM     LHY   04/04  CLAR   1:05.43
+STEVE MUTHLER 52          400IM     LHY   02/04  ALGC   5:48.96
+STEVE MUTHLER 52          25Free    LHY   04/04  CLAR     11.12
+STEVE MUTHLER 52          200Free   LHY   02/04  ALGC   2:23.60
+STEVE MUTHLER 52          1650Free  LHY   03/04  MAIL  23:55.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+OLIVER GOODMAN 75         25Brst    LHY   02/04  ALGC     21.10
+OLIVER GOODMAN 75         50Brst    LHY   04/04  CLAR     47.47
+OLIVER GOODMAN 75         100Brst   LHY   11/03  GRBG   2:02.24
+OLIVER GOODMAN 75         200Brst   LHY   02/04  ALGC   4:15.04
+OLIVER GOODMAN 75         25Free    LHY   04/04  CLAR     17.59
+OLIVER GOODMAN 75         100Free   LHY   04/04  CLAR   1:40.91
+OLIVER GOODMAN 75         500Free   LHY   04/04  CLAR  10:23.93
+OLIVER GOODMAN 75         1650Free  LHY   03/04  MAIL  37:08.64

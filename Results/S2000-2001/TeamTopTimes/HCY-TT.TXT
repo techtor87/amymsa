@@ -1,0 +1,46 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSE BITLER 26            100Brst   HCY   10-00  CUMB   1:41.44
+ROSE BITLER 26            200IM     HCY   10-00  CUMB   3:22.65
+ROSE BITLER 26            100Free   HCY   10-00  CUMB   1:16.44
+ROSE BITLER 26            500Free   HCY   10-00  CUMB   8:12.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 72           50Back    HCY   11-00  GRBG     54.68
+PHYL CHARNES 72           100Back   HCY   11-00  GRBG   2:03.38
+PHYL CHARNES 72           100IM     HCY   11-00  GRBG   2:28.89
+PHYL CHARNES 72           25Free    HCY   11-00  GRBG     21.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MERINOR 38           50Fly     HCY   11-00  GRBG     29.15
+JACK MERINOR 38           100Fly    HCY   11-00  GRBG   1:06.63
+JACK MERINOR 38           100Free   HCY   02-01  CMU    1:06.65
+JACK MERINOR 38           200Free   HCY   11-00  GRBG   2:19.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 49          200IM     HCY   10-00  CUMB   3:02.23
+LEE GUSTAFSON 49          50Free    HCY   10-00  CUMB     29.72
+LEE GUSTAFSON 49          100Free   HCY   10-00  CUMB   1:05.32
+LEE GUSTAFSON 49          500Free   HCY   10-00  CUMB   7:07.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF DOWDELL 48           25Back    HCY   10-00  CUMB     16.99
+JEFF DOWDELL 48           200Back   HCY   10-00  CUMB   3:05.62
+JEFF DOWDELL 48           25Fly     HCY   10-00  CUMB     17.96
+JEFF DOWDELL 48           50Free    HCY   10-00  CUMB     35.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 46            25Brst    HCY   11-00  GRBG     15.37
+GARY ABBATE 46            50Brst    HCY   10-00  CUMB     32.51
+GARY ABBATE 46            100Brst   HCY   10-00  CUMB   1:14.06
+GARY ABBATE 46            200Brst   HCY   11-00  GRBG   2:50.30
+GARY ABBATE 46            25Fly     HCY   10-00  CUMB     13.49
+GARY ABBATE 46            50Fly     HCY   11-00  GRBG     31.04
+GARY ABBATE 46            100IM     HCY   11-00  GRBG   1:12.18
+GARY ABBATE 46            200IM     HCY   10-00  CUMB   2:44.29

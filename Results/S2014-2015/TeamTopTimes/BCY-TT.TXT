@@ -1,0 +1,35 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 32          100Back   BCY   03/15  EDIN   1:28.03
+JULIE RONCONE 32          100Brst   BCY   04/15  SPIR   1:21.61
+JULIE RONCONE 32          200Brst   BCY   04/15  SPIR   3:04.11
+JULIE RONCONE 32          50Fly     BCY   03/15  EDIN     41.60
+JULIE RONCONE 32          100IM     BCY   04/15  SPIR   1:19.55
+JULIE RONCONE 32          25Free    BCY   04/15  SPIR     14.51
+JULIE RONCONE 32          100Free   BCY   04/15  SPIR   1:08.41
+JULIE RONCONE 32          200Free   BCY   04/15  SPIR   2:23.94
+JULIE RONCONE 32          500Free   BCY   04/15  SPIR   6:14.14
+JULIE RONCONE 32          1650Free  BCY   03/15  MAIL  21:02.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 49          50Brst    BCY   04/15  SPIR     34.72
+PHIL THOMPSON 49          100Brst   BCY   04/15  SPIR   1:15.66
+PHIL THOMPSON 49          50Fly     BCY   01/15  GROV     29.94
+PHIL THOMPSON 49          100IM     BCY   01/15  GROV   1:08.97
+PHIL THOMPSON 49          200IM     BCY   04/15  SPIR   2:31.57
+PHIL THOMPSON 49          100Free   BCY   04/15  SPIR     58.47
+PHIL THOMPSON 49          200Free   BCY   04/15  SPIR   2:08.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 50            25Back    BCY   12/14  SEWY     18.18
+MARK MURTHA 50            25Brst    BCY   04/15  SPIR     18.96
+MARK MURTHA 50            50Brst    BCY   12/14  SEWY     41.68
+MARK MURTHA 50            200Brst   BCY   01/15  WVU    3:24.85
+MARK MURTHA 50            100IM     BCY   01/15  WVU    1:21.57
+MARK MURTHA 50            25Free    BCY   01/15  GROV     13.04
+MARK MURTHA 50            50Free    BCY   12/14  SEWY     29.16
+MARK MURTHA 50            100Free   BCY   12/14  SEWY   1:06.60
+MARK MURTHA 50            200Free   BCY   01/15  GROV   2:36.00

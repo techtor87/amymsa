@@ -1,0 +1,22 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HALEY POLLICK 19          25Brst    CCYM  01/13  GROV     18.69
+HALEY POLLICK 19          50Fly     CCYM  01/13  GROV     44.59
+HALEY POLLICK 19          100IM     CCYM  01/13  GROV   1:27.93
+HALEY POLLICK 19          25Free    CCYM  01/13  GROV     15.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY POLLICK 52          25Back    CCYM  02/13  FRNK     18.02
+RANDY POLLICK 52          25Brst    CCYM  01/13  GROV     15.75
+RANDY POLLICK 52          50Brst    CCYM  10/12  HLBG     36.39
+RANDY POLLICK 52          100Brst   CCYM  10/12  HLBG   1:31.58
+RANDY POLLICK 52          200Brst   CCYM  11/12  CLFD   3:20.38
+RANDY POLLICK 52          25Fly     CCYM  02/13  FRNK     15.67
+RANDY POLLICK 52          50Fly     CCYM  01/13  GROV     38.46
+RANDY POLLICK 52          100IM     CCYM  04/13  INDY   1:16.19
+RANDY POLLICK 52          25Free    CCYM  01/13  GROV     12.15
+RANDY POLLICK 52          50Free    CCYM  02/13  FRNK     27.28
+RANDY POLLICK 52          100Free   CCYM  10/12  HLBG   1:03.38
+RANDY POLLICK 52          200Free   CCYM  11/12  CLFD   2:35.84

@@ -1,0 +1,20 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+REBECCA STEVENSON 54      50Back    VPY   01/09  AVY      53.47
+REBECCA STEVENSON 54      50Fly     VPY   01/09  AVY    1:07.97
+REBECCA STEVENSON 54      100IM     VPY   01/09  AVY    2:15.03
+REBECCA STEVENSON 54      200Free   VPY   01/09  AVY    4:19.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 58         25Back    VPY   02/09  HLBG     20.62
+KATHLEEN ALTER 58         50Back    VPY   01/09  AVY      46.47
+KATHLEEN ALTER 58         100Back   VPY   04/09  CLAR   1:50.17
+KATHLEEN ALTER 58         25Brst    VPY   01/09  AVY      23.47
+KATHLEEN ALTER 58         50Brst    VPY   02/09  HLBG     50.74
+KATHLEEN ALTER 58         25Fly     VPY   02/09  HLBG     17.79
+KATHLEEN ALTER 58         50Fly     VPY   04/09  CLAR     43.75
+KATHLEEN ALTER 58         100IM     VPY   04/09  CLAR   1:45.13
+KATHLEEN ALTER 58         25Free    VPY   01/09  AVY      16.39
+KATHLEEN ALTER 58         50Free    VPY   02/09  HLBG     37.00

@@ -1,0 +1,78 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRENDA FREEMAN 43         50Back    AVY   11/08  GRBG     36.51
+BRENDA FREEMAN 43         50Brst    AVY   04/09  CLAR     38.85
+BRENDA FREEMAN 43         100Brst   AVY   10/08  UNIO   1:27.72
+BRENDA FREEMAN 43         25Fly     AVY   10/08  UNIO     16.03
+BRENDA FREEMAN 43         50Fly     AVY   04/09  CLAR     33.36
+BRENDA FREEMAN 43         100Fly    AVY   04/09  CLAR   1:20.78
+BRENDA FREEMAN 43         100IM     AVY   04/09  CLAR   1:16.60
+BRENDA FREEMAN 43         400IM     AVY   09/08  BARL   6:37.22
+BRENDA FREEMAN 43         25Free    AVY   11/08  GRBG     11.73
+BRENDA FREEMAN 43         50Free    AVY   04/09  CLAR     27.64
+BRENDA FREEMAN 43         100Free   AVY   04/09  CLAR   1:03.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY YOHE 51             25Back    AVY   12/08  SEWY     20.98
+TAMMY YOHE 51             50Back    AVY   09/08  BARL     44.03
+TAMMY YOHE 51             25Brst    AVY   03/09  CAST     23.23
+TAMMY YOHE 51             50Brst    AVY   04/09  CLAR     54.66
+TAMMY YOHE 51             25Fly     AVY   02/09  HLBG     18.36
+TAMMY YOHE 51             25Free    AVY   09/08  BARL     16.10
+TAMMY YOHE 51             50Free    AVY   04/09  CLAR     37.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NANCY DAYLIDA 72          25Back    AVY   12/08  SEWY     38.03
+NANCY DAYLIDA 72          50Back    AVY   01/09  GROV   1:23.95
+NANCY DAYLIDA 72          25Brst    AVY   01/09  AVY      42.62
+NANCY DAYLIDA 72          50Brst    AVY   02/09  FRNK   1:41.02
+NANCY DAYLIDA 72          25Free    AVY   01/09  GROV     28.84
+NANCY DAYLIDA 72          50Free    AVY   12/08  SEWY   1:07.14
+NANCY DAYLIDA 72          100Free   AVY   04/09  CLAR   2:39.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 72         50Back    AVY   01/09  AVY    1:14.93
+ODESSA GARLITZ 72         100Back   AVY   04/09  CLAR   2:39.43
+ODESSA GARLITZ 72         25Free    AVY   04/09  CLAR     32.82
+ODESSA GARLITZ 72         200Free   AVY   01/09  AVY    5:53.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 77            50Back    AVY   10/08  ERIE     51.08
+ALICE SLUSS 77            100Back   AVY   04/09  CLAR   1:57.39
+ALICE SLUSS 77            200Back   AVY   04/09  CLAR   4:15.57
+ALICE SLUSS 77            50Brst    AVY   02/09  HLBG   1:18.92
+ALICE SLUSS 77            25Fly     AVY   10/08  UNIO     23.27
+ALICE SLUSS 77            50Fly     AVY   11/08  GRBG     55.38
+ALICE SLUSS 77            100IM     AVY   10/08  ERIE   2:08.46
+ALICE SLUSS 77            50Free    AVY   04/09  CLAR     42.47
+ALICE SLUSS 77            100Free   AVY   04/09  CLAR   1:43.98
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CARRIE PLUMBO 77          25Back    AVY   12/08  SEWY     32.80
+CARRIE PLUMBO 77          50Back    AVY   01/09  AVY    1:17.80
+CARRIE PLUMBO 77          25Brst    AVY   11/08  GRBG     38.55
+CARRIE PLUMBO 77          50Brst    AVY   12/08  SEWY   1:24.93
+CARRIE PLUMBO 77          25Free    AVY   11/08  GRBG     26.79
+CARRIE PLUMBO 77          50Free    AVY   12/08  SEWY   1:49.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 41             25Back    AVY   02/09  HLBG     14.60
+BRAD SLUSS 41             50Back    AVY   10/08  ERIE     30.92
+BRAD SLUSS 41             50Brst    AVY   02/09  FRNK     33.77
+BRAD SLUSS 41             50Fly     AVY   09/08  BARL     27.00
+BRAD SLUSS 41             100IM     AVY   11/08  GRBG   1:06.88
+BRAD SLUSS 41             25Free    AVY   10/08  ERIE     10.05
+BRAD SLUSS 41             50Free    AVY   02/09  HLBG     25.77
+BRAD SLUSS 41             100Free   AVY   04/09  CLAR   1:00.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE PLUMBO 80          25Free    AVY   01/09  AVY      28.47
+GEORGE PLUMBO 80          50Free    AVY   12/08  SEWY   1:16.68

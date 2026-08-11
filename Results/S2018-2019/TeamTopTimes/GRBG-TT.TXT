@@ -1,0 +1,136 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ARIANNE WINKLEBLECH 20    50Back    GRBG  01/19  GROV     33.71
+ARIANNE WINKLEBLECH 20    100Back   GRBG  04/19  SPIR   1:13.01
+ARIANNE WINKLEBLECH 20    200Back   GRBG  04/19  SPIR   2:38.82
+ARIANNE WINKLEBLECH 20    50Brst    GRBG  02/19  FRNK     41.31
+ARIANNE WINKLEBLECH 20    100Brst   GRBG  10/18  OCY    1:26.92
+ARIANNE WINKLEBLECH 20    200Brst   GRBG  01/19  GROV   3:08.45
+ARIANNE WINKLEBLECH 20    50Fly     GRBG  01/19  GROV     31.61
+ARIANNE WINKLEBLECH 20    100Fly    GRBG  04/19  SPIR   1:17.73
+ARIANNE WINKLEBLECH 20    200Fly    GRBG  02/19  FRNK   2:54.21
+ARIANNE WINKLEBLECH 20    100IM     GRBG  11/18  GRBG   1:17.25
+ARIANNE WINKLEBLECH 20    200IM     GRBG  02/19  FRNK   2:46.60
+ARIANNE WINKLEBLECH 20    400IM     GRBG  04/19  SPIR   5:53.77
+ARIANNE WINKLEBLECH 20    50Free    GRBG  02/19  FRNK     31.63
+ARIANNE WINKLEBLECH 20    100Free   GRBG  10/18  OCY    1:10.88
+ARIANNE WINKLEBLECH 20    200Free   GRBG  11/18  GRBG   2:35.27
+ARIANNE WINKLEBLECH 20    500Free   GRBG  10/18  OCY    6:46.93
+ARIANNE WINKLEBLECH 20    1000Free  GRBG  04/19  SPIR  14:14.72
+ARIANNE WINKLEBLECH 20    1650Free  GRBG  03/19  MAIL  24:10.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHELSEA JESSO 24          25Brst    GRBG  11/18  GRBG     17.31
+CHELSEA JESSO 24          100IM     GRBG  11/18  GRBG   1:12.58
+CHELSEA JESSO 24          25Free    GRBG  11/18  GRBG     12.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SOPHIA MINTAS 26          50Back    GRBG  01/19  GROV     39.00
+SOPHIA MINTAS 26          100Back   GRBG  11/18  GRBG   1:22.55
+SOPHIA MINTAS 26          200Back   GRBG  12/18  SEWY   3:08.69
+SOPHIA MINTAS 26          50Brst    GRBG  10/18  OCY      47.86
+SOPHIA MINTAS 26          100Brst   GRBG  10/18  OCY    1:46.81
+SOPHIA MINTAS 26          200Brst   GRBG  11/18  GRBG   3:49.78
+SOPHIA MINTAS 26          50Fly     GRBG  11/18  EDIN     39.08
+SOPHIA MINTAS 26          100Fly    GRBG  09/18  BFY    1:30.25
+SOPHIA MINTAS 26          200Fly    GRBG  12/18  SEWY   3:44.98
+SOPHIA MINTAS 26          100IM     GRBG  09/18  BFY    1:26.12
+SOPHIA MINTAS 26          200IM     GRBG  12/18  SEWY   3:18.17
+SOPHIA MINTAS 26          400IM     GRBG  09/18  BFY    6:50.97
+SOPHIA MINTAS 26          50Free    GRBG  12/18  SEWY     34.86
+SOPHIA MINTAS 26          100Free   GRBG  10/18  OCY    1:19.23
+SOPHIA MINTAS 26          200Free   GRBG  11/18  EDIN   2:45.05
+SOPHIA MINTAS 26          500Free   GRBG  10/18  OCY    7:50.98
+SOPHIA MINTAS 26          1650Free  GRBG  03/19  MAIL  28:17.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CALISSA HILTY 27          25Brst    GRBG  11/18  GRBG     17.23
+CALISSA HILTY 27          100IM     GRBG  11/18  GRBG   1:13.89
+CALISSA HILTY 27          25Free    GRBG  11/18  GRBG     13.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNAN KELLAM 44         50Back    GRBG  09/18  BFY      47.50
+SHANNAN KELLAM 44         100Back   GRBG  04/19  SPIR   1:40.14
+SHANNAN KELLAM 44         200Back   GRBG  04/19  SPIR   3:32.48
+SHANNAN KELLAM 44         50Brst    GRBG  10/18  OCY    1:00.69
+SHANNAN KELLAM 44         100Brst   GRBG  10/18  OCY    2:05.81
+SHANNAN KELLAM 44         200Brst   GRBG  09/18  BFY    4:33.56
+SHANNAN KELLAM 44         50Fly     GRBG  09/18  BFY      52.38
+SHANNAN KELLAM 44         100Fly    GRBG  11/18  GRBG   1:49.77
+SHANNAN KELLAM 44         200Fly    GRBG  04/19  SPIR   3:59.10
+SHANNAN KELLAM 44         100IM     GRBG  11/18  EDIN   1:48.28
+SHANNAN KELLAM 44         200IM     GRBG  04/19  SPIR   3:43.02
+SHANNAN KELLAM 44         400IM     GRBG  04/19  SPIR   7:36.41
+SHANNAN KELLAM 44         50Free    GRBG  10/18  OCY      42.15
+SHANNAN KELLAM 44         100Free   GRBG  10/18  OCY    1:31.65
+SHANNAN KELLAM 44         200Free   GRBG  09/18  BFY    3:10.00
+SHANNAN KELLAM 44         500Free   GRBG  04/19  SPIR   8:06.59
+SHANNAN KELLAM 44         1000Free  GRBG  04/19  SPIR  16:46.95
+SHANNAN KELLAM 44         1650Free  GRBG  03/19  MAIL  28:23.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHELLE MIGNOGNA 58      500Free   GRBG  09/18  BFY   10:21.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CIAN COULTER 22           25Back    GRBG  02/19  AVY      19.60
+CIAN COULTER 22           50Back    GRBG  11/18  EDIN     44.07
+CIAN COULTER 22           25Brst    GRBG  01/19  GROV     18.21
+CIAN COULTER 22           50Brst    GRBG  10/18  OCY      43.59
+CIAN COULTER 22           25Fly     GRBG  10/18  CRAN     16.07
+CIAN COULTER 22           50Fly     GRBG  03/19  FRAN     33.08
+CIAN COULTER 22           25Free    GRBG  11/18  GRBG     13.25
+CIAN COULTER 22           50Free    GRBG  10/18  OCY      30.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM KELLAM 44             25Brst    GRBG  01/19  GROV     17.03
+JIM KELLAM 44             50Brst    GRBG  04/19  SPIR     38.86
+JIM KELLAM 44             50Fly     GRBG  04/19  SPIR     32.35
+JIM KELLAM 44             100IM     GRBG  04/19  SPIR   1:15.23
+JIM KELLAM 44             25Free    GRBG  09/18  BFY      13.31
+JIM KELLAM 44             50Free    GRBG  04/19  SPIR     27.08
+JIM KELLAM 44             100Free   GRBG  04/19  SPIR   1:01.59
+JIM KELLAM 44             200Free   GRBG  04/19  SPIR   2:26.30
+JIM KELLAM 44             500Free   GRBG  02/19  FRNK   7:29.50
+JIM KELLAM 44             1650Free  GRBG  03/19  MAIL  26:52.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG HAGY 62              50Back    GRBG  01/19  GROV     45.02
+DOUG HAGY 62              100Back   GRBG  01/19  GROV   1:46.88
+DOUG HAGY 62              200Back   GRBG  02/19  AVY    4:02.59
+DOUG HAGY 62              50Brst    GRBG  02/19  AVY      48.85
+DOUG HAGY 62              100Brst   GRBG  12/18  SEWY   1:50.48
+DOUG HAGY 62              200Brst   GRBG  11/18  EDIN   4:10.17
+DOUG HAGY 62              50Fly     GRBG  03/19  FRAN     39.86
+DOUG HAGY 62              100Fly    GRBG  11/18  GRBG   1:46.37
+DOUG HAGY 62              200Fly    GRBG  12/18  SEWY   4:36.60
+DOUG HAGY 62              100IM     GRBG  03/19  FRAN   1:32.83
+DOUG HAGY 62              200IM     GRBG  12/18  SEWY   3:43.78
+DOUG HAGY 62              400IM     GRBG  11/18  EDIN   8:18.06
+DOUG HAGY 62              50Free    GRBG  10/18  CRAN     32.57
+DOUG HAGY 62              100Free   GRBG  10/18  CRAN   1:16.05
+DOUG HAGY 62              200Free   GRBG  11/18  EDIN   3:06.21
+DOUG HAGY 62              500Free   GRBG  10/18  OCY    9:30.02
+DOUG HAGY 62              1650Free  GRBG  03/19  MAIL  32:31.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARNHART 72          50Back    GRBG  11/18  GRBG     59.92
+MARK BARNHART 72          200Back   GRBG  12/18  SEWY   4:57.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID ROBINSON 78         25Back    GRBG  04/19  SPIR     19.84
+DAVID ROBINSON 78         50Back    GRBG  11/18  GRBG     47.58
+DAVID ROBINSON 78         100Back   GRBG  04/19  SPIR   2:02.09
+DAVID ROBINSON 78         25Free    GRBG  11/18  GRBG     20.55
+DAVID ROBINSON 78         50Free    GRBG  02/19  AVY      47.67
+DAVID ROBINSON 78         100Free   GRBG  04/19  SPIR   1:57.62

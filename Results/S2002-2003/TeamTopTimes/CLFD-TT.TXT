@@ -1,0 +1,21 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 41          50Back    CLFD  11/02  ERIE     38.33
+MARK KUCHERER 41          100Back   CLFD  04/03  CLAR   1:19.43
+MARK KUCHERER 41          200Back   CLFD  02/03  UNIO   2:42.25
+MARK KUCHERER 41          50Brst    CLFD  10/02  BUTL     40.90
+MARK KUCHERER 41          100Brst   CLFD  10/02  BUTL   1:33.42
+MARK KUCHERER 41          200Brst   CLFD  03/03  HLBG   3:17.07
+MARK KUCHERER 41          50Fly     CLFD  11/02  ERIE     34.53
+MARK KUCHERER 41          100Fly    CLFD  09/02  SEWY   1:20.79
+MARK KUCHERER 41          200Fly    CLFD  02/03  UNIO   2:48.18
+MARK KUCHERER 41          100IM     CLFD  11/02  ERIE   1:16.15
+MARK KUCHERER 41          200IM     CLFD  02/03  UNIO   2:44.69
+MARK KUCHERER 41          400IM     CLFD  01/03  AVY    5:55.94
+MARK KUCHERER 41          50Free    CLFD  10/02  CUMB     29.48
+MARK KUCHERER 41          100Free   CLFD  10/02  BUTL   1:07.43
+MARK KUCHERER 41          200Free   CLFD  04/03  CLAR   2:27.44
+MARK KUCHERER 41          500Free   CLFD  12/02  GCAC   6:24.33
+MARK KUCHERER 41          1000Free  CLFD  04/03  CLAR  13:11.35
+MARK KUCHERER 41          1650Free  CLFD  03/03  MAIL  22:09.28

@@ -1,0 +1,106 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICOLE SASINOSKI 38       25Back    AVY   12/16  SEWY     21.43
+NICOLE SASINOSKI 38       50Back    AVY   03/17  OILC     48.11
+NICOLE SASINOSKI 38       25Brst    AVY   03/17  OILC     21.58
+NICOLE SASINOSKI 38       50Brst    AVY   10/16  INDY     47.52
+NICOLE SASINOSKI 38       25Fly     AVY   02/17  FRAN     22.39
+NICOLE SASINOSKI 38       100IM     AVY   03/17  OILC   1:42.24
+NICOLE SASINOSKI 38       25Free    AVY   03/17  OILC     17.40
+NICOLE SASINOSKI 38       50Free    AVY   02/17  CRAN     38.78
+NICOLE SASINOSKI 38       100Free   AVY   02/17  CRAN   1:28.66
+NICOLE SASINOSKI 38       500Free   AVY   10/16  INDY   8:55.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAWN BRENNAN 36           50Back    AVY   01/17  DUQU     38.05
+DAWN BRENNAN 36           100Back   AVY   01/17  DUQU   1:21.81
+DAWN BRENNAN 36           200Back   AVY   10/16  INDY   3:03.12
+DAWN BRENNAN 36           25Brst    AVY   01/17  DUQU     20.94
+DAWN BRENNAN 36           50Brst    AVY   04/17  SPIR     44.44
+DAWN BRENNAN 36           100Brst   AVY   04/17  SPIR   1:35.81
+DAWN BRENNAN 36           200Brst   AVY   11/16  GRBG   3:26.79
+DAWN BRENNAN 36           25Fly     AVY   02/17  FRAN     16.97
+DAWN BRENNAN 36           50Fly     AVY   04/17  SPIR     37.59
+DAWN BRENNAN 36           100Fly    AVY   11/16  CLFD   1:32.69
+DAWN BRENNAN 36           200Fly    AVY   02/17  FRAN   3:25.59
+DAWN BRENNAN 36           100IM     AVY   01/17  DUQU   1:23.23
+DAWN BRENNAN 36           200IM     AVY   02/17  FRAN   3:04.50
+DAWN BRENNAN 36           400IM     AVY   11/16  CLFD   6:40.13
+DAWN BRENNAN 36           50Free    AVY   02/17  FRAN     33.10
+DAWN BRENNAN 36           100Free   AVY   10/16  INDY   1:12.46
+DAWN BRENNAN 36           200Free   AVY   01/17  GROV   2:45.04
+DAWN BRENNAN 36           500Free   AVY   10/16  EDIN   7:21.04
+DAWN BRENNAN 36           1650Free  AVY   03/17  MAIL  25:55.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA RADIO 38             25Back    AVY   02/17  FRAN     16.84
+LISA RADIO 38             50Back    AVY   09/16  BFY      36.97
+LISA RADIO 38             100Back   AVY   11/16  CLFD   1:25.51
+LISA RADIO 38             200Back   AVY   10/16  INDY   2:55.97
+LISA RADIO 38             25Brst    AVY   01/17  GROV     17.37
+LISA RADIO 38             50Brst    AVY   12/16  SEWY     41.24
+LISA RADIO 38             100Brst   AVY   02/17  CRAN   1:26.42
+LISA RADIO 38             200Brst   AVY   04/17  SPIR   3:01.90
+LISA RADIO 38             50Fly     AVY   01/17  DUQU     36.00
+LISA RADIO 38             100Fly    AVY   11/16  CLFD   1:28.23
+LISA RADIO 38             200Fly    AVY   12/16  SEWY   3:14.28
+LISA RADIO 38             100IM     AVY   04/17  SPIR   1:16.54
+LISA RADIO 38             200IM     AVY   02/17  FRAN   2:49.39
+LISA RADIO 38             400IM     AVY   11/16  CLFD   6:12.63
+LISA RADIO 38             25Free    AVY   01/17  GROV     12.86
+LISA RADIO 38             50Free    AVY   04/17  SPIR     29.08
+LISA RADIO 38             100Free   AVY   04/17  SPIR   1:05.31
+LISA RADIO 38             200Free   AVY   01/17  GROV   2:22.14
+LISA RADIO 38             500Free   AVY   04/17  SPIR   6:20.29
+LISA RADIO 38             1000Free  AVY   04/17  SPIR  13:02.18
+LISA RADIO 38             1650Free  AVY   03/17  MAIL  22:31.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROL BRONKAJ 52          50Back    AVY   11/16  GRBG     47.73
+CAROL BRONKAJ 52          25Brst    AVY   01/17  DUQU     23.31
+CAROL BRONKAJ 52          50Fly     AVY   01/17  DUQU     46.51
+CAROL BRONKAJ 52          100IM     AVY   11/16  GRBG   1:45.06
+CAROL BRONKAJ 52          25Free    AVY   01/17  DUQU     17.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 80         25Back    AVY   12/16  SEWY     35.59
+ODESSA GARLITZ 80         50Free    AVY   02/17  CRAN   1:15.65
+ODESSA GARLITZ 80         100Free   AVY   02/17  CRAN   2:54.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 85            50Back    AVY   11/16  GRBG   1:14.02
+ALICE SLUSS 85            25Brst    AVY   01/17  GROV     40.24
+ALICE SLUSS 85            25Free    AVY   01/17  DUQU     21.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK RADIO 38             25Back    AVY   12/16  SEWY     16.28
+NICK RADIO 38             50Back    AVY   04/17  SPIR     33.85
+NICK RADIO 38             100Back   AVY   01/17  DUQU   1:14.31
+NICK RADIO 38             200Back   AVY   02/17  FRAN   2:43.43
+NICK RADIO 38             50Fly     AVY   01/17  DUQU     31.21
+NICK RADIO 38             100IM     AVY   04/17  SPIR   1:10.56
+NICK RADIO 38             200IM     AVY   10/16  INDY   2:46.45
+NICK RADIO 38             25Free    AVY   11/16  GRBG     11.69
+NICK RADIO 38             50Free    AVY   04/17  SPIR     25.72
+NICK RADIO 38             100Free   AVY   02/17  CRAN     58.30
+NICK RADIO 38             200Free   AVY   04/17  SPIR   2:12.50
+NICK RADIO 38             500Free   AVY   04/17  SPIR   6:13.40
+NICK RADIO 38             1000Free  AVY   04/17  SPIR  13:16.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 49             25Back    AVY   10/16  EDIN     16.81
+BRAD SLUSS 49             50Back    AVY   01/17  DUQU     34.16
+BRAD SLUSS 49             50Brst    AVY   10/16  EDIN     38.36
+BRAD SLUSS 49             50Fly     AVY   01/17  GROV     29.68
+BRAD SLUSS 49             100IM     AVY   01/17  GROV   1:13.25
+BRAD SLUSS 49             25Free    AVY   01/17  GROV     13.25
+BRAD SLUSS 49             50Free    AVY   10/16  EDIN     31.21
+BRAD SLUSS 49             100Free   AVY   10/16  EDIN   1:06.60

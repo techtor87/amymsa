@@ -1,0 +1,53 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEIDI SOLDNER 38          50Brst    HLBG  10/10  HLBG     50.09
+HEIDI SOLDNER 38          100Brst   HLBG  10/10  HLBG   1:47.71
+HEIDI SOLDNER 38          100Free   HLBG  10/10  HLBG   1:21.68
+HEIDI SOLDNER 38          500Free   HLBG  10/10  HLBG   8:35.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEEANNE AURANDT 53        50Free    HLBG  10/10  HLBG     53.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK KOPRIVA 24          25Fly     HLBG  10/10  HLBG     12.96
+FRANK KOPRIVA 24          200IM     HLBG  10/10  HLBG   2:26.98
+FRANK KOPRIVA 24          50Free    HLBG  10/10  HLBG     23.87
+FRANK KOPRIVA 24          100Free   HLBG  10/10  HLBG     54.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTT HUMPHREYS 26        200Brst   HLBG  09/10  BFY    2:55.56
+SCOTT HUMPHREYS 26        200IM     HLBG  10/10  HLBG   2:21.60
+SCOTT HUMPHREYS 26        50Free    HLBG  10/10  HLBG     24.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LOREN HERSHBERGER 54      50Back    HLBG  04/11  CLAR     36.62
+LOREN HERSHBERGER 54      100Back   HLBG  11/10  GRBG   1:22.95
+LOREN HERSHBERGER 54      200Back   HLBG  10/10  HLBG   3:06.51
+LOREN HERSHBERGER 54      25Brst    HLBG  04/11  CLAR     15.10
+LOREN HERSHBERGER 54      50Brst    HLBG  04/11  CLAR     34.10
+LOREN HERSHBERGER 54      100Brst   HLBG  04/11  CLAR   1:16.09
+LOREN HERSHBERGER 54      200Brst   HLBG  04/11  CLAR   2:52.37
+LOREN HERSHBERGER 54      50Fly     HLBG  11/10  GRBG     34.66
+LOREN HERSHBERGER 54      100Fly    HLBG  01/11  AVY    1:19.78
+LOREN HERSHBERGER 54      200Fly    HLBG  04/11  CLAR   3:01.92
+LOREN HERSHBERGER 54      100IM     HLBG  11/10  GRBG   1:14.56
+LOREN HERSHBERGER 54      200IM     HLBG  02/11  CRAN   2:57.51
+LOREN HERSHBERGER 54      400IM     HLBG  01/11  AVY    6:18.36
+LOREN HERSHBERGER 54      25Free    HLBG  04/11  CLAR     12.65
+LOREN HERSHBERGER 54      50Free    HLBG  02/11  CRAN     29.16
+LOREN HERSHBERGER 54      100Free   HLBG  10/10  HLBG   1:07.49
+LOREN HERSHBERGER 54      200Free   HLBG  01/11  AVY    2:43.20
+LOREN HERSHBERGER 54      500Free   HLBG  02/11  CRAN   7:41.17
+LOREN HERSHBERGER 54      1650Free  HLBG  03/11  MAIL  25:14.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE GORMAN 52            25Fly     HLBG  10/10  HLBG     15.04
+DAVE GORMAN 52            200Fly    HLBG  10/10  HLBG   3:05.67
+DAVE GORMAN 52            50Free    HLBG  10/10  HLBG     29.77
+DAVE GORMAN 52            500Free   HLBG  10/10  HLBG   6:37.96

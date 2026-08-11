@@ -1,0 +1,104 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNAN KELLAM 42         50Back    GRBG  09/16  BFY      45.22
+SHANNAN KELLAM 42         100Back   GRBG  04/17  SPIR   1:41.14
+SHANNAN KELLAM 42         200Back   GRBG  02/17  CRAN   3:36.91
+SHANNAN KELLAM 42         50Brst    GRBG  10/16  INDY   1:01.16
+SHANNAN KELLAM 42         100Brst   GRBG  10/16  INDY   2:08.19
+SHANNAN KELLAM 42         200Brst   GRBG  09/16  BFY    4:24.18
+SHANNAN KELLAM 42         50Fly     GRBG  09/16  BFY      48.41
+SHANNAN KELLAM 42         100Fly    GRBG  11/16  GRBG   1:53.12
+SHANNAN KELLAM 42         200Fly    GRBG  02/17  CRAN   4:05.62
+SHANNAN KELLAM 42         100IM     GRBG  11/16  GRBG   1:46.52
+SHANNAN KELLAM 42         200IM     GRBG  04/17  SPIR   3:44.91
+SHANNAN KELLAM 42         400IM     GRBG  03/17  OILC   7:56.30
+SHANNAN KELLAM 42         50Free    GRBG  10/16  INDY     40.70
+SHANNAN KELLAM 42         100Free   GRBG  10/16  INDY   1:29.91
+SHANNAN KELLAM 42         200Free   GRBG  03/17  OILC   3:14.38
+SHANNAN KELLAM 42         500Free   GRBG  04/17  SPIR   8:22.20
+SHANNAN KELLAM 42         1000Free  GRBG  04/17  SPIR  17:02.04
+SHANNAN KELLAM 42         1650Free  GRBG  03/17  MAIL  29:42.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+D. J. MILLER 36           25Back    GBGY  12/16  SEWY     17.93
+D. J. MILLER 36           25Brst    GBGY  11/16  GRBG     16.28
+D. J. MILLER 36           25Free    GBGY  01/17  DUQU     12.29
+D. J. MILLER 36           50Free    GBGY  12/16  SEWY     27.83
+D. J. MILLER 36           100Free   GBGY  12/16  SEWY   1:02.13
+D. J. MILLER 36           200Free   GBGY  01/17  DUQU   2:17.19
+D. J. MILLER 36           500Free   GBGY  12/16  SEWY   6:56.37
+D. J. MILLER 36           1650Free  GRBG  03/17  MAIL  23:05.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JON BALKO 39              50Fly     GRBG  09/16  BFY      28.13
+JON BALKO 39              100Fly    GRBG  09/16  BFY    1:04.69
+JON BALKO 39              100IM     GRBG  09/16  BFY    1:04.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM KELLAM 42             50Back    GRBG  11/16  GRBG     36.16
+JIM KELLAM 42             100Back   GRBG  03/17  OILC   1:22.73
+JIM KELLAM 42             25Brst    GRBG  11/16  CLFD     16.98
+JIM KELLAM 42             50Brst    GRBG  04/17  SPIR     37.57
+JIM KELLAM 42             100Brst   GRBG  02/17  FRAN   1:23.00
+JIM KELLAM 42             25Fly     GRBG  12/16  SEWY     14.96
+JIM KELLAM 42             50Fly     GRBG  04/17  SPIR     30.06
+JIM KELLAM 42             100Fly    GRBG  04/17  SPIR   1:12.30
+JIM KELLAM 42             100IM     GRBG  04/17  SPIR   1:11.78
+JIM KELLAM 42             25Free    GRBG  01/17  GROV     12.83
+JIM KELLAM 42             50Free    GRBG  04/17  SPIR     27.00
+JIM KELLAM 42             100Free   GRBG  02/17  FRAN   1:03.57
+JIM KELLAM 42             200Free   GRBG  04/17  SPIR   2:27.86
+JIM KELLAM 42             500Free   GRBG  04/17  SPIR   6:50.24
+JIM KELLAM 42             1650Free  GRBG  03/17  MAIL  24:52.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAY GIBB 42               25Back    GBGY  12/16  SEWY     15.87
+JAY GIBB 42               50Back    GBGY  01/17  DUQU     35.61
+JAY GIBB 42               25Brst    GBGY  03/17  OILC     16.67
+JAY GIBB 42               50Brst    GBGY  02/17  FRAN     38.78
+JAY GIBB 42               25Free    GBGY  01/17  DUQU     12.47
+JAY GIBB 42               100Free   GBGY  02/17  FRAN   1:03.81
+JAY GIBB 42               200Free   GBGY  03/17  OILC   2:29.47
+JAY GIBB 42               500Free   GBGY  12/16  SEWY   7:21.13
+JAY GIBB 42               1650Free  GRBG  03/17  MAIL  25:50.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG HAGY 60              50Back    GRBG  03/17  OILC     47.57
+DOUG HAGY 60              100Back   GRBG  01/17  GROV   1:50.34
+DOUG HAGY 60              200Back   GRBG  02/17  CRAN   4:02.87
+DOUG HAGY 60              50Brst    GRBG  02/17  FRAN     46.43
+DOUG HAGY 60              100Brst   GRBG  02/17  CRAN   1:44.68
+DOUG HAGY 60              200Brst   GRBG  01/17  GROV   4:06.92
+DOUG HAGY 60              50Fly     GRBG  01/17  DUQU     38.90
+DOUG HAGY 60              100Fly    GRBG  03/17  OILC   1:36.92
+DOUG HAGY 60              200Fly    GRBG  12/16  SEWY   4:04.50
+DOUG HAGY 60              100IM     GRBG  01/17  DUQU   1:29.66
+DOUG HAGY 60              200IM     GRBG  04/17  SPIR   3:36.00
+DOUG HAGY 60              400IM     GRBG  11/16  CLFD   8:13.30
+DOUG HAGY 60              50Free    GRBG  02/17  FRAN     32.53
+DOUG HAGY 60              100Free   GRBG  02/17  FRAN   1:14.33
+DOUG HAGY 60              200Free   GRBG  11/16  CLFD   3:09.06
+DOUG HAGY 60              500Free   GRBG  10/16  EDIN   8:47.90
+DOUG HAGY 60              1650Free  GRBG  03/17  MAIL  30:42.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARNHART 70          25Back    GRBG  12/16  SEWY     28.56
+MARK BARNHART 70          50Back    GRBG  11/16  GRBG   1:02.09
+MARK BARNHART 70          1650Free  GRBG  03/17  MAIL  45:59.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID ROBINSON 76         25Back    GRBG  04/17  SPIR     19.71
+DAVID ROBINSON 76         50Back    GRBG  01/17  DUQU     45.61
+DAVID ROBINSON 76         100Back   GRBG  01/17  DUQU   1:56.00
+DAVID ROBINSON 76         200Back   GRBG  04/17  SPIR   4:09.31
+DAVID ROBINSON 76         25Free    GRBG  01/17  DUQU     19.53
+DAVID ROBINSON 76         50Free    GRBG  04/17  SPIR     50.18
+DAVID ROBINSON 76         100Free   GRBG  04/17  SPIR   1:53.72

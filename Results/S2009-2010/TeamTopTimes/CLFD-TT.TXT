@@ -1,0 +1,27 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOELLA BAKER 39           400IM     CLFD  02/10  CRAN   7:19.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 48          100Back   CLFD  02/10  FRKN   1:22.37
+MARK KUCHERER 48          200Back   CLFD  09/09  BFY    2:48.56
+MARK KUCHERER 48          50Brst    CLFD  11/09  GRBG     46.66
+MARK KUCHERER 48          100Brst   CLFD  04/10  CLAR   1:39.28
+MARK KUCHERER 48          200Brst   CLFD  02/10  FRKN   3:24.63
+MARK KUCHERER 48          50Fly     CLFD  10/09  HLBG     37.77
+MARK KUCHERER 48          200Fly    CLFD  11/09  GRBG   3:06.70
+MARK KUCHERER 48          100IM     CLFD  12/09  SEWY   1:26.70
+MARK KUCHERER 48          200IM     CLFD  03/10  CORN   2:50.40
+MARK KUCHERER 48          400IM     CLFD  10/09  HLBG   6:09.40
+MARK KUCHERER 48          50Free    CLFD  10/09  ERIE     35.07
+MARK KUCHERER 48          100Free   CLFD  04/10  CLAR   1:13.01
+MARK KUCHERER 48          200Free   CLFD  02/10  CRAN   2:31.95
+MARK KUCHERER 48          500Free   CLFD  03/10  CORN   6:27.61
+MARK KUCHERER 48          1000Free  CLFD  04/10  CLAR  13:25.61
+MARK KUCHERER 48          1650Free  CLFD  03/10  MAIL  23:21.18
+MARK KUCHERER 48          50MBack   CLFD  10/09  WRRN     43.81 SCM
+MARK KUCHERER 48          200MBrst  CLFD  10/09  WRRN   3:54.78 SCM
+MARK KUCHERER 48          100MFly   CLFD  10/09  WRRN   1:39.15 SCM
+MARK KUCHERER 48          400MIM    CLFD  10/09  WRRN   6:58.13 SCM

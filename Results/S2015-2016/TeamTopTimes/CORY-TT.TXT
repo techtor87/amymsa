@@ -1,0 +1,71 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RACHEL LABOWSKI 19        50Back    CORY  02/16  FRNK     35.81
+RACHEL LABOWSKI 19        100Back   CORY  04/16  SPIR   1:20.41
+RACHEL LABOWSKI 19        50Brst    CORY  04/16  SPIR     40.21
+RACHEL LABOWSKI 19        50Fly     CORY  04/16  SPIR     33.61
+RACHEL LABOWSKI 19        100IM     CORY  02/16  FRNK   1:16.32
+RACHEL LABOWSKI 19        50Free    CORY  04/16  SPIR     29.77
+RACHEL LABOWSKI 19        100Free   CORY  04/16  SPIR   1:07.46
+RACHEL LABOWSKI 19        1650Free  CORY  03/16  03/16 47:23.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG GEROULD 30           25Back    CORY  01/16  GROV     14.42
+DOUG GEROULD 30           50Back    CORY  02/16  FRNK     30.79
+DOUG GEROULD 30           25Brst    CORY  02/16  FRNK     13.93
+DOUG GEROULD 30           50Brst    CORY  01/16  GROV     31.21
+DOUG GEROULD 30           100Brst   CORY  01/16  GROV   1:11.16
+DOUG GEROULD 30           200Brst   CORY  04/16  SPIR   2:37.73
+DOUG GEROULD 30           25Fly     CORY  01/16  GROV     12.38
+DOUG GEROULD 30           50Fly     CORY  02/16  FRNK     29.76
+DOUG GEROULD 30           100IM     CORY  04/16  SPIR   1:04.80
+DOUG GEROULD 30           1650Free  CORY  03/16  03/16 47:42.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUSTIN AMY 34             25Back    CORY  03/16  FRNK     18.23
+JUSTIN AMY 34             50Back    CORY  04/16  SPIR     29.80
+JUSTIN AMY 34             25Brst    CORY  04/16  SPIR     14.30
+JUSTIN AMY 34             50Brst    CORY  01/16  GROV     52.77
+JUSTIN AMY 34             25Fly     CORY  04/16  SPIR     16.01
+JUSTIN AMY 34             25Free    CORY  02/16  FRNK     11.51
+JUSTIN AMY 34             50Free    CORY  04/16  SPIR     29.03
+JUSTIN AMY 34             100Free   CORY  04/16  SPIR   1:13.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JT COLWELL 39             25Brst    CORY  04/16  SPIR     18.16
+JT COLWELL 39             50Brst    CORY  04/16  SPIR     40.49
+JT COLWELL 39             25Fly     CORY  01/16  GROV     17.33
+JT COLWELL 39             100IM     CORY  02/16  FRNK   1:22.90
+JT COLWELL 39             200IM     CORY  03/16  FRNK   3:30.48
+JT COLWELL 39             25Free    CORY  02/16  FRNK     13.09
+JT COLWELL 39             50Free    CORY  04/16  SPIR     29.16
+JT COLWELL 39             100Free   CORY  04/16  SPIR   1:06.18
+JT COLWELL 39             200Free   CORY  04/16  SPIR   2:32.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 45         25Back    CORY  04/16  SPIR     14.50
+LARRY LABOWSKI 45         50Back    CORY  04/16  SPIR     31.26
+LARRY LABOWSKI 45         100Back   CORY  04/16  SPIR   1:09.54
+LARRY LABOWSKI 45         200Back   CORY  04/16  SPIR   2:42.30
+LARRY LABOWSKI 45         100Brst   CORY  01/16  GROV   1:24.58
+LARRY LABOWSKI 45         25Fly     CORY  01/16  GROV     13.15
+LARRY LABOWSKI 45         50Fly     CORY  02/16  FRNK     30.97
+LARRY LABOWSKI 45         100IM     CORY  04/16  SPIR   1:07.96
+LARRY LABOWSKI 45         200IM     CORY  04/16  SPIR   2:37.08
+LARRY LABOWSKI 45         50Free    CORY  03/16  FRNK     27.65
+LARRY LABOWSKI 45         100Free   CORY  04/16  SPIR   1:00.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 69          25Brst    CORY  04/16  SPIR     20.50
+JACK MCINTYRE 69          50Brst    CORY  04/16  SPIR     45.87
+JACK MCINTYRE 69          100Brst   CORY  04/16  SPIR   1:47.49
+JACK MCINTYRE 69          25Free    CORY  04/16  SPIR     17.69
+JACK MCINTYRE 69          50Free    CORY  01/16  GROV     40.54
+JACK MCINTYRE 69          100Free   CORY  01/16  GROV   1:33.56
+JACK MCINTYRE 69          1650Free  CORY  03/16  03/16 37:48.53

@@ -1,0 +1,283 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTINE O'BRIEN 36      25Back    GROV  02/17  FRAN     19.67
+CHRISTINE O'BRIEN 36      50Back    GROV  01/17  GROV     42.90
+CHRISTINE O'BRIEN 36      100Back   GROV  01/17  GROV   1:32.82
+CHRISTINE O'BRIEN 36      100Brst   GROV  10/16  EDIN   1:52.76
+CHRISTINE O'BRIEN 36      200Fly    GROV  10/16  EDIN   3:56.40
+CHRISTINE O'BRIEN 36      100IM     GROV  01/17  GROV   1:32.86
+CHRISTINE O'BRIEN 36      200IM     GROV  10/16  EDIN   3:20.35
+CHRISTINE O'BRIEN 36      25Free    GROV  01/17  GROV     15.99
+CHRISTINE O'BRIEN 36      50Free    GROV  10/16  EDIN     35.06
+CHRISTINE O'BRIEN 36      500Free   GROV  02/17  FRAN   8:32.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERA DONNELLY 37          25Back    GROV  02/17  CRAN     17.11
+TERA DONNELLY 37          50Back    GROV  04/17  SPIR     35.47
+TERA DONNELLY 37          100Back   GROV  04/17  SPIR   1:15.16
+TERA DONNELLY 37          200Back   GROV  02/17  FRAN   2:46.82
+TERA DONNELLY 37          50Brst    GROV  10/16  INDY     50.10
+TERA DONNELLY 37          100Brst   GROV  10/16  INDY   1:47.30
+TERA DONNELLY 37          200Brst   GROV  09/16  BFY    3:46.41
+TERA DONNELLY 37          25Fly     GROV  12/16  SEWY     15.83
+TERA DONNELLY 37          50Fly     GROV  01/17  GROV     34.75
+TERA DONNELLY 37          100Fly    GROV  04/17  SPIR   1:17.70
+TERA DONNELLY 37          200Fly    GROV  02/17  CRAN   2:54.41
+TERA DONNELLY 37          100IM     GROV  01/17  DUQU   1:20.97
+TERA DONNELLY 37          200IM     GROV  10/16  EDIN   3:00.51
+TERA DONNELLY 37          400IM     GROV  11/16  CLFD   6:09.29
+TERA DONNELLY 37          25Free    GROV  11/16  CLFD     14.97
+TERA DONNELLY 37          50Free    GROV  12/16  SEWY     31.91
+TERA DONNELLY 37          100Free   GROV  10/16  EDIN   1:11.09
+TERA DONNELLY 37          200Free   GROV  01/17  GROV   2:33.91
+TERA DONNELLY 37          500Free   GROV  02/17  FRAN   6:43.20
+TERA DONNELLY 37          1650Free  GROV  03/17  MAIL  23:48.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELLEN BANICK KELLAR 44    25Brst    GROV  01/17  GROV     18.76
+ELLEN BANICK KELLAR 44    50Brst    GROV  12/16  SEWY     42.35
+ELLEN BANICK KELLAR 44    100Brst   GROV  02/17  CRAN   1:30.38
+ELLEN BANICK KELLAR 44    200Brst   GROV  04/17  SPIR   3:10.07
+ELLEN BANICK KELLAR 44    25Free    GROV  04/17  SPIR     14.72
+ELLEN BANICK KELLAR 44    50Free    GROV  02/17  FRAN     32.68
+ELLEN BANICK KELLAR 44    100Free   GROV  02/17  FRAN   1:12.57
+ELLEN BANICK KELLAR 44    200Free   GROV  04/17  SPIR   2:44.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTA MENDOZA 44         25Back    GROV  04/17  SPIR     18.73
+KRISTA MENDOZA 44         25Brst    GROV  03/17  OILC     19.25
+KRISTA MENDOZA 44         25Fly     GROV  10/16  EDIN     15.20
+KRISTA MENDOZA 44         50Fly     GROV  01/17  GROV     34.18
+KRISTA MENDOZA 44         25Free    GROV  09/16  BFY      14.53
+KRISTA MENDOZA 44         50Free    GROV  02/17  CRAN     31.56
+KRISTA MENDOZA 44         100Free   GROV  04/17  SPIR   1:10.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HOLLY SCHUBERT 42         25Brst    GROV  01/17  GROV     19.29
+HOLLY SCHUBERT 42         50Brst    GROV  02/17  CRAN     44.82
+HOLLY SCHUBERT 42         25Fly     GROV  04/17  SPIR     15.90
+HOLLY SCHUBERT 42         100IM     GROV  04/17  SPIR   1:28.78
+HOLLY SCHUBERT 42         50Free    GROV  04/17  SPIR     33.65
+HOLLY SCHUBERT 42         100Free   GROV  04/17  SPIR   1:14.52
+HOLLY SCHUBERT 42         200Free   GROV  04/17  SPIR   2:41.52
+HOLLY SCHUBERT 42         500Free   GROV  02/17  CRAN   7:18.53
+HOLLY SCHUBERT 42         1000Free  GROV  04/17  SPIR  14:57.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELISSA KRENZER 40        25Brst    GROV  01/17  GROV     21.06
+MELISSA KRENZER 40        50Brst    GROV  12/16  SEWY     45.29
+MELISSA KRENZER 40        100Brst   GROV  12/16  SEWY   1:39.93
+MELISSA KRENZER 40        200Brst   GROV  01/17  GROV   3:34.08
+MELISSA KRENZER 40        25Free    GROV  01/17  GROV     15.00
+MELISSA KRENZER 40        50Free    GROV  12/16  SEWY     33.49
+MELISSA KRENZER 40        100Free   GROV  12/16  SEWY   1:13.84
+MELISSA KRENZER 40        200Free   GROV  01/17  GROV   2:48.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWNA MILLER 41          25Back    GROV  02/17  FRAN     22.01
+SHAWNA MILLER 41          50Back    GROV  01/17  GROV     46.50
+SHAWNA MILLER 41          25Brst    GROV  09/16  BFY      25.75
+SHAWNA MILLER 41          50Brst    GROV  10/16  EDIN     54.46
+SHAWNA MILLER 41          25Fly     GROV  10/16  EDIN     20.20
+SHAWNA MILLER 41          50Fly     GROV  01/17  GROV     46.66
+SHAWNA MILLER 41          100IM     GROV  01/17  GROV   1:40.98
+SHAWNA MILLER 41          25Free    GROV  01/17  GROV     16.51
+SHAWNA MILLER 41          50Free    GROV  02/17  FRAN     38.67
+SHAWNA MILLER 41          100Free   GROV  02/17  FRAN   1:26.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEPHANIE HERRON 40       25Back    GROV  02/17  CRAN     22.19
+STEPHANIE HERRON 40       50Back    GROV  11/16  CLFD     48.27
+STEPHANIE HERRON 40       100Back   GROV  01/17  GROV   1:54.64
+STEPHANIE HERRON 40       25Brst    GROV  11/16  CLFD     25.96
+STEPHANIE HERRON 40       100IM     GROV  11/16  CLFD   1:56.84
+STEPHANIE HERRON 40       25Free    GROV  01/17  GROV     18.21
+STEPHANIE HERRON 40       100Free   GROV  02/17  CRAN   1:36.47
+STEPHANIE HERRON 40       200Free   GROV  01/17  GROV   3:49.49
+STEPHANIE HERRON 40       500Free   GROV  02/17  FRAN  10:47.98
+STEPHANIE HERRON 40       1650Free  GROV  03/17  MAIL  39:50.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MINDY EPSTEIN 48          25Back    GROV  12/16  SEWY     25.44
+MINDY EPSTEIN 48          25Brst    GROV  03/17  OILC     21.07
+MINDY EPSTEIN 48          50Brst    GROV  04/17  SPIR     46.26
+MINDY EPSTEIN 48          100Brst   GROV  04/17  SPIR   1:49.45
+MINDY EPSTEIN 48          200Brst   GROV  03/17  OILC   3:58.46
+MINDY EPSTEIN 48          25Free    GROV  03/17  OILC     16.61
+MINDY EPSTEIN 48          50Free    GROV  10/16  EDIN     50.36
+MINDY EPSTEIN 48          100Free   GROV  02/17  FRAN   1:45.08
+MINDY EPSTEIN 48          200Free   GROV  03/17  OILC   3:23.31
+MINDY EPSTEIN 48          500Free   GROV  04/17  SPIR   9:46.14
+MINDY EPSTEIN 48          1000Free  GROV  04/17  SPIR  20:52.68
+MINDY EPSTEIN 48          1650Free  GROV  03/17  MAIL  37:26.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NATASHA AQUE 54           50Back    GROV  09/16  BFY      52.22
+NATASHA AQUE 54           50Brst    GROV  10/16  EDIN     52.51
+NATASHA AQUE 54           200Brst   GROV  01/17  GROV   4:02.52
+NATASHA AQUE 54           50Fly     GROV  09/16  BFY      56.69
+NATASHA AQUE 54           100IM     GROV  09/16  BFY    1:51.88
+NATASHA AQUE 54           50Free    GROV  10/16  EDIN     46.25
+NATASHA AQUE 54           100Free   GROV  02/17  FRAN   1:42.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANE GREGG 55             50Back    GROV  09/16  BFY      45.84
+JANE GREGG 55             25Free    GROV  09/16  BFY      17.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEANNE BACON 56           1650Free  GROV  03/17  MAIL  37:01.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERRIL MCBRIDE 66         25Back    GROV  10/16  INDY     20.08
+TERRIL MCBRIDE 66         50Back    GROV  11/16  CLFD     50.24
+TERRIL MCBRIDE 66         25Brst    GROV  09/16  BFY      22.44
+TERRIL MCBRIDE 66         50Brst    GROV  10/16  INDY     53.64
+TERRIL MCBRIDE 66         25Fly     GROV  10/16  INDY     16.83
+TERRIL MCBRIDE 66         50Fly     GROV  09/16  BFY      40.81
+TERRIL MCBRIDE 66         25Free    GROV  09/16  BFY      15.25
+TERRIL MCBRIDE 66         50Free    GROV  10/16  INDY     34.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANA BERNER 69           50Back    GROV  09/16  BFY      52.82
+DIANA BERNER 69           25Brst    GROV  09/16  BFY      25.50
+DIANA BERNER 69           25Free    GROV  09/16  BFY      18.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRIAN BELOWICH 34         25Back    GROV  12/16  SEWY     13.82
+BRIAN BELOWICH 34         50Back    GROV  03/17  OILC     30.78
+BRIAN BELOWICH 34         100Back   GROV  01/17  DUQU   1:04.66
+BRIAN BELOWICH 34         200Back   GROV  12/16  SEWY   2:23.77
+BRIAN BELOWICH 34         25Brst    GROV  01/17  GROV     13.41
+BRIAN BELOWICH 34         50Brst    GROV  04/17  SPIR     30.76
+BRIAN BELOWICH 34         100Brst   GROV  04/17  SPIR   1:06.02
+BRIAN BELOWICH 34         200Brst   GROV  01/17  DUQU   2:31.83
+BRIAN BELOWICH 34         25Fly     GROV  10/16  EDIN     11.76
+BRIAN BELOWICH 34         50Fly     GROV  04/17  SPIR     26.14
+BRIAN BELOWICH 34         100Fly    GROV  04/17  SPIR     57.70
+BRIAN BELOWICH 34         200Fly    GROV  02/17  CRAN   2:32.88
+BRIAN BELOWICH 34         100IM     GROV  04/17  SPIR     58.49
+BRIAN BELOWICH 34         200IM     GROV  10/16  EDIN   2:21.44
+BRIAN BELOWICH 34         400IM     GROV  03/17  OILC   5:15.45
+BRIAN BELOWICH 34         50Free    GROV  02/17  CRAN     25.90
+BRIAN BELOWICH 34         100Free   GROV  02/17  CRAN   1:00.49
+BRIAN BELOWICH 34         200Free   GROV  03/17  OILC   2:15.00
+BRIAN BELOWICH 34         500Free   GROV  02/17  CRAN   6:07.54
+BRIAN BELOWICH 34         1650Free  GROV  03/17  MAIL  21:29.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT DONNELLY 37          25Back    GROV  04/17  SPIR     28.98
+MATT DONNELLY 37          25Brst    GROV  01/17  GROV     21.68
+MATT DONNELLY 37          50Brst    GROV  04/17  SPIR     55.72
+MATT DONNELLY 37          25Free    GROV  04/17  SPIR     14.38
+MATT DONNELLY 37          50Free    GROV  04/17  SPIR     37.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KYLE HERRON 40            25Back    GROV  02/17  CRAN     19.08
+KYLE HERRON 40            50Back    GROV  11/16  CLFD     42.31
+KYLE HERRON 40            100Back   GROV  11/16  GRBG   1:42.58
+KYLE HERRON 40            25Brst    GROV  11/16  GRBG     17.09
+KYLE HERRON 40            50Brst    GROV  12/16  SEWY     43.82
+KYLE HERRON 40            200Brst   GROV  01/17  GROV   3:38.64
+KYLE HERRON 40            50Fly     GROV  11/16  GRBG     47.95
+KYLE HERRON 40            100IM     GROV  11/16  CLFD   1:32.42
+KYLE HERRON 40            25Free    GROV  11/16  CLFD     14.28
+KYLE HERRON 40            50Free    GROV  12/16  SEWY     31.96
+KYLE HERRON 40            100Free   GROV  02/17  FRAN   1:14.65
+KYLE HERRON 40            200Free   GROV  01/17  GROV   2:58.45
+KYLE HERRON 40            500Free   GROV  02/17  FRAN   8:23.57
+KYLE HERRON 40            1650Free  GROV  03/17  MAIL  31:06.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY KRENZER 41           25Brst    GROV  01/17  GROV     18.09
+GARY KRENZER 41           50Brst    GROV  02/17  FRAN     38.48
+GARY KRENZER 41           25Fly     GROV  02/17  FRAN     13.41
+GARY KRENZER 41           50Fly     GROV  01/17  GROV     29.43
+GARY KRENZER 41           100Fly    GROV  01/17  GROV   1:10.35
+GARY KRENZER 41           100IM     GROV  01/17  GROV   1:15.25
+GARY KRENZER 41           50Free    GROV  02/17  FRAN     27.69
+GARY KRENZER 41           1650Free  GROV  03/17  MAIL  24:57.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BUCK BECK 46              25Brst    GROV  01/17  GROV     15.74
+BUCK BECK 46              50Brst    GROV  02/17  FRAN     35.48
+BUCK BECK 46              25Fly     GROV  10/16  EDIN     12.21
+BUCK BECK 46              50Fly     GROV  01/17  GROV     27.97
+BUCK BECK 46              100IM     GROV  01/17  GROV   1:09.09
+BUCK BECK 46              25Free    GROV  01/17  GROV     12.43
+BUCK BECK 46              50Free    GROV  10/16  EDIN     26.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE GARROW 57          25Back    GROV  10/16  EDIN     21.11
+GEORGE GARROW 57          50Back    GROV  09/16  BFY      44.91
+GEORGE GARROW 57          100Back   GROV  09/16  BFY    1:42.66
+GEORGE GARROW 57          25Brst    GROV  09/16  BFY      18.72
+GEORGE GARROW 57          50Brst    GROV  10/16  EDIN     44.20
+GEORGE GARROW 57          50Free    GROV  10/16  EDIN     34.55
+GEORGE GARROW 57          200Free   GROV  09/16  BFY    3:07.37
+GEORGE GARROW 57          500Free   GROV  10/16  EDIN   8:28.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRUCE WESTON 63           50Back    GROV  01/17  DUQU     38.36
+BRUCE WESTON 63           100Back   GROV  01/17  DUQU   1:27.48
+BRUCE WESTON 63           200Back   GROV  10/16  EDIN   3:28.21
+BRUCE WESTON 63           25Brst    GROV  01/17  GROV     18.39
+BRUCE WESTON 63           50Brst    GROV  10/16  EDIN     43.91
+BRUCE WESTON 63           100Brst   GROV  04/17  SPIR   1:32.40
+BRUCE WESTON 63           200Brst   GROV  09/16  BFY    3:36.71
+BRUCE WESTON 63           25Fly     GROV  02/17  FRAN     16.22
+BRUCE WESTON 63           50Fly     GROV  01/17  DUQU     34.31
+BRUCE WESTON 63           100Fly    GROV  01/17  GROV   1:29.28
+BRUCE WESTON 63           200Fly    GROV  02/17  FRAN   3:42.32
+BRUCE WESTON 63           100IM     GROV  01/17  GROV   1:20.29
+BRUCE WESTON 63           200IM     GROV  02/17  FRAN   3:02.74
+BRUCE WESTON 63           400IM     GROV  01/17  DUQU   7:10.26
+BRUCE WESTON 63           50Free    GROV  12/16  SEWY     31.96
+BRUCE WESTON 63           100Free   GROV  04/17  SPIR   1:11.11
+BRUCE WESTON 63           200Free   GROV  09/16  BFY    3:08.00
+BRUCE WESTON 63           500Free   GROV  10/16  EDIN   8:10.27
+BRUCE WESTON 63           1650Free  GROV  03/17  MAIL  28:02.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICHARD EPSTEIN 64        25Back    GROV  04/17  SPIR     23.52
+RICHARD EPSTEIN 64        25Free    GROV  01/17  DUQU     15.83
+RICHARD EPSTEIN 64        50Free    GROV  04/17  SPIR     40.05
+RICHARD EPSTEIN 64        100Free   GROV  04/17  SPIR   1:37.86
+RICHARD EPSTEIN 64        200Free   GROV  01/17  DUQU   4:04.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG PYLE 63              25Back    GROV  12/16  SEWY     17.83
+DOUG PYLE 63              50Back    GROV  01/17  DUQU     37.30
+DOUG PYLE 63              50Fly     GROV  01/17  DUQU     34.81
+DOUG PYLE 63              100IM     GROV  01/17  DUQU   1:18.41
+DOUG PYLE 63              200IM     GROV  12/16  SEWY   2:55.35
+DOUG PYLE 63              50Free    GROV  12/16  SEWY     31.12
+DOUG PYLE 63              100Free   GROV  12/16  SEWY   1:11.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID ROTTHOFF 65         25Brst    GROV  01/17  GROV     16.69
+DAVID ROTTHOFF 65         200Brst   GROV  01/17  GROV   4:01.33
+DAVID ROTTHOFF 65         25Free    GROV  01/17  GROV     14.54

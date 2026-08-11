@@ -1,0 +1,22 @@
+﻿
+ln1=Young
+fn1=Judy
+tname=JTWN
+date=2/5/2017
+pname=Franklin YMCA
+time=57.70
+=
+ln1=Prycl
+fn1=Betty
+tname=SHY
+date=9/18/2011
+pname=Baierl Family YMCA
+time=1:09.06
+=
+ln1=Charnes
+fn1=Phyl
+tname=HCY
+date=2/17/2019
+pname=Allegheny Valley YMCA
+time=1:09.71
+=

@@ -1,0 +1,87 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEN KOPRIVA 19            50Back    HLBG  12/07  BARL     36.22
+JEN KOPRIVA 19            100Back   HLBG  12/07  BARL   1:17.21
+JEN KOPRIVA 19            50Fly     HLBG  02/08  HLBG     33.98
+JEN KOPRIVA 19            100IM     HLBG  02/08  HLBG   1:15.46
+JEN KOPRIVA 19            200Free   HLBG  12/07  BARL   2:25.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK KOPRIVA 21          100Back   HLBG  02/08  HLBG   1:01.41
+FRANK KOPRIVA 21          50Fly     HLBG  12/07  BARL     28.24
+FRANK KOPRIVA 21          100IM     HLBG  12/07  BARL   1:03.45
+FRANK KOPRIVA 21          200IM     HLBG  01/08  AVY    2:18.20
+FRANK KOPRIVA 21          400IM     HLBG  02/08  HLBG   5:14.98
+FRANK KOPRIVA 21          25Free    HLBG  12/07  BARL     10.64
+FRANK KOPRIVA 21          50Free    HLBG  01/08  AVY      23.71
+FRANK KOPRIVA 21          100Free   HLBG  01/08  AVY      52.47
+FRANK KOPRIVA 21          200Free   HLBG  02/08  HLBG   2:08.42
+FRANK KOPRIVA 21          500Free   HLBG  01/08  AVY    6:07.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE GORMAN 49            50Back    HLBG  02/08  HLBG     35.59
+DAVE GORMAN 49            50Fly     HLBG  02/08  HLBG     33.16
+DAVE GORMAN 49            100Fly    HLBG  02/08  HLBG   1:17.02
+DAVE GORMAN 49            200Fly    HLBG  11/07  GRBG   2:59.85
+DAVE GORMAN 49            50Free    HLBG  01/08  AVY      28.79
+DAVE GORMAN 49            100Free   HLBG  11/07  GRBG   1:04.36
+DAVE GORMAN 49            200Free   HLBG  02/08  HLBG   2:24.42
+DAVE GORMAN 49            500Free   HLBG  01/08  AVY    6:24.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LOREN HERSHBERGER 51      25Back    HLBG  03/08  CAST     17.58
+LOREN HERSHBERGER 51      50Back    HLBG  10/07  UNIO     38.19
+LOREN HERSHBERGER 51      100Back   HLBG  10/07  UNIO   1:22.65
+LOREN HERSHBERGER 51      200Back   HLBG  09/07  SEWY   3:09.70
+LOREN HERSHBERGER 51      25Brst    HLBG  04/08  CLAR     14.35
+LOREN HERSHBERGER 51      50Brst    HLBG  09/07  SEWY     33.17
+LOREN HERSHBERGER 51      100Brst   HLBG  11/07  GRBG   1:14.18
+LOREN HERSHBERGER 51      200Brst   HLBG  04/08  CLAR   2:50.42
+LOREN HERSHBERGER 51      25Fly     HLBG  01/08  AVY      14.06
+LOREN HERSHBERGER 51      50Fly     HLBG  12/07  BARL     34.04
+LOREN HERSHBERGER 51      100Fly    HLBG  04/08  CLAR   1:16.67
+LOREN HERSHBERGER 51      200Fly    HLBG  01/08  GROV   2:58.49
+LOREN HERSHBERGER 51      100IM     HLBG  12/07  BARL   1:11.82
+LOREN HERSHBERGER 51      200IM     HLBG  11/07  GRBG   2:44.76
+LOREN HERSHBERGER 51      400IM     HLBG  12/07  BARL   6:14.92
+LOREN HERSHBERGER 51      25Free    HLBG  02/08  HLBG     12.19
+LOREN HERSHBERGER 51      50Free    HLBG  11/07  ERIE     27.67
+LOREN HERSHBERGER 51      100Free   HLBG  09/07  SEWY   1:03.25
+LOREN HERSHBERGER 51      200Free   HLBG  12/07  BARL   2:36.98
+LOREN HERSHBERGER 51      500Free   HLBG  09/07  SEWY   7:49.53
+LOREN HERSHBERGER 51      1650Free  HLBG  03/08  MAIL  25:36.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK HARTYE 59           50Free    HLBG  11/07  GRBG     25.58
+FRANK HARTYE 59           100Free   HLBG  11/07  GRBG     55.34
+FRANK HARTYE 59           500Free   HLBG  11/07  GRBG   5:53.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BUTERBAUGH 56        25Back    HLBG  01/08  AVY      21.09
+JOHN BUTERBAUGH 56        50Back    HLBG  02/08  HLBG     43.99
+JOHN BUTERBAUGH 56        100Back   HLBG  02/08  HLBG   1:37.69
+JOHN BUTERBAUGH 56        200Back   HLBG  11/07  GRBG   3:31.30
+JOHN BUTERBAUGH 56        25Free    HLBG  04/08  CLAR     15.27
+JOHN BUTERBAUGH 56        50Free    HLBG  04/08  CLAR     36.28
+JOHN BUTERBAUGH 56        100Free   HLBG  11/07  GRBG   1:21.53
+JOHN BUTERBAUGH 56        200Free   HLBG  02/08  FRNK   3:15.62
+JOHN BUTERBAUGH 56        500Free   HLBG  04/08  CLAR   8:01.99
+JOHN BUTERBAUGH 56        1000Free  HLBG  04/08  CLAR  18:48.38
+JOHN BUTERBAUGH 56        1650Free  HLBG  03/08  MAIL  32:55.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DON NORRIS 81             25Back    HLBG  09/07  SEWY     31.68
+DON NORRIS 81             50Back    HLBG  02/08  HLBG   1:06.76
+DON NORRIS 81             100Back   HLBG  02/08  HLBG   2:18.81
+DON NORRIS 81             200Back   HLBG  03/08  CAST   4:46.88
+DON NORRIS 81             25Brst    HLBG  12/07  BARL     29.90
+DON NORRIS 81             50Brst    HLBG  09/07  SEWY   1:06.61
+DON NORRIS 81             200Brst   HLBG  04/08  CLAR   5:04.50
+DON NORRIS 81             100Free   HLBG  03/08  CAST   2:05.19

@@ -1,0 +1,130 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOCELYN SMITH 27          25Free    SEWY  01/07  GROV     14.72
+JOCELYN SMITH 27          50Free    SEWY  04/07  CLAR     33.92
+JOCELYN SMITH 27          100Free   SEWY  04/07  CLAR   1:12.20
+JOCELYN SMITH 27          200Free   SEWY  01/07  GROV   2:42.38
+JOCELYN SMITH 27          500Free   SEWY  04/07  CLAR   7:09.13
+JOCELYN SMITH 27          1650Free  SEWY  03/07  MAIL  25:32.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHERINE FARNAN 35       25Back    SEWY  12/06  ALGC     17.53
+KATHERINE FARNAN 35       50Back    SEWY  11/06  GRBG     39.74
+KATHERINE FARNAN 35       100Back   SEWY  11/06  GRBG   1:27.91
+KATHERINE FARNAN 35       25Brst    SEWY  01/07  AVY      18.90
+KATHERINE FARNAN 35       50Fly     SEWY  01/07  GROV     36.72
+KATHERINE FARNAN 35       100IM     SEWY  11/06  ERIE   1:22.31
+KATHERINE FARNAN 35       200IM     SEWY  12/06  ALGC   3:10.27
+KATHERINE FARNAN 35       25Free    SEWY  11/06  ERIE     14.41
+KATHERINE FARNAN 35       50Free    SEWY  12/06  ALGC     32.55
+KATHERINE FARNAN 35       100Free   SEWY  12/06  ALGC   1:11.12
+KATHERINE FARNAN 35       200Free   SEWY  11/06  ERIE   2:35.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TRICIA RAINES 37          25Back    SHY   10/06  UNIO     16.81
+TRICIA RAINES 37          50Back    SHY   01/07  GROV     34.17
+TRICIA RAINES 37          100Back   SHY   04/07  CLAR   1:13.49
+TRICIA RAINES 37          200Back   SHY   04/07  CLAR   2:39.74
+TRICIA RAINES 37          25Brst    SHY   03/07  NEWC     18.13
+TRICIA RAINES 37          50Brst    SHY   10/06  UNIO     43.01
+TRICIA RAINES 37          100Brst   SHY   12/06  ALGC   1:30.71
+TRICIA RAINES 37          200Brst   SHY   09/06  SEWY   3:14.09
+TRICIA RAINES 37          25Fly     SHY   02/07  HLBG     14.93
+TRICIA RAINES 37          50Fly     SHY   01/07  GROV     32.71
+TRICIA RAINES 37          100Fly    SHY   03/07  NEWC   1:17.01
+TRICIA RAINES 37          200Fly    SHY   02/07  HLBG   3:01.23
+TRICIA RAINES 37          100IM     SHY   04/07  CLAR   1:13.06
+TRICIA RAINES 37          200IM     SHY   12/06  ALGC   2:40.16
+TRICIA RAINES 37          400IM     SHY   01/07  GROV   5:56.20
+TRICIA RAINES 37          25Free    SHY   01/07  GROV     13.10
+TRICIA RAINES 37          50Free    SHY   10/06  UNIO     28.76
+TRICIA RAINES 37          100Free   SHY   04/07  CLAR   1:02.23
+TRICIA RAINES 37          200Free   SHY   04/07  CLAR   2:18.72
+TRICIA RAINES 37          500Free   SHY   02/07  HLBG   6:29.13
+TRICIA RAINES 37          1000Free  SHY   04/07  CLAR  13:00.16
+TRICIA RAINES 37          1650Free  SEWY  03/07  MAIL  22:00.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CECILY ROUTMAN 47         50Back    SEWY  09/06  SEWY     50.65
+CECILY ROUTMAN 47         50Fly     SEWY  09/06  SEWY     49.58
+CECILY ROUTMAN 47         100IM     SEWY  09/06  SEWY   2:05.40
+CECILY ROUTMAN 47         200Free   SEWY  09/06  SEWY   3:26.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HELEN HOPEY 82            25Free    SEWY  09/06  SEWY     35.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMY CORNMAN 27         25Brst    SEWY  09/06  SEWY     14.42
+JEREMY CORNMAN 27         25Fly     SEWY  04/07  CLAR     11.71
+JEREMY CORNMAN 27         50Fly     SEWY  09/06  SEWY     26.04
+JEREMY CORNMAN 27         100Fly    SEWY  09/06  SEWY     59.97
+JEREMY CORNMAN 27         200Fly    SEWY  04/07  CLAR   2:28.01
+JEREMY CORNMAN 27         100IM     SEWY  09/06  SEWY   1:00.60
+JEREMY CORNMAN 27         200IM     SEWY  04/07  CLAR   2:20.06
+JEREMY CORNMAN 27         25Free    SEWY  01/07  GROV     10.90
+JEREMY CORNMAN 27         50Free    SEWY  04/07  CLAR     24.24
+JEREMY CORNMAN 27         100Free   SEWY  04/07  CLAR     54.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WHITE 36             25Back    SEWY  12/06  ALGC     14.08
+BILL WHITE 36             50Back    SEWY  09/06  SEWY     30.01
+BILL WHITE 36             100Back   SEWY  09/06  SEWY   1:01.73
+BILL WHITE 36             25Brst    SEWY  03/07  NEWC     13.19
+BILL WHITE 36             50Brst    SEWY  10/06  UNIO     30.00
+BILL WHITE 36             100Brst   SEWY  10/06  UNIO   1:04.91
+BILL WHITE 36             200Brst   SEWY  01/07  GROV   2:23.76
+BILL WHITE 36             25Fly     SEWY  04/07  CLAR     11.88
+BILL WHITE 36             50Fly     SEWY  03/07  NEWC     25.94
+BILL WHITE 36             100Fly    SEWY  03/07  NEWC     57.61
+BILL WHITE 36             100IM     SEWY  03/07  NEWC     57.64
+BILL WHITE 36             200IM     SEWY  12/06  ALGC   2:07.65
+BILL WHITE 36             400IM     SEWY  09/06  SEWY   4:50.52
+BILL WHITE 36             50Free    SEWY  04/07  CLAR     23.00
+BILL WHITE 36             100Free   SEWY  10/06  UNIO     52.05
+BILL WHITE 36             200Free   SEWY  04/07  CLAR   1:58.61
+BILL WHITE 36             500Free   SEWY  10/06  UNIO   5:41.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK HANEY 37             50Back    SEWY  09/06  SEWY     40.31
+MARK HANEY 37             50Brst    SEWY  10/06  UNIO     36.39
+MARK HANEY 37             25Fly     SEWY  10/06  UNIO     13.63
+MARK HANEY 37             100IM     SEWY  09/06  SEWY   1:11.59
+MARK HANEY 37             25Free    SEWY  09/06  SEWY     12.36
+MARK HANEY 37             50Free    SEWY  10/06  UNIO     26.11
+MARK HANEY 37             100Free   SEWY  10/06  UNIO   1:00.42
+MARK HANEY 37             1650Free  SEWY  03/07  MAIL  25:21.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEVIN ROBERTSON 42        25Brst    SEWY  09/06  SEWY     17.00
+KEVIN ROBERTSON 42        50Fly     SEWY  11/06  GRBG     30.39
+KEVIN ROBERTSON 42        25Free    SEWY  11/06  GRBG     13.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE SHERRILL 57          50Back    SEWY  01/07  GROV     44.37
+MIKE SHERRILL 57          50Fly     SEWY  09/06  SEWY     29.00
+MIKE SHERRILL 57          25Free    SEWY  09/06  SEWY     11.15
+MIKE SHERRILL 57          200Free   SEWY  09/06  SEWY   2:06.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DALE SIRINEK 61           50Back    SEWY  04/07  CLAR     38.04
+DALE SIRINEK 61           100Back   SEWY  01/07  GROV   1:26.52
+DALE SIRINEK 61           25Brst    SEWY  03/07  NEWC     18.00
+DALE SIRINEK 61           50Fly     SEWY  03/07  NEWC     34.47
+DALE SIRINEK 61           100Fly    SEWY  04/07  CLAR   1:30.09
+DALE SIRINEK 61           100IM     SEWY  03/07  NEWC   1:18.93
+DALE SIRINEK 61           200IM     SEWY  04/07  CLAR   3:03.73
+DALE SIRINEK 61           400IM     SEWY  04/07  CLAR   6:41.24
+DALE SIRINEK 61           25Free    SEWY  11/06  GRBG     13.63
+DALE SIRINEK 61           200Free   SEWY  03/07  NEWC   2:34.00
+DALE SIRINEK 61           1650Free  SEWY  03/07  MAIL  25:39.72

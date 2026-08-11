@@ -1,0 +1,232 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LUCY HOLLEY 18            25Back    SEWY  09/07  SEWY     20.86
+LUCY HOLLEY 18            50Free    SEWY  09/07  SEWY     34.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JESSIE MCKELVEY 23        25Brst    SEWY  12/07  BARL     18.16
+JESSIE MCKELVEY 23        50Brst    SEWY  11/07  GRBG     40.25
+JESSIE MCKELVEY 23        100Brst   SEWY  11/07  GRBG   1:25.96
+JESSIE MCKELVEY 23        25Fly     SEWY  03/08  CAST     14.25
+JESSIE MCKELVEY 23        50Fly     SEWY  04/08  CLAR     32.30
+JESSIE MCKELVEY 23        100Fly    SEWY  04/08  CLAR   1:13.37
+JESSIE MCKELVEY 23        100IM     SEWY  04/08  CLAR   1:12.31
+JESSIE MCKELVEY 23        200IM     SEWY  04/08  CLAR   2:36.06
+JESSIE MCKELVEY 23        400IM     SEWY  02/08  FRNK   5:44.00
+JESSIE MCKELVEY 23        50Free    SEWY  04/08  CLAR     29.24
+JESSIE MCKELVEY 23        100Free   SEWY  04/08  CLAR   1:03.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAMELA POLLARA 24         50Brst    SEWY  11/07  GRBG     37.51
+PAMELA POLLARA 24         25Fly     SEWY  11/07  GRBG     15.02
+PAMELA POLLARA 24         50Free    SEWY  11/07  GRBG     29.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHERINE FARNAN 36       25Back    SEWY  09/07  SEWY     16.93
+KATHERINE FARNAN 36       100Back   BFY   12/07  BARL   1:30.02
+KATHERINE FARNAN 36       200Back   BFY   11/07  GRBG   3:08.95
+KATHERINE FARNAN 36       25Brst    BFY   02/08  FRNK     18.25
+KATHERINE FARNAN 36       50Brst    BFY   11/07  ERIE     39.15
+KATHERINE FARNAN 36       100Brst   BFY   11/07  GRBG   1:28.66
+KATHERINE FARNAN 36       200Brst   BFY   12/07  BARL   3:16.47
+KATHERINE FARNAN 36       25Fly     BFY   11/07  ERIE     15.49
+KATHERINE FARNAN 36       50Fly     BFY   10/07  UNIO     36.30
+KATHERINE FARNAN 36       100Fly    BFY   02/08  FRNK   1:24.74
+KATHERINE FARNAN 36       200Fly    BFY   01/08  AVY    3:45.30
+KATHERINE FARNAN 36       100IM     BFY   10/07  UNIO   1:21.88
+KATHERINE FARNAN 36       200IM     BFY   03/08  CAST   2:59.12
+KATHERINE FARNAN 36       400IM     BFY   02/08  FRNK   6:27.55
+KATHERINE FARNAN 36       25Free    BFY   10/07  UNIO     14.52
+KATHERINE FARNAN 36       50Free    BFY   03/08  CAST     30.22
+KATHERINE FARNAN 36       100Free   BFY   03/08  CAST   1:07.97
+KATHERINE FARNAN 36       200Free   BFY   10/07  UNIO   2:45.27
+KATHERINE FARNAN 36       500Free   BFY   04/08  CLAR   6:53.44
+KATHERINE FARNAN 36       1650Free  BFY   03/08  MAIL  25:05.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURI WROBLEWSKI 43       25Back    SEWY  09/07  SEWY     18.68
+LAURI WROBLEWSKI 43       50Brst    SEWY  09/07  SEWY     43.42
+LAURI WROBLEWSKI 43       100Brst   SEWY  09/07  SEWY   1:32.75
+LAURI WROBLEWSKI 43       25Fly     SEWY  09/07  SEWY     16.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM CUNNARD 44            25Back    SEWY  09/07  SEWY     48.07
+KIM CUNNARD 44            50Free    SEWY  09/07  SEWY   2:04.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CECILY ROUTMAN 48         50Back    SEWY  12/07  BARL     50.74
+CECILY ROUTMAN 48         200Back   SEWY  01/08  GROV   4:11.13
+CECILY ROUTMAN 48         50Brst    SEWY  09/07  SEWY     57.02
+CECILY ROUTMAN 48         100Brst   SEWY  01/08  GROV   2:03.54
+CECILY ROUTMAN 48         25Fly     SEWY  09/07  SEWY     22.14
+CECILY ROUTMAN 48         50Fly     SEWY  12/07  BARL     55.08
+CECILY ROUTMAN 48         100IM     SEWY  12/07  BARL   1:52.64
+CECILY ROUTMAN 48         200IM     SEWY  09/07  SEWY   4:12.06
+CECILY ROUTMAN 48         50Free    SEWY  01/08  GROV     41.70
+CECILY ROUTMAN 48         100Free   SEWY  09/07  SEWY   1:12.07
+CECILY ROUTMAN 48         200Free   SEWY  12/07  BARL   3:26.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LYDIA HOLLEY 49           25Back    SEWY  09/07  SEWY     18.00
+LYDIA HOLLEY 49           25Fly     SEWY  09/07  SEWY     15.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOTTY STEENSON 66         25Back    SHY   11/07  ERIE     21.45
+DOTTY STEENSON 66         50Back    SHY   02/08  FRNK     45.27
+DOTTY STEENSON 66         100Back   SHY   02/08  FRNK   1:42.05
+DOTTY STEENSON 66         200Back   SHY   03/08  CAST   3:40.90
+DOTTY STEENSON 66         50Brst    SHY   11/07  GRBG     50.11
+DOTTY STEENSON 66         100Brst   SHY   03/08  CAST   1:49.48
+DOTTY STEENSON 66         200Brst   SHY   10/07  JMST   4:00.11
+DOTTY STEENSON 66         25Fly     SHY   11/07  GRBG     23.17
+DOTTY STEENSON 66         50Fly     SHY   12/07  BARL     51.53
+DOTTY STEENSON 66         100Fly    SHY   12/07  BARL   2:18.02
+DOTTY STEENSON 66         200Fly    SHY   11/07  GRBG   5:54.32
+DOTTY STEENSON 66         100IM     SHY   02/08  FRNK   1:41.97
+DOTTY STEENSON 66         200IM     SHY   01/08  GROV   3:49.56
+DOTTY STEENSON 66         400IM     SHY   10/07  JMST   8:36.09
+DOTTY STEENSON 66         50Free    SHY   01/08  AVY      38.64
+DOTTY STEENSON 66         100Free   SHY   03/08  CAST   1:29.28
+DOTTY STEENSON 66         200Free   SHY   02/08  FRNK   3:23.67
+DOTTY STEENSON 66         500Free   SHY   11/07  ERIE   8:49.82
+DOTTY STEENSON 66         1650Free  SEWY  03/08  MAIL  29:45.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY SPAHR 67             50Back    SHY   12/07  BARL   1:18.25
+JUDY SPAHR 67             100Back   SHY   10/07  UNIO   2:33.08
+JUDY SPAHR 67             200Back   SHY   11/07  GRBG   5:11.92
+JUDY SPAHR 67             50Brst    SHY   01/08  GROV     59.36
+JUDY SPAHR 67             100Brst   SHY   11/07  GRBG   2:17.10
+JUDY SPAHR 67             200Brst   SHY   10/07  UNIO   4:58.58
+JUDY SPAHR 67             25Fly     SHY   01/08  GROV     29.75
+JUDY SPAHR 67             50Fly     SHY   12/07  BARL   1:09.09
+JUDY SPAHR 67             100IM     SHY   12/07  BARL   2:18.83
+JUDY SPAHR 67             25Free    SHY   12/07  BARL     22.72
+JUDY SPAHR 67             50Free    SHY   01/08  GROV     56.12
+JUDY SPAHR 67             100Free   SHY   01/08  GROV   2:00.59
+JUDY SPAHR 67             200Free   SHY   10/07  UNIO   4:28.41
+JUDY SPAHR 67             500Free   SHY   11/07  GRBG  11:06.96
+JUDY SPAHR 67             1650Free  SEWY  03/08  MAIL  37:35.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMY CORNMAN 28         25Brst    SEWY  10/07  UNIO     14.77
+JEREMY CORNMAN 28         25Fly     SEWY  01/08  GROV     11.60
+JEREMY CORNMAN 28         50Fly     SEWY  12/07  BARL     25.82
+JEREMY CORNMAN 28         100Fly    SEWY  04/08  CLAR     59.93
+JEREMY CORNMAN 28         100IM     SEWY  12/07  BARL   1:00.39
+JEREMY CORNMAN 28         200IM     SEWY  01/08  GROV   2:16.37
+JEREMY CORNMAN 28         25Free    SEWY  12/07  BARL     10.56
+JEREMY CORNMAN 28         50Free    SEWY  01/08  GROV     23.84
+JEREMY CORNMAN 28         100Free   SEWY  09/07  SEWY     53.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WHITE 37             25Back    SEWY  01/08  GROV     14.26
+BILL WHITE 37             100Back   SEWY  04/08  CLAR   1:00.00
+BILL WHITE 37             200Back   SEWY  04/08  CLAR   2:13.97
+BILL WHITE 37             50Brst    SEWY  11/07  ERIE     29.28
+BILL WHITE 37             100Brst   SEWY  04/08  CLAR   1:01.63
+BILL WHITE 37             200Brst   SEWY  04/08  CLAR   2:17.44
+BILL WHITE 37             25Fly     SEWY  11/07  GRBG     12.09
+BILL WHITE 37             50Fly     SEWY  02/08  FRNK     26.27
+BILL WHITE 37             100Fly    SEWY  02/08  FRNK     58.12
+BILL WHITE 37             200Fly    SEWY  04/08  CLAR   2:09.53
+BILL WHITE 37             100IM     SEWY  12/07  BARL     57.64
+BILL WHITE 37             200IM     SEWY  11/07  GRBG   2:10.44
+BILL WHITE 37             400IM     SEWY  04/08  CLAR   4:40.34
+BILL WHITE 37             25Free    SEWY  10/07  UNIO     10.91
+BILL WHITE 37             50Free    SEWY  11/07  GRBG     23.02
+BILL WHITE 37             100Free   SEWY  11/07  ERIE     50.99
+BILL WHITE 37             200Free   SEWY  02/08  FRNK   1:58.11
+BILL WHITE 37             500Free   SEWY  09/07  SEWY   5:34.98
+BILL WHITE 37             1000Free  SEWY  04/08  CLAR  11:06.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF BOLDT 39             50Brst    SEWY  09/07  SEWY     38.03
+JEFF BOLDT 39             100Brst   SEWY  09/07  SEWY   1:20.47
+JEFF BOLDT 39             50Free    SEWY  09/07  SEWY     28.90
+JEFF BOLDT 39             100Free   SEWY  09/07  SEWY   1:00.19
+JEFF BOLDT 39             500Free   SEWY  11/07  GRBG   6:33.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK HANEY 39             25Back    SEWY  01/08  AVY      16.00
+MARK HANEY 39             25Brst    SEWY  02/08  HLBG     16.36
+MARK HANEY 39             50Brst    SEWY  01/08  GROV     35.94
+MARK HANEY 39             25Fly     SEWY  04/08  CLAR     12.66
+MARK HANEY 39             50Fly     SEWY  04/08  CLAR     28.35
+MARK HANEY 39             100Fly    SEWY  04/08  CLAR   1:05.38
+MARK HANEY 39             100IM     SEWY  02/08  HLBG   1:07.34
+MARK HANEY 39             200IM     SEWY  01/08  AVY    2:38.48
+MARK HANEY 39             50Free    SEWY  04/08  CLAR     25.28
+MARK HANEY 39             100Free   SEWY  04/08  CLAR     56.51
+MARK HANEY 39             200Free   SEWY  04/08  CLAR   2:11.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE SIENICKI 41         25Back    SEWY  09/07  SEWY     17.40
+STEVE SIENICKI 41         50Brst    SEWY  09/07  SEWY     42.51
+STEVE SIENICKI 41         50Free    SEWY  09/07  SEWY     33.46
+STEVE SIENICKI 41         100Free   SEWY  09/07  SEWY   1:19.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEVIN ROBERTSON 43        25Brst    SEWY  10/07  UNIO     17.34
+KEVIN ROBERTSON 43        25Fly     SEWY  09/07  SEWY     13.09
+KEVIN ROBERTSON 43        50Fly     SEWY  10/07  UNIO     30.44
+KEVIN ROBERTSON 43        100IM     SEWY  10/07  UNIO   1:13.43
+KEVIN ROBERTSON 43        25Free    SEWY  10/07  UNIO     12.83
+KEVIN ROBERTSON 43        50Free    SEWY  09/07  SEWY     27.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CRAIG HOLLEY 55           50Brst    SEWY  09/07  SEWY     51.88
+CRAIG HOLLEY 55           100Brst   SEWY  09/07  SEWY   2:06.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM THORNTON 55           25Back    SEWY  01/08  AVY      14.12
+JIM THORNTON 55           50Back    SEWY  04/08  CLAR     29.98
+JIM THORNTON 55           200Back   SEWY  03/08  CAST   2:26.21
+JIM THORNTON 55           25Brst    SEWY  12/07  BARL     15.66
+JIM THORNTON 55           50Brst    SEWY  11/07  GRBG     34.14
+JIM THORNTON 55           100Brst   SEWY  11/07  GRBG   1:16.73
+JIM THORNTON 55           200Brst   SEWY  12/07  BARL   2:50.53
+JIM THORNTON 55           25Fly     SEWY  01/08  AVY      12.53
+JIM THORNTON 55           200IM     SEWY  01/08  AVY    2:21.58
+JIM THORNTON 55           25Free    SEWY  12/07  BARL     11.37
+JIM THORNTON 55           50Free    SEWY  04/08  CLAR     24.78
+JIM THORNTON 55           100Free   SEWY  04/08  CLAR     52.97
+JIM THORNTON 55           200Free   SEWY  04/08  CLAR   1:58.03
+JIM THORNTON 55           500Free   SEWY  04/08  CLAR   5:24.57
+JIM THORNTON 55           1000Free  SEWY  04/08  CLAR  11:31.24
+JIM THORNTON 55           1650Free  SEWY  03/08  MAIL  19:47.91
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DALE SIRINEK 62           25Back    SEWY  09/07  SEWY     17.00
+DALE SIRINEK 62           50Back    SEWY  10/07  UNIO     38.17
+DALE SIRINEK 62           200Back   SEWY  11/07  GRBG   3:15.11
+DALE SIRINEK 62           25Brst    SEWY  10/07  UNIO     19.16
+DALE SIRINEK 62           50Brst    SEWY  11/07  ERIE     42.23
+DALE SIRINEK 62           100Brst   SEWY  11/07  ERIE   1:31.38
+DALE SIRINEK 62           25Fly     SEWY  09/07  SEWY     15.64
+DALE SIRINEK 62           200Fly    SEWY  11/07  ERIE   3:45.00
+DALE SIRINEK 62           100IM     SEWY  10/07  UNIO   1:22.02
+DALE SIRINEK 62           200IM     SEWY  11/07  GRBG   3:05.68
+DALE SIRINEK 62           25Free    SEWY  10/07  UNIO     12.94
+DALE SIRINEK 62           50Free    SEWY  09/07  SEWY     30.08
+DALE SIRINEK 62           100Free   SEWY  11/07  GRBG   1:08.01
+DALE SIRINEK 62           500Free   SEWY  11/07  ERIE   7:27.79

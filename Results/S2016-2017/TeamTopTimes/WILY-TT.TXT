@@ -1,0 +1,177 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE BRANDON 37          50Back    WILY  09/16  BFY      44.22
+JAMIE BRANDON 37          100Back   WILY  11/16  GRBG   1:43.94
+JAMIE BRANDON 37          200Back   WILY  12/16  SEWY   3:52.73
+JAMIE BRANDON 37          25Brst    WILY  11/16  GRBG     20.78
+JAMIE BRANDON 37          50Brst    WILY  12/16  SEWY     48.93
+JAMIE BRANDON 37          100Brst   WILY  12/16  SEWY   1:47.16
+JAMIE BRANDON 37          200Brst   WILY  09/16  BFY    4:15.99
+JAMIE BRANDON 37          50Fly     WILY  09/16  BFY      36.50
+JAMIE BRANDON 37          25Free    WILY  09/16  BFY      14.62
+JAMIE BRANDON 37          50Free    WILY  12/16  SEWY     32.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SLOBODANKA BULATOVIC 41   50Back    WILY  09/16  BFY      53.78
+SLOBODANKA BULATOVIC 41   100Back   WILY  09/16  BFY    2:01.25
+SLOBODANKA BULATOVIC 41   200Brst   WILY  09/16  BFY    4:00.63
+SLOBODANKA BULATOVIC 41   25Free    WILY  09/16  BFY      18.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KARIN STAMFORD 40         50Back    WILY  11/16  GRBG     40.46
+KARIN STAMFORD 40         25Brst    WILY  11/16  GRBG     20.19
+KARIN STAMFORD 40         100IM     WILY  11/16  GRBG   1:25.84
+KARIN STAMFORD 40         25Free    WILY  11/16  GRBG     14.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNE THOMAS 59          25Back    WILY  10/16  INDY     33.00
+JOANNE THOMAS 59          50Back    WILY  01/17  DUQU   1:19.13
+JOANNE THOMAS 59          100Back   WILY  01/17  DUQU   2:41.92
+JOANNE THOMAS 59          50Brst    WILY  12/16  SEWY   1:10.56
+JOANNE THOMAS 59          50Free    WILY  10/16  INDY     56.15
+JOANNE THOMAS 59          100Free   WILY  12/16  SEWY   2:09.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM GOLDSTROHM 59         50Fly     WILY  11/16  GRBG     42.98
+KIM GOLDSTROHM 59         100IM     WILY  11/16  GRBG   1:32.88
+KIM GOLDSTROHM 59         25Free    WILY  11/16  GRBG     14.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NORA ANDRUS 61            25Back    WILY  02/17  CRAN     30.81
+NORA ANDRUS 61            50Back    WILY  01/17  DUQU   1:08.04
+NORA ANDRUS 61            100Back   WILY  11/16  CLFD   2:21.42
+NORA ANDRUS 61            50Brst    WILY  02/17  FRAN   1:23.21
+NORA ANDRUS 61            100Brst   WILY  12/16  SEWY   2:59.13
+NORA ANDRUS 61            25Fly     WILY  10/16  EDIN     34.53
+NORA ANDRUS 61            50Fly     WILY  01/17  GROV   1:22.89
+NORA ANDRUS 61            100IM     WILY  01/17  GROV   2:32.69
+NORA ANDRUS 61            200IM     WILY  02/17  CRAN   5:35.25
+NORA ANDRUS 61            25Free    WILY  01/17  GROV     28.98
+NORA ANDRUS 61            50Free    WILY  02/17  CRAN   1:04.07
+NORA ANDRUS 61            100Free   WILY  02/17  FRAN   2:09.97
+NORA ANDRUS 61            200Free   WILY  11/16  CLFD   4:42.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HELEN BUSH 71             25Brst    WILY  01/17  DUQU     37.85
+HELEN BUSH 71             50Brst    WILY  12/16  SEWY   1:29.39
+HELEN BUSH 71             25Free    WILY  01/17  DUQU     22.81
+HELEN BUSH 71             50Free    WILY  12/16  SEWY     56.43
+HELEN BUSH 71             100Free   WILY  10/16  INDY   2:08.87
+HELEN BUSH 71             200Free   WILY  01/17  DUQU   3:45.51
+HELEN BUSH 71             500Free   WILY  10/16  INDY  12:18.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL DEIBERT 30        25Back    WILY  10/16  EDIN     23.40
+MICHAEL DEIBERT 30        50Brst    WILY  10/16  INDY     44.17
+MICHAEL DEIBERT 30        100Brst   WILY  10/16  INDY   1:41.05
+MICHAEL DEIBERT 30        25Fly     WILY  10/16  INDY     22.86
+MICHAEL DEIBERT 30        200IM     WILY  10/16  EDIN   4:13.04
+MICHAEL DEIBERT 30        50Free    WILY  10/16  EDIN     39.06
+MICHAEL DEIBERT 30        100Free   WILY  10/16  INDY   1:26.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+VICTOR CORDER 36          50Back    WILY  09/16  BFY      31.56
+VICTOR CORDER 36          100Back   WILY  09/16  BFY    1:11.50
+VICTOR CORDER 36          50Fly     WILY  09/16  BFY      30.78
+VICTOR CORDER 36          100IM     WILY  11/16  GRBG   1:11.43
+VICTOR CORDER 36          200Free   WILY  11/16  GRBG   2:30.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN PRUZINSKY 41          50Back    WILY  11/16  CLFD     37.13
+DAN PRUZINSKY 41          100Back   WILY  11/16  CLFD   1:29.49
+DAN PRUZINSKY 41          200Back   WILY  10/16  EDIN   3:17.27
+DAN PRUZINSKY 41          50Brst    WILY  04/17  SPIR     35.12
+DAN PRUZINSKY 41          100Brst   WILY  02/17  CRAN   1:19.15
+DAN PRUZINSKY 41          200Brst   WILY  04/17  SPIR   2:53.58
+DAN PRUZINSKY 41          25Fly     WILY  12/16  SEWY     13.66
+DAN PRUZINSKY 41          50Fly     WILY  04/17  SPIR     30.50
+DAN PRUZINSKY 41          100Fly    WILY  01/17  GROV   1:25.92
+DAN PRUZINSKY 41          200Fly    WILY  12/16  SEWY   3:24.26
+DAN PRUZINSKY 41          100IM     WILY  04/17  SPIR   1:11.53
+DAN PRUZINSKY 41          200IM     WILY  10/16  EDIN   2:54.21
+DAN PRUZINSKY 41          400IM     WILY  11/16  GRBG   6:33.03
+DAN PRUZINSKY 41          25Free    WILY  01/17  GROV     11.73
+DAN PRUZINSKY 41          50Free    WILY  04/17  SPIR     25.85
+DAN PRUZINSKY 41          100Free   WILY  04/17  SPIR   1:00.14
+DAN PRUZINSKY 41          200Free   WILY  04/17  SPIR   2:24.21
+DAN PRUZINSKY 41          500Free   WILY  10/16  EDIN   7:06.78
+DAN PRUZINSKY 41          1650Free  WILY  03/17  MAIL  24:23.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENNIS MOFFAT 45          25Back    WILY  10/16  EDIN     16.99
+DENNIS MOFFAT 45          50Back    WILY  11/16  CLFD     35.76
+DENNIS MOFFAT 45          100Back   WILY  11/16  CLFD   1:24.24
+DENNIS MOFFAT 45          200Back   WILY  12/16  SEWY   3:01.45
+DENNIS MOFFAT 45          50Brst    WILY  12/16  SEWY     35.85
+DENNIS MOFFAT 45          100Brst   WILY  10/16  EDIN   1:18.69
+DENNIS MOFFAT 45          200Brst   WILY  11/16  CLFD   2:55.78
+DENNIS MOFFAT 45          50Fly     WILY  11/16  GRBG     32.08
+DENNIS MOFFAT 45          200Fly    WILY  12/16  SEWY   3:06.75
+DENNIS MOFFAT 45          100IM     WILY  11/16  GRBG   1:11.25
+DENNIS MOFFAT 45          200IM     WILY  10/16  EDIN   2:43.25
+DENNIS MOFFAT 45          400IM     WILY  11/16  GRBG   6:06.86
+DENNIS MOFFAT 45          25Free    WILY  11/16  GRBG     13.41
+DENNIS MOFFAT 45          200Free   WILY  11/16  CLFD   2:32.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN ANDRUS 68             50Back    WILY  11/16  CLFD     49.81
+DAN ANDRUS 68             100Back   WILY  11/16  CLFD   2:04.05
+DAN ANDRUS 68             200Back   WILY  10/16  INDY   4:39.37
+DAN ANDRUS 68             25Brst    WILY  01/17  DUQU     17.39
+DAN ANDRUS 68             50Brst    WILY  10/16  EDIN     42.03
+DAN ANDRUS 68             100Brst   WILY  02/17  FRAN   1:45.70
+DAN ANDRUS 68             200Brst   WILY  01/17  GROV   4:22.69
+DAN ANDRUS 68             25Fly     WILY  10/16  INDY     19.03
+DAN ANDRUS 68             50Fly     WILY  11/16  GRBG     42.92
+DAN ANDRUS 68             100Fly    WILY  01/17  DUQU   1:49.40
+DAN ANDRUS 68             200Fly    WILY  10/16  INDY   4:17.02
+DAN ANDRUS 68             100IM     WILY  11/16  CLFD   1:51.31
+DAN ANDRUS 68             200IM     WILY  10/16  EDIN   4:07.60
+DAN ANDRUS 68             400IM     WILY  09/16  BFY    9:08.81
+DAN ANDRUS 68             50Free    WILY  10/16  INDY     36.58
+DAN ANDRUS 68             100Free   WILY  10/16  EDIN   1:31.48
+DAN ANDRUS 68             200Free   WILY  11/16  CLFD   3:20.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM BOSSE 66              50Back    WILY  11/16  GRBG     47.93
+TIM BOSSE 66              100Back   WILY  11/16  GRBG   1:39.55
+TIM BOSSE 66              200Back   WILY  02/17  FRAN   3:36.04
+TIM BOSSE 66              50Brst    WILY  02/17  CRAN     52.01
+TIM BOSSE 66              100Brst   WILY  02/17  FRAN   2:04.80
+TIM BOSSE 66              200Brst   WILY  11/16  GRBG   4:30.93
+TIM BOSSE 66              50Fly     WILY  09/16  BFY      56.53
+TIM BOSSE 66              100Fly    WILY  09/16  BFY    2:06.56
+TIM BOSSE 66              200Fly    WILY  02/17  CRAN   4:38.09
+TIM BOSSE 66              100IM     WILY  01/17  DUQU   1:45.82
+TIM BOSSE 66              200IM     WILY  02/17  FRAN   3:49.70
+TIM BOSSE 66              400IM     WILY  11/16  GRBG   8:17.80
+TIM BOSSE 66              50Free    WILY  02/17  CRAN     35.61
+TIM BOSSE 66              100Free   WILY  02/17  FRAN   1:24.01
+TIM BOSSE 66              200Free   WILY  01/17  DUQU   3:12.40
+TIM BOSSE 66              500Free   WILY  02/17  CRAN   8:34.32
+TIM BOSSE 66              1650Free  WILY  03/17  MAIL  29:51.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL BOURNE 70            100Back   WILY  04/17  SPIR   1:40.20
+BILL BOURNE 70            200Back   WILY  02/17  CRAN   3:55.09
+BILL BOURNE 70            100Brst   WILY  04/17  SPIR   2:07.58
+BILL BOURNE 70            200Brst   WILY  01/17  GROV   4:43.28
+BILL BOURNE 70            100Free   WILY  04/17  SPIR   1:26.60
+BILL BOURNE 70            200Free   WILY  11/16  GRBG   3:24.08
+BILL BOURNE 70            500Free   WILY  02/17  CRAN   9:21.65
+BILL BOURNE 70            1000Free  WILY  04/17  SPIR  19:02.69
+BILL BOURNE 70            1650Free  WILY  03/17  MAIL  36:49.05

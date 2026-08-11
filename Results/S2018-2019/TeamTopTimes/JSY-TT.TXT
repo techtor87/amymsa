@@ -1,0 +1,23 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 67          25Back    JSY   02/19  FRNK     20.60
+STEVE MUTHLER 67          50Back    JSY   04/19  SPIR     36.97
+STEVE MUTHLER 67          100Back   JSY   04/19  SPIR   1:21.65
+STEVE MUTHLER 67          200Back   JSY   04/19  SPIR   2:57.10
+STEVE MUTHLER 67          25Brst    JSY   03/19  FRAN     21.37
+STEVE MUTHLER 67          50Brst    JSY   02/19  AVY      46.43
+STEVE MUTHLER 67          100Brst   JSY   02/19  AVY    1:40.50
+STEVE MUTHLER 67          200Brst   JSY   09/18  BFY    3:19.35
+STEVE MUTHLER 67          25Fly     JSY   02/19  AVY      18.59
+STEVE MUTHLER 67          50Fly     JSY   11/18  EDIN   1:01.24
+STEVE MUTHLER 67          100Fly    JSY   09/18  BFY    2:05.78
+STEVE MUTHLER 67          200Fly    JSY   04/19  SPIR   3:55.87
+STEVE MUTHLER 67          100IM     JSY   04/19  SPIR   1:20.15
+STEVE MUTHLER 67          200IM     JSY   04/19  SPIR   3:00.96
+STEVE MUTHLER 67          400IM     JSY   04/19  SPIR   6:36.48
+STEVE MUTHLER 67          50Free    JSY   10/18  OCY      53.72
+STEVE MUTHLER 67          100Free   JSY   02/19  AVY    1:14.58
+STEVE MUTHLER 67          200Free   JSY   11/18  EDIN   3:54.86
+STEVE MUTHLER 67          500Free   JSY   02/19  FRNK   8:04.01
+STEVE MUTHLER 67          1650Free  JSY   03/19  MAIL  30:31.06

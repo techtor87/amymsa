@@ -1,0 +1,50 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY GALLAGHER 29        100Free   CUMB  10/02  CUMB   1:03.18
+BECKY GALLAGHER 29        500Free   CUMB  10/02  CUMB   6:16.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMY CHRONISTER 23      50Brst    CUMB  10/02  CUMB     30.77
+JEREMY CHRONISTER 23      100Brst   CUMB  10/02  CUMB   1:08.87
+JEREMY CHRONISTER 23      200IM     CUMB  10/02  CUMB   2:29.13
+JEREMY CHRONISTER 23      100Free   CUMB  10/02  CUMB     57.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SEAN GALLAGHER 31         25Back    CUMB  10/02  CUMB     13.23
+SEAN GALLAGHER 31         50Brst    CUMB  10/02  CUMB     29.74
+SEAN GALLAGHER 31         500Free   CUMB  10/02  CUMB   5:42.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS MONROE 39            100Brst   CUMB  10/02  CUMB   1:21.56
+ROSS MONROE 39            100Free   CUMB  10/02  CUMB   1:04.30
+ROSS MONROE 39            500Free   CUMB  10/02  CUMB   6:45.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE WILLIAM 46         50Free    CUMB  10/02  CUMB     27.21
+GEORGE WILLIAM 46         100Free   CUMB  10/02  CUMB   1:04.97
+GEORGE WILLIAM 46         500Free   CUMB  10/02  CUMB   6:47.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB GARDNER 61            50Back    CUMB  11/02  GRBG     37.06
+BOB GARDNER 61            100Back   CUMB  11/02  GRBG   1:26.53
+BOB GARDNER 61            200Back   CUMB  10/02  CUMB   3:04.75
+BOB GARDNER 61            100IM     CUMB  11/02  GRBG   1:24.98
+BOB GARDNER 61            200IM     CUMB  10/02  CUMB   3:13.16
+BOB GARDNER 61            50Free    CUMB  10/02  CUMB     33.10
+BOB GARDNER 61            100Free   CUMB  10/02  CUMB   1:16.46
+BOB GARDNER 61            200Free   CUMB  11/02  GRBG   2:50.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GENE DEHAVEN 70           25Back    CUMB  10/02  CUMB     26.19
+GENE DEHAVEN 70           50Back    CUMB  11/02  GRBG   1:01.37
+GENE DEHAVEN 70           25Brst    CUMB  11/02  GRBG     29.46
+GENE DEHAVEN 70           50Brst    CUMB  10/02  CUMB   1:02.97
+GENE DEHAVEN 70           25Free    CUMB  11/02  GRBG     18.68
+GENE DEHAVEN 70           50Free    CUMB  10/02  CUMB     45.95

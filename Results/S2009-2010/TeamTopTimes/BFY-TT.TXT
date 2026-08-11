@@ -1,0 +1,278 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 26          25Back    BVY   10/09  ERIE     17.57
+JULIE RONCONE 26          50Back    BVY   12/09  SEWY     38.16
+JULIE RONCONE 26          100Back   BVY   02/10  FRKN   1:21.98
+JULIE RONCONE 26          200Back   BVY   01/10  GROV   2:51.10
+JULIE RONCONE 26          25Brst    BVY   02/10  CRAN     17.18
+JULIE RONCONE 26          50Brst    BVY   03/10  CORN     37.23
+JULIE RONCONE 26          100Brst   BVY   04/10  CLAR   1:20.63
+JULIE RONCONE 26          200Brst   BVY   02/10  CRAN   3:01.04
+JULIE RONCONE 26          25Fly     BVY   01/10  GROV     17.04
+JULIE RONCONE 26          50Fly     BVY   02/10  CRAN     39.57
+JULIE RONCONE 26          100Fly    BVY   02/10  FRKN   1:32.40
+JULIE RONCONE 26          200Fly    BVY   10/10  AVY    3:22.57
+JULIE RONCONE 26          100IM     BVY   04/10  CLAR   1:16.60
+JULIE RONCONE 26          200IM     BVY   09/09  BFY    2:53.52
+JULIE RONCONE 26          400IM     BVY   02/10  CRAN   5:56.61
+JULIE RONCONE 26          25Free    BVY   12/09  SEWY     14.30
+JULIE RONCONE 26          50Free    BVY   09/09  BFY      30.88
+JULIE RONCONE 26          100Free   BVY   04/10  CLAR   1:06.16
+JULIE RONCONE 26          200Free   BVY   02/10  FRKN   2:21.92
+JULIE RONCONE 26          500Free   BVY   04/10  CLAR   6:11.32
+JULIE RONCONE 26          1000Free  BVY   04/10  CLAR  12:34.73
+JULIE RONCONE 26          1650Free  BFY   03/10  MAIL  20:45.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEATHER FISHER 35         25Brst    BFY   12/09  SEWY     15.59
+HEATHER FISHER 35         50Brst    BFY   04/10  CLAR     35.04
+HEATHER FISHER 35         100Brst   BFY   04/10  CLAR   1:16.19
+HEATHER FISHER 35         200Brst   BFY   02/10  FRKN   2:51.50
+HEATHER FISHER 35         25Fly     BFY   10/10  AVY      13.17
+HEATHER FISHER 35         50Fly     BFY   04/10  CLAR     28.90
+HEATHER FISHER 35         100Fly    BFY   02/10  CRAN   1:06.86
+HEATHER FISHER 35         200Fly    BFY   10/10  AVY    2:42.41
+HEATHER FISHER 35         100IM     BFY   02/10  CRAN   1:08.24
+HEATHER FISHER 35         200IM     BFY   04/10  CLAR   2:27.63
+HEATHER FISHER 35         400IM     BFY   02/10  CRAN   5:13.94
+HEATHER FISHER 35         50Free    BFY   10/10  AVY      28.40
+HEATHER FISHER 35         100Free   BFY   03/10  CORN   1:00.60
+HEATHER FISHER 35         500Free   BFY   03/10  CORN   5:54.26
+HEATHER FISHER 35         1650Free  BFY   03/10  MAIL  20:20.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+REBECCA BERTY 35          25Back    BFY   09/09  BFY      15.73
+REBECCA BERTY 35          50Brst    BFY   09/09  BFY      35.69
+REBECCA BERTY 35          25Fly     BFY   11/09  GRBG     13.52
+REBECCA BERTY 35          50Fly     BFY   02/10  CRAN     29.75
+REBECCA BERTY 35          100IM     BFY   04/10  CLAR   1:06.58
+REBECCA BERTY 35          200IM     BFY   04/10  CLAR   2:22.85
+REBECCA BERTY 35          25Free    BFY   04/10  CLAR     11.59
+REBECCA BERTY 35          50Free    BFY   04/10  CLAR     25.99
+REBECCA BERTY 35          100Free   BFY   04/10  CLAR     56.65
+REBECCA BERTY 35          200Free   BFY   04/10  CLAR   2:03.70
+REBECCA BERTY 35          500Free   BFY   04/10  CLAR   5:42.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MEGAN KRUTH 37            50Brst    BFY   11/09  GRBG     35.48
+MEGAN KRUTH 37            100Brst   BFY   11/09  GRBG   1:16.05
+MEGAN KRUTH 37            200Brst   BFY   02/10  CRAN   2:38.33
+MEGAN KRUTH 37            50Fly     BFY   02/10  CRAN     31.08
+MEGAN KRUTH 37            200IM     BFY   11/09  GRBG   2:32.38
+MEGAN KRUTH 37            400IM     BFY   12/09  SEWY   5:08.18
+MEGAN KRUTH 37            100Free   BFY   11/09  GRBG   1:02.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHERINE LONGWELL 38     25Back    SEWY  03/10  CORN     16.32
+KATHERINE LONGWELL 38     50Back    SEWY  10/09  HLBG     37.81
+KATHERINE LONGWELL 38     100Back   SEWY  02/10  FRKN   1:28.81
+KATHERINE LONGWELL 38     25Brst    SEWY  12/09  SEWY     19.21
+KATHERINE LONGWELL 38     50Brst    SEWY  11/09  GRBG     40.58
+KATHERINE LONGWELL 38     25Fly     SEWY  11/09  GRBG     15.99
+KATHERINE LONGWELL 38     50Fly     SEWY  04/10  CLAR     34.98
+KATHERINE LONGWELL 38     100IM     SEWY  10/09  HLBG   1:18.76
+KATHERINE LONGWELL 38     25Free    SEWY  04/10  CLAR     13.84
+KATHERINE LONGWELL 38     50Free    SEWY  09/09  BFY      29.49
+KATHERINE LONGWELL 38     100Free   SEWY  11/09  GRBG   1:06.56
+KATHERINE LONGWELL 38     200Free   SEWY  04/10  CLAR   2:27.33
+KATHERINE LONGWELL 38     500Free   SEWY  04/10  CLAR   6:42.71
+KATHERINE LONGWELL 38     1000Free  SEWY  04/10  CLAR  13:44.53
+KATHERINE LONGWELL 38     50MBack   BFY   10/09  WRRN     41.46 SCM
+KATHERINE LONGWELL 38     50MFly    BFY   10/09  WRRN     38.18 SCM
+KATHERINE LONGWELL 38     100MIM    BFY   10/09  WRRN   1:27.49 SCM
+KATHERINE LONGWELL 38     200MFree  BFY   10/09  WRRN   2:47.38 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANINE SCHULIGER 48       25Back    BFY   10/10  AVY      16.05
+JANINE SCHULIGER 48       50Back    BFY   02/10  FRKN     34.59
+JANINE SCHULIGER 48       100Back   BFY   12/09  SEWY   1:14.53
+JANINE SCHULIGER 48       200Back   BFY   10/09  ERIE   2:44.98
+JANINE SCHULIGER 48       25Brst    BFY   02/10  CRAN     17.64
+JANINE SCHULIGER 48       50Brst    BFY   01/10  GROV     37.74
+JANINE SCHULIGER 48       100Brst   BFY   10/10  AVY    1:22.30
+JANINE SCHULIGER 48       200Brst   BFY   02/10  CRAN   2:57.65
+JANINE SCHULIGER 48       25Fly     BFY   01/10  GROV     14.40
+JANINE SCHULIGER 48       50Fly     BFY   02/10  FRKN     34.06
+JANINE SCHULIGER 48       100Fly    BFY   02/10  CRAN   1:14.99
+JANINE SCHULIGER 48       100IM     BFY   04/10  CLAR   1:11.55
+JANINE SCHULIGER 48       200IM     BFY   04/10  CLAR   2:35.06
+JANINE SCHULIGER 48       400IM     BFY   04/10  CLAR   5:36.33
+JANINE SCHULIGER 48       25Free    BFY   02/10  FRKN     13.40
+JANINE SCHULIGER 48       50Free    BFY   04/10  CLAR     28.88
+JANINE SCHULIGER 48       100Free   BFY   04/10  CLAR   1:01.28
+JANINE SCHULIGER 48       200Free   BFY   04/10  CLAR   2:17.01
+JANINE SCHULIGER 48       500Free   BFY   11/09  GRBG   6:19.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMSIN HANKINS 45         25Brst    BFY   02/10  CRAN     19.13
+TAMSIN HANKINS 45         25Fly     BFY   09/09  BFY      15.32
+TAMSIN HANKINS 45         50Fly     BFY   12/09  SEWY     35.01
+TAMSIN HANKINS 45         100IM     BFY   12/09  SEWY   1:19.46
+TAMSIN HANKINS 45         25Free    BFY   12/09  SEWY     13.09
+TAMSIN HANKINS 45         50Free    BFY   09/09  BFY      29.09
+TAMSIN HANKINS 45         100Free   BFY   09/09  BFY    1:05.23
+TAMSIN HANKINS 45         200Free   BFY   12/09  SEWY   2:25.25
+TAMSIN HANKINS 45         500Free   BFY   09/09  BFY    6:43.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ROWAN 53             200Back   BFY   11/09  GRBG   3:00.41
+JEAN ROWAN 53             50Brst    BFY   04/10  CLAR     40.13
+JEAN ROWAN 53             100Brst   BFY   01/10  GROV   1:26.70
+JEAN ROWAN 53             25Fly     BFY   04/10  CLAR     15.68
+JEAN ROWAN 53             200IM     BFY   10/10  AVY    2:58.65
+JEAN ROWAN 53             50Free    BFY   01/10  GROV     31.39
+JEAN ROWAN 53             100Free   BFY   03/10  CORN   1:08.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUE MITTERMEIER 52        25Fly     BFY   11/09  GRBG     17.47
+SUE MITTERMEIER 52        25Free    BFY   02/10  CRAN     13.62
+SUE MITTERMEIER 52        50Free    BFY   04/10  CLAR     30.19
+SUE MITTERMEIER 52        100Free   BFY   04/10  CLAR   1:05.72
+SUE MITTERMEIER 52        200Free   BFY   04/10  CLAR   2:21.44
+SUE MITTERMEIER 52        500Free   BFY   11/09  GRBG   6:17.61
+SUE MITTERMEIER 52        1000Free  BFY   04/10  CLAR  12:42.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LINDA JANSEN 61           25Back    BFY   01/10  GROV     39.46
+LINDA JANSEN 61           50Back    BFY   12/09  SEWY   1:46.09
+LINDA JANSEN 61           25Brst    BFY   12/09  SEWY     35.17
+LINDA JANSEN 61           50Brst    BFY   01/10  GROV   1:20.29
+LINDA JANSEN 61           100IM     BFY   12/09  SEWY   3:29.34
+LINDA JANSEN 61           25Free    BFY   12/09  SEWY     31.68
+LINDA JANSEN 61           50Free    BFY   01/10  GROV   1:11.09
+LINDA JANSEN 61           100Free   BFY   01/10  GROV   2:40.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GORDON PALAGI 20          50Free    BFY   09/09  BFY      32.06
+GORDON PALAGI 20          100Free   BFY   09/09  BFY    1:21.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOSH STACHEL 24           25Back    BFY   09/09  BFY      14.21
+JOSH STACHEL 24           50Back    BFY   04/10  CLAR     29.81
+JOSH STACHEL 24           100Back   BFY   04/10  CLAR   1:06.51
+JOSH STACHEL 24           25Fly     BFY   04/10  CLAR     12.45
+JOSH STACHEL 24           50Fly     BFY   04/10  CLAR     28.25
+JOSH STACHEL 24           100IM     BFY   04/10  CLAR   1:05.45
+JOSH STACHEL 24           50Free    BFY   09/09  BFY      26.42
+JOSH STACHEL 24           100Free   BFY   04/10  CLAR     58.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN FISHER 35            25Back    BFY   10/10  AVY      14.22
+JOHN FISHER 35            50Back    BFY   02/10  CRAN     32.16
+JOHN FISHER 35            25Fly     BFY   03/10  CORN     12.20
+JOHN FISHER 35            50Fly     BFY   02/10  FRKN     28.42
+JOHN FISHER 35            100IM     BFY   02/10  FRKN   1:03.98
+JOHN FISHER 35            200IM     BFY   10/09  ERIE   2:26.53
+JOHN FISHER 35            25Free    BFY   02/10  CRAN     10.85
+JOHN FISHER 35            50Free    BFY   04/10  CLAR     24.31
+JOHN FISHER 35            100Free   BFY   04/10  CLAR     53.46
+JOHN FISHER 35            200Free   BFY   02/10  CRAN   1:59.76
+JOHN FISHER 35            500Free   BFY   04/10  CLAR   5:31.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK COY 38               50Brst    BFY   11/09  GRBG     36.25
+MARK COY 38               100Brst   BFY   09/09  BFY    1:20.83
+MARK COY 38               50Free    BFY   09/09  BFY      27.81
+MARK COY 38               100Free   BFY   11/09  GRBG   1:02.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL BERTY 36          25Back    BFY   04/10  CLAR     13.84
+MICHAEL BERTY 36          25Brst    BFY   02/10  CRAN     14.89
+MICHAEL BERTY 36          25Fly     BFY   09/09  BFY      12.37
+MICHAEL BERTY 36          100IM     BFY   04/10  CLAR   1:02.43
+MICHAEL BERTY 36          200IM     BFY   04/10  CLAR   2:17.38
+MICHAEL BERTY 36          25Free    BFY   02/10  CRAN     11.23
+MICHAEL BERTY 36          50Free    BFY   04/10  CLAR     24.55
+MICHAEL BERTY 36          100Free   BFY   04/10  CLAR     53.79
+MICHAEL BERTY 36          200Free   BFY   04/10  CLAR   1:59.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN TOBIN 44              25Brst    BFY   02/10  CRAN     15.27
+DAN TOBIN 44              50Brst    BFY   10/10  AVY      35.74
+DAN TOBIN 44              100Brst   BFY   09/09  BFY    1:19.52
+DAN TOBIN 44              25Fly     BFY   04/10  CLAR     12.99
+DAN TOBIN 44              50Fly     BFY   02/10  CRAN     28.88
+DAN TOBIN 44              200Fly    BFY   10/10  AVY    2:43.40
+DAN TOBIN 44              200IM     BFY   10/10  AVY    2:36.50
+DAN TOBIN 44              400IM     BFY   02/10  CRAN   5:30.64
+DAN TOBIN 44              25Free    BFY   02/10  CRAN     12.04
+DAN TOBIN 44              50Free    BFY   11/09  GRBG     26.41
+DAN TOBIN 44              100Free   BFY   11/09  GRBG     57.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM NAPOLI 49             25Brst    BFY   12/09  SEWY     19.37
+JIM NAPOLI 49             200Brst   BFY   12/09  SEWY   3:25.53
+JIM NAPOLI 49             25Free    BFY   12/09  SEWY     16.27
+JIM NAPOLI 49             200Free   BFY   12/09  SEWY   3:02.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK STACHEL 49           25Back    BFY   01/10  GROV     15.23
+RICK STACHEL 49           50Back    BFY   12/09  SEWY     32.36
+RICK STACHEL 49           100Back   BFY   04/10  CLAR   1:10.53
+RICK STACHEL 49           200Back   BFY   04/10  CLAR   2:34.73
+RICK STACHEL 49           25Brst    BFY   04/10  CLAR     15.77
+RICK STACHEL 49           50Brst    BFY   11/09  GRBG     35.27
+RICK STACHEL 49           100IM     BFY   02/10  CRAN   1:11.44
+RICK STACHEL 49           25Free    BFY   12/09  SEWY     12.42
+RICK STACHEL 49           50Free    BFY   09/09  BFY      26.32
+RICK STACHEL 49           100Free   BFY   09/09  BFY    1:00.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARRY MITTERMEIER 53      25Free    BFY   04/10  CLAR     14.15
+BARRY MITTERMEIER 53      50Free    BFY   09/09  BFY      30.04
+BARRY MITTERMEIER 53      100Free   BFY   09/09  BFY    1:06.67
+BARRY MITTERMEIER 53      200Free   BFY   04/10  CLAR   2:54.38
+BARRY MITTERMEIER 53      500Free   BFY   11/09  GRBG   7:36.62
+BARRY MITTERMEIER 53      1000Free  BFY   04/10  CLAR  16:22.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVEN WILDE 51           25Back    BFY   11/09  GRBG     16.24
+STEVEN WILDE 51           25Brst    BFY   02/10  CRAN     16.00
+STEVEN WILDE 51           25Fly     BFY   09/09  BFY      13.91
+STEVEN WILDE 51           50Fly     BFY   02/10  CRAN     29.72
+STEVEN WILDE 51           100Fly    BFY   02/10  CRAN   1:12.11
+STEVEN WILDE 51           100IM     BFY   02/10  CRAN   1:10.11
+STEVEN WILDE 51           200IM     BFY   11/09  GRBG   2:41.77
+STEVEN WILDE 51           50Free    BFY   09/09  BFY      27.55
+STEVEN WILDE 51           100Free   BFY   09/09  BFY    1:02.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE ROSENZWEIG 50        50Free    BFY   09/09  BFY      26.88
+MIKE ROSENZWEIG 50        100Free   BFY   09/09  BFY    1:01.31
+MIKE ROSENZWEIG 50        500Free   BFY   09/09  BFY    6:39.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROB VOLKMAN 56            25Free    BFY   02/10  CRAN     16.34
+ROB VOLKMAN 56            100Free   BFY   09/09  BFY    1:10.95
+ROB VOLKMAN 56            200Free   BFY   02/10  CRAN   2:44.84
+ROB VOLKMAN 56            500Free   BFY   09/09  BFY    7:05.06
+ROB VOLKMAN 56            1650Free  BFY   03/10  MAIL  25:26.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDRE WEISBROD 60         25Back    BFY   09/09  BFY      14.75
+ANDRE WEISBROD 60         25Fly     BFY   09/09  BFY      13.62
+ANDRE WEISBROD 60         100Free   BFY   09/09  BFY    1:06.39
+ANDRE WEISBROD 60         500Free   BFY   09/09  BFY    7:09.49

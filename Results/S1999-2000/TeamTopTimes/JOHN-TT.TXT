@@ -1,0 +1,11 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GREG LILLY 44             100Back   JOHN  12-99  SRU    1:27.32
+GREG LILLY 44             50Fly     JOHN  12-99  SRU      39.52
+GREG LILLY 44             100IM     JOHN  12-99  SRU    1:25.10
+GREG LILLY 44             200IM     JOHN  03-00  HLBG   3:12.62
+GREG LILLY 44             50Free    JOHN  03-00  HLBG     33.45
+GREG LILLY 44             100Free   JOHN  03-00  HLBG   1:15.26
+GREG LILLY 44             200Free   JOHN  12-99  SRU    2:49.46
+GREG LILLY 44             500Free   JOHN  01-00  LGVY   7:44.78

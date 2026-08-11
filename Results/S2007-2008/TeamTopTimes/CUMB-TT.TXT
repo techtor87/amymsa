@@ -1,0 +1,14 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE MILLER 27           100Brst   CUMB  09/07  SEWY   1:20.66
+JAMIE MILLER 27           25Fly     CUMB  09/07  SEWY     13.89
+JAMIE MILLER 27           200IM     CUMB  09/07  SEWY   2:38.34
+JAMIE MILLER 27           100Free   CUMB  09/07  SEWY   1:07.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS HERMAN 22            25Fly     CUMB  09/07  SEWY     12.98
+ROSS HERMAN 22            200IM     CUMB  09/07  SEWY   2:42.70
+ROSS HERMAN 22            50Free    CUMB  09/07  SEWY     25.19
+ROSS HERMAN 22            100Free   CUMB  09/07  SEWY     58.65

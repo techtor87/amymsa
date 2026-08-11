@@ -1,0 +1,131 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAIME MANNING 27          25Back    HCY   01/12  AVY      18.44
+JAIME MANNING 27          50Back    HCY   12/11  SEWY     38.83
+JAIME MANNING 27          25Brst    HCY   12/11  SEWY     18.37
+JAIME MANNING 27          50Brst    HCY   01/12  AVY      40.40
+JAIME MANNING 27          100Brst   HCY   01/12  AVY    1:26.93
+JAIME MANNING 27          200Brst   HCY   12/11  SEWY   3:14.55
+JAIME MANNING 27          25Fly     HCY   01/12  AVY      16.31
+JAIME MANNING 27          100IM     HCY   12/11  SEWY   1:21.71
+JAIME MANNING 27          50Free    HCY   03/12  DUQN     33.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEPHANI SYDNEY 28        50Back    HCY   12/11  SEWY     53.49
+STEPHANI SYDNEY 28        100IM     HCY   12/11  SEWY   1:39.16
+STEPHANI SYDNEY 28        25Free    HCY   12/11  SEWY     16.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GLADYS WILLIAMS 58        25Back    HCY   03/12  DUQN     24.53
+GLADYS WILLIAMS 58        25Brst    HCY   02/12  CRAN     22.03
+GLADYS WILLIAMS 58        50Brst    HCY   01/12  AVY      48.35
+GLADYS WILLIAMS 58        100Brst   HCY   01/12  AVY    1:48.95
+GLADYS WILLIAMS 58        200Brst   HCY   02/12  CRAN   3:56.61
+GLADYS WILLIAMS 58        25Free    HCY   02/12  CRAN     17.81
+GLADYS WILLIAMS 58        50Free    HCY   01/12  AVY      41.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 83           25Back    HCY   11/11  GRBG     25.92
+PHYL CHARNES 83           50Back    HCY   12/11  SEWY     57.43
+PHYL CHARNES 83           100Back   HCY   12/11  SEWY   2:14.62
+PHYL CHARNES 83           200Back   HCY   11/11  GRBG   4:59.77
+PHYL CHARNES 83           25Brst    HCY   02/12  CRAN     31.91
+PHYL CHARNES 83           50Brst    HCY   11/11  GRBG   1:12.52
+PHYL CHARNES 83           25Free    HCY   02/12  CRAN     24.74
+PHYL CHARNES 83           50Free    HCY   11/11  GRBG   1:01.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREW BARTLETT 26        25Back    HCY   04/12  CLAR     13.57
+ANDREW BARTLETT 26        50Back    HCY   02/12  CRAN     30.51
+ANDREW BARTLETT 26        100Back   HCY   04/12  CLAR   1:07.26
+ANDREW BARTLETT 26        200Back   HCY   04/12  CLAR   2:36.81
+ANDREW BARTLETT 26        25Brst    HCY   02/12  CRAN     16.74
+ANDREW BARTLETT 26        25Fly     HCY   04/12  CLAR     12.58
+ANDREW BARTLETT 26        100IM     HCY   04/12  CLAR   1:07.35
+ANDREW BARTLETT 26        200IM     HCY   03/12  DUQN   2:44.83
+ANDREW BARTLETT 26        25Free    HCY   04/12  CLAR     12.06
+ANDREW BARTLETT 26        50Free    HCY   01/12  AVY      27.07
+ANDREW BARTLETT 26        100Free   HCY   01/12  AVY    1:02.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAT SNELL 26              25Back    HCY   01/12  AVY      12.84
+PAT SNELL 26              50Back    HCY   04/12  CLAR     28.22
+PAT SNELL 26              200Back   HCY   01/12  AVY    2:19.65
+PAT SNELL 26              100Brst   HCY   04/12  CLAR   1:09.57
+PAT SNELL 26              200Brst   HCY   04/12  CLAR   2:33.13
+PAT SNELL 26              25Fly     HCY   04/12  CLAR     11.12
+PAT SNELL 26              50Fly     HCY   04/12  CLAR     25.89
+PAT SNELL 26              100IM     HCY   04/12  CLAR   1:02.16
+PAT SNELL 26              200IM     HCY   03/12  DUQN   2:22.14
+PAT SNELL 26              50Free    HCY   03/12  DUQN     24.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRIAN LEVAKE 37           25Back    HCY   04/12  CLAR     15.16
+BRIAN LEVAKE 37           100Back   HCY   04/12  CLAR   1:06.77
+BRIAN LEVAKE 37           200Back   HCY   04/12  CLAR   2:20.58
+BRIAN LEVAKE 37           25Brst    HCY   04/12  CLAR     14.33
+BRIAN LEVAKE 37           50Brst    HCY   04/12  CLAR     32.04
+BRIAN LEVAKE 37           100Brst   HCY   04/12  CLAR   1:10.43
+BRIAN LEVAKE 37           200Brst   HCY   04/12  CLAR   2:37.05
+BRIAN LEVAKE 37           100IM     HCY   02/12  CRAN   1:10.13
+BRIAN LEVAKE 37           1650Free  HCY   03/12  MAIL  24:10.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MERINAR 49           25Fly     HCY   01/12  AVY      13.15
+JACK MERINAR 49           50Fly     HCY   12/11  SEWY     30.01
+JACK MERINAR 49           100Fly    HCY   04/12  CLAR   1:07.13
+JACK MERINAR 49           200Fly    HCY   04/12  CLAR   2:37.48
+JACK MERINAR 49           100IM     HCY   12/11  SEWY   1:14.46
+JACK MERINAR 49           200IM     HCY   04/12  CLAR   2:40.70
+JACK MERINAR 49           400IM     HCY   04/12  CLAR   5:48.13
+JACK MERINAR 49           50Free    HCY   01/12  AVY      26.45
+JACK MERINAR 49           200Free   HCY   04/12  CLAR   2:38.42
+JACK MERINAR 49           1650Free  HCY   03/12  MAIL  23:25.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 57            25Back    HCY   04/12  CLAR     18.59
+GARY ABBATE 57            25Brst    HCY   04/12  CLAR     14.86
+GARY ABBATE 57            50Brst    HCY   11/11  GRBG     34.40
+GARY ABBATE 57            100Brst   HCY   04/12  CLAR   1:15.92
+GARY ABBATE 57            200Brst   HCY   04/12  CLAR   2:51.95
+GARY ABBATE 57            25Fly     HCY   11/11  GRBG     14.70
+GARY ABBATE 57            50Fly     HCY   12/11  SEWY     33.24
+GARY ABBATE 57            100IM     HCY   04/12  CLAR   1:14.49
+GARY ABBATE 57            200IM     HCY   11/11  GRBG   2:52.40
+GARY ABBATE 57            100Free   HCY   03/12  DUQN   1:14.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 60          100Brst   HCY   01/12  AVY    1:27.38
+LEE GUSTAFSON 60          50Fly     HCY   02/12  CRAN     29.53
+LEE GUSTAFSON 60          100Fly    HCY   02/12  CRAN   1:12.53
+LEE GUSTAFSON 60          200Fly    HCY   04/12  CLAR   2:53.33
+LEE GUSTAFSON 60          200IM     HCY   01/12  AVY    2:50.89
+LEE GUSTAFSON 60          50Free    HCY   11/11  GRBG     27.70
+LEE GUSTAFSON 60          100Free   HCY   11/11  GRBG   1:01.31
+LEE GUSTAFSON 60          200Free   HCY   02/12  CRAN   2:17.89
+LEE GUSTAFSON 60          500Free   HCY   04/12  CLAR   6:20.42
+LEE GUSTAFSON 60          1650Free  HCY   03/12  MAIL  23:28.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LYNN NYE 77               25Back    HCY   04/12  CLAR     32.19
+LYNN NYE 77               50Back    HCY   12/11  SEWY   1:13.67
+LYNN NYE 77               25Brst    HCY   12/11  SEWY     35.80
+LYNN NYE 77               50Brst    HCY   11/11  GRBG   1:27.11
+LYNN NYE 77               25Fly     HCY   01/12  AVY      42.12
+LYNN NYE 77               100IM     HCY   02/12  CRAN   3:02.71
+LYNN NYE 77               25Free    HCY   12/11  SEWY     20.14
+LYNN NYE 77               50Free    HCY   04/12  CLAR     46.39
+LYNN NYE 77               100Free   HCY   04/12  CLAR   1:50.90
+LYNN NYE 77               200Free   HCY   12/11  SEWY   4:21.98
+LYNN NYE 77               500Free   HCY   03/12  DUQN  11:33.30

@@ -1,0 +1,280 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICOLE PARISH 21          25Back    CRAN  10/18  OCY      14.88
+NICOLE PARISH 21          50Back    CRAN  04/19  SPIR     31.28
+NICOLE PARISH 21          25Brst    CRAN  04/19  SPIR     17.56
+NICOLE PARISH 21          50Brst    CRAN  12/18  SEWY     38.19
+NICOLE PARISH 21          25Fly     CRAN  02/19  FRNK     13.36
+NICOLE PARISH 21          50Fly     CRAN  09/18  BFY      28.43
+NICOLE PARISH 21          100Fly    CRAN  04/19  SPIR   1:05.05
+NICOLE PARISH 21          100IM     CRAN  01/19  GROV   1:11.71
+NICOLE PARISH 21          25Free    CRAN  09/18  BFY      11.69
+NICOLE PARISH 21          50Free    CRAN  10/18  CRAN     27.41
+NICOLE PARISH 21          100Free   CRAN  02/19  FRNK   1:00.82
+NICOLE PARISH 21          500Free   CRAN  10/18  OCY    6:29.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+OLIVIA WIEST 23           25Back    CRAN  02/19  AVY      19.63
+OLIVIA WIEST 23           50Back    CRAN  01/19  GROV     43.37
+OLIVIA WIEST 23           100Back   CRAN  04/19  SPIR   1:27.73
+OLIVIA WIEST 23           200Back   CRAN  04/19  SPIR   3:10.22
+OLIVIA WIEST 23           50Brst    CRAN  10/18  CRAN     50.01
+OLIVIA WIEST 23           100Brst   CRAN  04/19  SPIR   1:43.89
+OLIVIA WIEST 23           200Brst   CRAN  04/19  SPIR   3:42.56
+OLIVIA WIEST 23           50Fly     CRAN  01/19  GROV     49.97
+OLIVIA WIEST 23           100Fly    CRAN  03/19  FRAN   1:54.18
+OLIVIA WIEST 23           200Fly    CRAN  02/19  AVY    4:07.84
+OLIVIA WIEST 23           100IM     CRAN  03/19  FRAN   1:33.27
+OLIVIA WIEST 23           200IM     CRAN  12/18  SEWY   3:32.91
+OLIVIA WIEST 23           400IM     CRAN  01/19  GROV   7:38.63
+OLIVIA WIEST 23           50Free    CRAN  10/18  CRAN     32.92
+OLIVIA WIEST 23           100Free   CRAN  12/18  SEWY   1:17.12
+OLIVIA WIEST 23           200Free   CRAN  04/19  SPIR   2:44.73
+OLIVIA WIEST 23           500Free   CRAN  04/19  SPIR   7:18.24
+OLIVIA WIEST 23           1000Free  CRAN  04/19  SPIR  14:57.58
+OLIVIA WIEST 23           1650Free  CRAN  03/19  MAIL  27:22.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEATHER FISHER 44         50Back    CRAN  09/18  BFY      38.03
+HEATHER FISHER 44         100Back   CRAN  09/18  BFY    1:20.57
+HEATHER FISHER 44         200Back   CRAN  10/18  OCY    2:49.48
+HEATHER FISHER 44         50Brst    CRAN  04/19  SPIR     35.24
+HEATHER FISHER 44         100Brst   CRAN  04/19  SPIR   1:17.98
+HEATHER FISHER 44         200Brst   CRAN  11/18  GRBG   2:55.10
+HEATHER FISHER 44         50Fly     CRAN  04/19  SPIR     28.86
+HEATHER FISHER 44         100Fly    CRAN  04/19  SPIR   1:05.66
+HEATHER FISHER 44         200Fly    CRAN  02/19  FRNK   2:50.70
+HEATHER FISHER 44         100IM     CRAN  01/19  GROV   1:13.14
+HEATHER FISHER 44         200IM     CRAN  04/19  SPIR   2:31.87
+HEATHER FISHER 44         400IM     CRAN  11/18  EDIN   5:26.29
+HEATHER FISHER 44         50Free    CRAN  10/18  CRAN     29.00
+HEATHER FISHER 44         100Free   CRAN  04/19  SPIR   1:00.08
+HEATHER FISHER 44         200Free   CRAN  04/19  SPIR   2:11.40
+HEATHER FISHER 44         500Free   CRAN  02/19  FRNK   6:27.26
+HEATHER FISHER 44         1650Free  CRAN  03/19  MAIL  22:01.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM CAPOZZI 46            25Back    CRAN  04/19  SPIR     20.64
+KIM CAPOZZI 46            50Back    CRAN  11/18  GRBG     46.24
+KIM CAPOZZI 46            50Brst    CRAN  10/18  CRAN     43.68
+KIM CAPOZZI 46            100IM     CRAN  04/19  SPIR   1:24.64
+KIM CAPOZZI 46            200IM     CRAN  04/19  SPIR   3:06.24
+KIM CAPOZZI 46            50Free    CRAN  04/19  SPIR     32.03
+KIM CAPOZZI 46            100Free   CRAN  02/19  AVY    1:11.91
+KIM CAPOZZI 46            200Free   CRAN  04/19  SPIR   2:36.84
+KIM CAPOZZI 46            500Free   CRAN  04/19  SPIR   7:05.69
+KIM CAPOZZI 46            1000Free  CRAN  04/19  SPIR  15:01.92
+KIM CAPOZZI 46            1650Free  CRAN  03/19  MAIL  26:25.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA MYERS 55             25Back    CRAN  04/19  SPIR     25.10
+LISA MYERS 55             50Back    CRAN  01/19  GROV     54.18
+LISA MYERS 55             100Back   CRAN  11/18  GRBG   1:59.93
+LISA MYERS 55             200Back   CRAN  02/19  FRNK   4:17.26
+LISA MYERS 55             50Brst    CRAN  12/18  SEWY     59.30
+LISA MYERS 55             100Brst   CRAN  02/19  FRNK   2:10.57
+LISA MYERS 55             200Brst   CRAN  11/18  GRBG   4:18.21
+LISA MYERS 55             50Fly     CRAN  01/19  GROV     56.64
+LISA MYERS 55             100Fly    CRAN  11/18  GRBG   1:53.29
+LISA MYERS 55             200Fly    CRAN  02/19  FRNK   4:13.03
+LISA MYERS 55             100IM     CRAN  01/19  GROV   1:52.57
+LISA MYERS 55             200IM     CRAN  12/18  SEWY   4:00.56
+LISA MYERS 55             400IM     CRAN  01/19  GROV   8:28.84
+LISA MYERS 55             25Free    CRAN  04/19  SPIR     19.67
+LISA MYERS 55             50Free    CRAN  04/19  SPIR     42.82
+LISA MYERS 55             100Free   CRAN  02/19  FRNK   1:32.78
+LISA MYERS 55             200Free   CRAN  11/18  GRBG   3:18.90
+LISA MYERS 55             500Free   CRAN  12/18  SEWY   8:37.58
+LISA MYERS 55             1000Free  CRAN  04/19  SPIR  17:53.47
+LISA MYERS 55             1650Free  CRAN  03/19  MAIL  29:40.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANINE SCHULIGER 57       50Back    CRAN  11/18  EDIN     37.31
+JANINE SCHULIGER 57       100Back   CRAN  04/19  SPIR   1:18.54
+JANINE SCHULIGER 57       200Back   CRAN  02/19  FRNK   3:04.56
+JANINE SCHULIGER 57       50Brst    CRAN  10/18  OCY      41.81
+JANINE SCHULIGER 57       100Brst   CRAN  04/19  SPIR   1:28.87
+JANINE SCHULIGER 57       200Brst   CRAN  11/18  GRBG   3:08.60
+JANINE SCHULIGER 57       50Fly     CRAN  11/18  GRBG     37.41
+JANINE SCHULIGER 57       100Fly    CRAN  11/18  GRBG   1:25.66
+JANINE SCHULIGER 57       200Fly    CRAN  02/19  FRNK   3:05.13
+JANINE SCHULIGER 57       100IM     CRAN  04/19  SPIR   1:17.19
+JANINE SCHULIGER 57       200IM     CRAN  04/19  SPIR   2:48.07
+JANINE SCHULIGER 57       400IM     CRAN  04/19  SPIR   5:52.73
+JANINE SCHULIGER 57       25Free    CRAN  11/18  EDIN     14.65
+JANINE SCHULIGER 57       50Free    CRAN  02/19  FRNK     30.70
+JANINE SCHULIGER 57       100Free   CRAN  04/19  SPIR   1:05.20
+JANINE SCHULIGER 57       200Free   CRAN  11/18  GRBG   2:30.10
+JANINE SCHULIGER 57       500Free   CRAN  12/18  SEWY   7:05.49
+JANINE SCHULIGER 57       1650Free  CRAN  03/19  MAIL  26:03.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUZANNE PULLEY KLACIK 60  25Back    CRAN  10/18  OCY      17.72
+SUZANNE PULLEY KLACIK 60  50Back    CRAN  09/18  BFY      37.54
+SUZANNE PULLEY KLACIK 60  100Back   CRAN  11/18  GRBG   1:25.63
+SUZANNE PULLEY KLACIK 60  25Brst    CRAN  01/19  GROV     17.26
+SUZANNE PULLEY KLACIK 60  50Brst    CRAN  04/19  SPIR     37.80
+SUZANNE PULLEY KLACIK 60  100Brst   CRAN  12/18  SEWY   1:27.18
+SUZANNE PULLEY KLACIK 60  25Fly     CRAN  10/18  OCY      14.21
+SUZANNE PULLEY KLACIK 60  50Fly     CRAN  11/18  EDIN     32.06
+SUZANNE PULLEY KLACIK 60  100IM     CRAN  04/19  SPIR   1:12.03
+SUZANNE PULLEY KLACIK 60  200IM     CRAN  12/18  SEWY   2:53.70
+SUZANNE PULLEY KLACIK 60  25Free    CRAN  01/19  GROV     13.40
+SUZANNE PULLEY KLACIK 60  50Free    CRAN  04/19  SPIR     28.07
+SUZANNE PULLEY KLACIK 60  100Free   CRAN  04/19  SPIR   1:02.91
+SUZANNE PULLEY KLACIK 60  200Free   CRAN  03/19  FRAN   2:29.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANN LASCUOLA 61           50Back    CRAN  11/18  EDIN     51.54
+ANN LASCUOLA 61           100Back   CRAN  11/18  EDIN   1:49.08
+ANN LASCUOLA 61           200Back   CRAN  10/18  CRAN   3:59.97
+ANN LASCUOLA 61           25Brst    CRAN  01/19  GROV     20.14
+ANN LASCUOLA 61           50Brst    CRAN  02/19  FRNK     45.86
+ANN LASCUOLA 61           100Brst   CRAN  04/19  SPIR   1:42.74
+ANN LASCUOLA 61           200Brst   CRAN  09/18  BFY    3:49.94
+ANN LASCUOLA 61           25Fly     CRAN  10/18  OCY      18.38
+ANN LASCUOLA 61           50Fly     CRAN  03/19  FRAN     44.44
+ANN LASCUOLA 61           100Fly    CRAN  03/19  FRAN   1:44.54
+ANN LASCUOLA 61           200Fly    CRAN  04/19  SPIR   3:48.35
+ANN LASCUOLA 61           100IM     CRAN  11/18  GRBG   1:37.66
+ANN LASCUOLA 61           200IM     CRAN  10/18  CRAN   3:43.00
+ANN LASCUOLA 61           400IM     CRAN  11/18  GRBG   7:36.76
+ANN LASCUOLA 61           25Free    CRAN  01/19  GROV     15.76
+ANN LASCUOLA 61           50Free    CRAN  02/19  FRNK     36.25
+ANN LASCUOLA 61           100Free   CRAN  02/19  FRNK   1:21.75
+ANN LASCUOLA 61           200Free   CRAN  09/18  BFY    3:10.34
+ANN LASCUOLA 61           500Free   CRAN  04/19  SPIR   8:24.84
+ANN LASCUOLA 61           1650Free  CRAN  03/19  MAIL  29:30.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEB SAGAN 65              25Back    CRAN  12/18  SEWY     25.97
+DEB SAGAN 65              50Back    CRAN  01/19  GROV   1:00.90
+DEB SAGAN 65              25Fly     CRAN  12/18  SEWY     24.76
+DEB SAGAN 65              50Fly     CRAN  01/19  GROV     55.48
+DEB SAGAN 65              100IM     CRAN  01/19  GROV   2:00.88
+DEB SAGAN 65              25Free    CRAN  01/19  GROV     18.55
+DEB SAGAN 65              50Free    CRAN  12/18  SEWY     44.40
+DEB SAGAN 65              100Free   CRAN  04/19  SPIR   1:36.09
+DEB SAGAN 65              200Free   CRAN  04/19  SPIR   3:34.21
+DEB SAGAN 65              1650Free  CRAN  03/19  MAIL  31:22.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN FISHER 44            25Fly     CRAN  02/19  FRNK     13.53
+JOHN FISHER 44            50Fly     CRAN  04/19  SPIR     28.98
+JOHN FISHER 44            100IM     CRAN  04/19  SPIR   1:08.64
+JOHN FISHER 44            25Free    CRAN  01/19  GROV     11.58
+JOHN FISHER 44            50Free    CRAN  04/19  SPIR     25.20
+JOHN FISHER 44            100Free   CRAN  04/19  SPIR     55.72
+JOHN FISHER 44            200Free   CRAN  04/19  SPIR   2:07.19
+JOHN FISHER 44            500Free   CRAN  04/19  SPIR   5:56.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN LEDFORD 49            100Back   CRAN  01/19  GROV   1:13.03
+DAN LEDFORD 49            100Brst   CRAN  04/19  SPIR   1:17.38
+DAN LEDFORD 49            50Fly     CRAN  04/19  SPIR     28.21
+DAN LEDFORD 49            100Fly    CRAN  04/19  SPIR   1:05.09
+DAN LEDFORD 49            100IM     CRAN  04/19  SPIR   1:09.66
+DAN LEDFORD 49            200IM     CRAN  04/19  SPIR   2:31.08
+DAN LEDFORD 49            50Free    CRAN  02/19  AVY      28.24
+DAN LEDFORD 49            100Free   CRAN  04/19  SPIR   1:02.57
+DAN LEDFORD 49            200Free   CRAN  01/19  GROV   2:24.92
+DAN LEDFORD 49            1650Free  CRAN  03/19  MAIL  22:52.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN KOOSER 58            50Back    CRAN  09/18  BFY      36.94
+JOHN KOOSER 58            25Brst    CRAN  09/18  BFY      17.15
+JOHN KOOSER 58            100IM     CRAN  09/18  BFY    1:19.32
+JOHN KOOSER 58            25Free    CRAN  09/18  BFY      12.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM JENSEN 57             25Back    CRAN  10/18  CRAN     14.61
+JIM JENSEN 57             50Back    CRAN  09/18  BFY      32.34
+JIM JENSEN 57             100Back   CRAN  09/18  BFY    1:14.25
+JIM JENSEN 57             200Back   CRAN  10/18  OCY    2:39.09
+JIM JENSEN 57             100Brst   CRAN  10/18  CRAN   1:37.00
+JIM JENSEN 57             25Fly     CRAN  10/18  OCY      13.19
+JIM JENSEN 57             50Fly     CRAN  09/18  BFY      29.32
+JIM JENSEN 57             100Fly    CRAN  04/19  SPIR   1:14.80
+JIM JENSEN 57             200Fly    CRAN  10/18  CRAN   2:48.00
+JIM JENSEN 57             25Free    CRAN  04/19  SPIR     13.46
+JIM JENSEN 57             50Free    CRAN  10/18  CRAN     28.09
+JIM JENSEN 57             100Free   CRAN  10/18  OCY    1:01.90
+JIM JENSEN 57             200Free   CRAN  09/18  BFY    2:22.53
+JIM JENSEN 57             500Free   CRAN  02/19  AVY    6:41.91
+JIM JENSEN 57             1000Free  CRAN  04/19  SPIR  13:49.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEN GREB 59               25Back    CRAN  10/18  CRAN     23.04
+KEN GREB 59               50Brst    CRAN  10/18  CRAN   1:07.38
+KEN GREB 59               25Fly     CRAN  10/18  CRAN     27.15
+KEN GREB 59               50Free    CRAN  10/18  CRAN     42.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CLAY MORROW 57            50Back    CRAN  11/18  EDIN     40.45
+CLAY MORROW 57            100Back   CRAN  03/19  FRAN   1:33.24
+CLAY MORROW 57            25Fly     CRAN  10/18  CRAN     16.53
+CLAY MORROW 57            50Fly     CRAN  11/18  EDIN     34.23
+CLAY MORROW 57            100Fly    CRAN  03/19  FRAN   1:23.59
+CLAY MORROW 57            100IM     CRAN  11/18  EDIN   1:21.90
+CLAY MORROW 57            50Free    CRAN  10/18  CRAN     32.09
+CLAY MORROW 57            100Free   CRAN  10/18  CRAN   1:12.28
+CLAY MORROW 57            200Free   CRAN  11/18  EDIN   2:29.90
+CLAY MORROW 57            500Free   CRAN  10/18  CRAN   8:08.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVEN WILDE 60           50Back    CRAN  09/18  BFY      36.34
+STEVEN WILDE 60           25Brst    CRAN  09/18  BFY      17.63
+STEVEN WILDE 60           25Fly     CRAN  12/18  SEWY     14.25
+STEVEN WILDE 60           50Fly     CRAN  09/18  BFY      31.41
+STEVEN WILDE 60           100Fly    CRAN  04/19  SPIR   1:19.01
+STEVEN WILDE 60           100IM     CRAN  09/18  BFY    1:14.44
+STEVEN WILDE 60           200IM     CRAN  04/19  SPIR   2:55.61
+STEVEN WILDE 60           50Free    CRAN  10/18  CRAN     27.65
+STEVEN WILDE 60           100Free   CRAN  04/19  SPIR   1:04.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DALE WAGNER 62            25Back    CRAN  04/19  SPIR     16.55
+DALE WAGNER 62            50Back    CRAN  04/19  SPIR     34.99
+DALE WAGNER 62            100Back   CRAN  04/19  SPIR   1:15.89
+DALE WAGNER 62            25Free    CRAN  04/19  SPIR     12.29
+DALE WAGNER 62            50Free    CRAN  02/19  FRNK     27.28
+DALE WAGNER 62            100Free   CRAN  04/19  SPIR   1:00.68
+DALE WAGNER 62            200Free   CRAN  04/19  SPIR   2:22.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE GAVIN 63             50Back    CRAN  11/18  EDIN     40.69
+MIKE GAVIN 63             100Back   CRAN  11/18  GRBG   1:31.62
+MIKE GAVIN 63             200Back   CRAN  10/18  OCY    3:20.66
+MIKE GAVIN 63             50Brst    CRAN  04/19  SPIR     35.91
+MIKE GAVIN 63             100Brst   CRAN  04/19  SPIR   1:19.78
+MIKE GAVIN 63             200Brst   CRAN  04/19  SPIR   2:59.65
+MIKE GAVIN 63             50Fly     CRAN  01/19  GROV     34.83
+MIKE GAVIN 63             100Fly    CRAN  11/18  EDIN   1:24.87
+MIKE GAVIN 63             200Fly    CRAN  10/18  CRAN   3:20.67
+MIKE GAVIN 63             100IM     CRAN  11/18  GRBG   1:24.39
+MIKE GAVIN 63             200IM     CRAN  12/18  SEWY   2:55.25
+MIKE GAVIN 63             400IM     CRAN  04/19  SPIR   6:19.36
+MIKE GAVIN 63             50Free    CRAN  02/19  AVY      30.94
+MIKE GAVIN 63             100Free   CRAN  02/19  FRNK   1:11.85
+MIKE GAVIN 63             200Free   CRAN  01/19  GROV   2:39.63
+MIKE GAVIN 63             500Free   CRAN  04/19  SPIR   6:50.06
+MIKE GAVIN 63             1000Free  CRAN  04/19  SPIR  14:15.73
+MIKE GAVIN 63             1650Free  CRAN  03/19  MAIL  25:44.32

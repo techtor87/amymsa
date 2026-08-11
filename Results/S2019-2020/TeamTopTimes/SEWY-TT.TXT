@@ -1,0 +1,112 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY BARRON 41             25Brst    SEWY  10/19  OILC     20.37
+AMY BARRON 41             50Fly     SEWY  02/20  FRNK     37.19
+AMY BARRON 41             100IM     SEWY  12/19  SEWY   1:21.51
+AMY BARRON 41             200IM     SEWY  01/20  GROV   2:59.15
+AMY BARRON 41             400IM     SEWY  02/20  AVY    6:14.67
+AMY BARRON 41             25Free    SEWY  10/19  CRAN     14.81
+AMY BARRON 41             50Free    SEWY  09/19  EDIN     31.64
+AMY BARRON 41             100Free   SEWY  03/20  THEL   1:09.84
+AMY BARRON 41             200Free   SEWY  02/20  AVY    2:33.46
+AMY BARRON 41             500Free   SEWY  03/20  THEL   6:50.18
+AMY BARRON 41             1650Free  SEWY  03/20  MAIL  23:31.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAULA MOTZEL 43           50Back    SEWY  12/19  SEWY     35.78
+PAULA MOTZEL 43           100IM     SEWY  12/19  SEWY   1:16.93
+PAULA MOTZEL 43           25Free    SEWY  12/19  SEWY     13.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SEAN BELOWICH 39          25Back    SEWY  01/20  DUQU     13.20
+SEAN BELOWICH 39          50Back    SEWY  12/19  SEWY     29.27
+SEAN BELOWICH 39          100Back   SEWY  12/19  SEWY   1:09.61
+SEAN BELOWICH 39          50Brst    SEWY  01/20  DUQU     33.65
+SEAN BELOWICH 39          100Brst   SEWY  11/19  GRBG   1:15.99
+SEAN BELOWICH 39          25Fly     SEWY  11/19  GRBG     12.32
+SEAN BELOWICH 39          50Fly     SEWY  12/19  SEWY     27.07
+SEAN BELOWICH 39          25Free    SEWY  12/19  SEWY     11.80
+SEAN BELOWICH 39          50Free    SEWY  01/20  DUQU     25.56
+SEAN BELOWICH 39          100Free   SEWY  01/20  DUQU     56.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN MAYHEW 44             25Back    SEWY  01/20  GROV     15.61
+BEN MAYHEW 44             50Back    SEWY  10/19  CRAN     37.88
+BEN MAYHEW 44             100Back   SEWY  02/20  AVY    1:19.80
+BEN MAYHEW 44             200Back   SEWY  01/20  GROV   3:10.34
+BEN MAYHEW 44             50Brst    SEWY  01/20  GROV     37.53
+BEN MAYHEW 44             100Brst   SEWY  01/20  GROV   1:23.93
+BEN MAYHEW 44             200Brst   SEWY  02/20  AVY    3:10.10
+BEN MAYHEW 44             25Fly     SEWY  11/19  GRBG     15.33
+BEN MAYHEW 44             50Fly     SEWY  12/19  SEWY     33.70
+BEN MAYHEW 44             100Fly    SEWY  02/20  FRNK   1:20.36
+BEN MAYHEW 44             100IM     SEWY  02/20  AVY    1:15.75
+BEN MAYHEW 44             400IM     SEWY  02/20  FRNK   6:24.22
+BEN MAYHEW 44             25Free    SEWY  12/19  SEWY     13.72
+BEN MAYHEW 44             50Free    SEWY  11/19  GRBG     29.91
+BEN MAYHEW 44             100Free   SEWY  03/20  THEL   1:08.84
+BEN MAYHEW 44             200Free   SEWY  10/19  CRAN   2:50.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WHITE 49             25Back    SEWY  11/19  GRBG     13.94
+BILL WHITE 49             50Back    SEWY  12/19  SEWY     29.60
+BILL WHITE 49             100Back   SEWY  12/19  SEWY   1:02.14
+BILL WHITE 49             25Brst    SEWY  12/19  SEWY     13.82
+BILL WHITE 49             50Brst    SEWY  09/19  EDIN     30.00
+BILL WHITE 49             100Brst   SEWY  11/19  GRBG   1:03.63
+BILL WHITE 49             200Brst   SEWY  10/19  CRAN   2:26.81
+BILL WHITE 49             25Fly     SEWY  01/20  DUQU     11.77
+BILL WHITE 49             50Fly     SEWY  02/20  AVY      26.19
+BILL WHITE 49             200Fly    SEWY  09/19  EDIN   2:25.01
+BILL WHITE 49             100IM     SEWY  02/20  AVY      58.85
+BILL WHITE 49             200IM     SEWY  11/19  GRBG   2:09.66
+BILL WHITE 49             400IM     SEWY  10/19  CRAN   4:52.00
+BILL WHITE 49             25Free    SEWY  02/20  AVY      11.45
+BILL WHITE 49             50Free    SEWY  01/20  DUQU     23.70
+BILL WHITE 49             100Free   SEWY  01/20  DUQU     50.52
+BILL WHITE 49             200Free   SEWY  02/20  AVY    1:59.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN GALLANT 59           25Back    SEWY  01/20  DUQU     14.55
+JOHN GALLANT 59           50Back    SEWY  12/19  SEWY     31.30
+JOHN GALLANT 59           25Brst    SEWY  12/19  SEWY     15.75
+JOHN GALLANT 59           50Brst    SEWY  01/20  DUQU     34.88
+JOHN GALLANT 59           25Fly     SEWY  11/19  EDIN     12.41
+JOHN GALLANT 59           50Fly     SEWY  10/19  CRAN     27.08
+JOHN GALLANT 59           100Fly    SEWY  10/19  CRAN   1:00.50
+JOHN GALLANT 59           100IM     SEWY  10/19  CRAN   1:07.53
+JOHN GALLANT 59           200IM     SEWY  11/19  GRBG   2:24.90
+JOHN GALLANT 59           400IM     SEWY  10/19  CRAN   5:06.34
+JOHN GALLANT 59           50Free    SEWY  01/20  DUQU     26.19
+JOHN GALLANT 59           500Free   SEWY  11/19  EDIN   5:37.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM THORNTON 67           25Back    SEWY  09/19  EDIN     15.31
+JIM THORNTON 67           25Brst    SEWY  10/19  CRAN     16.22
+JIM THORNTON 67           25Fly     SEWY  01/20  DUQU     13.67
+JIM THORNTON 67           50Fly     SEWY  02/20  AVY      28.73
+JIM THORNTON 67           100Fly    SEWY  02/20  AVY    1:08.32
+JIM THORNTON 67           100IM     SEWY  02/20  AVY    1:09.32
+JIM THORNTON 67           200IM     SEWY  01/20  DUQU   2:33.09
+JIM THORNTON 67           25Free    SEWY  10/19  CRAN     11.93
+JIM THORNTON 67           50Free    SEWY  09/19  EDIN     25.67
+JIM THORNTON 67           100Free   SEWY  09/19  EDIN     56.08
+JIM THORNTON 67           200Free   SEWY  10/19  CRAN   2:05.40
+JIM THORNTON 67           500Free   SEWY  09/19  EDIN   5:51.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN NADLER 69             25Fly     SEWY  01/20  GROV     14.79
+DAN NADLER 69             50Fly     SEWY  10/19  CRAN     35.08
+DAN NADLER 69             100IM     SEWY  10/19  CRAN   1:27.11
+DAN NADLER 69             25Free    SEWY  10/19  CRAN     14.40
+DAN NADLER 69             50Free    SEWY  01/20  GROV     30.36
+DAN NADLER 69             100Free   SEWY  01/20  DUQU   1:11.43
+DAN NADLER 69             200Free   SEWY  10/19  CRAN   2:46.88

@@ -1,0 +1,107 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY ROSS 34             25Back    AVY   01/06  AVY      17.37
+BECKY ROSS 34             200Back   AVY   01/06  AVY    2:59.75
+BECKY ROSS 34             25Fly     AVY   01/06  AVY      15.21
+BECKY ROSS 34             100Free   AVY   01/06  AVY    1:14.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WYNNE EVERETT 36          50Brst    AVY   03/06  ALDE     42.67
+WYNNE EVERETT 36          100Brst   AVY   11/05  GRBG   1:39.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY YOHE 48             25Back    AVY   03/06  ALDE     18.64
+TAMMY YOHE 48             50Back    AVY   10/05  GROV     41.24
+TAMMY YOHE 48             25Brst    AVY   04/06  CLAR     20.82
+TAMMY YOHE 48             50Brst    AVY   04/06  CLAR     45.93
+TAMMY YOHE 48             25Fly     AVY   11/05  ERIE     16.31
+TAMMY YOHE 48             25Free    AVY   10/05  GROV     14.84
+TAMMY YOHE 48             50Free    AVY   01/06  GROV     32.71
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELISSA SHAW 48           25Back    AVY   03/06  ALDE     20.73
+MELISSA SHAW 48           25Fly     AVY   11/05  GRBG     18.17
+MELISSA SHAW 48           50Free    AVY   11/05  GRBG     37.51
+MELISSA SHAW 48           100Free   AVY   11/05  GRBG   1:27.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 68         25Back    AVY   03/06  ALDE     35.53
+ODESSA GARLITZ 68         50Free    AVY   03/06  ALDE   1:16.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NANCY DAYLIDA 69          25Back    AVY   01/06  GROV     37.83
+NANCY DAYLIDA 69          50Back    AVY   12/05  MDVL   1:25.42
+NANCY DAYLIDA 69          25Brst    AVY   12/05  MDVL     40.38
+NANCY DAYLIDA 69          50Brst    AVY   01/06  AVY    1:26.28
+NANCY DAYLIDA 69          25Free    AVY   12/05  MDVL     31.41
+NANCY DAYLIDA 69          50Free    AVY   01/06  GROV   1:03.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CARRIE PLUMBO 74          25Back    AVY   03/06  ALDE     30.66
+CARRIE PLUMBO 74          50Back    AVY   02/06  SEWY   1:11.68
+CARRIE PLUMBO 74          25Brst    AVY   02/06  SEWY     36.08
+CARRIE PLUMBO 74          50Brst    AVY   01/06  AVY    1:18.88
+CARRIE PLUMBO 74          25Free    AVY   02/06  SEWY     25.98
+CARRIE PLUMBO 74          50Free    AVY   03/06  ALDE   1:05.64
+CARRIE PLUMBO 74          100Free   AVY   03/06  ALDE   2:35.02
+CARRIE PLUMBO 74          200Free   AVY   02/06  SEWY   5:30.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 74            50Back    AVY   02/06  SEWY     51.05
+ALICE SLUSS 74            100Back   AVY   04/06  CLAR   1:59.02
+ALICE SLUSS 74            50Brst    AVY   03/06  ALDE   1:12.68
+ALICE SLUSS 74            25Fly     AVY   11/05  GRBG     19.65
+ALICE SLUSS 74            50Fly     AVY   12/05  MDVL     53.11
+ALICE SLUSS 74            100IM     AVY   10/05  JMST   2:03.21
+ALICE SLUSS 74            50Free    AVY   04/06  CLAR     39.48
+ALICE SLUSS 74            100Free   AVY   11/05  ERIE   1:36.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 38             50Back    AVY   12/05  MDVL     31.13
+BRAD SLUSS 38             25Brst    AVY   02/06  SEWY     15.25
+BRAD SLUSS 38             50Brst    AVY   11/05  ERIE     33.37
+BRAD SLUSS 38             100Brst   AVY   11/05  ERIE   1:15.55
+BRAD SLUSS 38             25Fly     AVY   11/05  ERIE     12.84
+BRAD SLUSS 38             50Fly     AVY   02/06  HLBG     27.65
+BRAD SLUSS 38             100IM     AVY   02/06  HLBG   1:07.41
+BRAD SLUSS 38             50Free    AVY   09/05  UNIO     26.49
+BRAD SLUSS 38             100Free   AVY   01/06  GROV     59.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANE MCINTYRE 36         25Free    AVY   10/05  JMST     13.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 41            25Back    BUTL  04/06  CLAR     16.81
+MARK MURTHA 41            25Brst    BUTL  02/06  SEWY     18.23
+MARK MURTHA 41            100Brst   BUTL  01/06  AVY    1:27.39
+MARK MURTHA 41            200Brst   BUTL  12/05  MDVL   3:12.41
+MARK MURTHA 41            25Free    BUTL  12/05  MDVL     12.88
+MARK MURTHA 41            50Free    BUTL  04/06  CLAR     28.86
+MARK MURTHA 41            100Free   BUTL  03/06  ALDE   1:03.59
+MARK MURTHA 41            200Free   BUTL  04/06  CLAR   2:23.91
+MARK MURTHA 41            500Free   BUTL  04/06  CLAR   6:35.65
+MARK MURTHA 41            1000Free  BUTL  04/06  CLAR  13:46.72
+MARK MURTHA 41            1650Free  AVY   03/06  MAIL  24:45.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PETER LAUER 62            50Back    GROV  10/05  JMST     39.91
+PETER LAUER 62            100Back   GROV  10/05  JMST   1:24.14
+PETER LAUER 62            25Free    GROV  10/05  JMST     13.58
+PETER LAUER 62            200Free   AVY   10/05  GROV   2:29.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE PLUMBO 77          25Free    AVY   10/05  GROV     23.75
+GEORGE PLUMBO 77          50Free    AVY   01/06  AVY      57.32

@@ -1,0 +1,162 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LINDSEY WOLFE 20          100Brst   WILY  04/13  INDY   1:41.30
+LINDSEY WOLFE 20          200Brst   WILY  01/13  GROV   2:53.65
+LINDSEY WOLFE 20          50Fly     WILY  11/12  GRBG     43.58
+LINDSEY WOLFE 20          100IM     WILY  11/12  GRBG   1:34.82
+LINDSEY WOLFE 20          25Free    WILY  11/12  GRBG     16.51
+LINDSEY WOLFE 20          50Free    WILY  02/13  CRAN     36.28
+LINDSEY WOLFE 20          100Free   WILY  04/13  INDY   1:26.86
+LINDSEY WOLFE 20          200Free   WILY  04/13  INDY   3:14.03
+LINDSEY WOLFE 20          500Free   WILY  04/13  INDY   8:49.50
+LINDSEY WOLFE 20          1000Free  WILY  04/13  INDY  19:17.98
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA WEBER 33             50Back    WILY  09/12  BFY      42.47
+LISA WEBER 33             100Back   WILY  09/12  BFY    1:45.16
+LISA WEBER 33             50Brst    WILY  10/12  EDIN   1:00.75
+LISA WEBER 33             100Brst   WILY  10/12  EDIN   2:25.15
+LISA WEBER 33             200Brst   WILY  11/12  GRBG   3:23.49
+LISA WEBER 33             25Free    WILY  09/12  BFY      15.13
+LISA WEBER 33             50Free    WILY  10/12  EDIN     34.83
+LISA WEBER 33             100Free   WILY  10/12  EDIN   1:23.97
+LISA WEBER 33             200Free   WILY  09/12  BFY    3:19.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE BRANDON 33          25Back    WILY  02/13  CRAN     20.50
+JAMIE BRANDON 33          25Brst    WILY  11/12  GRBG     21.05
+JAMIE BRANDON 33          50Brst    WILY  02/13  CRAN     46.35
+JAMIE BRANDON 33          25Fly     WILY  02/13  CRAN     17.48
+JAMIE BRANDON 33          50Fly     WILY  04/13  INDY     38.01
+JAMIE BRANDON 33          100IM     WILY  11/12  GRBG   1:36.44
+JAMIE BRANDON 33          25Free    WILY  04/13  INDY     15.39
+JAMIE BRANDON 33          50Free    WILY  04/13  INDY     33.19
+JAMIE BRANDON 33          100Free   WILY  04/13  INDY   1:16.12
+JAMIE BRANDON 33          200Free   WILY  04/13  INDY   2:58.38
+JAMIE BRANDON 33          500Free   WILY  04/13  INDY   8:00.02
+JAMIE BRANDON 33          1650Free  WILY  03/13  MAIL  32:16.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LESLIE NEWMAN 30          25Back    WILY  10/12  EDIN     21.97
+LESLIE NEWMAN 30          50Back    WILY  01/13  GROV     48.27
+LESLIE NEWMAN 30          25Brst    WILY  01/13  GROV     23.90
+LESLIE NEWMAN 30          50Brst    WILY  10/12  EDIN     56.78
+LESLIE NEWMAN 30          25Free    WILY  01/13  AVY      16.81
+LESLIE NEWMAN 30          50Free    WILY  10/12  EDIN     40.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNAN WINKLEBLECH 38    50Back    WILY  11/12  GRBG     46.46
+SHANNAN WINKLEBLECH 38    100Back   WILY  01/13  GROV   1:39.25
+SHANNAN WINKLEBLECH 38    200Back   WILY  04/13  INDY   3:33.77
+SHANNAN WINKLEBLECH 38    50Brst    WILY  10/12  EDIN     59.39
+SHANNAN WINKLEBLECH 38    100Brst   WILY  10/12  EDIN   2:04.27
+SHANNAN WINKLEBLECH 38    200Brst   WILY  11/12  GRBG   4:18.02
+SHANNAN WINKLEBLECH 38    50Fly     WILY  11/12  GRBG     57.60
+SHANNAN WINKLEBLECH 38    100Fly    WILY  01/13  GROV   1:52.58
+SHANNAN WINKLEBLECH 38    200Fly    WILY  04/13  INDY   3:58.62
+SHANNAN WINKLEBLECH 38    100IM     WILY  01/13  GROV   1:42.51
+SHANNAN WINKLEBLECH 38    200IM     WILY  04/13  INDY   3:36.70
+SHANNAN WINKLEBLECH 38    400IM     WILY  04/13  INDY   7:29.96
+SHANNAN WINKLEBLECH 38    50Free    WILY  10/12  EDIN     39.20
+SHANNAN WINKLEBLECH 38    100Free   WILY  10/12  EDIN   1:30.84
+SHANNAN WINKLEBLECH 38    200Free   WILY  04/13  INDY   2:59.60
+SHANNAN WINKLEBLECH 38    500Free   WILY  04/13  INDY   7:53.81
+SHANNAN WINKLEBLECH 38    1000Free  WILY  04/13  INDY  16:27.10
+SHANNAN WINKLEBLECH 38    1650Free  WILY  03/13  MAIL  28:01.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUE SMITH 49              25Back    WILY  10/12  EDIN     27.57
+SUE SMITH 49              50Back    WILY  04/13  INDY   1:08.24
+SUE SMITH 49              25Brst    WILY  11/12  GRBG     25.07
+SUE SMITH 49              50Brst    WILY  10/12  HLBG     54.80
+SUE SMITH 49              100Brst   WILY  10/12  HLBG   2:01.31
+SUE SMITH 49              25Free    WILY  01/13  GROV     18.78
+SUE SMITH 49              50Free    WILY  10/12  EDIN     43.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNE THOMAS 55          50Back    WILY  09/12  BFY    1:08.87
+JOANNE THOMAS 55          100Back   WILY  04/13  INDY   2:41.84
+JOANNE THOMAS 55          25Brst    WILY  01/13  AVY      32.87
+JOANNE THOMAS 55          50Brst    WILY  10/12  HLBG   1:09.54
+JOANNE THOMAS 55          100Brst   WILY  04/13  INDY   2:24.69
+JOANNE THOMAS 55          200Brst   WILY  04/13  INDY   4:59.34
+JOANNE THOMAS 55          100IM     WILY  01/13  AVY    2:19.76
+JOANNE THOMAS 55          200IM     WILY  02/13  CRAN   5:17.46
+JOANNE THOMAS 55          25Free    WILY  09/12  BFY      25.91
+JOANNE THOMAS 55          50Free    WILY  02/13  CRAN     56.36
+JOANNE THOMAS 55          100Free   WILY  10/12  HLBG   2:00.00
+JOANNE THOMAS 55          200Free   WILY  04/13  INDY   4:16.65
+JOANNE THOMAS 55          500Free   WILY  04/13  INDY  11:05.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+VICTOR CORDER 32          50Back    WILY  04/13  INDY     31.11
+VICTOR CORDER 32          100Back   WILY  04/13  INDY   1:07.59
+VICTOR CORDER 32          200Back   WILY  04/13  INDY   2:31.50
+VICTOR CORDER 32          50Brst    WILY  02/13  CRAN     37.81
+VICTOR CORDER 32          100Brst   WILY  02/13  CRAN   1:23.57
+VICTOR CORDER 32          200Brst   WILY  11/12  CLFD   3:00.94
+VICTOR CORDER 32          50Fly     WILY  11/12  GRBG     30.63
+VICTOR CORDER 32          100Fly    WILY  11/12  GRBG   1:10.73
+VICTOR CORDER 32          200Fly    WILY  02/13  CRAN   2:56.74
+VICTOR CORDER 32          100IM     WILY  11/12  CLFD   1:10.80
+VICTOR CORDER 32          200IM     WILY  12/12  SEWY   2:35.39
+VICTOR CORDER 32          400IM     WILY  04/13  INDY   5:46.82
+VICTOR CORDER 32          50Free    WILY  02/13  CRAN     28.02
+VICTOR CORDER 32          100Free   WILY  12/12  SEWY   1:02.50
+VICTOR CORDER 32          200Free   WILY  11/12  CLFD   2:23.41
+VICTOR CORDER 32          500Free   WILY  04/13  INDY   6:23.50
+VICTOR CORDER 32          1000Free  WILY  04/13  INDY  13:24.21
+VICTOR CORDER 32          1650Free  WILY  03/13  MAIL  23:31.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN PRUZINSKY 37          50Back    WILY  09/12  BFY      39.94
+DAN PRUZINSKY 37          100Back   WILY  11/12  CLFD   1:27.37
+DAN PRUZINSKY 37          200Back   WILY  10/12  HLBG   3:26.96
+DAN PRUZINSKY 37          50Brst    WILY  02/13  CRAN     35.93
+DAN PRUZINSKY 37          100Brst   WILY  04/13  INDY   1:19.91
+DAN PRUZINSKY 37          200Brst   WILY  11/12  CLFD   2:58.40
+DAN PRUZINSKY 37          50Fly     WILY  04/13  INDY     30.09
+DAN PRUZINSKY 37          100Fly    WILY  01/13  GROV   1:18.34
+DAN PRUZINSKY 37          200Fly    WILY  02/13  FRNK   3:14.47
+DAN PRUZINSKY 37          100IM     WILY  04/13  INDY   1:11.42
+DAN PRUZINSKY 37          200IM     WILY  12/12  SEWY   2:44.85
+DAN PRUZINSKY 37          400IM     WILY  03/13  IUP    6:10.61
+DAN PRUZINSKY 37          25Free    WILY  11/12  GRBG     12.21
+DAN PRUZINSKY 37          50Free    WILY  04/13  INDY     26.07
+DAN PRUZINSKY 37          100Free   WILY  04/13  INDY     59.45
+DAN PRUZINSKY 37          200Free   WILY  04/13  INDY   2:20.85
+DAN PRUZINSKY 37          500Free   WILY  10/12  HLBG   6:43.62
+DAN PRUZINSKY 37          1650Free  WILY  03/13  MAIL  24:14.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENNIS MOFFAT 41          100Brst   WILY  02/13  CRAN   1:25.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM BOSSE 62              50Back    WILY  01/13  GROV     43.72
+TIM BOSSE 62              100Back   WILY  04/13  INDY   1:37.17
+TIM BOSSE 62              200Back   WILY  04/13  INDY   3:29.21
+TIM BOSSE 62              50Brst    WILY  02/13  CRAN     47.77
+TIM BOSSE 62              100Brst   WILY  12/12  SEWY   1:50.90
+TIM BOSSE 62              200Brst   WILY  11/12  GRBG   4:10.73
+TIM BOSSE 62              50Fly     WILY  11/12  GRBG     54.11
+TIM BOSSE 62              100Fly    WILY  11/12  GRBG   2:09.13
+TIM BOSSE 62              200Fly    WILY  02/13  FRNK   4:25.07
+TIM BOSSE 62              100IM     WILY  01/13  GROV   1:37.90
+TIM BOSSE 62              200IM     WILY  04/13  INDY   3:37.88
+TIM BOSSE 62              400IM     WILY  04/13  INDY   7:54.87
+TIM BOSSE 62              50Free    WILY  02/13  CRAN     33.17
+TIM BOSSE 62              100Free   WILY  12/12  SEWY   1:16.81
+TIM BOSSE 62              200Free   WILY  04/13  INDY   2:56.57
+TIM BOSSE 62              500Free   WILY  02/13  CRAN   8:00.90
+TIM BOSSE 62              1650Free  WILY  03/13  MAIL  31:09.10

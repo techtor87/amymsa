@@ -1,0 +1,70 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAUREN KNEZOVICH 42       50Back    CRAN  11/21  VIR1     40.97
+LAUREN KNEZOVICH 42       50Fly     CRAN  11/21  VIR1     34.66
+LAUREN KNEZOVICH 42       25Free    CRAN  11/21  VIR1     14.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEATHER FISHER 46         100Back   CRAN  09/20  VIR1   1:21.47
+HEATHER FISHER 46         200Back   CRAN  10/20  VIR1   2:54.40
+HEATHER FISHER 46         200Brst   CRAN  11/21  VIR1   3:15.20
+HEATHER FISHER 46         50Fly     CRAN  09/20  VIR1     32.71
+HEATHER FISHER 46         200Fly    CRAN  12/20  VIR1   3:19.32
+HEATHER FISHER 46         100IM     CRAN  09/20  VIR1   1:16.69
+HEATHER FISHER 46         200IM     CRAN  10/20  VIR1   2:45.80
+HEATHER FISHER 46         400IM     CRAN  11/21  VIR1   6:05.85
+HEATHER FISHER 46         100Free   CRAN  10/20  VIR1   1:05.39
+HEATHER FISHER 46         200Free   CRAN  09/20  VIR1   2:23.19
+HEATHER FISHER 46         500Free   CRAN  10/20  VIR1   6:37.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANN LASCUOLA 63           25Brst    CRAN  09/20  VIR1     26.47
+ANN LASCUOLA 63           50Brst    CRAN  10/20  VIR1     54.19
+ANN LASCUOLA 63           25Free    CRAN  09/20  VIR1     21.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEBORAH SAGAN 67          100Back   CRAN  11/21  VIR1   1:07.60
+DEBORAH SAGAN 67          200Back   CRAN  12/20  VIR1   4:54.60
+DEBORAH SAGAN 67          50Brst    CRAN  12/20  VIR1     47.60
+DEBORAH SAGAN 67          50Fly     CRAN  11/21  VIR1   1:01.60
+DEBORAH SAGAN 67          100IM     CRAN  11/21  VIR1   2:09.80
+DEBORAH SAGAN 67          50Free    CRAN  12/20  VIR1     45.70
+DEBORAH SAGAN 67          100Free   CRAN  12/20  VIR1   1:44.20
+DEBORAH SAGAN 67          200Free   CRAN  11/21  VIR1   3:50.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN FISHER 46            50Back    CRAN  09/20  VIR1     43.12
+JOHN FISHER 46            50Fly     CRAN  09/20  VIR1     41.19
+JOHN FISHER 46            100IM     CRAN  09/20  VIR1   1:23.82
+JOHN FISHER 46            25Free    CRAN  09/20  VIR1     13.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM JENSEN 59             50Back    CRAN  09/20  VIR1     33.89
+JIM JENSEN 59             100Back   CRAN  11/21  VIR1   1:16.00
+JIM JENSEN 59             200Back   CRAN  12/20  VIR1   2:51.00
+JIM JENSEN 59             50Fly     CRAN  09/20  VIR1     31.69
+JIM JENSEN 59             100Fly    CRAN  09/20  VIR1   1:18.69
+JIM JENSEN 59             100IM     CRAN  09/20  VIR1   1:19.10
+JIM JENSEN 59             50Free    CRAN  12/20  VIR1     30.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DALE WAGNER 64            200Back   CRAN  10/20  VIR1   3:17.10
+DALE WAGNER 64            200Brst   CRAN  11/21  VIR1   4:10.00
+DALE WAGNER 64            200Fly    CRAN  12/20  VIR1   4:35.00
+DALE WAGNER 64            400IM     CRAN  11/21  VIR1   8:10.90
+DALE WAGNER 64            200Free   CRAN  11/21  VIR1   2:29.90
+DALE WAGNER 64            500Free   CRAN  10/20  VIR1   7:37.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE GAVIN 65             100Brst   CRAN  10/20  VIR1   1:30.26
+MIKE GAVIN 65             200Fly    CRAN  10/20  VIR1   3:37.62
+MIKE GAVIN 65             50Free    CRAN  10/20  VIR1     33.57
+MIKE GAVIN 65             100Free   CRAN  10/20  VIR1   1:18.42

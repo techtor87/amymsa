@@ -1,0 +1,36 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAYLA SCHNARS 23          50Back    CCYM  10/15  INDY     33.24
+KAYLA SCHNARS 23          25Brst    CCYM  10/15  INDY     18.52
+KAYLA SCHNARS 23          50Brst    CCYM  11/15  CLFD     40.21
+KAYLA SCHNARS 23          25Fly     CCYM  11/15  CLFD     13.97
+KAYLA SCHNARS 23          100IM     CCYM  10/15  INDY   1:13.28
+KAYLA SCHNARS 23          25Free    CCYM  10/15  INDY     12.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LYNETTE GRIEB 24          50Back    CCYM  10/15  INDY     40.25
+LYNETTE GRIEB 24          25Brst    CCYM  10/15  INDY     19.04
+LYNETTE GRIEB 24          50Brst    CCYM  11/15  CLFD     41.32
+LYNETTE GRIEB 24          25Fly     CCYM  11/15  CLFD     17.78
+LYNETTE GRIEB 24          50Fly     CCYM  10/15  INDY     38.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LENA DEL VALLE 23         25Back    CCYM  11/15  CLFD     18.50
+LENA DEL VALLE 23         25Fly     CCYM  11/15  CLFD     19.35
+LENA DEL VALLE 23         25Free    CCYM  10/15  INDY     15.43
+LENA DEL VALLE 23         50Free    CCYM  11/15  CLFD     46.16
+LENA DEL VALLE 23         500Free   CCYM  11/15  CLFD   9:20.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY POLLICK 55          50Back    CCYM  10/15  GRBG     40.97
+RANDY POLLICK 55          25Brst    CCYM  10/15  GRBG     17.32
+RANDY POLLICK 55          50Brst    CCYM  11/15  CLFD     39.33
+RANDY POLLICK 55          25Fly     CCYM  11/15  CLFD     16.85
+RANDY POLLICK 55          25Free    CCYM  10/15  GRBG     12.17
+RANDY POLLICK 55          50Free    CCYM  11/15  CLFD     28.20
+RANDY POLLICK 55          200Free   CCYM  10/15  GRBG   2:41.53
+RANDY POLLICK 55          500Free   CCYM  11/15  CLFD   7:15.65

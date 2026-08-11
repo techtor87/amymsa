@@ -1,0 +1,59 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATIE MCDOWELL 24         25Back    GJYM  11/13  GRBG     18.40
+KATIE MCDOWELL 24         50Back    GJYM  12/13  SEWY     38.17
+KATIE MCDOWELL 24         25Free    GJYM  12/13  SEWY     15.70
+KATIE MCDOWELL 24         50Free    GJYM  11/13  GRBG     33.66
+KATIE MCDOWELL 24         100Free   GJYM  11/13  GRBG   1:15.11
+KATIE MCDOWELL 24         200Free   GJYM  12/13  SEWY   2:59.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY MALEC 27            25Back    GJYM  11/13  GRBG     17.38
+KELLY MALEC 27            25Brst    GJYM  10/13  HLBG     18.54
+KELLY MALEC 27            25Fly     GJYM  11/13  GRBG     15.32
+KELLY MALEC 27            50Fly     GJYM  12/13  SEWY     35.39
+KELLY MALEC 27            100IM     GJYM  10/13  HLBG   1:21.81
+KELLY MALEC 27            25Free    GJYM  10/13  HLBG     13.41
+KELLY MALEC 27            50Free    GJYM  11/13  GRBG     31.47
+KELLY MALEC 27            200Free   GJYM  12/13  SEWY   2:42.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATE KALWANASKI 26        25Brst    GJYM  10/13  HLBG     16.08
+KATE KALWANASKI 26        50Brst    GJYM  11/13  GRBG     36.04
+KATE KALWANASKI 26        200Brst   GJYM  04/14  INDY   2:58.44
+KATE KALWANASKI 26        25Fly     GJYM  01/14  AVY      14.90
+KATE KALWANASKI 26        100IM     GJYM  10/13  HLBG   1:10.13
+KATE KALWANASKI 26        25Free    GJYM  04/14  INDY     12.44
+KATE KALWANASKI 26        50Free    GJYM  01/14  AVY      27.68
+KATE KALWANASKI 26        100Free   GJYM  01/14  AVY    1:01.33
+KATE KALWANASKI 26        200Free   GJYM  10/13  HLBG   2:17.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHARON GILES 59           25Back    GJYM  11/13  GRBG     24.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID NATHANIEL 24        25Back    GJYM  11/13  GRBG     16.60
+DAVID NATHANIEL 24        50Back    GJYM  02/14  CRAN     39.17
+DAVID NATHANIEL 24        100Back   GJYM  02/14  CRAN   1:26.69
+DAVID NATHANIEL 24        25Fly     GJYM  11/13  GRBG     18.17
+DAVID NATHANIEL 24        25Free    GJYM  02/14  CRAN     14.50
+DAVID NATHANIEL 24        50Free    GJYM  11/13  GRBG     30.28
+DAVID NATHANIEL 24        1650Free  AVY   03/14  MAIL  36:42.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAKE BURNOSKY 25          100Back   GJYM  02/14  CRAN   1:15.39
+JAKE BURNOSKY 25          100Brst   GJYM  11/13  GRBG   1:24.63
+JAKE BURNOSKY 25          25Fly     GJYM  11/13  GRBG     14.11
+JAKE BURNOSKY 25          100Fly    GJYM  02/14  CRAN   1:13.28
+JAKE BURNOSKY 25          100IM     GJYM  02/14  CRAN   1:12.39
+JAKE BURNOSKY 25          200IM     GJYM  11/13  GRBG   2:40.17
+JAKE BURNOSKY 25          100Free   GJYM  11/13  GRBG     58.55
+JAKE BURNOSKY 25          200Free   GJYM  02/14  CRAN   2:18.72
+JAKE BURNOSKY 25          1000Free  GJYM  04/14  INDY  13:24.88
+JAKE BURNOSKY 25          1650Free  GJYM  03/14  MAIL  26:30.00

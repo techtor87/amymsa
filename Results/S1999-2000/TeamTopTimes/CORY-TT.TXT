@@ -1,0 +1,57 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ZARGER 36            25Brst    CORY  04-00  CLAR     16.78
+JEAN ZARGER 36            100Brst   BDFD  01-00  MDVL   1:25.84
+JEAN ZARGER 36            50Fly     CORY  04-00  CLAR     30.74
+JEAN ZARGER 36            100Fly    CORY  04-00  CLAR   1:11.95
+JEAN ZARGER 36            100IM     CORY  04-00  CLAR   1:13.88
+JEAN ZARGER 36            25Free    CORY  04-00  CLAR     13.42
+JEAN ZARGER 36            100Free   CORY  11-99  ERIE   1:08.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 29         25Back    CORY  04-00  CLAR     13.42
+LARRY LABOWSKI 29         50Back    CORY  04-00  CLAR     30.18
+LARRY LABOWSKI 29         100Back   CORY  12-99  SRU    1:07.28
+LARRY LABOWSKI 29         200Back   CORY  04-00  CLAR   2:34.10
+LARRY LABOWSKI 29         50Brst    CORY  11-99  ERIE     34.76
+LARRY LABOWSKI 29         100Brst   CORY  11-99  ERIE   1:20.70
+LARRY LABOWSKI 29         200Brst   CORY  12-99  SRU    2:55.85
+LARRY LABOWSKI 29         50Fly     CORY  04-00  CLAR     28.65
+LARRY LABOWSKI 29         200Fly    CORY  09-99  SEWY   2:47.96
+LARRY LABOWSKI 29         100IM     CORY  12-99  SRU    1:07.72
+LARRY LABOWSKI 29         200IM     CORY  09-99  SEWY   2:37.15
+LARRY LABOWSKI 29         50Free    CORY  09-99  SEWY     25.78
+LARRY LABOWSKI 29         100Free   CORY  04-00  CLAR     57.76
+LARRY LABOWSKI 29         500Free   CORY  09-99  SEWY   7:13.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANE MCINTYRE 30         25Back    CORY  04-00  CLAR     14.40
+SHANE MCINTYRE 30         50Fly     CORY  04-00  CLAR     28.41
+SHANE MCINTYRE 30         100IM     CORY  04-00  CLAR   1:07.77
+SHANE MCINTYRE 30         25Free    CORY  04-00  CLAR     11.93
+SHANE MCINTYRE 30         100Free   CORY  04-00  CLAR     56.44
+SHANE MCINTYRE 30         200Free   CORY  04-00  CLAR   2:12.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE ZARGER 38            100Brst   CORY  11-99  ERIE   1:18.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH ZARGER 40            25Brst    CORY  04-00  CLAR     15.72
+RICH ZARGER 40            100Brst   CORY  04-00  CLAR   1:22.40
+RICH ZARGER 40            200Brst   CORY  04-00  CLAR   3:10.51
+RICH ZARGER 40            50Fly     CORY  04-00  CLAR     33.35
+RICH ZARGER 40            25Free    CORY  04-00  CLAR     12.93
+RICH ZARGER 40            100Free   CORY  04-00  CLAR   1:19.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 53          25Brst    CORY  04-00  CLAR     15.59
+JACK MCINTYRE 53          100Brst   CORY  04-00  CLAR   1:23.14
+JACK MCINTYRE 53          50Fly     CORY  04-00  CLAR     35.08
+JACK MCINTYRE 53          100IM     CORY  04-00  CLAR   1:23.43
+JACK MCINTYRE 53          25Free    CORY  04-00  CLAR     13.77

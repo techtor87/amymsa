@@ -1,0 +1,100 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA RADIO 37             25Back    AVY   09/15  BFY      16.71
+LISA RADIO 37             50Back    AVY   10/15  GRBG     36.26
+LISA RADIO 37             100Back   AVY   10/15  INDY   1:24.33
+LISA RADIO 37             200Back   AVY   11/15  CLFD   3:04.00
+LISA RADIO 37             25Brst    AVY   10/15  GRBG     17.71
+LISA RADIO 37             50Brst    AVY   09/15  BFY      39.59
+LISA RADIO 37             100Brst   AVY   11/15  GRBG   1:27.66
+LISA RADIO 37             200Brst   AVY   10/15  INDY   3:09.05
+LISA RADIO 37             25Fly     AVY   04/16  SPIR     14.41
+LISA RADIO 37             50Fly     AVY   10/15  INDY     37.44
+LISA RADIO 37             100Fly    AVY   02/16  CRAN   1:21.99
+LISA RADIO 37             200Fly    AVY   01/16  DUQN   3:11.55
+LISA RADIO 37             100IM     AVY   02/16  CRAN   1:16.71
+LISA RADIO 37             200IM     AVY   01/16  GROV   2:51.23
+LISA RADIO 37             400IM     AVY   10/15  GRBG   6:07.46
+LISA RADIO 37             25Free    AVY   10/15  GRBG     13.09
+LISA RADIO 37             50Free    AVY   04/16  SPIR     28.99
+LISA RADIO 37             100Free   AVY   04/16  SPIR   1:04.24
+LISA RADIO 37             200Free   AVY   04/16  SPIR   2:21.62
+LISA RADIO 37             500Free   AVY   04/16  SPIR   6:28.01
+LISA RADIO 37             1000Free  AVY   04/16  SPIR  13:12.06
+LISA RADIO 37             1650Free  AVY   03/16  03/16 23:03.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICOLE SASINOSKI 37       25Back    AVY   01/16  GROV     21.92
+NICOLE SASINOSKI 37       50Back    AVY   10/15  GRBG     49.85
+NICOLE SASINOSKI 37       25Brst    AVY   10/15  INDY     22.10
+NICOLE SASINOSKI 37       50Brst    AVY   01/16  DUQN     48.61
+NICOLE SASINOSKI 37       100IM     AVY   12/15  SEWY   1:44.35
+NICOLE SASINOSKI 37       25Free    AVY   12/15  SEWY     17.24
+NICOLE SASINOSKI 37       50Free    AVY   01/16  DUQN     37.86
+NICOLE SASINOSKI 37       100Free   AVY   01/16  GROV   1:28.49
+NICOLE SASINOSKI 37       500Free   AVY   01/16  DUQN   8:45.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SARAH SNIDER 55           25Brst    AVY   12/15  SEWY     28.19
+SARAH SNIDER 55           50Brst    AVY   01/16  DUQN   1:03.24
+SARAH SNIDER 55           25Free    AVY   12/15  SEWY     26.45
+SARAH SNIDER 55           50Free    AVY   01/16  DUQN     59.74
+SARAH SNIDER 55           100Free   AVY   01/16  DUQN   2:21.56
+SARAH SNIDER 55           200Free   AVY   12/15  SEWY   4:57.03
+SARAH SNIDER 55           500Free   AVY   01/16  DUQN  12:25.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 79         25Back    AVY   11/15  GRBG     36.63
+ODESSA GARLITZ 79         50Back    AVY   12/15  SEWY   1:22.54
+ODESSA GARLITZ 79         100Back   AVY   02/16  CRAN   2:55.42
+ODESSA GARLITZ 79         25Free    AVY   02/16  CRAN     35.89
+ODESSA GARLITZ 79         50Free    AVY   11/15  GRBG   1:31.38
+ODESSA GARLITZ 79         100Free   AVY   11/15  GRBG   3:06.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 84            25Back    AVY   01/16  GROV     32.84
+ALICE SLUSS 84            50Back    AVY   02/16  FRNK   1:17.11
+ALICE SLUSS 84            25Brst    AVY   02/16  FRNK     47.61
+ALICE SLUSS 84            25Fly     AVY   01/16  GROV     36.72
+ALICE SLUSS 84            25Free    AVY   02/16  FRNK     22.98
+ALICE SLUSS 84            50Free    AVY   01/16  GROV   1:09.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK RADIO 37             25Back    AVY   01/16  GROV     16.23
+NICK RADIO 37             50Back    AVY   10/15  GRBG     33.68
+NICK RADIO 37             100Back   AVY   04/16  SPIR   1:17.36
+NICK RADIO 37             200Back   AVY   11/15  GRBG   2:51.41
+NICK RADIO 37             25Brst    AVY   10/15  GRBG     17.22
+NICK RADIO 37             50Brst    AVY   11/15  CLFD     37.92
+NICK RADIO 37             100Brst   AVY   11/15  GRBG   1:25.03
+NICK RADIO 37             200Brst   AVY   02/16  CRAN   3:07.25
+NICK RADIO 37             25Fly     AVY   11/15  CLFD     14.13
+NICK RADIO 37             50Fly     AVY   02/16  CRAN     33.66
+NICK RADIO 37             100Fly    AVY   02/16  FRNK   1:17.87
+NICK RADIO 37             200Fly    AVY   01/16  DUQN   3:16.82
+NICK RADIO 37             100IM     AVY   04/16  SPIR   1:09.31
+NICK RADIO 37             200IM     AVY   04/16  SPIR   2:41.27
+NICK RADIO 37             400IM     AVY   10/15  GRBG   6:06.19
+NICK RADIO 37             25Free    AVY   10/15  GRBG     12.25
+NICK RADIO 37             50Free    AVY   04/16  SPIR     25.79
+NICK RADIO 37             100Free   AVY   04/16  SPIR     57.23
+NICK RADIO 37             200Free   AVY   04/16  SPIR   2:14.02
+NICK RADIO 37             500Free   AVY   04/16  SPIR   6:18.36
+NICK RADIO 37             1650Free  AVY   03/16  03/16 24:26.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 48             25Back    AVY   11/15  GRBG     16.08
+BRAD SLUSS 48             50Back    AVY   12/15  SEWY     35.65
+BRAD SLUSS 48             50Brst    AVY   01/16  GROV     36.58
+BRAD SLUSS 48             50Fly     AVY   12/15  SEWY     32.00
+BRAD SLUSS 48             100IM     AVY   02/16  FRNK   1:15.19
+BRAD SLUSS 48             25Free    AVY   02/16  FRNK     14.43
+BRAD SLUSS 48             50Free    AVY   01/16  GROV     28.71
+BRAD SLUSS 48             100Free   AVY   01/16  GROV   1:05.40

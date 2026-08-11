@@ -1,0 +1,35 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LURRAINE LINKHAUER 43     100Brst   UNIO  10/08  UNIO   1:48.46
+LURRAINE LINKHAUER 43     25Fly     UNIO  10/08  UNIO     19.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETTY ZAJAC 53            25Back    UNIO  10/08  UNIO     25.77
+BETTY ZAJAC 53            100Free   UNIO  10/08  UNIO   1:42.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY CARSON 52            100Brst   UNIO  10/08  UNIO   2:02.85
+MARY CARSON 52            500Free   UNIO  10/08  UNIO  11:58.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIEL BIRD 20            100Free   UNIO  10/08  UNIO   1:21.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTTY CASTEEL 33         25Free    UNIO  09/08  BARL     18.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM LINKHAUER 42          25Back    UNIO  10/08  UNIO     27.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DONNIE WILLIAMS 42        25Back    UNIO  10/08  UNIO     43.93
+DONNIE WILLIAMS 42        25Brst    UNIO  09/08  BARL     40.60
+DONNIE WILLIAMS 42        25Fly     UNIO  10/08  UNIO     44.63
+DONNIE WILLIAMS 42        25Free    UNIO  09/08  BARL     36.44
+DONNIE WILLIAMS 42        50Free    UNIO  10/08  UNIO   1:57.92

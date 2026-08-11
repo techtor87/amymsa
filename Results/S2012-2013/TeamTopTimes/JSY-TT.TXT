@@ -1,0 +1,93 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICAH METZEL 26           100Back   JSY   01/13  AVY    1:06.55
+MICAH METZEL 26           100Brst   JSY   04/13  INDY   1:10.61
+MICAH METZEL 26           100IM     JSY   04/13  INDY   1:04.76
+MICAH METZEL 26           200IM     JSY   04/13  INDY   2:22.49
+MICAH METZEL 26           100Free   JSY   04/13  INDY     56.52
+MICAH METZEL 26           200Free   JSY   01/13  AVY    2:07.83
+MICAH METZEL 26           500Free   JSY   04/13  INDY   5:59.18
+MICAH METZEL 26           1000Free  JSY   04/13  INDY  12:50.20
+MICAH METZEL 26           1650Free  JSY   03/13  MAIL  23:30.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AARON STEHMAN 31          25Back    JSY   02/13  CRAN     15.38
+AARON STEHMAN 31          50Back    JSY   04/13  INDY     33.32
+AARON STEHMAN 31          25Brst    JSY   04/13  INDY     17.84
+AARON STEHMAN 31          50Brst    JSY   02/13  FRNK     37.86
+AARON STEHMAN 31          100Brst   JSY   02/13  FRNK   1:23.56
+AARON STEHMAN 31          200Brst   JSY   04/13  INDY   2:58.82
+AARON STEHMAN 31          25Fly     JSY   02/13  CRAN     14.15
+AARON STEHMAN 31          50Fly     JSY   04/13  INDY     30.50
+AARON STEHMAN 31          100Fly    JSY   04/13  INDY   1:09.27
+AARON STEHMAN 31          100IM     JSY   04/13  INDY   1:10.18
+AARON STEHMAN 31          25Free    JSY   04/13  INDY     12.92
+AARON STEHMAN 31          50Free    JSY   02/13  CRAN     27.74
+AARON STEHMAN 31          100Free   JSY   02/13  FRNK   1:02.65
+AARON STEHMAN 31          500Free   JSY   02/13  FRNK   6:40.02
+AARON STEHMAN 31          1650Free  JSY   03/13  MAIL  25:19.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE SHEETS 41            50Back    JSY   01/13  AVY      28.08
+DAVE SHEETS 41            50Fly     JSY   01/13  AVY      27.42
+DAVE SHEETS 41            25Free    JSY   09/12  BFY      11.31
+DAVE SHEETS 41            1650Free  JSY   03/13  MAIL  19:43.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TED CRAIG 48              25Back    JSY   02/13  FRNK     19.33
+TED CRAIG 48              200Back   JSY   04/13  INDY   3:50.28
+TED CRAIG 48              25Brst    JSY   04/13  INDY     18.24
+TED CRAIG 48              50Brst    JSY   02/13  CRAN     41.82
+TED CRAIG 48              100Brst   JSY   02/13  FRNK   1:34.28
+TED CRAIG 48              25Fly     JSY   02/13  CRAN     19.50
+TED CRAIG 48              25Free    JSY   04/13  INDY     14.32
+TED CRAIG 48              50Free    JSY   02/13  CRAN     32.03
+TED CRAIG 48              100Free   JSY   04/13  INDY   1:12.02
+TED CRAIG 48              500Free   JSY   04/13  INDY   8:00.79
+TED CRAIG 48              1000Free  JSY   04/13  INDY  17:14.86
+TED CRAIG 48              1650Free  JSY   03/13  MAIL  43:16.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROB ORRICO 57             100Free   JSY   10/12  HLBG   1:01.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 63          50Brst    JSY   02/13  FRNK     37.50
+MIKE CAMPBELL 63          25Fly     JSY   10/12  HLBG     13.74
+MIKE CAMPBELL 63          50Fly     JSY   03/13  IUP      30.60
+MIKE CAMPBELL 63          100IM     JSY   03/13  IUP    1:11.81
+MIKE CAMPBELL 63          200IM     JSY   04/13  INDY   2:43.25
+MIKE CAMPBELL 63          25Free    JSY   03/13  IUP      12.65
+MIKE CAMPBELL 63          50Free    JSY   04/13  INDY     27.27
+MIKE CAMPBELL 63          100Free   JSY   04/13  INDY     59.61
+MIKE CAMPBELL 63          200Free   JSY   04/13  INDY   2:14.87
+MIKE CAMPBELL 63          1000Free  JSY   04/13  INDY  13:29.91
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 61          25Back    JSY   02/13  FRNK     14.68
+STEVE MUTHLER 61          50Back    JSY   03/13  IUP      32.49
+STEVE MUTHLER 61          100Back   JSY   11/12  CLFD   1:10.20
+STEVE MUTHLER 61          200Back   JSY   10/12  HLBG   2:33.35
+STEVE MUTHLER 61          25Brst    JSY   01/13  GROV     15.79
+STEVE MUTHLER 61          50Brst    JSY   02/13  FRNK     36.11
+STEVE MUTHLER 61          100Brst   JSY   10/12  HLBG   1:19.45
+STEVE MUTHLER 61          200Brst   JSY   11/12  CLFD   2:56.50
+STEVE MUTHLER 61          25Fly     JSY   02/13  FRNK     13.13
+STEVE MUTHLER 61          50Fly     JSY   11/12  GRBG     29.14
+STEVE MUTHLER 61          100Fly    JSY   04/13  INDY   1:08.16
+STEVE MUTHLER 61          200Fly    JSY   10/12  EDIN   2:57.85
+STEVE MUTHLER 61          100IM     JSY   03/13  IUP    1:08.50
+STEVE MUTHLER 61          200IM     JSY   10/12  HLBG   2:35.85
+STEVE MUTHLER 61          400IM     JSY   04/13  INDY   6:03.05
+STEVE MUTHLER 61          25Free    JSY   09/12  BFY      12.54
+STEVE MUTHLER 61          50Free    JSY   10/12  EDIN     27.08
+STEVE MUTHLER 61          100Free   JSY   10/12  HLBG     58.68
+STEVE MUTHLER 61          200Free   JSY   11/12  GRBG   2:16.07
+STEVE MUTHLER 61          500Free   JSY   10/12  EDIN   6:23.72
+STEVE MUTHLER 61          1650Free  JSY   03/13  MAIL  24:29.93

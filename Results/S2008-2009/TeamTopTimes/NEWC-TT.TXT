@@ -1,0 +1,112 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY JAVENS 36             25Brst    NEWC  03/09  CAST     23.96
+AMY JAVENS 36             50Brst    NEWC  02/09  FRNK     48.82
+AMY JAVENS 36             100IM     NEWC  03/09  CAST   1:41.30
+AMY JAVENS 36             25Free    NEWC  01/09  GROV     15.81
+AMY JAVENS 36             50Free    NEWC  02/09  FRNK     36.05
+AMY JAVENS 36             100Free   NEWC  02/09  FRNK   1:19.37
+AMY JAVENS 36             200Free   NEWC  03/09  CAST   3:03.17
+AMY JAVENS 36             500Free   NEWC  02/09  FRNK   8:25.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUSAN PRIEST 68           50Back    NEWC  01/09  GROV     55.65
+SUSAN PRIEST 68           100Back   NEWC  09/08  BARL   1:59.32
+SUSAN PRIEST 68           200Brst   NEWC  04/09  CLAR   5:01.02
+SUSAN PRIEST 68           50Fly     NEWC  04/09  CLAR     59.80
+SUSAN PRIEST 68           100IM     NEWC  04/09  CLAR   2:03.80
+SUSAN PRIEST 68           25Free    NEWC  04/09  CLAR     19.45
+SUSAN PRIEST 68           100Free   NEWC  04/09  CLAR   1:40.02
+SUSAN PRIEST 68           200Free   NEWC  09/08  BARL   3:41.75
+SUSAN PRIEST 68           500Free   NEWC  04/09  CLAR  10:17.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTIAN KCOMT 35        50Back    NEWC  11/08  GRBG     28.47
+CHRISTIAN KCOMT 35        25Fly     NEWC  10/08  UNIO     11.91
+CHRISTIAN KCOMT 35        50Fly     NEWC  09/08  BARL     25.97
+CHRISTIAN KCOMT 35        25Free    NEWC  11/08  GRBG     11.38
+CHRISTIAN KCOMT 35        50Free    NEWC  10/08  JMST     24.69
+CHRISTIAN KCOMT 35        100Free   NEWC  10/08  UNIO     54.61
+CHRISTIAN KCOMT 35        200Free   NEWC  09/08  BARL   2:02.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DARRIN MUSCARELIA 36      25Brst    NEWC  09/08  BARL     17.28
+DARRIN MUSCARELIA 36      25Free    NEWC  09/08  BARL     12.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE GARROW 49          25Back    NEWC  02/09  FRNK     21.41
+GEORGE GARROW 49          50Back    NEWC  11/08  GRBG     48.11
+GEORGE GARROW 49          25Brst    NEWC  09/08  BARL     17.59
+GEORGE GARROW 49          50Brst    NEWC  10/08  UNIO     43.90
+GEORGE GARROW 49          25Fly     NEWC  04/09  CLAR     15.21
+GEORGE GARROW 49          100IM     NEWC  09/08  BARL   1:30.56
+GEORGE GARROW 49          25Free    NEWC  09/08  BARL     13.19
+GEORGE GARROW 49          50Free    NEWC  02/09  HLBG     30.60
+GEORGE GARROW 49          100Free   NEWC  04/09  CLAR   1:09.35
+GEORGE GARROW 49          200Free   NEWC  04/09  CLAR   2:38.64
+GEORGE GARROW 49          500Free   NEWC  02/09  FRNK   7:11.99
+GEORGE GARROW 49          1000Free  NEWC  04/09  CLAR  15:12.66
+GEORGE GARROW 49          1650Free  NEWC  03/09  MAIL  25:19.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RONALD TURNEY 52          25Back    NEWC  10/08  UNIO     16.14
+RONALD TURNEY 52          50Back    NEWC  01/09  GROV     33.48
+RONALD TURNEY 52          100Back   NEWC  11/08  GRBG   1:15.63
+RONALD TURNEY 52          200Back   NEWC  12/08  SEWY   2:45.57
+RONALD TURNEY 52          25Brst    NEWC  04/09  CLAR     15.58
+RONALD TURNEY 52          50Brst    NEWC  02/09  FRNK     34.66
+RONALD TURNEY 52          100Brst   NEWC  12/08  SEWY   1:18.23
+RONALD TURNEY 52          200Brst   NEWC  11/08  GRBG   2:54.48
+RONALD TURNEY 52          25Fly     NEWC  10/08  UNIO     13.10
+RONALD TURNEY 52          50Fly     NEWC  04/09  CLAR     29.44
+RONALD TURNEY 52          100Fly    NEWC  04/09  CLAR   1:11.46
+RONALD TURNEY 52          200Fly    NEWC  02/09  FRNK   3:00.01
+RONALD TURNEY 52          100IM     NEWC  04/09  CLAR   1:06.55
+RONALD TURNEY 52          200IM     NEWC  04/09  CLAR   2:31.67
+RONALD TURNEY 52          400IM     NEWC  03/09  CAST   5:40.25
+RONALD TURNEY 52          25Free    NEWC  09/08  BARL     11.78
+RONALD TURNEY 52          50Free    NEWC  04/09  CLAR     25.82
+RONALD TURNEY 52          100Free   NEWC  04/09  CLAR     57.89
+RONALD TURNEY 52          200Free   NEWC  11/08  GRBG   2:17.56
+RONALD TURNEY 52          500Free   NEWC  12/08  SEWY   6:32.87
+RONALD TURNEY 52          1650Free  NEWC  03/09  MAIL  25:01.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG PYLE 55              50Back    NEWC  03/09  CAST     33.21
+DOUG PYLE 55              100Back   NEWC  01/09  GROV   1:12.70
+DOUG PYLE 55              50Brst    NEWC  02/09  FRNK     38.51
+DOUG PYLE 55              50Fly     NEWC  03/09  CAST     31.68
+DOUG PYLE 55              100Fly    NEWC  01/09  GROV   1:15.76
+DOUG PYLE 55              100IM     NEWC  01/09  GROV   1:11.26
+DOUG PYLE 55              200IM     NEWC  12/08  SEWY   2:42.43
+DOUG PYLE 55              50Free    NEWC  02/09  FRNK     28.62
+DOUG PYLE 55              100Free   NEWC  02/09  FRNK   1:03.15
+DOUG PYLE 55              200Free   NEWC  01/09  GROV   2:26.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 55               50Back    NEWC  09/08  BARL     58.61
+ED MOVIC 55               100Back   NEWC  01/09  AVY    2:02.84
+ED MOVIC 55               200Back   NEWC  12/08  SEWY   4:15.53
+ED MOVIC 55               50Brst    NEWC  12/08  SEWY     48.56
+ED MOVIC 55               100Brst   NEWC  10/08  UNIO   2:02.43
+ED MOVIC 55               200Brst   NEWC  09/08  BARL   3:48.50
+ED MOVIC 55               50Fly     NEWC  11/08  GRBG   1:03.64
+ED MOVIC 55               100Fly    NEWC  01/09  GROV   2:28.91
+ED MOVIC 55               200Fly    NEWC  02/09  FRNK   5:29.79
+ED MOVIC 55               100IM     NEWC  01/09  AVY    1:49.24
+ED MOVIC 55               200IM     NEWC  10/08  UNIO   4:08.18
+ED MOVIC 55               400IM     NEWC  01/09  GROV   8:47.69
+ED MOVIC 55               25Free    NEWC  09/08  BARL     16.28
+ED MOVIC 55               50Free    NEWC  12/08  SEWY     38.44
+ED MOVIC 55               100Free   NEWC  10/08  UNIO   1:28.97
+ED MOVIC 55               200Free   NEWC  01/09  AVY    3:11.90
+ED MOVIC 55               500Free   NEWC  02/09  FRNK   8:25.26
+ED MOVIC 55               1650Free  NEWC  03/09  MAIL  32:11.00

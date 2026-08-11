@@ -1,0 +1,14 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 49            25Brst    HCY   02/04  UNIO     15.66
+GARY ABBATE 49            200Brst   HCY   02/04  UNIO   3:04.55
+GARY ABBATE 49            50Fly     HCY   02/04  UNIO     32.06
+GARY ABBATE 49            100IM     HCY   02/04  UNIO   1:11.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 52          50Fly     HCY   02/04  UNIO     28.81
+LEE GUSTAFSON 52          100Fly    HCY   02/04  UNIO   1:08.15
+LEE GUSTAFSON 52          100IM     HCY   02/04  UNIO   1:18.23
+LEE GUSTAFSON 52          200Free   HCY   02/04  UNIO   2:19.10

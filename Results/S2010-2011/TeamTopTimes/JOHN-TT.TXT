@@ -1,0 +1,192 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY MALEC 24            25Back    JOHN  10/10  HLBG     16.97
+KELLY MALEC 24            50Brst    JOHN  10/10  HLBG     41.74
+KELLY MALEC 24            25Fly     JOHN  10/10  HLBG     14.50
+KELLY MALEC 24            100IM     JOHN  11/10  GRBG   1:17.69
+KELLY MALEC 24            25Free    JOHN  11/10  GRBG     13.75
+KELLY MALEC 24            50Free    JOHN  10/10  HLBG     29.14
+KELLY MALEC 24            200Free   JOHN  11/10  GRBG   2:36.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KARA KOHLER 22            50Back    JOHN  04/11  CLAR     36.73
+KARA KOHLER 22            25Brst    JOHN  04/11  CLAR     16.45
+KARA KOHLER 22            50Brst    JOHN  12/10  CORA     36.80
+KARA KOHLER 22            100Brst   JOHN  12/10  CORA   1:20.65
+KARA KOHLER 22            200Brst   JOHN  04/11  CLAR   2:49.22
+KARA KOHLER 22            25Fly     JOHN  12/10  CORA     14.63
+KARA KOHLER 22            50Fly     JOHN  04/11  CLAR     33.81
+KARA KOHLER 22            100IM     JOHN  04/11  CLAR   1:12.88
+KARA KOHLER 22            25Free    JOHN  04/11  CLAR     13.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY GILES 25            50Back    JOHN  01/11  GCY      32.04
+BECKY GILES 25            100Back   JOHN  01/11  GCY    1:09.65
+BECKY GILES 25            200Back   JOHN  04/11  CLAR   2:18.15
+BECKY GILES 25            25Brst    JOHN  11/10  ERIE     15.95
+BECKY GILES 25            100Brst   JOHN  04/11  CLAR   1:12.48
+BECKY GILES 25            200Brst   JOHN  04/11  CLAR   2:33.45
+BECKY GILES 25            25Fly     JOHN  04/11  CLAR     13.22
+BECKY GILES 25            50Fly     JOHN  04/11  CLAR     29.42
+BECKY GILES 25            100Fly    JOHN  11/10  ERIE   1:08.57
+BECKY GILES 25            100IM     JOHN  04/11  CLAR   1:04.52
+BECKY GILES 25            200IM     JOHN  02/11  CRAN   2:19.04
+BECKY GILES 25            25Free    JOHN  01/11  GCY      12.96
+BECKY GILES 25            200Free   JOHN  01/11  AVY    2:14.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRITTANY HANZL 25         25Brst    JOHN  01/11  GCY      16.26
+BRITTANY HANZL 25         50Fly     JOHN  04/11  CLAR     26.78
+BRITTANY HANZL 25         100IM     JOHN  04/11  CLAR   1:04.20
+BRITTANY HANZL 25         25Free    JOHN  04/11  CLAR     11.08
+BRITTANY HANZL 25         50Free    JOHN  04/11  CLAR     24.54
+BRITTANY HANZL 25         100Free   JOHN  04/11  CLAR     53.93
+BRITTANY HANZL 25         200Free   JOHN  04/11  CLAR   2:00.90
+BRITTANY HANZL 25         500Free   JOHN  04/11  CLAR   5:44.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STACEY BURNOSKY 27        50Back    JOHN  04/11  CLAR     39.61
+STACEY BURNOSKY 27        100Back   JOHN  04/11  CLAR   1:22.86
+STACEY BURNOSKY 27        25Fly     JOHN  10/10  HLBG     17.88
+STACEY BURNOSKY 27        50Fly     JOHN  11/10  GRBG     40.19
+STACEY BURNOSKY 27        100Fly    JOHN  04/11  CLAR   1:26.78
+STACEY BURNOSKY 27        100IM     JOHN  04/11  CLAR   1:21.48
+STACEY BURNOSKY 27        200IM     JOHN  10/10  HLBG   3:10.62
+STACEY BURNOSKY 27        25Free    JOHN  11/10  GRBG     14.58
+STACEY BURNOSKY 27        50Free    JOHN  10/10  HLBG     31.17
+STACEY BURNOSKY 27        100Free   JOHN  10/10  HLBG   1:10.37
+STACEY BURNOSKY 27        200Free   JOHN  04/11  CLAR   2:36.36
+STACEY BURNOSKY 27        1000Free  JOHN  04/11  CLAR  14:40.34
+STACEY BURNOSKY 27        1650Free  JOHN  03/11  MAIL  23:56.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATIE SHEEHAN 27          25Back    JOHN  04/11  CLAR     18.97
+KATIE SHEEHAN 27          25Brst    JOHN  01/11  GCY      21.38
+KATIE SHEEHAN 27          50Brst    JOHN  10/10  HLBG     46.49
+KATIE SHEEHAN 27          25Fly     JOHN  10/10  HLBG     17.17
+KATIE SHEEHAN 27          50Fly     JOHN  11/10  GRBG     38.80
+KATIE SHEEHAN 27          100IM     JOHN  01/11  GCY    1:25.95
+KATIE SHEEHAN 27          25Free    JOHN  01/11  GCY      14.83
+KATIE SHEEHAN 27          50Free    JOHN  04/11  CLAR     33.70
+KATIE SHEEHAN 27          100Free   JOHN  04/11  CLAR   1:15.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALEXIS PUHALA 25          25Back    JOHN  12/10  CORA     18.15
+ALEXIS PUHALA 25          50Back    JOHN  11/10  GRBG     38.24
+ALEXIS PUHALA 25          100Back   JOHN  01/11  AVY    1:24.99
+ALEXIS PUHALA 25          25Brst    JOHN  01/11  GCY      18.71
+ALEXIS PUHALA 25          50Brst    JOHN  12/10  CORA     41.46
+ALEXIS PUHALA 25          100IM     JOHN  11/10  ERIE   1:19.97
+ALEXIS PUHALA 25          25Free    JOHN  11/10  ERIE     14.34
+ALEXIS PUHALA 25          50Free    JOHN  02/11  CRAN     31.20
+ALEXIS PUHALA 25          100Free   JOHN  02/11  CRAN   1:07.66
+ALEXIS PUHALA 25          200Free   JOHN  04/11  CLAR   2:27.08
+ALEXIS PUHALA 25          500Free   JOHN  04/11  CLAR   6:33.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANGELA ROMANOFF 30        50Back    JOHN  11/10  GRBG     38.64
+ANGELA ROMANOFF 30        50Fly     JOHN  11/10  GRBG     35.01
+ANGELA ROMANOFF 30        100IM     JOHN  11/10  GRBG   1:19.60
+ANGELA ROMANOFF 30        25Free    JOHN  11/10  GRBG     14.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTINE SHEETS 34       100Back   JOHN  01/11  AVY    1:18.78
+CHRISTINE SHEETS 34       50Brst    JOHN  04/11  CLAR     33.13
+CHRISTINE SHEETS 34       100Brst   JOHN  04/11  CLAR   1:10.08
+CHRISTINE SHEETS 34       50Fly     JOHN  04/11  CLAR     29.41
+CHRISTINE SHEETS 34       100IM     JOHN  04/11  CLAR   1:03.57
+CHRISTINE SHEETS 34       200IM     JOHN  04/11  CLAR   2:18.12
+CHRISTINE SHEETS 34       50Free    JOHN  04/11  CLAR     26.54
+CHRISTINE SHEETS 34       100Free   JOHN  02/11  FRKN     59.87
+CHRISTINE SHEETS 34       200Free   JOHN  04/11  CLAR   2:08.40
+CHRISTINE SHEETS 34       1650Free  JOHN  03/11  MAIL  20:05.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHERRI KOFMEHL 49         25Back    JOHN  04/11  CLAR     16.49
+SHERRI KOFMEHL 49         50Back    JOHN  04/11  CLAR     35.65
+SHERRI KOFMEHL 49         100Back   JOHN  04/11  CLAR   1:17.67
+SHERRI KOFMEHL 49         200Back   JOHN  04/11  CLAR   2:58.04
+SHERRI KOFMEHL 49         25Brst    JOHN  04/11  CLAR     17.59
+SHERRI KOFMEHL 49         50Brst    JOHN  10/10  HLBG     43.31
+SHERRI KOFMEHL 49         100Brst   JOHN  04/11  CLAR   1:30.30
+SHERRI KOFMEHL 49         25Fly     JOHN  02/11  FRKN     16.69
+SHERRI KOFMEHL 49         100IM     JOHN  04/11  CLAR   1:19.65
+SHERRI KOFMEHL 49         25Free    JOHN  01/11  GCY      14.24
+SHERRI KOFMEHL 49         100Free   JOHN  02/11  FRKN   1:12.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHARON GILES 56           25Back    JOHN  04/11  CLAR     23.89
+SHARON GILES 56           50Back    JOHN  01/11  AVY      52.06
+SHARON GILES 56           25Brst    JOHN  11/10  ERIE     25.59
+SHARON GILES 56           50Brst    JOHN  04/11  CLAR     59.07
+SHARON GILES 56           100Brst   JOHN  04/11  CLAR   2:02.15
+SHARON GILES 56           200Brst   JOHN  01/11  AVY    4:10.55
+SHARON GILES 56           25Free    JOHN  04/11  CLAR     20.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EILEEN ROZICH 67          25Back    JOHN  02/11  FRKN     31.14
+EILEEN ROZICH 67          25Brst    JOHN  11/10  GRBG     33.42
+EILEEN ROZICH 67          50Brst    JOHN  10/10  HLBG   1:15.63
+EILEEN ROZICH 67          100Brst   JOHN  02/11  FRKN   2:43.08
+EILEEN ROZICH 67          25Free    JOHN  11/10  GRBG     28.40
+EILEEN ROZICH 67          50Free    JOHN  10/10  HLBG   1:06.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JASON KOFMEHL 23          25Back    JOHN  10/10  HLBG     14.09
+JASON KOFMEHL 23          50Back    JOHN  03/11  SEWY     31.83
+JASON KOFMEHL 23          100Back   JOHN  03/11  SEWY   1:09.22
+JASON KOFMEHL 23          25Fly     JOHN  04/11  CLAR     12.91
+JASON KOFMEHL 23          50Fly     JOHN  04/11  CLAR     29.13
+JASON KOFMEHL 23          100IM     JOHN  04/11  CLAR   1:08.19
+JASON KOFMEHL 23          25Free    JOHN  11/10  GRBG     12.36
+JASON KOFMEHL 23          50Free    JOHN  10/10  HLBG     26.60
+JASON KOFMEHL 23          100Free   JOHN  10/10  HLBG     59.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL CLARK 23             25Brst    JOHN  01/11  AVY      15.16
+BILL CLARK 23             50Brst    JOHN  02/11  CRAN     33.15
+BILL CLARK 23             50Fly     JOHN  04/11  CLAR     27.96
+BILL CLARK 23             100IM     JOHN  04/11  CLAR   1:02.79
+BILL CLARK 23             200IM     JOHN  02/11  CRAN   2:18.15
+BILL CLARK 23             25Free    JOHN  01/11  AVY      11.44
+BILL CLARK 23             50Free    JOHN  02/11  CRAN     23.81
+BILL CLARK 23             100Free   JOHN  02/11  CRAN     52.24
+BILL CLARK 23             200Free   JOHN  04/11  CLAR   2:03.50
+BILL CLARK 23             1650Free  JOHN  03/11  MAIL  22:45.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAKE BURNOSKY 22          50Fly     JOHN  01/11  GCY      28.55
+JAKE BURNOSKY 22          100Fly    JOHN  04/11  CLAR   1:12.37
+JAKE BURNOSKY 22          100IM     JOHN  11/10  GRBG   1:07.71
+JAKE BURNOSKY 22          200IM     JOHN  04/11  CLAR   2:38.83
+JAKE BURNOSKY 22          25Free    JOHN  01/11  GCY      11.86
+JAKE BURNOSKY 22          200Free   JOHN  01/11  GCY    2:11.26
+JAKE BURNOSKY 22          1000Free  JOHN  04/11  CLAR  13:16.81
+JAKE BURNOSKY 22          1650Free  JOHN  03/11  MAIL  22:51.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WAYNE PAPPERT 67          25Back    JOHN  04/11  CLAR     17.53
+WAYNE PAPPERT 67          50Back    JOHN  11/10  GRBG     40.75
+WAYNE PAPPERT 67          100Back   JOHN  11/10  GRBG   1:33.84
+WAYNE PAPPERT 67          200Back   JOHN  04/11  CLAR   3:31.77
+WAYNE PAPPERT 67          25Brst    JOHN  11/10  GRBG     25.71
+WAYNE PAPPERT 67          25Fly     JOHN  04/11  CLAR     15.71
+WAYNE PAPPERT 67          100IM     JOHN  04/11  CLAR   1:29.66
+WAYNE PAPPERT 67          25Free    JOHN  01/11  GCY      14.95
+WAYNE PAPPERT 67          1650Free  JOHN  03/11  MAIL  31:00.16

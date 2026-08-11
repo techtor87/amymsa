@@ -1,0 +1,71 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEANNE STEINMETZ 22       25Back    CORY  12/04  MDVL     20.10
+JEANNE STEINMETZ 22       100Brst   CORY  12/04  MDVL   1:37.07
+JEANNE STEINMETZ 22       100IM     CORY  01/05  GCY    1:25.71
+JEANNE STEINMETZ 22       100Free   CORY  12/04  MDVL   1:12.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETH STEINMETZ 26         100Brst   CORY  12/04  MDVL   1:25.60
+BETH STEINMETZ 26         50Fly     CORY  11/04  ERIE     35.06
+BETH STEINMETZ 26         100IM     CORY  11/04  ERIE   1:18.81
+BETH STEINMETZ 26         100Free   CORY  12/04  MDVL   1:10.55
+BETH STEINMETZ 26         1650Free  CORY  03/05  MAIL  27:58.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ZARGER 41            25Brst    CORY  04/05  CLAR     16.74
+JEAN ZARGER 41            50Brst    CORY  04/05  CLAR   1:15.36
+JEAN ZARGER 41            50Fly     CORY  04/05  CLAR     31.94
+JEAN ZARGER 41            100Fly    CORY  04/05  CLAR   1:13.11
+JEAN ZARGER 41            100IM     CORY  04/05  CLAR   1:15.15
+JEAN ZARGER 41            25Free    CORY  04/05  CLAR     13.24
+JEAN ZARGER 41            100Free   CORY  10/04  JMST   1:11.96
+JEAN ZARGER 41            1650Free  CORY  03/05  MAIL  26:09.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL BAKER 26             25Back    CORY  12/04  MDVL     14.06
+PAUL BAKER 26             25Fly     CORY  12/04  MDVL     15.32
+PAUL BAKER 26             50Fly     CORY  11/04  ERIE     26.86
+PAUL BAKER 26             50Free    CORY  12/04  MDVL     25.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 34         50Back    CORY  04/05  CLAR     30.47
+LARRY LABOWSKI 34         100Back   CORY  04/05  CLAR   1:08.52
+LARRY LABOWSKI 34         50Brst    CORY  10/04  JMST     34.69
+LARRY LABOWSKI 34         50Fly     CORY  04/05  CLAR     28.52
+LARRY LABOWSKI 34         100IM     CORY  04/05  CLAR   1:07.53
+LARRY LABOWSKI 34         400IM     CORY  04/05  CLAR   5:37.35
+LARRY LABOWSKI 34         100Free   CORY  12/04  MDVL     57.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANE MCINTYRE 35         100Free   CORY  12/04  MDVL   1:01.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE LUKACH 35            100Brst   CORY  10/04  JMST   1:39.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE ZARGER 44            200Brst   CORY  11/04  ERIE   3:01.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH ZARGER 45            25Brst    CORY  04/05  CLAR     15.81
+RICH ZARGER 45            50Fly     CORY  04/05  CLAR     33.97
+RICH ZARGER 45            100IM     CORY  04/05  CLAR   1:23.10
+RICH ZARGER 45            25Free    CORY  04/05  CLAR     13.00
+RICH ZARGER 45            100Free   CORY  10/04  JMST   1:18.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 58          25Brst    CORY  04/05  CLAR     16.37
+JACK MCINTYRE 58          200Brst   CORY  04/05  CLAR   3:28.51
+JACK MCINTYRE 58          50Fly     CORY  04/05  CLAR     38.49
+JACK MCINTYRE 58          100Fly    CORY  04/05  CLAR   1:32.34
+JACK MCINTYRE 58          100Free   CORY  10/04  JMST   1:19.78

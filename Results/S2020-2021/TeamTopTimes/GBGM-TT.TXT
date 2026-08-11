@@ -1,0 +1,41 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNAN KELLAM 46         50Back    GBGM  11/21  VIR1     51.70
+SHANNAN KELLAM 46         50Brst    GBGM  12/20  VIR1   1:04.70
+SHANNAN KELLAM 46         100Brst   GBGM  12/20  VIR1   2:15.60
+SHANNAN KELLAM 46         200Brst   GBGM  11/21  VIR1   4:38.00
+SHANNAN KELLAM 46         50Fly     GBGM  11/21  VIR1     54.60
+SHANNAN KELLAM 46         100IM     GBGM  11/21  VIR1   1:53.70
+SHANNAN KELLAM 46         50Free    GBGM  12/20  VIR1     45.10
+SHANNAN KELLAM 46         100Free   GBGM  12/20  VIR1   1:36.90
+SHANNAN KELLAM 46         200Free   GBGM  09/20  VIR1   3:30.70
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM KELLAM 46             50Back    GBGM  11/21  VIR1     45.30
+JIM KELLAM 46             25Brst    GBGM  09/20  VIR1     21.00
+JIM KELLAM 46             100Brst   GBGM  10/20  VIR1   1:46.10
+JIM KELLAM 46             50Fly     GBGM  11/21  VIR1     39.70
+JIM KELLAM 46             100IM     GBGM  11/21  VIR1   1:27.40
+JIM KELLAM 46             25Free    GBGM  09/20  VIR1     15.00
+JIM KELLAM 46             50Free    GBGM  12/20  VIR1     32.80
+JIM KELLAM 46             100Free   GBGM  12/20  VIR1   1:15.80
+JIM KELLAM 46             200Free   GBGM  09/20  VIR1   2:55.00
+JIM KELLAM 46             500Free   GBGM  12/20  VIR1   8:02.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG HAGY 64              50Back    GBGM  09/20  VIR1   1:14.02
+DOUG HAGY 64              100Back   GBGM  09/20  VIR1   2:35.19
+DOUG HAGY 64              50Fly     GBGM  09/20  VIR1   1:14.57
+DOUG HAGY 64              200Free   GBGM  09/20  VIR1   4:26.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARNHART 74          50Back    GBGM  11/21  VIR1   1:07.77
+MARK BARNHART 74          100Back   GBGM  09/20  VIR1   2:32.32
+MARK BARNHART 74          200Back   GBGM  12/20  VIR1   5:02.73
+MARK BARNHART 74          50Free    GBGM  12/20  VIR1   1:06.70
+MARK BARNHART 74          100Free   GBGM  10/20  VIR1   2:23.04
+MARK BARNHART 74          200Free   GBGM  09/20  VIR1   5:19.10

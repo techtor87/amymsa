@@ -1,0 +1,121 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERIKA DEAN 25             50Back    MVY   04/16  SPIR     39.72
+ERIKA DEAN 25             100Back   MVY   04/16  SPIR   1:23.78
+ERIKA DEAN 25             200Back   MVY   01/16  DUQN   2:55.63
+ERIKA DEAN 25             25Brst    MVY   02/16  CRAN     20.57
+ERIKA DEAN 25             100Brst   MVY   01/16  GROV   1:35.95
+ERIKA DEAN 25             200Brst   MVY   04/16  SPIR   3:27.61
+ERIKA DEAN 25             25Fly     MVY   09/15  BFY      19.61
+ERIKA DEAN 25             100IM     MVY   02/16  FRNK   1:24.04
+ERIKA DEAN 25             200IM     MVY   01/16  DUQN   3:04.24
+ERIKA DEAN 25             50Free    MVY   11/15  GRBG     33.22
+ERIKA DEAN 25             100Free   MVY   01/16  DUQN   1:13.71
+ERIKA DEAN 25             200Free   MVY   02/16  FRNK   2:44.16
+ERIKA DEAN 25             500Free   MVY   01/16  GROV   7:19.52
+ERIKA DEAN 25             1000Free  MVY   04/16  SPIR  15:00.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARCY SARBER 43           25Brst    MVY   12/15  SEWY     21.90
+MARCY SARBER 43           50Brst    MVY   11/15  CLFD     46.09
+MARCY SARBER 43           100Brst   MVY   11/15  GRBG   1:41.46
+MARCY SARBER 43           200Brst   MVY   12/15  SEWY   3:35.99
+MARCY SARBER 43           25Fly     MVY   11/15  CLFD     23.57
+MARCY SARBER 43           100IM     MVY   12/15  SEWY   1:42.97
+MARCY SARBER 43           25Free    MVY   12/15  SEWY     17.96
+MARCY SARBER 43           50Free    MVY   11/15  CLFD     41.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANA SCHMELTZ 42         25Back    MVY   09/15  BFY      18.90
+DIANA SCHMELTZ 42         50Back    MVY   10/15  GRBG     38.42
+DIANA SCHMELTZ 42         200Back   MVY   11/15  GRBG   3:07.97
+DIANA SCHMELTZ 42         25Brst    MVY   10/15  GRBG     18.98
+DIANA SCHMELTZ 42         50Brst    MVY   11/15  GRBG     42.16
+DIANA SCHMELTZ 42         100Brst   MVY   11/15  GRBG   1:34.98
+DIANA SCHMELTZ 42         25Fly     MVY   11/15  GRBG     16.63
+DIANA SCHMELTZ 42         100IM     MVY   10/15  GRBG   1:22.48
+DIANA SCHMELTZ 42         25Free    MVY   10/15  GRBG     15.18
+DIANA SCHMELTZ 42         50Free    MVY   09/15  BFY      34.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MAUREEN PATTON 66         25Back    MVY   11/15  GRBG     23.50
+MAUREEN PATTON 66         50Back    MVY   12/15  SEWY     53.58
+MAUREEN PATTON 66         25Brst    MVY   12/15  SEWY     25.39
+MAUREEN PATTON 66         50Brst    MVY   09/15  BFY      57.95
+MAUREEN PATTON 66         25Fly     MVY   11/15  GRBG     25.28
+MAUREEN PATTON 66         100IM     MVY   12/15  SEWY   2:00.02
+MAUREEN PATTON 66         25Free    MVY   12/15  SEWY     18.62
+MAUREEN PATTON 66         50Free    MVY   11/15  GRBG     45.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELSIE REEBY 75            25Back    MVY   03/16  FRNK     32.35
+ELSIE REEBY 75            50Back    MVY   12/15  SEWY   1:14.35
+ELSIE REEBY 75            100Back   MVY   10/15  INDY   3:01.36
+ELSIE REEBY 75            25Brst    MVY   04/16  SPIR     30.01
+ELSIE REEBY 75            50Brst    MVY   11/15  CLFD   1:17.14
+ELSIE REEBY 75            100Brst   MVY   09/15  BFY    2:41.45
+ELSIE REEBY 75            25Fly     MVY   11/15  CLFD     37.45
+ELSIE REEBY 75            100IM     MVY   02/16  CRAN   2:32.43
+ELSIE REEBY 75            25Free    MVY   04/16  SPIR     24.84
+ELSIE REEBY 75            50Free    MVY   01/16  DUQN     57.24
+ELSIE REEBY 75            100Free   MVY   04/16  SPIR   2:05.62
+ELSIE REEBY 75            200Free   MVY   02/16  CRAN   4:22.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY PORTER 37            25Brst    MVY   10/15  INDY     18.66
+GARY PORTER 37            50Brst    MVY   01/16  GROV     39.90
+GARY PORTER 37            100Brst   MVY   01/16  GROV   1:27.73
+GARY PORTER 37            200Brst   MVY   04/16  SPIR   3:13.47
+GARY PORTER 37            50Fly     MVY   10/15  INDY     38.85
+GARY PORTER 37            100IM     MVY   12/15  SEWY   1:28.33
+GARY PORTER 37            25Free    MVY   10/15  INDY     12.24
+GARY PORTER 37            50Free    MVY   11/15  GRBG     31.76
+GARY PORTER 37            100Free   MVY   11/15  GRBG   1:08.50
+GARY PORTER 37            200Free   MVY   10/15  INDY   2:30.73
+GARY PORTER 37            500Free   MVY   04/16  SPIR   7:01.35
+GARY PORTER 37            1000Free  MVY   04/16  SPIR  14:39.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WALT BIANCHI 59           25Back    MVY   09/15  BFY      20.10
+WALT BIANCHI 59           50Back    MVY   10/15  GRBG     52.00
+WALT BIANCHI 59           100Back   MVY   04/16  SPIR   2:11.81
+WALT BIANCHI 59           200Back   MVY   04/16  SPIR   4:57.24
+WALT BIANCHI 59           50Brst    MVY   09/15  BFY      50.01
+WALT BIANCHI 59           25Fly     MVY   09/15  BFY      22.52
+WALT BIANCHI 59           100IM     MVY   04/16  SPIR   1:49.98
+WALT BIANCHI 59           25Free    MVY   02/16  CRAN     15.46
+WALT BIANCHI 59           50Free    MVY   11/15  GRBG     36.89
+WALT BIANCHI 59           100Free   MVY   04/16  SPIR   1:20.52
+WALT BIANCHI 59           200Free   MVY   04/16  SPIR   3:21.85
+WALT BIANCHI 59           500Free   MVY   04/16  SPIR   9:19.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK WESLAGER 59          25Back    MVY   11/15  GRBG     17.81
+RICK WESLAGER 59          50Back    MVY   10/15  GRBG     41.52
+RICK WESLAGER 59          25Brst    MVY   02/16  FRNK     22.57
+RICK WESLAGER 59          50Brst    MVY   01/16  GROV     52.45
+RICK WESLAGER 59          25Fly     MVY   09/15  BFY      17.56
+RICK WESLAGER 59          50Fly     MVY   10/15  INDY     43.70
+RICK WESLAGER 59          25Free    MVY   02/16  FRNK     14.27
+RICK WESLAGER 59          50Free    MVY   01/16  DUQN     32.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EDWARD BISHOP 75          25Back    MVY   11/15  GRBG     20.16
+EDWARD BISHOP 75          50Back    MVY   10/15  GRBG     45.01
+EDWARD BISHOP 75          25Brst    MVY   02/16  CRAN     20.31
+EDWARD BISHOP 75          50Brst    MVY   01/16  GROV     44.92
+EDWARD BISHOP 75          100Brst   MVY   01/16  GROV   1:42.58
+EDWARD BISHOP 75          200Brst   MVY   04/16  SPIR   3:47.72
+EDWARD BISHOP 75          25Free    MVY   10/15  INDY     14.97
+EDWARD BISHOP 75          50Free    MVY   01/16  DUQN     34.09
+EDWARD BISHOP 75          100Free   MVY   01/16  DUQN   1:18.71
+EDWARD BISHOP 75          200Free   MVY   10/15  GRBG   3:20.99

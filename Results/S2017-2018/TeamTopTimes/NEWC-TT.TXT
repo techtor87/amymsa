@@ -1,0 +1,55 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRITTANY ZASTAWNIAK 22    25Back    NEWC  11/17  EDIN     16.93
+BRITTANY ZASTAWNIAK 22    50Back    NEWC  04/18  SPIR     38.67
+BRITTANY ZASTAWNIAK 22    25Brst    NEWC  04/18  SPIR     21.29
+BRITTANY ZASTAWNIAK 22    25Fly     NEWC  11/17  EDIN     16.63
+BRITTANY ZASTAWNIAK 22    100IM     NEWC  04/18  SPIR   1:26.25
+BRITTANY ZASTAWNIAK 22    25Free    NEWC  04/18  SPIR     15.31
+BRITTANY ZASTAWNIAK 22    50Free    NEWC  01/18  DUQU     33.01
+BRITTANY ZASTAWNIAK 22    100Free   NEWC  04/18  SPIR   1:17.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECCA GELLNER 39          50Brst    NEWC  01/18  DUQU     43.21
+BECCA GELLNER 39          25Fly     NEWC  01/18  GROV     15.80
+BECCA GELLNER 39          50Fly     NEWC  02/18  CRAN     38.10
+BECCA GELLNER 39          100IM     NEWC  02/18  CRAN   1:21.15
+BECCA GELLNER 39          200IM     NEWC  01/18  DUQU   2:56.14
+BECCA GELLNER 39          25Free    NEWC  02/18  CRAN     13.02
+BECCA GELLNER 39          50Free    NEWC  01/18  GROV     30.29
+BECCA GELLNER 39          100Free   NEWC  01/18  DUQU   1:07.17
+BECCA GELLNER 39          200Free   NEWC  02/18  CRAN   2:27.90
+BECCA GELLNER 39          500Free   NEWC  01/18  GROV   6:46.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MONIQUE WESTREICH 44      50Brst    NEWC  03/18  OILC     47.51
+MONIQUE WESTREICH 44      100Brst   NEWC  01/18  GROV   1:47.34
+MONIQUE WESTREICH 44      200Brst   NEWC  04/18  SPIR   3:46.52
+MONIQUE WESTREICH 44      25Free    NEWC  04/18  SPIR     17.73
+MONIQUE WESTREICH 44      50Free    NEWC  04/18  SPIR     36.99
+MONIQUE WESTREICH 44      100Free   NEWC  04/18  SPIR   1:23.67
+MONIQUE WESTREICH 44      200Free   NEWC  04/18  SPIR   3:20.04
+MONIQUE WESTREICH 44      1650Free  NEWC  03/18  MAIL  31:22.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 64               50Back    NEWC  01/18  FRNK     53.26
+ED MOVIC 64               100Back   NEWC  12/17  SEWY   1:59.45
+ED MOVIC 64               200Back   NEWC  11/17  GRBG   4:24.48
+ED MOVIC 64               50Brst    NEWC  11/17  EDIN     51.68
+ED MOVIC 64               100Brst   NEWC  04/18  SPIR   1:47.82
+ED MOVIC 64               200Brst   NEWC  04/18  SPIR   3:54.75
+ED MOVIC 64               50Fly     NEWC  01/18  FRNK   1:06.20
+ED MOVIC 64               100Fly    NEWC  12/17  SEWY   2:32.30
+ED MOVIC 64               200Fly    NEWC  11/17  GRBG   5:36.00
+ED MOVIC 64               100IM     NEWC  04/18  SPIR   1:49.18
+ED MOVIC 64               200IM     NEWC  04/18  SPIR   4:07.50
+ED MOVIC 64               400IM     NEWC  01/18  FRNK   8:51.69
+ED MOVIC 64               50Free    NEWC  01/18  DUQU     39.50
+ED MOVIC 64               100Free   NEWC  04/18  SPIR   1:28.24
+ED MOVIC 64               200Free   NEWC  04/18  SPIR   3:17.19
+ED MOVIC 64               500Free   NEWC  01/18  GROV   8:51.02
+ED MOVIC 64               1650Free  NEWC  03/18  MAIL  30:31.93

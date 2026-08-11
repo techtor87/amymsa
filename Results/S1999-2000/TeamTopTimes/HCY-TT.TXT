@@ -1,0 +1,82 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHELLE MOSHIER 22       25Brst    HCY   02-00  PITT     15.84
+MICHELLE MOSHIER 22       50Brst    HCY   01-00  LGVY     36.41
+MICHELLE MOSHIER 22       100Brst   HCY   01-00  LGVY   1:17.63
+MICHELLE MOSHIER 22       50Fly     HCY   02-00  PITT     31.86
+MICHELLE MOSHIER 22       100IM     HCY   02-00  PITT   1:14.45
+MICHELLE MOSHIER 22       25Free    HCY   02-00  PITT     12.74
+MICHELLE MOSHIER 22       50Free    HCY   01-00  LGVY     28.75
+MICHELLE MOSHIER 22       100Free   HCY   01-00  LGVY   1:01.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSE BITLER 25            25Back    HCY   01-00  LGVY     19.03
+ROSE BITLER 25            100Back   HCY   02-00  PITT   1:31.38
+ROSE BITLER 25            25Fly     HCY   01-00  LGVY     17.78
+ROSE BITLER 25            50Fly     HCY   02-00  PITT     39.84
+ROSE BITLER 25            100IM     HCY   02-00  PITT   1:30.35
+ROSE BITLER 25            200IM     HCY   01-00  LGVY   3:18.43
+ROSE BITLER 25            100Free   HCY   01-00  LGVY   1:14.13
+ROSE BITLER 25            200Free   HCY   02-00  PITT   2:54.93
+ROSE BITLER 25            1650Free  HCY   02-00  MAIL  27:53.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 71           25Back    HCY   11-99  GRBG     23.01
+PHYL CHARNES 71           50Back    HCY   02-00  PITT     54.80
+PHYL CHARNES 71           100Back   HCY   02-00  PITT   2:00.49
+PHYL CHARNES 71           200Back   HCY   11-99  GRBG   4:40.67
+PHYL CHARNES 71           25Free    HCY   02-00  PITT     20.58
+PHYL CHARNES 71           50Free    HCY   11-99  GRBG     52.75
+PHYL CHARNES 71           100Free   HCY   11-99  GRBG   2:14.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MERINOR 37           50Fly     HCY   10-99  CUMB     31.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF DOWDELL 47           25Back    HCY   01-00  LGVY     18.03
+JEFF DOWDELL 47           50Back    HCY   10-99  CUMB     39.32
+JEFF DOWDELL 47           100Back   HCY   10-99  CUMB   1:33.47
+JEFF DOWDELL 47           200Back   HCY   01-00  LGVY   3:15.44
+JEFF DOWDELL 47           25Brst    HCY   10-99  CUMB     19.75
+JEFF DOWDELL 47           25Fly     HCY   01-00  LGVY     18.31
+JEFF DOWDELL 47           100IM     HCY   10-99  CUMB   1:32.26
+JEFF DOWDELL 47           100Free   HCY   01-00  LGVY   1:20.59
+JEFF DOWDELL 47           1650Free  HCY   02-00  MAIL  32:11.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 45            25Brst    HCY   02-00  PITT     14.65
+GARY ABBATE 45            50Brst    HCY   01-00  LGVY     33.03
+GARY ABBATE 45            100Brst   HCY   11-99  GRBG   1:15.71
+GARY ABBATE 45            200Brst   HCY   10-99  CUMB   2:46.86
+GARY ABBATE 45            25Fly     HCY   01-00  LGVY     13.96
+GARY ABBATE 45            200Fly    HCY   01-00  LGVY   2:50.85
+GARY ABBATE 45            100IM     HCY   10-99  CUMB   1:11.16
+GARY ABBATE 45            200IM     HCY   11-99  GRBG   2:44.80
+GARY ABBATE 45            25Free    HCY   02-00  PITT     12.86
+GARY ABBATE 45            1650Free  HCY   02-00  MAIL  24:35.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 48          50Back    HCY   02-00  PITT     35.92
+LEE GUSTAFSON 48          100Back   HCY   02-00  PITT   1:18.92
+LEE GUSTAFSON 48          200Back   HCY   01-00  LGVY   2:58.81
+LEE GUSTAFSON 48          50Brst    HCY   01-00  LGVY     35.59
+LEE GUSTAFSON 48          100Brst   HCY   01-00  LGVY   1:18.52
+LEE GUSTAFSON 48          200Brst   HCY   02-00  PITT   2:48.31
+LEE GUSTAFSON 48          50Fly     HCY   10-99  CUMB     27.75
+LEE GUSTAFSON 48          100Fly    HCY   10-99  CUMB   1:05.71
+LEE GUSTAFSON 48          200Fly    HCY   11-99  GRBG   2:36.61
+LEE GUSTAFSON 48          100IM     HCY   10-99  CUMB   1:10.96
+LEE GUSTAFSON 48          200IM     HCY   11-99  GRBG   2:33.81
+LEE GUSTAFSON 48          400IM     HCY   02-00  PITT   5:31.81
+LEE GUSTAFSON 48          50Free    HCY   11-99  GRBG     26.30
+LEE GUSTAFSON 48          100Free   HCY   11-99  GRBG   1:01.97
+LEE GUSTAFSON 48          200Free   HCY   10-99  CUMB   2:16.67
+LEE GUSTAFSON 48          500Free   HCY   01-00  LGVY   5:57.00
+LEE GUSTAFSON 48          1650Free  HCY   02-00  MAIL  22:13.21

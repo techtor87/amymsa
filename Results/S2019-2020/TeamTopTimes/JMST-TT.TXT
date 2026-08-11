@@ -1,0 +1,66 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN WILLIAMS 59         25Back    JMST  01/20  GROV     20.71
+KAREN WILLIAMS 59         50Back    JMST  10/19  OILC     45.13
+KAREN WILLIAMS 59         200Back   JMST  03/20  THEL   3:51.33
+KAREN WILLIAMS 59         25Brst    JMST  10/19  OILC     20.52
+KAREN WILLIAMS 59         100Brst   JMST  01/20  GROV   1:44.58
+KAREN WILLIAMS 59         25Fly     JMST  11/19  EDIN     16.53
+KAREN WILLIAMS 59         50Fly     JMST  10/19  OILC     41.12
+KAREN WILLIAMS 59         100IM     JMST  10/19  OILC   1:33.16
+KAREN WILLIAMS 59         200IM     JMST  01/20  GROV   3:28.62
+KAREN WILLIAMS 59         25Free    JMST  02/20  FRNK     15.32
+KAREN WILLIAMS 59         50Free    JMST  11/19  EDIN     33.19
+KAREN WILLIAMS 59         100Free   JMST  11/19  EDIN   1:18.33
+KAREN WILLIAMS 59         200Free   JMST  02/20  FRNK   3:06.64
+KAREN WILLIAMS 59         500Free   JMST  11/19  EDIN   8:06.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GAIL SAUNDERS 58          50Brst    JMST  11/19  EDIN     42.60
+GAIL SAUNDERS 58          100Brst   JMST  11/19  EDIN   1:33.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 93             25Back    JMST  03/20  THEL     33.93
+JUDY YOUNG 93             50Back    JMST  02/20  FRNK   1:14.68
+JUDY YOUNG 93             100Back   JMST  10/19  OILC   2:45.33
+JUDY YOUNG 93             200Back   JMST  03/20  THEL   5:55.92
+JUDY YOUNG 93             25Free    JMST  02/20  FRNK     31.63
+JUDY YOUNG 93             50Free    JMST  03/20  THEL   1:07.20
+JUDY YOUNG 93             100Free   JMST  03/20  THEL   2:34.03
+JUDY YOUNG 93             200Free   JMST  02/20  FRNK   5:51.92
+JUDY YOUNG 93             500Free   JMST  11/19  EDIN  16:30.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRIS MEEKINS 60           50Back    JMST  02/20  FRNK     42.16
+KRIS MEEKINS 60           100Back   JMST  02/20  AVY    1:27.24
+KRIS MEEKINS 60           200Back   JMST  01/20  DUQU   3:10.79
+KRIS MEEKINS 60           50Brst    JMST  01/20  DUQU     47.57
+KRIS MEEKINS 60           100Brst   JMST  03/20  THEL   1:45.02
+KRIS MEEKINS 60           200Brst   JMST  02/20  FRNK   3:47.28
+KRIS MEEKINS 60           25Fly     JMST  09/19  EDIN     17.64
+KRIS MEEKINS 60           50Fly     JMST  02/20  AVY      40.20
+KRIS MEEKINS 60           100Fly    JMST  02/20  FRNK   1:35.09
+KRIS MEEKINS 60           200Fly    JMST  01/20  DUQU   4:08.33
+KRIS MEEKINS 60           100IM     JMST  02/20  FRNK   1:27.70
+KRIS MEEKINS 60           200IM     JMST  01/20  GROV   3:15.42
+KRIS MEEKINS 60           400IM     JMST  02/20  AVY    7:04.40
+KRIS MEEKINS 60           50Free    JMST  01/20  DUQU     30.49
+KRIS MEEKINS 60           100Free   JMST  09/19  EDIN   1:12.94
+KRIS MEEKINS 60           200Free   JMST  02/20  AVY    2:46.17
+KRIS MEEKINS 60           500Free   JMST  01/20  GROV   7:46.59
+KRIS MEEKINS 60           1650Free  JMST  03/20  MAIL  28:06.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 71               25Back    JMST  09/19  EDIN     19.83
+TOM MANN 71               50Back    JMST  10/19  OILC     47.64
+TOM MANN 71               25Brst    JMST  10/19  OILC     21.73
+TOM MANN 71               50Brst    JMST  11/19  EDIN     49.06
+TOM MANN 71               100IM     JMST  10/19  OILC   1:59.62
+TOM MANN 71               25Free    JMST  10/19  OILC     17.98
+TOM MANN 71               50Free    JMST  09/19  EDIN     38.91
+TOM MANN 71               500Free   JMST  11/19  EDIN   9:38.98

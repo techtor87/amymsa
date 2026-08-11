@@ -1,0 +1,38 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELISSA LOVINGOOD 53      100Back   DUBY  11/21  VIR1   2:27.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM BEAGLE 58             25Back    DUBY  10/20  VIR1     31.50
+KIM BEAGLE 58             25Free    DUBY  11/21  VIR1     21.63
+KIM BEAGLE 58             50Free    DUBY  10/20  VIR1     49.50
+KIM BEAGLE 58             100Free   DUBY  10/20  VIR1   1:45.50
+KIM BEAGLE 58             200Free   DUBY  11/21  VIR1   3:52.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOSH REED 27              50Back    DUBY  09/20  VIR1     46.84
+JOSH REED 27              100Back   DUBY  09/20  VIR1   1:41.35
+JOSH REED 27              200Back   DUBY  12/20  VIR1   3:32.15
+JOSH REED 27              50Brst    DUBY  10/20  VIR1     47.50
+JOSH REED 27              100Brst   DUBY  12/20  VIR1   1:44.30
+JOSH REED 27              200Brst   DUBY  11/21  VIR1   3:15.90
+JOSH REED 27              50Fly     DUBY  09/20  VIR1     39.18
+JOSH REED 27              100Fly    DUBY  11/21  VIR1   1:25.19
+JOSH REED 27              200Fly    DUBY  10/20  VIR1   3:42.50
+JOSH REED 27              100IM     DUBY  11/21  VIR1   1:19.70
+JOSH REED 27              200IM     DUBY  10/20  VIR1   3:23.50
+JOSH REED 27              400IM     DUBY  09/20  VIR1   6:45.49
+JOSH REED 27              50Free    DUBY  10/20  VIR1     35.50
+JOSH REED 27              100Free   DUBY  12/20  VIR1   1:18.71
+JOSH REED 27              200Free   DUBY  11/21  VIR1   2:32.68
+JOSH REED 27              500Free   DUBY  12/20  VIR1   8:15.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN DOWLING 61            25Free    DUBY  11/21  VIR1     22.04
+DAN DOWLING 61            50Free    DUBY  12/20  VIR1     58.22
+DAN DOWLING 61            100Free   DUBY  12/20  VIR1   2:10.67
+DAN DOWLING 61            200Free   DUBY  11/21  VIR1   4:32.07

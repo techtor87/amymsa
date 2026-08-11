@@ -1,0 +1,64 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HOPE MCCALL 19            50Free    BUTL  11/01  GRBG     38.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNIE MORRIS 23          200IM     BUTL  11/01  GRBG   2:58.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELIZABETH SOMERVILLE 41   25Fly     BUTL  04/02  CLAR     14.86
+ELIZABETH SOMERVILLE 41   50Fly     BUTL  04/02  CLAR     33.62
+ELIZABETH SOMERVILLE 41   100Fly    BUTL  04/02  CLAR   1:15.93
+ELIZABETH SOMERVILLE 41   25Free    BUTL  04/02  CLAR     13.65
+ELIZABETH SOMERVILLE 41   50Free    BUTL  04/02  CLAR     30.42
+ELIZABETH SOMERVILLE 41   100Free   BUTL  04/02  CLAR   1:06.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY GANNON 49           100Back   BUTL  04/02  CLAR   1:28.57
+BECKY GANNON 49           50Fly     BUTL  02/02  ALDC     41.16
+BECKY GANNON 49           100IM     BUTL  04/02  CLAR   1:28.31
+BECKY GANNON 49           200IM     BUTL  01/02  AVY    3:16.32
+BECKY GANNON 49           100Free   BUTL  01/02  AVY    1:13.49
+BECKY GANNON 49           200Free   BUTL  02/02  ALDC   2:46.56
+BECKY GANNON 49           500Free   BUTL  01/02  AVY    7:43.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK CICCO 41            25Brst    BUTL  12/01  GROV     16.22
+FRANK CICCO 41            100Brst   BUTL  01/02  AVY    1:16.84
+FRANK CICCO 41            200Brst   BUTL  02/02  ALDC   2:52.68
+FRANK CICCO 41            25Fly     BUTL  11/01  GRBG     13.45
+FRANK CICCO 41            100IM     BUTL  02/02  ALDC   1:08.91
+FRANK CICCO 41            200IM     BUTL  04/02  CLAR   2:34.18
+FRANK CICCO 41            400IM     BUTL  12/01  GROV   5:56.85
+FRANK CICCO 41            25Free    BUTL  02/02  ALDC     11.77
+FRANK CICCO 41            50Free    BUTL  11/01  GRBG     26.23
+FRANK CICCO 41            100Free   BUTL  04/02  CLAR     58.09
+FRANK CICCO 41            200Free   BUTL  02/02  ALDC   2:17.14
+FRANK CICCO 41            1000Free  BUTL  04/02  CLAR  13:29.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENNIS JACK 42            200Back   BUTL  04/02  CLAR   2:40.40
+DENNIS JACK 42            25Fly     BUTL  01/02  AVY      13.06
+DENNIS JACK 42            50Fly     BUTL  02/02  ALDC     28.35
+DENNIS JACK 42            100Fly    BUTL  02/02  ALDC   1:08.51
+DENNIS JACK 42            200Fly    BUTL  04/02  CLAR   2:51.73
+DENNIS JACK 42            100IM     BUTL  02/02  ALDC   1:09.21
+DENNIS JACK 42            200IM     BUTL  11/01  GRBG   2:37.13
+DENNIS JACK 42            400IM     BUTL  12/01  GROV   5:56.94
+DENNIS JACK 42            50Free    BUTL  11/01  GRBG     26.64
+DENNIS JACK 42            100Free   BUTL  11/01  GRBG     59.61
+DENNIS JACK 42            200Free   BUTL  02/02  ALDC   2:13.13
+DENNIS JACK 42            500Free   BUTL  04/02  CLAR   6:03.44
+DENNIS JACK 42            1000Free  BUTL  04/02  CLAR  12:43.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY WYMER 45            100IM     BUTL  12/01  GROV   1:10.83
+RANDY WYMER 45            50Free    BUTL  11/01  GRBG     26.73
+RANDY WYMER 45            100Free   BUTL  11/01  GRBG     59.37

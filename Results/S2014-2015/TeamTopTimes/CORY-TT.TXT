@@ -1,0 +1,41 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RACHEL LABOWSKI 18        50Back    CORY  03/15  EDIN     35.60
+RACHEL LABOWSKI 18        200Back   CORY  04/15  SPIR   2:51.30
+RACHEL LABOWSKI 18        25Brst    CORY  03/15  EDIN     18.38
+RACHEL LABOWSKI 18        50Brst    CORY  02/15  FRNK     40.21
+RACHEL LABOWSKI 18        100Brst   CORY  04/15  SPIR   1:25.50
+RACHEL LABOWSKI 18        50Fly     CORY  01/15  GROV     32.15
+RACHEL LABOWSKI 18        100IM     CORY  04/15  SPIR   1:09.59
+RACHEL LABOWSKI 18        25Free    CORY  01/15  GROV     13.17
+RACHEL LABOWSKI 18        50Free    CORY  02/15  FRNK     30.73
+RACHEL LABOWSKI 18        500Free   CORY  04/15  SPIR   6:59.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG GEROULD 29           50Back    CORY  01/15  GROV     32.14
+DOUG GEROULD 29           25Brst    CORY  04/15  SPIR     14.35
+DOUG GEROULD 29           50Brst    CORY  04/15  SPIR     30.95
+DOUG GEROULD 29           100Brst   CORY  04/15  SPIR   1:06.94
+DOUG GEROULD 29           200Brst   CORY  04/15  SPIR   2:38.43
+DOUG GEROULD 29           100IM     CORY  01/15  GROV   1:06.53
+DOUG GEROULD 29           200IM     CORY  04/15  SPIR   2:33.86
+DOUG GEROULD 29           50Free    CORY  04/15  SPIR     26.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 44         25Back    CORY  04/15  SPIR     15.40
+LARRY LABOWSKI 44         50Back    CORY  04/15  SPIR     31.99
+LARRY LABOWSKI 44         100Back   CORY  04/15  SPIR   1:09.59
+LARRY LABOWSKI 44         200Back   CORY  02/15  FRNK   2:52.65
+LARRY LABOWSKI 44         200Brst   CORY  01/15  GROV   3:11.21
+LARRY LABOWSKI 44         50Fly     CORY  03/15  EDIN     29.93
+LARRY LABOWSKI 44         100IM     CORY  04/15  SPIR   1:07.58
+LARRY LABOWSKI 44         200IM     CORY  04/15  SPIR   2:37.46
+LARRY LABOWSKI 44         50Free    CORY  04/15  SPIR     26.65
+LARRY LABOWSKI 44         100Free   CORY  04/15  SPIR     59.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 69          25Free    CORY  01/15  GROV     17.76

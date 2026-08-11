@@ -1,0 +1,77 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENISE TABACCHI 55        25Back    CRAN  01/20  DUQU     20.78
+DENISE TABACCHI 55        50Back    CRAN  02/20  AVY      52.42
+DENISE TABACCHI 55        25Brst    CRAN  02/20  AVY      21.52
+DENISE TABACCHI 55        50Brst    CRAN  01/20  DUQU     46.92
+DENISE TABACCHI 55        25Fly     CRAN  01/20  DUQU     19.28
+DENISE TABACCHI 55        100IM     CRAN  02/20  AVY    1:40.74
+DENISE TABACCHI 55        25Free    CRAN  02/20  AVY      16.89
+DENISE TABACCHI 55        50Free    CRAN  01/20  DUQU     37.40
+DENISE TABACCHI 55        100Free   BFY   01/20  GROV   1:31.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANE WOLFARTH 60         25Back    BFY   01/20  DUQU     20.59
+DIANE WOLFARTH 60         50Back    BFY   02/20  AVY      44.36
+DIANE WOLFARTH 60         100Back   BFY   02/20  AVY    1:34.89
+DIANE WOLFARTH 60         25Free    BFY   02/20  AVY      16.53
+DIANE WOLFARTH 60         50Free    BFY   01/20  DUQU     37.71
+DIANE WOLFARTH 60         100Free   BFY   03/20  THEL   1:21.33
+DIANE WOLFARTH 60         200Free   BFY   02/20  AVY    2:56.50
+DIANE WOLFARTH 60         500Free   BFY   03/20  THEL   8:04.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN TOBIN 54              25Brst    BFY   10/19  CRAN     19.16
+DAN TOBIN 54              25Free    BFY   10/19  CRAN     12.92
+DAN TOBIN 54              200Free   BFY   10/19  CRAN   2:28.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATRICK KENNEDY 59        50Back    BFY   02/20  FRNK   1:04.90
+PATRICK KENNEDY 59        100Back   BFY   02/20  AVY    2:21.03
+PATRICK KENNEDY 59        200Back   BFY   03/20  THEL   5:10.00
+PATRICK KENNEDY 59        25Brst    BFY   12/19  SEWY     32.94
+PATRICK KENNEDY 59        50Brst    BFY   01/20  GROV   1:02.88
+PATRICK KENNEDY 59        100Brst   BFY   01/20  GROV   2:19.36
+PATRICK KENNEDY 59        200Brst   BFY   02/20  FRNK   5:09.40
+PATRICK KENNEDY 59        50Fly     BFY   12/19  SEWY   1:05.75
+PATRICK KENNEDY 59        100Fly    BFY   02/20  FRNK   2:19.41
+PATRICK KENNEDY 59        200Fly    BFY   03/20  THEL   4:45.52
+PATRICK KENNEDY 59        100IM     BFY   12/19  SEWY   2:32.71
+PATRICK KENNEDY 59        200IM     BFY   03/20  THEL   4:34.69
+PATRICK KENNEDY 59        400IM     BFY   02/20  AVY    9:50.44
+PATRICK KENNEDY 59        50Free    BFY   01/20  DUQU     53.69
+PATRICK KENNEDY 59        100Free   BFY   01/20  GROV   2:06.31
+PATRICK KENNEDY 59        200Free   BFY   02/20  AVY    4:13.46
+PATRICK KENNEDY 59        500Free   BFY   03/20  THEL  10:26.46
+PATRICK KENNEDY 59        1650Free  BFY   03/20  MAIL  43:40.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTT TRESER 56           25Fly     BFY   03/20  THEL     14.20
+SCOTT TRESER 56           100IM     BFY   02/20  AVY    1:15.38
+SCOTT TRESER 56           25Free    BFY   02/20  AVY      12.71
+SCOTT TRESER 56           50Free    BFY   03/20  THEL     27.40
+SCOTT TRESER 56           100Free   BFY   03/20  THEL   1:05.41
+SCOTT TRESER 56           200Free   BFY   02/20  AVY    2:26.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE GRANER 64            25Back    BFY   01/20  DUQU     22.36
+DAVE GRANER 64            25Fly     BFY   01/20  DUQU     17.59
+DAVE GRANER 64            50Fly     BFY   12/19  SEWY     44.55
+DAVE GRANER 64            100IM     BFY   10/19  CRAN   1:39.60
+DAVE GRANER 64            200IM     BFY   03/20  THEL   3:49.33
+DAVE GRANER 64            25Free    BFY   10/19  CRAN     15.79
+DAVE GRANER 64            50Free    BFY   01/20  DUQU     34.85
+DAVE GRANER 64            100Free   BFY   01/20  DUQU   1:19.21
+DAVE GRANER 64            200Free   BFY   12/19  SEWY   3:21.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM SCHWEERS 60           25Fly     BFY   01/20  DUQU     14.10
+TIM SCHWEERS 60           50Fly     BFY   12/19  SEWY     31.13
+TIM SCHWEERS 60           100Fly    BFY   12/19  SEWY   1:13.30

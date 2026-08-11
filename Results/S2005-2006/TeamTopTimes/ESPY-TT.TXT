@@ -1,0 +1,36 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTEN KISER 24          25Back    ESPY  04/06  CLAR     15.21
+KRISTEN KISER 24          50Back    ESPY  04/06  CLAR     32.33
+KRISTEN KISER 24          100Back   ESPY  04/06  CLAR   1:10.98
+KRISTEN KISER 24          25Fly     ESPY  01/06  AVY      14.37
+KRISTEN KISER 24          50Fly     ESPY  04/06  CLAR     31.98
+KRISTEN KISER 24          100IM     ESPY  04/06  CLAR   1:11.98
+KRISTEN KISER 24          25Free    ESPY  02/06  SEWY     13.40
+KRISTEN KISER 24          50Free    ESPY  01/06  AVY      28.07
+KRISTEN KISER 24          100Free   ESPY  01/06  AVY    1:03.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY MCKINLEY 24           25Back    ESPY  01/06  AVY      17.90
+AMY MCKINLEY 24           50Back    ESPY  02/06  SEWY     38.20
+AMY MCKINLEY 24           25Brst    ESPY  02/06  SEWY     18.20
+AMY MCKINLEY 24           50Brst    ESPY  01/06  AVY      39.91
+AMY MCKINLEY 24           100Brst   ESPY  04/06  CLAR   1:29.29
+AMY MCKINLEY 24           100IM     ESPY  02/06  SEWY   1:17.63
+AMY MCKINLEY 24           25Free    ESPY  02/06  SEWY     13.73
+AMY MCKINLEY 24           50Free    ESPY  01/06  AVY      29.51
+AMY MCKINLEY 24           100Free   ESPY  04/06  CLAR   1:05.98
+AMY MCKINLEY 24           1650Free  ESPY  03/06  MAIL  21:36.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLI MCINTYRE 36         25Back    ESPY  03/06  ALDE     17.61
+KELLI MCINTYRE 36         50Back    ESPY  04/06  CLAR     37.29
+KELLI MCINTYRE 36         25Brst    ESPY  04/06  CLAR     20.42
+KELLI MCINTYRE 36         50Brst    ESPY  03/06  ALDE     46.21
+KELLI MCINTYRE 36         25Fly     ESPY  01/06  AVY      16.34
+KELLI MCINTYRE 36         100IM     ESPY  02/06  SEWY   1:30.23
+KELLI MCINTYRE 36         25Free    ESPY  04/06  CLAR     14.57
+KELLI MCINTYRE 36         50Free    ESPY  04/06  CLAR     33.69

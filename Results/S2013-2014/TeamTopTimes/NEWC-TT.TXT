@@ -1,0 +1,77 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MONIQUE WESTREICH 40      25Brst    NEWC  04/14  INDY     20.89
+MONIQUE WESTREICH 40      50Brst    NEWC  01/14  GCY      47.21
+MONIQUE WESTREICH 40      100Brst   NEWC  04/14  INDY   1:38.86
+MONIQUE WESTREICH 40      25Fly     NEWC  01/14  AVY      19.49
+MONIQUE WESTREICH 40      100IM     NEWC  02/14  FRNK   1:35.37
+MONIQUE WESTREICH 40      25Free    NEWC  04/14  INDY     15.21
+MONIQUE WESTREICH 40      50Free    NEWC  04/14  INDY     34.82
+MONIQUE WESTREICH 40      100Free   NEWC  03/14  EDIN   1:18.77
+MONIQUE WESTREICH 40      200Free   NEWC  04/14  INDY   3:00.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATTY COLOMBO 51          25Brst    NEWC  04/14  INDY     21.98
+PATTY COLOMBO 51          50Brst    NEWC  01/14  AVY      46.90
+PATTY COLOMBO 51          25Fly     NEWC  04/14  INDY     21.19
+PATTY COLOMBO 51          50Fly     NEWC  04/14  INDY     48.59
+PATTY COLOMBO 51          100IM     NEWC  04/14  INDY   1:37.89
+PATTY COLOMBO 51          25Free    NEWC  02/14  FRNK     16.88
+PATTY COLOMBO 51          50Free    NEWC  04/14  INDY     36.68
+PATTY COLOMBO 51          100Free   NEWC  04/14  INDY   1:21.03
+PATTY COLOMBO 51          500Free   NEWC  03/14  EDIN   8:46.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ADAM CVETICH 23           25Back    NEWC  01/14  AVY      13.34
+ADAM CVETICH 23           25Brst    NEWC  12/13  SEWY     15.73
+ADAM CVETICH 23           50Brst    NEWC  01/14  AVY      32.86
+ADAM CVETICH 23           25Fly     NEWC  04/14  INDY     11.50
+ADAM CVETICH 23           50Fly     NEWC  04/14  INDY     25.32
+ADAM CVETICH 23           100Fly    NEWC  04/14  INDY     54.99
+ADAM CVETICH 23           100IM     NEWC  12/13  SEWY   1:02.44
+ADAM CVETICH 23           200IM     NEWC  04/14  INDY   2:04.10
+ADAM CVETICH 23           50Free    NEWC  04/14  INDY     23.69
+ADAM CVETICH 23           100Free   NEWC  04/14  INDY     50.19
+ADAM CVETICH 23           200Free   NEWC  04/14  INDY   1:50.12
+ADAM CVETICH 23           500Free   NEWC  01/14  AVY    5:26.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DREW SAPP 24              100Back   NEWC  02/14  FRNK     56.97
+DREW SAPP 24              200Back   NEWC  03/14  EDIN   1:57.47
+DREW SAPP 24              100Brst   NEWC  01/14  GCY    1:07.55
+DREW SAPP 24              100IM     NEWC  02/14  FRNK     59.01
+DREW SAPP 24              400IM     NEWC  02/14  FRNK   4:20.38
+DREW SAPP 24              100Free   NEWC  01/14  GCY      51.28
+DREW SAPP 24              200Free   NEWC  02/14  FRNK   1:48.75
+DREW SAPP 24              500Free   NEWC  03/14  EDIN   4:49.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF SCHEILNGER 24        25Back    NEWC  03/14  EDIN     13.85
+JEFF SCHEILNGER 24        50Brst    NEWC  03/14  EDIN     32.23
+JEFF SCHEILNGER 24        25Fly     NEWC  03/14  EDIN     12.34
+JEFF SCHEILNGER 24        50Free    NEWC  03/14  EDIN     25.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARRON 27            25Back    NEWC  03/14  EDIN     13.52
+MARK BARRON 27            25Fly     NEWC  03/14  EDIN     12.12
+MARK BARRON 27            50Free    NEWC  03/14  EDIN     24.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 60               25Back    NEWC  01/14  GCY      25.95
+ED MOVIC 60               50Back    NEWC  02/14  FRNK     56.76
+ED MOVIC 60               100Brst   NEWC  01/14  GCY    1:49.34
+ED MOVIC 60               200Brst   NEWC  12/13  SEWY   3:56.50
+ED MOVIC 60               50Fly     NEWC  02/14  FRNK   1:02.15
+ED MOVIC 60               100IM     NEWC  02/14  FRNK   1:52.38
+ED MOVIC 60               200IM     NEWC  01/14  GCY    4:08.65
+ED MOVIC 60               25Free    NEWC  12/13  SEWY     19.68
+ED MOVIC 60               100Free   NEWC  01/14  GCY    1:26.91
+ED MOVIC 60               200Free   NEWC  12/13  SEWY   3:15.96
+ED MOVIC 60               500Free   NEWC  03/14  EDIN   8:39.00

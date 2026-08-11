@@ -1,0 +1,173 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JILL SZUMIGALA 35         50Back    JMST  11/10  ERIE     44.56
+JILL SZUMIGALA 35         100Back   JMST  11/10  ERIE   1:40.59
+JILL SZUMIGALA 35         25Free    JMST  11/10  ERIE     16.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY BATES 40            50Fly     JMST  01/11  GCY      42.24
+KELLY BATES 40            100Fly    JMST  01/11  GCY    1:38.36
+KELLY BATES 40            200Fly    JMST  02/11  FRKN   3:36.37
+KELLY BATES 40            100IM     JMST  01/11  GCY    1:32.12
+KELLY BATES 40            50Free    JMST  02/11  FRKN     34.57
+KELLY BATES 40            100Free   JMST  04/11  CLAR   1:18.64
+KELLY BATES 40            200Free   JMST  04/11  CLAR   2:52.51
+KELLY BATES 40            500Free   JMST  04/11  CLAR   7:46.87
+KELLY BATES 40            1000Free  JMST  04/11  CLAR  16:18.26
+KELLY BATES 40            25MFly    JMST  10/10  WARN     20.78 SCM
+KELLY BATES 40            50MFree   JMST  10/10  WARN     38.90 SCM
+KELLY BATES 40            100MFree  JMST  10/10  WARN   1:29.76 SCM
+KELLY BATES 40            500MFree  JMST  10/10  WARN   9:02.48 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREA CARR 43            50Back    JMST  11/10  ERIE     45.73
+ANDREA CARR 43            100Back   JMST  11/10  ERIE   1:41.31
+ANDREA CARR 43            25Brst    JMST  11/10  ERIE     21.87
+ANDREA CARR 43            200Brst   JMST  11/10  ERIE   3:46.31
+ANDREA CARR 43            25MBack   JMST  10/10  WARN     23.50 SCM
+ANDREA CARR 43            50MBrst   JMST  10/10  WARN     56.11 SCM
+ANDREA CARR 43            100MBrst  JMST  10/10  WARN   2:03.08 SCM
+ANDREA CARR 43            100MFree  JMST  10/10  WARN   1:32.10 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN WILLIAMS 50         25Back    JMST  04/11  CLAR     20.99
+KAREN WILLIAMS 50         25Brst    JMST  04/11  CLAR     19.71
+KAREN WILLIAMS 50         50Brst    JMST  02/11  FRKN     50.06
+KAREN WILLIAMS 50         100IM     JMST  01/11  GCY    1:39.39
+KAREN WILLIAMS 50         25Free    JMST  11/10  ERIE     14.88
+KAREN WILLIAMS 50         50Free    JMST  02/11  FRKN     34.32
+KAREN WILLIAMS 50         100Free   JMST  04/11  CLAR   1:17.59
+KAREN WILLIAMS 50         200Free   JMST  04/11  CLAR   3:02.55
+KAREN WILLIAMS 50         50MFree   JMST  10/10  WARN     38.86 SCM
+KAREN WILLIAMS 50         100MFree  JMST  10/10  WARN   1:31.69 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 84             25Back    JMST  02/11  FRKN     26.97
+JUDY YOUNG 84             50Back    JMST  11/10  ERIE     56.58
+JUDY YOUNG 84             100Back   JMST  11/10  ERIE   2:06.72
+JUDY YOUNG 84             200Back   JMST  02/11  FRKN   4:31.25
+JUDY YOUNG 84             25Free    JMST  11/10  ERIE     22.87
+JUDY YOUNG 84             50Free    JMST  02/11  FRKN     52.84
+JUDY YOUNG 84             100Free   JMST  02/11  FRKN   2:03.96
+JUDY YOUNG 84             200Free   JMST  11/10  ERIE   4:17.93
+JUDY YOUNG 84             25MBack   JMST  10/10  WARN     31.29 SCM
+JUDY YOUNG 84             200MBack  JMST  10/10  WARN   5:11.35 SCM
+JUDY YOUNG 84             50MFree   JMST  10/10  WARN   1:00.18 SCM
+JUDY YOUNG 84             100MFree  JMST  10/10  WARN   2:11.44 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MITCH SIMONS 41           50Back    JMST  09/10  BFY      35.94
+MITCH SIMONS 41           100Back   JMST  09/10  BFY    1:22.84
+MITCH SIMONS 41           200Brst   JMST  09/10  BFY    3:12.12
+MITCH SIMONS 41           50Fly     JMST  11/10  ERIE     32.91
+MITCH SIMONS 41           100Fly    JMST  11/10  ERIE   1:21.92
+MITCH SIMONS 41           100IM     JMST  11/10  ERIE   1:20.40
+MITCH SIMONS 41           400IM     JMST  09/10  BFY    6:10.16
+MITCH SIMONS 41           200Free   JMST  11/10  ERIE   2:25.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK SIEGEL 58            50Back    JMST  09/10  BFY      46.56
+RICK SIEGEL 58            100Back   JMST  09/10  BFY    1:46.43
+RICK SIEGEL 58            200Back   JMST  02/11  FRKN   3:53.03
+RICK SIEGEL 58            25Brst    JMST  01/11  GCY      19.41
+RICK SIEGEL 58            50Brst    JMST  04/11  CLAR     44.88
+RICK SIEGEL 58            100Brst   JMST  04/11  CLAR   1:40.19
+RICK SIEGEL 58            200Brst   JMST  04/11  CLAR   3:39.31
+RICK SIEGEL 58            50Fly     JMST  09/10  BFY      42.13
+RICK SIEGEL 58            100Fly    JMST  11/10  ERIE   1:45.46
+RICK SIEGEL 58            200Fly    JMST  02/11  FRKN   4:15.16
+RICK SIEGEL 58            100IM     JMST  11/10  ERIE   1:32.51
+RICK SIEGEL 58            200IM     JMST  04/11  CLAR   3:30.34
+RICK SIEGEL 58            400IM     JMST  09/10  BFY    7:31.03
+RICK SIEGEL 58            25Free    JMST  01/11  GCY      14.42
+RICK SIEGEL 58            100Free   JMST  02/11  FRKN   1:15.18
+RICK SIEGEL 58            200Free   JMST  04/11  CLAR   2:53.86
+RICK SIEGEL 58            500Free   JMST  04/11  CLAR   7:53.31
+RICK SIEGEL 58            1000Free  JMST  04/11  CLAR  16:20.50
+RICK SIEGEL 58            50MBrst   JMST  10/10  WARN     49.50 SCM
+RICK SIEGEL 58            100MBrst  JMST  10/10  WARN   1:50.35 SCM
+RICK SIEGEL 58            200MIM    JMST  10/10  WARN   3:39.63 SCM
+RICK SIEGEL 58            50MFree   JMST  10/10  WARN     36.60 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ARTHUR MUNSON 57          50MBrst   JMST  10/10  WARN     38.00 SCM
+ARTHUR MUNSON 57          500MFree  JMST  10/10  WARN   7:28.42 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID YOUNG 58            25Back    JMST  02/11  FRKN     17.33
+DAVID YOUNG 58            50Back    JMST  11/10  ERIE     36.25
+DAVID YOUNG 58            100Back   JMST  11/10  ERIE   1:23.92
+DAVID YOUNG 58            200Back   JMST  02/11  FRKN   3:01.59
+DAVID YOUNG 58            100IM     JMST  11/10  ERIE   1:30.72
+DAVID YOUNG 58            200IM     JMST  02/11  FRKN   3:24.16
+DAVID YOUNG 58            100Free   JMST  02/11  FRKN   1:19.26
+DAVID YOUNG 58            200Free   JMST  11/10  ERIE   3:06.79
+DAVID YOUNG 58            25MBack   JMST  10/10  WARN     19.57 SCM
+DAVID YOUNG 58            50MFree   JMST  10/10  WARN     33.81 SCM
+DAVID YOUNG 58            100MFree  JMST  10/10  WARN   1:32.08 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALAN SILLIKER 60          25Back    JMST  04/11  CLAR     19.30
+ALAN SILLIKER 60          50Back    JMST  11/10  ERIE     43.97
+ALAN SILLIKER 60          100Back   JMST  11/10  ERIE   1:34.83
+ALAN SILLIKER 60          50Brst    JMST  02/11  FRKN     46.28
+ALAN SILLIKER 60          200Brst   JMST  01/11  GCY    3:41.70
+ALAN SILLIKER 60          50Fly     JMST  11/10  ERIE     41.87
+ALAN SILLIKER 60          100Fly    JMST  01/11  GCY    1:40.41
+ALAN SILLIKER 60          200Fly    JMST  04/11  CLAR   3:51.23
+ALAN SILLIKER 60          100IM     JMST  11/10  ERIE   1:30.29
+ALAN SILLIKER 60          200IM     JMST  04/11  CLAR   3:18.34
+ALAN SILLIKER 60          400IM     JMST  01/11  GCY    7:34.25
+ALAN SILLIKER 60          50Free    JMST  04/11  CLAR     34.12
+ALAN SILLIKER 60          100Free   JMST  04/11  CLAR   1:15.55
+ALAN SILLIKER 60          200Free   JMST  01/11  GCY    3:04.93
+ALAN SILLIKER 60          500Free   JMST  04/11  CLAR   7:48.33
+ALAN SILLIKER 60          1650Free  JMST  03/11  MAIL  34:51.12
+ALAN SILLIKER 60          200MBack  JMST  10/10  WARN   4:00.88 SCM
+ALAN SILLIKER 60          100MBrst  JMST  10/10  WARN   1:53.31 SCM
+ALAN SILLIKER 60          200MIM    JMST  10/10  WARN   3:38.03 SCM
+ALAN SILLIKER 60          100MFree  JMST  10/10  WARN   1:28.04 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 62               25Back    JMST  04/11  CLAR     16.47
+TOM MANN 62               50Back    JMST  09/10  BFY      38.78
+TOM MANN 62               100Back   JMST  11/10  ERIE   1:27.13
+TOM MANN 62               25Brst    JMST  09/10  BFY      14.78
+TOM MANN 62               50Brst    JMST  02/11  FRKN     38.79
+TOM MANN 62               200Brst   JMST  11/10  ERIE   3:17.07
+TOM MANN 62               25Fly     JMST  02/11  FRKN     14.62
+TOM MANN 62               100IM     JMST  01/11  GCY    1:27.17
+TOM MANN 62               400IM     JMST  04/11  CLAR   6:43.48
+TOM MANN 62               25Free    JMST  01/11  GCY      12.87
+TOM MANN 62               500Free   JMST  02/11  FRKN   8:06.65
+TOM MANN 62               1000Free  JMST  04/11  CLAR  15:43.20
+TOM MANN 62               25MBack   JMST  10/10  WARN     19.18 SCM
+TOM MANN 62               200MBack  JMST  10/10  WARN   3:45.42 SCM
+TOM MANN 62               25MFly    JMST  10/10  WARN     16.41 SCM
+TOM MANN 62               500MFree  JMST  10/10  WARN   8:45.00 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL RADACK 73            25Back    JMST  04/11  CLAR     17.65
+BILL RADACK 73            50Back    JMST  01/11  GCY      38.67
+BILL RADACK 73            100Back   JMST  11/10  ERIE   1:31.12
+BILL RADACK 73            25Brst    JMST  04/11  CLAR     18.95
+BILL RADACK 73            50Brst    JMST  04/11  CLAR     45.02
+BILL RADACK 73            25Fly     JMST  04/11  CLAR     16.87
+BILL RADACK 73            25Free    JMST  01/11  GCY      14.56
+BILL RADACK 73            50Free    JMST  04/11  CLAR     32.31
+BILL RADACK 73            25MBack   JMST  10/10  WARN     19.28 SCM
+BILL RADACK 73            50MBrst   JMST  10/10  WARN     52.50 SCM
+BILL RADACK 73            25MFly    JMST  10/10  WARN     18.28 SCM
+BILL RADACK 73            50MFree   JMST  10/10  WARN     36.81 SCM

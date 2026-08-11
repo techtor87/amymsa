@@ -1,0 +1,294 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAYLOR SNYDER 24          200IM     OCY   11/17  EDIN   2:43.60
+TAYLOR SNYDER 24          50Free    OCY   11/17  EDIN     27.13
+TAYLOR SNYDER 24          500Free   OCY   11/17  EDIN   6:33.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JESSICA YOUNG 29          50Back    OCY   12/17  SEWY     44.13
+JESSICA YOUNG 29          25Brst    OCY   01/18  FRNK     18.50
+JESSICA YOUNG 29          50Brst    OCY   03/18  OILC     41.79
+JESSICA YOUNG 29          100Brst   OCY   04/18  SPIR   1:32.51
+JESSICA YOUNG 29          200Brst   OCY   10/17  CLFD   3:14.12
+JESSICA YOUNG 29          25Fly     OCY   01/18  GROV     17.11
+JESSICA YOUNG 29          100IM     OCY   04/18  SPIR   1:23.86
+JESSICA YOUNG 29          200IM     OCY   03/18  OILC   3:06.35
+JESSICA YOUNG 29          400IM     OCY   01/18  FRNK   6:44.58
+JESSICA YOUNG 29          25Free    OCY   10/17  CLFD     15.21
+JESSICA YOUNG 29          100Free   OCY   01/18  GROV   1:17.46
+JESSICA YOUNG 29          200Free   OCY   10/17  AVY    2:52.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALETA MIZNER 25           100Back   OCY   01/18  FRNK   1:27.98
+ALETA MIZNER 25           200Back   OCY   11/17  EDIN   3:06.55
+ALETA MIZNER 25           100Brst   OCY   01/18  GROV   1:37.91
+ALETA MIZNER 25           25Fly     OCY   11/17  EDIN     16.51
+ALETA MIZNER 25           50Fly     OCY   01/18  FRNK     37.11
+ALETA MIZNER 25           100IM     OCY   04/18  SPIR   1:25.35
+ALETA MIZNER 25           200IM     OCY   11/17  EDIN   3:04.35
+ALETA MIZNER 25           100Free   OCY   11/17  EDIN   1:13.12
+ALETA MIZNER 25           200Free   OCY   01/18  FRNK   2:43.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMILY REISER 30           25Back    OCY   01/18  GROV     18.84
+EMILY REISER 30           25Fly     OCY   09/17  BFY      16.50
+EMILY REISER 30           50Fly     OCY   04/18  SPIR     37.61
+EMILY REISER 30           100Fly    OCY   04/18  SPIR   1:28.93
+EMILY REISER 30           100IM     OCY   04/18  SPIR   1:23.54
+EMILY REISER 30           200IM     OCY   04/18  SPIR   3:08.69
+EMILY REISER 30           25Free    OCY   10/17  AVY      15.19
+EMILY REISER 30           50Free    OCY   04/18  SPIR     32.82
+EMILY REISER 30           100Free   OCY   09/17  BFY    1:15.91
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIA BECKER 32           25Back    OCY   09/17  BFY      22.43
+JULIA BECKER 32           25Brst    OCY   01/18  FRNK     21.31
+JULIA BECKER 32           25Free    OCY   01/18  FRNK     16.60
+JULIA BECKER 32           50Free    OCY   09/17  BFY      40.50
+JULIA BECKER 32           100Free   OCY   09/17  BFY    1:36.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNA SUTLEY 32           25Back    OCY   03/18  OILC     17.03
+JENNA SUTLEY 32           50Back    OCY   01/18  FRNK     35.01
+JENNA SUTLEY 32           100Back   OCY   12/17  SEWY   1:17.16
+JENNA SUTLEY 32           25Brst    OCY   01/18  FRNK     17.09
+JENNA SUTLEY 32           50Brst    OCY   03/18  OILC     37.80
+JENNA SUTLEY 32           100Brst   OCY   03/18  OILC   1:23.27
+JENNA SUTLEY 32           200Brst   OCY   12/17  SEWY   3:05.67
+JENNA SUTLEY 32           25Fly     OCY   03/18  OILC     14.74
+JENNA SUTLEY 32           50Fly     OCY   01/18  FRNK     33.92
+JENNA SUTLEY 32           100IM     OCY   01/18  FRNK   1:15.94
+JENNA SUTLEY 32           100Free   OCY   11/17  EDIN   1:07.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MONICA CHATHUM 32         25Back    OCY   01/18  GROV     16.77
+MONICA CHATHUM 32         25Fly     OCY   11/17  EDIN     15.58
+MONICA CHATHUM 32         100IM     OCY   04/18  SPIR   1:24.46
+MONICA CHATHUM 32         25Free    OCY   04/18  SPIR     14.41
+MONICA CHATHUM 32         50Free    OCY   04/18  SPIR     31.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNIFER KISSELL-DUDEK 37 25Back    OCY   11/17  GRBG     15.66
+JENNIFER KISSELL-DUDEK 37 50Back    OCY   10/17  CLFD     33.66
+JENNIFER KISSELL-DUDEK 37 100Back   OCY   12/17  SEWY   1:12.90
+JENNIFER KISSELL-DUDEK 37 200Back   OCY   11/17  EDIN   2:35.01
+JENNIFER KISSELL-DUDEK 37 25Brst    OCY   04/18  SPIR     15.49
+JENNIFER KISSELL-DUDEK 37 50Brst    OCY   04/18  SPIR     33.62
+JENNIFER KISSELL-DUDEK 37 100Brst   OCY   04/18  SPIR   1:14.46
+JENNIFER KISSELL-DUDEK 37 200Brst   OCY   12/17  SEWY   2:49.67
+JENNIFER KISSELL-DUDEK 37 25Fly     OCY   09/17  BFY      12.91
+JENNIFER KISSELL-DUDEK 37 50Fly     OCY   04/18  SPIR     29.37
+JENNIFER KISSELL-DUDEK 37 100Fly    OCY   10/17  AVY    1:11.70
+JENNIFER KISSELL-DUDEK 37 200Fly    OCY   09/17  BFY    2:54.57
+JENNIFER KISSELL-DUDEK 37 100IM     OCY   04/18  SPIR   1:07.63
+JENNIFER KISSELL-DUDEK 37 200IM     OCY   11/17  GRBG   2:34.57
+JENNIFER KISSELL-DUDEK 37 400IM     OCY   10/17  CLFD   5:33.31
+JENNIFER KISSELL-DUDEK 37 25Free    OCY   10/17  CLFD     12.53
+JENNIFER KISSELL-DUDEK 37 50Free    OCY   09/17  BFY      27.31
+JENNIFER KISSELL-DUDEK 37 100Free   OCY   04/18  SPIR     58.16
+JENNIFER KISSELL-DUDEK 37 200Free   OCY   12/17  SEWY   2:14.11
+JENNIFER KISSELL-DUDEK 37 500Free   OCY   11/17  EDIN   6:09.67
+JENNIFER KISSELL-DUDEK 37 1650Free  OCY   03/18  MAIL  20:56.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GLYNNIS FLORES 36         25Back    OCY   04/18  SPIR     18.02
+GLYNNIS FLORES 36         200Back   OCY   03/18  OILC   3:10.95
+GLYNNIS FLORES 36         25Fly     OCY   04/18  SPIR     16.53
+GLYNNIS FLORES 36         50Fly     OCY   04/18  SPIR     37.56
+GLYNNIS FLORES 36         100IM     OCY   04/18  SPIR   1:22.81
+GLYNNIS FLORES 36         200IM     OCY   04/18  SPIR   3:01.75
+GLYNNIS FLORES 36         400IM     OCY   04/18  SPIR   6:49.17
+GLYNNIS FLORES 36         25Free    OCY   04/18  SPIR     15.21
+GLYNNIS FLORES 36         50Free    OCY   01/18  DUQU     34.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TRISH LOCKHART 44         25Back    OCY   01/18  DUQU     19.74
+TRISH LOCKHART 44         50Back    OCY   10/17  AVY      45.90
+TRISH LOCKHART 44         25Brst    OCY   10/17  AVY      23.06
+TRISH LOCKHART 44         25Fly     OCY   01/18  GROV     19.42
+TRISH LOCKHART 44         50Fly     OCY   04/18  SPIR     44.70
+TRISH LOCKHART 44         100IM     OCY   02/18  CRAN   1:29.74
+TRISH LOCKHART 44         200IM     OCY   01/18  DUQU   3:27.40
+TRISH LOCKHART 44         25Free    OCY   01/18  FRNK     15.80
+TRISH LOCKHART 44         50Free    OCY   04/18  SPIR     36.97
+TRISH LOCKHART 44         100Free   OCY   01/18  DUQU   1:20.93
+TRISH LOCKHART 44         200Free   OCY   02/18  CRAN   3:01.74
+TRISH LOCKHART 44         500Free   OCY   04/18  SPIR   8:00.63
+TRISH LOCKHART 44         1000Free  OCY   04/18  SPIR  16:32.01
+TRISH LOCKHART 44         1650Free  OCY   03/18  MAIL  35:52.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEPHANIE SWOPE 42        25Back    OCY   01/18  GROV     19.26
+STEPHANIE SWOPE 42        50Back    OCY   02/18  CRAN     42.60
+STEPHANIE SWOPE 42        200Back   OCY   03/18  OILC   3:34.69
+STEPHANIE SWOPE 42        25Brst    OCY   02/18  CRAN     20.51
+STEPHANIE SWOPE 42        50Brst    OCY   11/17  GRBG     49.71
+STEPHANIE SWOPE 42        100Brst   OCY   01/18  DUQU   1:45.96
+STEPHANIE SWOPE 42        200Brst   OCY   01/18  FRNK   3:46.82
+STEPHANIE SWOPE 42        25Fly     OCY   11/17  GRBG     19.50
+STEPHANIE SWOPE 42        50Fly     OCY   02/18  CRAN     43.40
+STEPHANIE SWOPE 42        100IM     OCY   02/18  CRAN   1:33.97
+STEPHANIE SWOPE 42        200IM     OCY   01/18  DUQU   3:36.16
+STEPHANIE SWOPE 42        25Free    OCY   10/17  CLFD     16.02
+STEPHANIE SWOPE 42        50Free    OCY   01/18  GROV     38.84
+STEPHANIE SWOPE 42        100Free   OCY   11/17  GRBG   1:29.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WENDY MOONEY 44           25Fly     OCY   11/17  EDIN     16.06
+WENDY MOONEY 44           50Fly     OCY   01/18  FRNK     36.93
+WENDY MOONEY 44           100IM     OCY   01/18  FRNK   1:22.31
+WENDY MOONEY 44           200IM     OCY   01/18  GROV   3:09.06
+WENDY MOONEY 44           50Free    OCY   01/18  GROV     33.01
+WENDY MOONEY 44           200Free   OCY   01/18  FRNK   2:39.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMIE WENCIL 49          25Back    OCY   01/18  GROV     19.27
+TAMMIE WENCIL 49          50Back    OCY   01/18  FRNK     45.68
+TAMMIE WENCIL 49          25Brst    OCY   01/18  FRNK     21.83
+TAMMIE WENCIL 49          50Brst    OCY   01/18  GROV     51.65
+TAMMIE WENCIL 49          25Fly     OCY   01/18  GROV     20.61
+TAMMIE WENCIL 49          100IM     OCY   01/18  FRNK   1:47.21
+TAMMIE WENCIL 49          25Free    OCY   01/18  FRNK     15.20
+TAMMIE WENCIL 49          50Free    OCY   11/17  EDIN     36.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARISSA MCFARLAND 48      25Back    OCY   03/18  OILC     27.05
+MARISSA MCFARLAND 48      50Back    OCY   10/17  AVY      59.95
+MARISSA MCFARLAND 48      100Back   OCY   10/17  CLFD   2:17.43
+MARISSA MCFARLAND 48      200Back   OCY   11/17  GRBG   4:28.93
+MARISSA MCFARLAND 48      25Brst    OCY   10/17  CLFD     25.97
+MARISSA MCFARLAND 48      50Brst    OCY   03/18  OILC     58.77
+MARISSA MCFARLAND 48      100Brst   OCY   04/18  SPIR   2:16.26
+MARISSA MCFARLAND 48      200Brst   OCY   12/17  SEWY   5:15.13
+MARISSA MCFARLAND 48      25Fly     OCY   04/18  SPIR     26.68
+MARISSA MCFARLAND 48      50Fly     OCY   12/17  SEWY   1:08.63
+MARISSA MCFARLAND 48      100Fly    OCY   12/17  SEWY   3:03.82
+MARISSA MCFARLAND 48      200Fly    OCY   01/18  GROV   7:57.91
+MARISSA MCFARLAND 48      100IM     OCY   01/18  FRNK   2:23.20
+MARISSA MCFARLAND 48      200IM     OCY   01/18  GROV   5:04.16
+MARISSA MCFARLAND 48      400IM     OCY   01/18  FRNK  12:53.27
+MARISSA MCFARLAND 48      25Free    OCY   10/17  CLFD     19.22
+MARISSA MCFARLAND 48      50Free    OCY   11/17  EDIN     46.29
+MARISSA MCFARLAND 48      100Free   OCY   11/17  GRBG   2:04.35
+MARISSA MCFARLAND 48      200Free   OCY   12/17  SEWY   4:49.91
+MARISSA MCFARLAND 48      500Free   OCY   11/17  EDIN  13:23.72
+MARISSA MCFARLAND 48      1000Free  OCY   04/18  SPIR  26:21.62
+MARISSA MCFARLAND 48      1650Free  OCY   03/18  MAIL  49:29.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTINE MERCHBAKER 47   25Back    OCY   03/18  OILC     15.08
+CHRISTINE MERCHBAKER 47   50Back    OCY   04/18  SPIR     33.40
+CHRISTINE MERCHBAKER 47   100Back   OCY   04/18  SPIR   1:13.01
+CHRISTINE MERCHBAKER 47   200Back   OCY   04/18  SPIR   2:39.06
+CHRISTINE MERCHBAKER 47   25Brst    OCY   10/17  AVY      18.82
+CHRISTINE MERCHBAKER 47   50Brst    OCY   04/18  SPIR     38.55
+CHRISTINE MERCHBAKER 47   100Brst   OCY   04/18  SPIR   1:21.78
+CHRISTINE MERCHBAKER 47   200Brst   OCY   04/18  SPIR   3:05.75
+CHRISTINE MERCHBAKER 47   25Fly     OCY   09/17  BFY      16.16
+CHRISTINE MERCHBAKER 47   50Fly     OCY   01/18  FRNK     38.95
+CHRISTINE MERCHBAKER 47   100Fly    OCY   01/18  FRNK   1:29.60
+CHRISTINE MERCHBAKER 47   200Fly    OCY   11/17  GRBG   3:18.63
+CHRISTINE MERCHBAKER 47   100IM     OCY   01/18  FRNK   1:20.86
+CHRISTINE MERCHBAKER 47   200IM     OCY   11/17  EDIN   2:58.24
+CHRISTINE MERCHBAKER 47   400IM     OCY   01/18  FRNK   6:25.83
+CHRISTINE MERCHBAKER 47   25Free    OCY   10/17  AVY      15.08
+CHRISTINE MERCHBAKER 47   50Free    OCY   01/18  GROV     32.39
+CHRISTINE MERCHBAKER 47   100Free   OCY   01/18  GROV   1:13.04
+CHRISTINE MERCHBAKER 47   500Free   OCY   11/17  GRBG   7:37.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEANNA KISSELL 71         25Back    OCY   04/18  SPIR     32.54
+DEANNA KISSELL 71         50Back    OCY   04/18  SPIR   1:13.58
+DEANNA KISSELL 71         100Back   OCY   10/17  AVY    2:42.93
+DEANNA KISSELL 71         200Back   OCY   11/17  EDIN   5:55.07
+DEANNA KISSELL 71         25Brst    OCY   01/18  FRNK     42.00
+DEANNA KISSELL 71         50Brst    OCY   04/18  SPIR   1:43.24
+DEANNA KISSELL 71         100Brst   OCY   11/17  EDIN   3:45.62
+DEANNA KISSELL 71         200Brst   OCY   04/18  SPIR   7:57.52
+DEANNA KISSELL 71         25Fly     OCY   09/17  BFY    1:04.63
+DEANNA KISSELL 71         25Free    OCY   01/18  FRNK     38.12
+DEANNA KISSELL 71         50Free    OCY   09/17  BFY    1:58.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TYLER LOCKHART 23         25Back    OCY   01/18  DUQU     12.76
+TYLER LOCKHART 23         50Back    OCY   01/18  FRNK     26.51
+TYLER LOCKHART 23         100Back   OCY   04/18  SPIR     58.89
+TYLER LOCKHART 23         200Back   OCY   01/18  DUQU   2:19.89
+TYLER LOCKHART 23         100Brst   OCY   01/18  GROV   1:17.88
+TYLER LOCKHART 23         25Fly     OCY   01/18  DUQU     11.57
+TYLER LOCKHART 23         50Fly     OCY   10/17  AVY      25.73
+TYLER LOCKHART 23         100IM     OCY   04/18  SPIR   1:00.58
+TYLER LOCKHART 23         200IM     OCY   04/18  SPIR   2:26.70
+TYLER LOCKHART 23         50Free    OCY   11/17  EDIN     23.92
+TYLER LOCKHART 23         100Free   OCY   01/18  DUQU     52.94
+TYLER LOCKHART 23         200Free   OCY   04/18  SPIR   2:11.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SETH COME 26              25Back    OCY   03/18  OILC     14.01
+SETH COME 26              50Back    OCY   04/18  SPIR     29.58
+SETH COME 26              100Back   OCY   10/17  AVY    1:05.81
+SETH COME 26              100IM     OCY   10/17  AVY    1:05.94
+SETH COME 26              200IM     OCY   04/18  SPIR   2:31.31
+SETH COME 26              400IM     OCY   01/18  FRNK   5:47.09
+SETH COME 26              50Free    OCY   04/18  SPIR     25.79
+SETH COME 26              100Free   OCY   04/18  SPIR     57.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMES PATTISON 26         25Fly     OCY   04/18  SPIR     12.63
+JAMES PATTISON 26         50Fly     OCY   04/18  SPIR     29.63
+JAMES PATTISON 26         100IM     OCY   01/18  FRNK   1:12.11
+JAMES PATTISON 26         200IM     OCY   03/18  OILC   2:48.32
+JAMES PATTISON 26         25Free    OCY   04/18  SPIR     11.29
+JAMES PATTISON 26         50Free    OCY   04/18  SPIR     26.03
+JAMES PATTISON 26         100Free   OCY   11/17  EDIN   1:00.57
+JAMES PATTISON 26         200Free   OCY   01/18  FRNK   2:26.67
+JAMES PATTISON 26         500Free   OCY   11/17  EDIN   7:02.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM CHATHUM 38            25Back    OCY   01/18  GROV     17.30
+TOM CHATHUM 38            25Brst    OCY   01/18  FRNK     15.40
+TOM CHATHUM 38            50Brst    OCY   01/18  GROV     34.66
+TOM CHATHUM 38            100Brst   OCY   04/18  SPIR   1:19.90
+TOM CHATHUM 38            25Fly     OCY   03/18  OILC     13.68
+TOM CHATHUM 38            50Fly     OCY   01/18  FRNK     33.70
+TOM CHATHUM 38            100IM     OCY   04/18  SPIR   1:14.50
+TOM CHATHUM 38            25Free    OCY   01/18  FRNK     12.57
+TOM CHATHUM 38            50Free    OCY   03/18  OILC     29.12
+TOM CHATHUM 38            100Free   OCY   01/18  GROV   1:07.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TONY SAKOLOUSKY 54        25Back    OCY   03/18  OILC     24.34
+TONY SAKOLOUSKY 54        50Back    OCY   01/18  FRNK     56.28
+TONY SAKOLOUSKY 54        25Free    OCY   04/18  SPIR     19.70
+TONY SAKOLOUSKY 54        50Free    OCY   01/18  GROV     43.82
+TONY SAKOLOUSKY 54        100Free   OCY   04/18  SPIR   1:40.73
+TONY SAKOLOUSKY 54        200Free   OCY   02/18  CRAN   3:54.92
+TONY SAKOLOUSKY 54        500Free   OCY   04/18  SPIR   9:56.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB CONLAN 74             25Back    OCY   03/18  OILC     26.56
+BOB CONLAN 74             50Back    OCY   01/18  FRNK   1:02.13
+BOB CONLAN 74             25Free    OCY   01/18  FRNK     24.53
+BOB CONLAN 74             50Free    OCY   03/18  OILC     58.67

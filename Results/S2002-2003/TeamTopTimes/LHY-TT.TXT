@@ -1,0 +1,33 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED HALTENHOFF 41          50Brst    LHY   10/02  BUTL   1:30.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 51          100Back   LHY   04/03  CLAR   1:06.52
+STEVE MUTHLER 51          200Back   LHY   04/03  CLAR   2:25.84
+STEVE MUTHLER 51          25Brst    LHY   04/03  CLAR     14.29
+STEVE MUTHLER 51          50Brst    LHY   12/02  GCAC     35.06
+STEVE MUTHLER 51          100Brst   LHY   10/02  CUMB   1:20.29
+STEVE MUTHLER 51          25Fly     LHY   04/03  CLAR     11.96
+STEVE MUTHLER 51          200Fly    LHY   04/03  CLAR   2:49.11
+STEVE MUTHLER 51          100IM     LHY   04/03  CLAR   1:04.00
+STEVE MUTHLER 51          200IM     LHY   10/02  CUMB   2:37.75
+STEVE MUTHLER 51          25Free    LHY   04/03  CLAR     11.52
+STEVE MUTHLER 51          50Free    LHY   12/02  GCAC     25.81
+STEVE MUTHLER 51          100Free   LHY   12/02  GCAC     58.11
+STEVE MUTHLER 51          500Free   LHY   10/02  CUMB   6:36.63
+STEVE MUTHLER 51          1650Free  LHY   03/03  MAIL  24:03.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+OLIVER GOODMAN 74         25Brst    LHY   11/02  GRBG     20.92
+OLIVER GOODMAN 74         50Brst    LHY   12/02  GCAC     46.85
+OLIVER GOODMAN 74         100Brst   LHY   04/03  CLAR   1:55.22
+OLIVER GOODMAN 74         200Brst   LHY   04/03  CLAR   4:38.65
+OLIVER GOODMAN 74         25Free    LHY   04/03  CLAR     18.40
+OLIVER GOODMAN 74         50Free    LHY   12/02  GCAC     41.42
+OLIVER GOODMAN 74         100Free   LHY   12/02  GCAC   1:39.61
+OLIVER GOODMAN 74         200Free   LHY   11/02  GRBG   4:04.30
+OLIVER GOODMAN 74         500Free   LHY   04/03  CLAR  10:05.08

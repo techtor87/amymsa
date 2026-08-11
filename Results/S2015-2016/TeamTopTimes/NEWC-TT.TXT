@@ -1,0 +1,65 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECCA GELLNER 37          25Back    NEWC  03/16  FRNK     17.74
+BECCA GELLNER 37          50Brst    NEWC  09/15  BFY      42.03
+BECCA GELLNER 37          100Brst   NEWC  09/15  BFY    1:34.43
+BECCA GELLNER 37          25Fly     NEWC  09/15  BFY      16.29
+BECCA GELLNER 37          200Fly    NEWC  09/15  BFY    3:33.46
+BECCA GELLNER 37          200IM     NEWC  11/15  CLFD   2:50.70
+BECCA GELLNER 37          50Free    NEWC  11/15  CLFD     31.31
+BECCA GELLNER 37          100Free   NEWC  03/16  FRNK   1:06.51
+BECCA GELLNER 37          500Free   NEWC  11/15  CLFD   6:31.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MONIQUE WESTREICH 42      25Brst    NEWC  02/16  CRAN     21.32
+MONIQUE WESTREICH 42      50Brst    NEWC  09/15  BFY      44.50
+MONIQUE WESTREICH 42      100Brst   NEWC  09/15  BFY    1:39.93
+MONIQUE WESTREICH 42      25Free    NEWC  02/16  CRAN     16.43
+MONIQUE WESTREICH 42      50Free    NEWC  09/15  BFY      37.52
+MONIQUE WESTREICH 42      100Free   NEWC  09/15  BFY    1:21.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATTY COLOMBO 53          25Back    NEWC  01/16  DUQN     21.60
+PATTY COLOMBO 53          50Back    NEWC  02/16  CRAN     46.01
+PATTY COLOMBO 53          100Back   NEWC  12/15  SEWY   1:56.90
+PATTY COLOMBO 53          200Back   NEWC  01/16  GROV   3:46.64
+PATTY COLOMBO 53          25Brst    NEWC  10/15  GRBG     22.94
+PATTY COLOMBO 53          50Brst    NEWC  01/16  DUQN     51.29
+PATTY COLOMBO 53          100Brst   NEWC  11/15  GRBG   1:55.22
+PATTY COLOMBO 53          200Brst   NEWC  12/15  SEWY   3:55.96
+PATTY COLOMBO 53          25Fly     NEWC  09/15  BFY      22.05
+PATTY COLOMBO 53          50Fly     NEWC  10/15  GRBG     52.93
+PATTY COLOMBO 53          100Fly    NEWC  02/16  FRNK   1:57.66
+PATTY COLOMBO 53          200Fly    NEWC  03/16  FRNK   4:09.13
+PATTY COLOMBO 53          100IM     NEWC  10/15  INDY   1:39.45
+PATTY COLOMBO 53          200IM     NEWC  01/16  GROV   3:48.26
+PATTY COLOMBO 53          400IM     NEWC  04/16  SPIR   7:23.84
+PATTY COLOMBO 53          25Free    NEWC  10/15  GRBG     16.25
+PATTY COLOMBO 53          50Free    NEWC  04/16  SPIR     37.23
+PATTY COLOMBO 53          100Free   NEWC  04/16  SPIR   1:22.80
+PATTY COLOMBO 53          200Free   NEWC  12/15  SEWY   2:56.28
+PATTY COLOMBO 53          500Free   NEWC  04/16  SPIR   7:52.05
+PATTY COLOMBO 53          1000Free  NEWC  04/16  SPIR  15:52.22
+PATTY COLOMBO 53          1650Free  NEWC  03/16  03/16 28:46.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK MCLAUGHLIN 56       25Free    NEWC  02/16  CRAN     15.12
+FRANK MCLAUGHLIN 56       50Free    NEWC  03/16  FRNK     36.07
+FRANK MCLAUGHLIN 56       100Free   NEWC  03/16  FRNK   1:28.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 62               50Back    NEWC  04/16  SPIR     56.60
+ED MOVIC 62               50Brst    NEWC  04/16  SPIR     51.34
+ED MOVIC 62               200Brst   NEWC  02/16  FRNK   4:06.46
+ED MOVIC 62               100IM     NEWC  02/16  FRNK   2:02.76
+ED MOVIC 62               200IM     NEWC  01/16  GROV   4:24.61
+ED MOVIC 62               50Free    NEWC  04/16  SPIR     40.20
+ED MOVIC 62               100Free   NEWC  03/16  FRNK   1:29.05
+ED MOVIC 62               200Free   NEWC  02/16  FRNK   3:15.93
+ED MOVIC 62               500Free   NEWC  04/16  SPIR   8:45.40
+ED MOVIC 62               1650Free  NEWC  03/16  03/16 31:57.23

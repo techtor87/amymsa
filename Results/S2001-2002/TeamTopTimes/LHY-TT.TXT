@@ -1,0 +1,119 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN SHORTLEDGE 23         25Back    LHY   03/02  HLBG     14.47
+BEN SHORTLEDGE 23         50Back    LHY   04/02  CLAR     30.06
+BEN SHORTLEDGE 23         25Brst    LHY   04/02  CLAR     13.50
+BEN SHORTLEDGE 23         50Brst    LHY   04/02  CLAR     32.22
+BEN SHORTLEDGE 23         25Fly     LHY   03/02  HLBG     12.71
+BEN SHORTLEDGE 23         50Fly     LHY   10/01  CUMB     37.09
+BEN SHORTLEDGE 23         25Free    LHY   04/02  CLAR     11.23
+BEN SHORTLEDGE 23         50Free    LHY   03/02  HLBG     24.14
+BEN SHORTLEDGE 23         1650Free  LHY   03/02  MAIL  25:41.71
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF COLE 24              25Back    LHY   04/02  CLAR     13.27
+JEFF COLE 24              50Back    LHY   04/02  CLAR     27.81
+JEFF COLE 24              100Back   LHY   04/02  CLAR     59.36
+JEFF COLE 24              25Fly     LHY   04/02  CLAR     11.76
+JEFF COLE 24              100IM     LHY   04/02  CLAR   1:00.85
+JEFF COLE 24              400IM     LHY   02/02  JMST   6:36.25
+JEFF COLE 24              50Free    LHY   04/02  CLAR     23.67
+JEFF COLE 24              100Free   LHY   01/02  AVY      53.03
+JEFF COLE 24              200Free   LHY   02/02  JMST   2:33.81
+JEFF COLE 24              1650Free  LHY   03/02  MAIL  20:52.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT VANEMON 23           50Back    LHY   04/02  CLAR     36.91
+MATT VANEMON 23           25Fly     LHY   04/02  CLAR     13.37
+MATT VANEMON 23           50Fly     LHY   02/02  ALDC     28.90
+MATT VANEMON 23           100IM     LHY   02/02  ALDC   1:06.65
+MATT VANEMON 23           200IM     LHY   03/02  HLBG   2:38.19
+MATT VANEMON 23           25Free    LHY   04/02  CLAR     12.87
+MATT VANEMON 23           50Free    LHY   03/02  HLBG     27.06
+MATT VANEMON 23           1650Free  LHY   03/02  MAIL  20:52.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE ALLEGRETTO 22        25Brst    LHY   02/02  ALDC     15.46
+MIKE ALLEGRETTO 22        50Brst    LHY   03/02  HLBG     34.24
+MIKE ALLEGRETTO 22        100Brst   LHY   04/02  CLAR   1:15.43
+MIKE ALLEGRETTO 22        200Brst   LHY   04/02  CLAR   2:44.12
+MIKE ALLEGRETTO 22        25Fly     LHY   04/02  CLAR     13.81
+MIKE ALLEGRETTO 22        100IM     LHY   02/02  ALDC   1:09.99
+MIKE ALLEGRETTO 22        200IM     LHY   04/02  CLAR   2:38.60
+MIKE ALLEGRETTO 22        1650Free  LHY   03/02  MAIL  21:07.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED HALTENHOFF 40          25Back    LHY   11/01  GRBG     16.77
+ED HALTENHOFF 40          25Fly     LHY   04/02  CLAR     12.16
+ED HALTENHOFF 40          50Fly     LHY   04/02  CLAR     27.20
+ED HALTENHOFF 40          100Fly    LHY   04/02  CLAR   1:00.68
+ED HALTENHOFF 40          100IM     LHY   04/02  CLAR   1:03.20
+ED HALTENHOFF 40          200IM     LHY   04/02  CLAR   2:17.79
+ED HALTENHOFF 40          25Free    LHY   12/01  GROV     11.37
+ED HALTENHOFF 40          50Free    LHY   01/02  AVY      25.59
+ED HALTENHOFF 40          100Free   LHY   04/02  CLAR     53.66
+ED HALTENHOFF 40          200Free   LHY   04/02  CLAR   1:59.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BART GARLICK 40           25Back    LHY   04/02  CLAR     18.66
+BART GARLICK 40           25Brst    LHY   04/02  CLAR     14.84
+BART GARLICK 40           50Brst    LHY   01/02  AVY      33.30
+BART GARLICK 40           100Brst   LHY   01/02  AVY    1:14.03
+BART GARLICK 40           25Fly     LHY   04/02  CLAR     12.54
+BART GARLICK 40           50Fly     LHY   10/01  CUMB     28.06
+BART GARLICK 40           200IM     LHY   01/02  AVY    2:44.64
+BART GARLICK 40           25Free    LHY   04/02  CLAR     11.87
+BART GARLICK 40           50Free    LHY   04/02  CLAR     27.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE FARREN 47            25Back    LHY   01/02  AVY      16.41
+MIKE FARREN 47            50Back    LHY   02/02  ALDC     36.68
+MIKE FARREN 47            25Fly     LHY   01/02  AVY      15.28
+MIKE FARREN 47            50Fly     LHY   02/02  ALDC     34.34
+MIKE FARREN 47            100IM     LHY   02/02  ALDC   1:15.44
+MIKE FARREN 47            200IM     LHY   01/02  AVY    2:53.65
+MIKE FARREN 47            25Free    LHY   02/02  ALDC     13.25
+MIKE FARREN 47            50Free    LHY   01/02  AVY      29.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 50          25Back    LHY   01/02  AVY      15.27
+STEVE MUTHLER 50          50Back    LHY   10/01  CUMB     30.67
+STEVE MUTHLER 50          100Back   LHY   02/02  JMST   1:06.37
+STEVE MUTHLER 50          200Back   LHY   04/02  CLAR   2:31.50
+STEVE MUTHLER 50          25Brst    LHY   10/01  CUMB     15.46
+STEVE MUTHLER 50          50Brst    LHY   01/02  AVY      34.40
+STEVE MUTHLER 50          100Brst   LHY   01/02  MDVL   1:18.35
+STEVE MUTHLER 50          200Brst   LHY   02/02  JMST   2:48.91
+STEVE MUTHLER 50          25Fly     LHY   11-01  ERIE     12.30
+STEVE MUTHLER 50          50Fly     LHY   10/01  CUMB     27.65
+STEVE MUTHLER 50          100Fly    LHY   12/01  GROV   1:09.59
+STEVE MUTHLER 50          200Fly    LHY   01/02  MDVL   3:01.48
+STEVE MUTHLER 50          100IM     LHY   12/01  GROV   1:05.59
+STEVE MUTHLER 50          200IM     LHY   04/02  CLAR   2:27.11
+STEVE MUTHLER 50          400IM     LHY   04/02  CLAR   5:26.97
+STEVE MUTHLER 50          25Free    LHY   04/02  CLAR     11.32
+STEVE MUTHLER 50          50Free    LHY   11-01  ERIE     25.36
+STEVE MUTHLER 50          100Free   LHY   01/02  AVY      58.73
+STEVE MUTHLER 50          200Free   LHY   12/01  GROV   2:15.07
+STEVE MUTHLER 50          500Free   LHY   01/02  AVY    6:26.51
+STEVE MUTHLER 50          1650Free  LHY   03/02  MAIL  23:08.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+OLIVER GOODMAN 73         25Brst    LHY   04/02  CLAR     21.46
+OLIVER GOODMAN 73         50Brst    LHY   01/02  AVY      45.24
+OLIVER GOODMAN 73         100Brst   LHY   04/02  CLAR   1:53.10
+OLIVER GOODMAN 73         200Brst   LHY   12/01  GROV   4:08.51
+OLIVER GOODMAN 73         25Free    LHY   12/01  GROV     17.70
+OLIVER GOODMAN 73         50Free    LHY   01/02  AVY      40.53
+OLIVER GOODMAN 73         100Free   LHY   01/02  AVY    1:34.20
+OLIVER GOODMAN 73         200Free   LHY   04/02  CLAR   3:35.63
+OLIVER GOODMAN 73         500Free   LHY   04/02  CLAR   9:45.72

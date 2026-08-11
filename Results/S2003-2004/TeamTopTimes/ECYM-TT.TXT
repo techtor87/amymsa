@@ -1,0 +1,52 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JESSICA PLATZ 27          50Fly     ECYM  12/03  MEAD     30.49
+JESSICA PLATZ 27          100IM     ECYM  12/03  MEAD   1:14.10
+JESSICA PLATZ 27          25Free    ECYM  12/03  MEAD     13.01
+JESSICA PLATZ 27          200Free   ECYM  12/03  MEAD   2:24.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY BAKER 43             50Back    ECYM  02/04  ALGC     44.61
+JUDY BAKER 43             100Back   ECYM  12/03  MEAD   1:47.81
+JUDY BAKER 43             200Back   ECYM  03/04  ALTN   3:29.89
+JUDY BAKER 43             25Brst    ECYM  04/04  CLAR     20.74
+JUDY BAKER 43             50Brst    ECYM  04/04  CLAR     45.17
+JUDY BAKER 43             100Brst   ECYM  04/04  CLAR   1:37.58
+JUDY BAKER 43             200Brst   ECYM  12/03  MEAD   3:36.40
+JUDY BAKER 43             50Fly     ECYM  12/03  MEAD     46.79
+JUDY BAKER 43             100Fly    ECYM  02/04  ALGC   1:42.83
+JUDY BAKER 43             200Fly    ECYM  03/04  ALTN   4:00.85
+JUDY BAKER 43             100IM     ECYM  04/04  CLAR   1:33.51
+JUDY BAKER 43             200IM     ECYM  04/04  CLAR   3:16.35
+JUDY BAKER 43             400IM     ECYM  02/04  ALGC   7:15.81
+JUDY BAKER 43             50Free    ECYM  03/04  ALTN     39.24
+JUDY BAKER 43             100Free   ECYM  11/03  ERIE   1:27.22
+JUDY BAKER 43             200Free   ECYM  02/04  ALGC   3:12.47
+JUDY BAKER 43             500Free   ECYM  11/03  ERIE   8:26.00
+JUDY BAKER 43             1650Free  ECYM  03/04  MAIL  29:18.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LINDA BAKER 46            25Back    ECYM  04/04  CLAR     18.46
+LINDA BAKER 46            50Back    ECYM  10/03  JMST     39.95
+LINDA BAKER 46            100Back   ECYM  12/03  MEAD   1:34.16
+LINDA BAKER 46            200Back   ECYM  11/03  ERIE   3:19.37
+LINDA BAKER 46            25Brst    ECYM  10/03  JMST     18.50
+LINDA BAKER 46            50Brst    ECYM  11/03  ERIE     41.49
+LINDA BAKER 46            100Brst   ECYM  03/04  ALTN   2:15.74
+LINDA BAKER 46            200Brst   ECYM  12/03  MEAD   3:27.09
+LINDA BAKER 46            25Fly     ECYM  04/04  CLAR     19.56
+LINDA BAKER 46            50Fly     ECYM  12/03  MEAD     40.87
+LINDA BAKER 46            100Fly    ECYM  02/04  ALGC   1:42.77
+LINDA BAKER 46            200Fly    ECYM  03/04  ALTN   4:16.76
+LINDA BAKER 46            100IM     ECYM  12/03  MEAD   1:23.81
+LINDA BAKER 46            200IM     ECYM  11/03  ERIE   3:06.62
+LINDA BAKER 46            400IM     ECYM  02/04  ALGC   6:56.49
+LINDA BAKER 46            25Free    ECYM  04/04  CLAR     15.12
+LINDA BAKER 46            50Free    ECYM  04/04  CLAR     34.45
+LINDA BAKER 46            100Free   ECYM  03/04  ALTN   1:33.22
+LINDA BAKER 46            200Free   ECYM  10/03  JMST   2:59.87
+LINDA BAKER 46            500Free   ECYM  11/03  ERIE   8:14.39
+LINDA BAKER 46            1650Free  ECYM  03/04  MAIL  28:45.17

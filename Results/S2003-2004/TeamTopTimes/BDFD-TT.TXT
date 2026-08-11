@@ -1,0 +1,16 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALAN SILLIKER 53          50Back    JMST  10/03  JMST     39.23
+ALAN SILLIKER 53          100Back   JMST  04/04  CLAR   1:29.43
+ALAN SILLIKER 53          25Brst    JMST  10/03  JMST     19.00
+ALAN SILLIKER 53          50Brst    JMST  11/03  ERIE     41.69
+ALAN SILLIKER 53          100Brst   JMST  04/04  CLAR   1:34.62
+ALAN SILLIKER 53          50Fly     JMST  10/03  JMST     34.49
+ALAN SILLIKER 53          100Fly    JMST  04/04  CLAR   1:26.60
+ALAN SILLIKER 53          200Fly    JMST  04/04  CLAR   3:27.78
+ALAN SILLIKER 53          100IM     JMST  10/03  JMST   1:19.89
+ALAN SILLIKER 53          200IM     JMST  04/04  CLAR   3:10.65
+ALAN SILLIKER 53          50Free    JMST  11/03  ERIE     31.03
+ALAN SILLIKER 53          100Free   JMST  11/03  ERIE   1:13.33
+ALAN SILLIKER 53          1650Free  BDFD  03/04  MAIL  31:11.51

@@ -1,0 +1,88 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRENDA LYNN 33            25Back    UNIO  02/03  UNIO     19.23
+BRENDA LYNN 33            200Back   UNIO  02/03  UNIO   3:40.12
+BRENDA LYNN 33            50Brst    UNIO  02/03  UNIO     50.34
+BRENDA LYNN 33            100Brst   UNIO  02/03  UNIO   1:52.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENIFER REILLY 32         25Back    UNIO  02/03  UNIO     20.83
+JENIFER REILLY 32         50Free    UNIO  02/03  UNIO     37.27
+JENIFER REILLY 32         100Free   UNIO  02/03  UNIO   1:29.13
+JENIFER REILLY 32         500Free   UNIO  02/03  UNIO   9:37.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEANN SMITH 36            25Fly     UNIO  02/03  UNIO     15.33
+LEANN SMITH 36            200IM     UNIO  02/03  UNIO   3:09.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN PEEBLES 36          50Brst    UNIO  02/03  UNIO     41.49
+KAREN PEEBLES 36          100Brst   UNIO  02/03  UNIO   1:27.40
+KAREN PEEBLES 36          25Fly     UNIO  02/03  UNIO     16.95
+KAREN PEEBLES 36          200IM     UNIO  02/03  UNIO   3:07.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN MIHALKO 19            50Back    UNIO  09/02  SEWY     36.56
+BEN MIHALKO 19            25Brst    UNIO  09/02  SEWY     16.94
+BEN MIHALKO 19            100IM     UNIO  09/02  SEWY   1:14.26
+BEN MIHALKO 19            25Free    UNIO  09/02  SEWY     12.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRANDON BURKE 18          50Brst    UNIO  02/03  UNIO     34.76
+BRANDON BURKE 18          100Brst   UNIO  02/03  UNIO   1:20.84
+BRANDON BURKE 18          25Fly     UNIO  02/03  UNIO     15.88
+BRANDON BURKE 18          100Free   UNIO  02/03  UNIO   1:02.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JONATHAN HARE 23          25Fly     UNIO  02/03  UNIO     12.39
+JONATHAN HARE 23          200IM     UNIO  02/03  UNIO   2:24.75
+JONATHAN HARE 23          50Free    UNIO  02/03  UNIO     23.26
+JONATHAN HARE 23          100Free   UNIO  02/03  UNIO     54.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL MCCOMBIE 28          25Back    UNIO  02/03  UNIO     14.30
+BILL MCCOMBIE 28          50Brst    UNIO  02/03  UNIO     33.73
+BILL MCCOMBIE 28          100Brst   UNIO  02/03  UNIO   1:14.24
+BILL MCCOMBIE 28          25Fly     UNIO  02/03  UNIO     13.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DARREN DECARLO 28         25Back    UNIO  02/03  UNIO     14.90
+DARREN DECARLO 28         50Brst    UNIO  02/03  UNIO     34.56
+DARREN DECARLO 28         25Fly     UNIO  02/03  UNIO     13.20
+DARREN DECARLO 28         50Free    UNIO  02/03  UNIO     25.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTTY CASTEEL 27         25Back    UNIO  04/03  CLAR     19.88
+SCOTTY CASTEEL 27         50Back    UNIO  04/03  CLAR     48.12
+SCOTTY CASTEEL 27         25Brst    UNIO  04/03  CLAR     23.33
+SCOTTY CASTEEL 27         50Brst    UNIO  02/03  UNIO     50.81
+SCOTTY CASTEEL 27         25Free    UNIO  04/03  CLAR     15.99
+SCOTTY CASTEEL 27         50Free    UNIO  04/03  CLAR     35.28
+SCOTTY CASTEEL 27         100Free   UNIO  02/03  UNIO   1:20.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DONNIE WILLIAMS 36        50Brst    UNIO  02/03  UNIO     40.94
+DONNIE WILLIAMS 36        50Free    UNIO  02/03  UNIO   1:07.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE ULMER 41             50Free    UNIO  02/03  UNIO     27.17
+DAVE ULMER 41             500Free   UNIO  02/03  UNIO   6:44.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL ULMER 41             50Back    UNIO  01/03  AVY      33.37
+BILL ULMER 41             100Back   UNIO  01/03  AVY    1:15.22
+BILL ULMER 41             200Brst   UNIO  01/03  AVY    2:58.86
+BILL ULMER 41             100Free   UNIO  02/03  UNIO   1:02.22

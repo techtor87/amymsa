@@ -1,0 +1,12 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY BAKER 44             25Back    ECYM  12/04  MDVL     19.55
+JUDY BAKER 44             100Brst   ECYM  10/04  JMST   1:39.53
+JUDY BAKER 44             100IM     ECYM  11/04  ERIE   1:30.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LINDA BAKER 47            25Back    ECYM  12/04  MDVL     18.72
+LINDA BAKER 47            100IM     ECYM  11/04  ERIE   1:24.38
+LINDA BAKER 47            50Free    ECYM  10/04  JMST     32.99

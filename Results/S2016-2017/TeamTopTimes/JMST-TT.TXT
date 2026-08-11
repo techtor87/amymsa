@@ -1,0 +1,119 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUSAN GULLOTTI 32         50Back    JMST  01/17  GROV     37.74
+SUSAN GULLOTTI 32         100Back   JMST  01/17  GROV   1:19.47
+SUSAN GULLOTTI 32         100IM     JMST  01/17  GROV   1:21.24
+SUSAN GULLOTTI 32         200Free   JMST  01/17  GROV   2:44.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY BATES 46            25Back    JMST  10/16  EDIN     19.47
+KELLY BATES 46            25Fly     JMST  10/16  EDIN     19.63
+KELLY BATES 46            50Free    JMST  10/16  EDIN     36.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREA MOSHER 49          25Back    JMST  02/17  FRAN     21.40
+ANDREA MOSHER 49          50Back    JMST  11/16  CLFD     46.58
+ANDREA MOSHER 49          100Back   JMST  11/16  CLFD   1:41.18
+ANDREA MOSHER 49          25Brst    JMST  11/16  CLFD     22.59
+ANDREA MOSHER 49          50Brst    JMST  02/17  FRAN     50.91
+ANDREA MOSHER 49          100Brst   JMST  02/17  FRAN   1:54.06
+ANDREA MOSHER 49          25Free    JMST  11/16  CLFD     17.36
+ANDREA MOSHER 49          100Free   JMST  02/17  FRAN   1:26.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN WILLIAMS 56         25Back    JMST  02/17  FRAN     19.76
+KAREN WILLIAMS 56         50Back    JMST  11/16  CLFD     42.87
+KAREN WILLIAMS 56         100Back   JMST  11/16  CLFD   1:37.72
+KAREN WILLIAMS 56         25Brst    JMST  01/17  DUQU     20.18
+KAREN WILLIAMS 56         50Brst    JMST  12/16  SEWY     47.59
+KAREN WILLIAMS 56         200Brst   JMST  01/17  DUQU   3:43.94
+KAREN WILLIAMS 56         25Fly     JMST  02/17  FRAN     17.22
+KAREN WILLIAMS 56         50Fly     JMST  04/17  SPIR     39.74
+KAREN WILLIAMS 56         100IM     JMST  11/16  CLFD   1:30.55
+KAREN WILLIAMS 56         25Free    JMST  09/16  BFY      14.31
+KAREN WILLIAMS 56         50Free    JMST  10/16  EDIN     32.62
+KAREN WILLIAMS 56         100Free   JMST  10/16  EDIN   1:15.69
+KAREN WILLIAMS 56         200Free   JMST  01/17  GROV   2:55.90
+KAREN WILLIAMS 56         500Free   JMST  10/16  EDIN   8:04.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GAIL SAUNDERS 55          25Brst    JMST  03/17  OILC     19.08
+GAIL SAUNDERS 55          50Brst    JMST  02/17  FRAN     41.81
+GAIL SAUNDERS 55          100Brst   JMST  02/17  FRAN   1:32.95
+GAIL SAUNDERS 55          200Brst   JMST  03/17  OILC   3:18.81
+GAIL SAUNDERS 55          25Fly     JMST  02/17  FRAN     18.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANICE KAGARICE 56        25Brst    JMST  11/16  CLFD     18.33
+JANICE KAGARICE 56        50Brst    JMST  12/16  SEWY     41.34
+JANICE KAGARICE 56        25Fly     JMST  12/16  SEWY     15.42
+JANICE KAGARICE 56        50Fly     JMST  11/16  CLFD     34.77
+JANICE KAGARICE 56        100IM     JMST  11/16  CLFD   1:19.88
+JANICE KAGARICE 56        25Free    JMST  11/16  CLFD     13.90
+JANICE KAGARICE 56        50Free    JMST  12/16  SEWY     30.90
+JANICE KAGARICE 56        100Free   JMST  12/16  SEWY   1:08.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 90             25Back    JMST  02/17  FRAN     29.64
+JUDY YOUNG 90             50Back    JMST  11/16  CLFD   1:05.38
+JUDY YOUNG 90             100Back   JMST  11/16  CLFD   2:22.43
+JUDY YOUNG 90             200Back   JMST  02/17  FRAN   5:09.99
+JUDY YOUNG 90             25Free    JMST  01/17  DUQU     25.95
+JUDY YOUNG 90             50Free    JMST  02/17  FRAN     57.70
+JUDY YOUNG 90             100Free   JMST  02/17  FRAN   2:10.05
+JUDY YOUNG 90             200Free   JMST  11/16  CLFD   4:51.76
+JUDY YOUNG 90             500Free   JMST  10/16  EDIN  13:12.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT SWANZ 48             100Brst   JMST  10/16  EDIN   1:49.86
+MATT SWANZ 48             200IM     JMST  10/16  EDIN   3:11.24
+MATT SWANZ 48             100Free   JMST  10/16  EDIN   1:09.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRIS MEEKINS 57           100Back   JMST  09/16  BFY    1:28.66
+KRIS MEEKINS 57           25Brst    JMST  09/16  BFY      21.50
+KRIS MEEKINS 57           50Brst    JMST  12/16  SEWY     49.22
+KRIS MEEKINS 57           25Fly     JMST  12/16  SEWY     18.25
+KRIS MEEKINS 57           50Fly     JMST  11/16  GRBG     38.45
+KRIS MEEKINS 57           100IM     JMST  09/16  BFY    1:26.00
+KRIS MEEKINS 57           200IM     JMST  12/16  SEWY   3:26.16
+KRIS MEEKINS 57           100Free   JMST  12/16  SEWY   1:04.73
+KRIS MEEKINS 57           200Free   JMST  09/16  BFY    2:36.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 68               25Back    JMST  10/16  EDIN     19.00
+TOM MANN 68               50Back    JMST  01/17  GROV     43.04
+TOM MANN 68               100Back   JMST  01/17  GROV   1:44.95
+TOM MANN 68               25Brst    JMST  01/17  GROV     18.59
+TOM MANN 68               50Brst    JMST  10/16  EDIN     44.64
+TOM MANN 68               25Fly     JMST  10/16  EDIN     17.32
+TOM MANN 68               100IM     JMST  09/16  BFY    1:37.84
+TOM MANN 68               25Free    JMST  09/16  BFY      14.66
+TOM MANN 68               500Free   JMST  10/16  EDIN   8:38.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALAN SILLIKER 66          100Back   JMST  11/16  CLFD   1:37.56
+ALAN SILLIKER 66          50Brst    JMST  10/16  EDIN     49.28
+ALAN SILLIKER 66          200IM     JMST  10/16  EDIN   3:28.05
+ALAN SILLIKER 66          400IM     JMST  11/16  CLFD   7:37.24
+ALAN SILLIKER 66          50Free    JMST  10/16  EDIN     34.99
+ALAN SILLIKER 66          200Free   JMST  11/16  CLFD   3:05.05
+ALAN SILLIKER 66          500Free   JMST  10/16  EDIN   8:07.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL RADACK 79            25Back    JMST  02/17  FRAN     19.21
+BILL RADACK 79            50Back    JMST  03/17  OILC     43.85
+BILL RADACK 79            25Free    JMST  03/17  OILC     15.71
+BILL RADACK 79            50Free    JMST  02/17  FRAN     36.42

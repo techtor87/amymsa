@@ -1,0 +1,94 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRIANA MCCORMICK 32       50Back    INDY  10/17  AVY      36.52
+BRIANA MCCORMICK 32       100Back   INDY  02/18  CRAN   1:18.81
+BRIANA MCCORMICK 32       200Back   INDY  01/18  DUQU   2:52.44
+BRIANA MCCORMICK 32       50Brst    INDY  01/18  GROV     43.06
+BRIANA MCCORMICK 32       100Brst   INDY  01/18  DUQU   1:31.82
+BRIANA MCCORMICK 32       200Brst   INDY  01/18  FRNK   3:21.07
+BRIANA MCCORMICK 32       50Fly     INDY  02/18  CRAN     35.05
+BRIANA MCCORMICK 32       100Fly    INDY  01/18  FRNK   1:28.19
+BRIANA MCCORMICK 32       200Fly    INDY  01/18  GROV   3:17.54
+BRIANA MCCORMICK 32       100IM     INDY  10/17  AVY    1:18.45
+BRIANA MCCORMICK 32       200IM     INDY  11/17  GRBG   2:55.98
+BRIANA MCCORMICK 32       400IM     INDY  02/18  CRAN   7:04.48
+BRIANA MCCORMICK 32       25Free    INDY  10/17  AVY      14.09
+BRIANA MCCORMICK 32       50Free    INDY  11/17  GRBG     32.10
+BRIANA MCCORMICK 32       100Free   INDY  01/18  DUQU   1:07.42
+BRIANA MCCORMICK 32       200Free   INDY  01/18  FRNK   2:31.86
+BRIANA MCCORMICK 32       500Free   INDY  01/18  GROV   7:11.80
+BRIANA MCCORMICK 32       1650Free  INDY  03/18  MAIL  25:29.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KERRI HODGKINSON 32       25Back    INDY  11/17  EDIN     20.56
+KERRI HODGKINSON 32       50Back    INDY  10/17  AVY      45.61
+KERRI HODGKINSON 32       25Brst    INDY  10/17  AVY      21.27
+KERRI HODGKINSON 32       50Brst    INDY  11/17  EDIN     48.00
+KERRI HODGKINSON 32       25Free    INDY  10/17  AVY      15.56
+KERRI HODGKINSON 32       50Free    INDY  11/17  EDIN     35.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICOLE ZAUCHA 37          25Back    INDY  09/17  BFY      21.10
+NICOLE ZAUCHA 37          50Back    INDY  12/17  SEWY     47.28
+NICOLE ZAUCHA 37          25Brst    INDY  12/17  SEWY     22.81
+NICOLE ZAUCHA 37          50Brst    INDY  01/18  DUQU     51.53
+NICOLE ZAUCHA 37          25Fly     INDY  09/17  BFY      19.18
+NICOLE ZAUCHA 37          50Fly     INDY  12/17  SEWY     45.25
+NICOLE ZAUCHA 37          25Free    INDY  02/18  CRAN     17.13
+NICOLE ZAUCHA 37          50Free    INDY  09/17  BFY      39.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RACHEL CARLONI 44         50Back    INDY  02/18  CRAN     45.92
+RACHEL CARLONI 44         25Brst    INDY  12/17  SEWY     19.92
+RACHEL CARLONI 44         50Brst    INDY  09/17  BFY      46.98
+RACHEL CARLONI 44         25Free    INDY  12/17  SEWY     15.06
+RACHEL CARLONI 44         50Free    INDY  09/17  BFY      33.63
+RACHEL CARLONI 44         200Free   INDY  02/18  CRAN   3:20.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEVIN HODGKINSON 45       25Back    INDY  11/17  EDIN     25.19
+KEVIN HODGKINSON 45       50Back    INDY  10/17  AVY    1:00.26
+KEVIN HODGKINSON 45       25Free    INDY  10/17  AVY      19.50
+KEVIN HODGKINSON 45       50Free    INDY  11/17  EDIN     45.06
+KEVIN HODGKINSON 45       100Free   INDY  11/17  EDIN   1:52.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 50          50Back    INDY  04/18  SPIR     36.67
+GIAN PAGNUCCI 50          100Back   INDY  01/18  FRNK   1:25.90
+GIAN PAGNUCCI 50          50Brst    INDY  03/18  OILC     41.83
+GIAN PAGNUCCI 50          100Brst   INDY  11/17  GRBG   1:35.90
+GIAN PAGNUCCI 50          25Fly     INDY  03/18  OILC     14.47
+GIAN PAGNUCCI 50          50Fly     INDY  04/18  SPIR     33.12
+GIAN PAGNUCCI 50          100IM     INDY  04/18  SPIR   1:18.78
+GIAN PAGNUCCI 50          200IM     INDY  11/17  GRBG   3:12.07
+GIAN PAGNUCCI 50          50Free    INDY  03/18  OILC     29.96
+GIAN PAGNUCCI 50          100Free   INDY  11/17  GRBG   1:08.00
+GIAN PAGNUCCI 50          200Free   INDY  01/18  FRNK   2:42.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTY KESSLER 60          25Back    INDY  11/17  EDIN     22.44
+MARTY KESSLER 60          50Back    INDY  01/18  FRNK     55.15
+MARTY KESSLER 60          25Brst    INDY  10/17  CLFD     20.79
+MARTY KESSLER 60          50Brst    INDY  01/18  GROV     47.05
+MARTY KESSLER 60          25Fly     INDY  01/18  GROV     20.95
+MARTY KESSLER 60          100IM     INDY  01/18  FRNK   1:58.82
+MARTY KESSLER 60          25Free    INDY  01/18  FRNK     18.16
+MARTY KESSLER 60          50Free    INDY  11/17  GRBG     40.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAYMOND REINBOLD 65       25Back    INDY  11/17  EDIN     16.98
+RAYMOND REINBOLD 65       50Back    INDY  10/17  CLFD     39.78
+RAYMOND REINBOLD 65       100Back   INDY  10/17  CLFD   1:28.80
+RAYMOND REINBOLD 65       200Back   INDY  11/17  EDIN   3:01.50
+RAYMOND REINBOLD 65       25Brst    INDY  10/17  CLFD     25.72
+RAYMOND REINBOLD 65       25Fly     INDY  11/17  EDIN     19.41
+RAYMOND REINBOLD 65       100IM     INDY  10/17  CLFD   1:47.79
+RAYMOND REINBOLD 65       50Free    INDY  11/17  EDIN     31.55

@@ -1,0 +1,99 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALLYSON MITIDIERI 22      50Brst    INDY  10/14  INDY     33.49
+ALLYSON MITIDIERI 22      100Brst   INDY  10/14  INDY   1:12.23
+ALLYSON MITIDIERI 22      200IM     INDY  10/14  INDY   2:21.18
+ALLYSON MITIDIERI 22      100Free   INDY  10/14  INDY     57.88
+ALLYSON MITIDIERI 22      500Free   INDY  10/14  HAHS   6:04.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANIS COPE 61             25Back    INDY  10/14  INDY     35.96
+JANIS COPE 61             25Free    INDY  11/14  CLFD     18.47
+JANIS COPE 61             100Free   INDY  10/14  INDY   2:13.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WILLIE THORNTON 44        25Back    INDY  10/14  HAHS     26.63
+WILLIE THORNTON 44        50Brst    INDY  10/14  HAHS     56.44
+WILLIE THORNTON 44        50Free    INDY  10/14  HAHS     40.79
+WILLIE THORNTON 44        100Free   INDY  10/14  HAHS   1:38.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 47          25Back    INDY  02/15  CRAN     17.15
+GIAN PAGNUCCI 47          50Back    INDY  09/14  BFY      37.15
+GIAN PAGNUCCI 47          100Back   INDY  09/14  BFY    1:22.19
+GIAN PAGNUCCI 47          200Back   INDY  10/14  INDY   3:26.76
+GIAN PAGNUCCI 47          25Brst    INDY  09/14  BFY      17.95
+GIAN PAGNUCCI 47          50Brst    INDY  02/15  FRNK     40.31
+GIAN PAGNUCCI 47          100Brst   INDY  04/15  SPIR   1:31.10
+GIAN PAGNUCCI 47          200Brst   INDY  01/15  WVU    3:27.10
+GIAN PAGNUCCI 47          25Fly     INDY  02/15  CRAN     14.29
+GIAN PAGNUCCI 47          50Fly     INDY  04/15  SPIR     31.73
+GIAN PAGNUCCI 47          100Fly    INDY  04/15  SPIR   1:17.09
+GIAN PAGNUCCI 47          200Fly    INDY  02/15  CRAN   3:12.91
+GIAN PAGNUCCI 47          100IM     INDY  09/14  BFY    1:17.81
+GIAN PAGNUCCI 47          200IM     INDY  04/15  SPIR   2:51.46
+GIAN PAGNUCCI 47          400IM     INDY  01/15  WVU    6:43.22
+GIAN PAGNUCCI 47          25Free    INDY  01/15  WVU      13.75
+GIAN PAGNUCCI 47          50Free    INDY  02/15  FRNK     29.20
+GIAN PAGNUCCI 47          100Free   INDY  10/14  INDY   1:02.81
+GIAN PAGNUCCI 47          200Free   INDY  01/15  GROV   2:35.39
+GIAN PAGNUCCI 47          500Free   INDY  04/15  SPIR   6:47.60
+GIAN PAGNUCCI 47          1650Free  INDY  03/15  MAIL  23:38.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MUSTAG SYED 49            25Back    INDY  10/14  INDY     30.01
+MUSTAG SYED 49            50Free    INDY  10/14  INDY     43.57
+MUSTAG SYED 49            100Free   INDY  10/14  INDY   1:39.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH NORRIS 47            25Back    INDY  10/14  INDY     16.70
+RICH NORRIS 47            50Back    INDY  11/14  CLFD     38.19
+RICH NORRIS 47            100Back   INDY  01/15  GROV   1:27.94
+RICH NORRIS 47            200Back   INDY  10/14  INDY   3:12.76
+RICH NORRIS 47            25Brst    INDY  04/15  SPIR     17.33
+RICH NORRIS 47            50Brst    INDY  04/15  SPIR     38.52
+RICH NORRIS 47            100Brst   INDY  12/14  SEWY   1:25.05
+RICH NORRIS 47            200Brst   INDY  11/14  GRBG   3:15.30
+RICH NORRIS 47            25Fly     INDY  02/15  FRNK     13.97
+RICH NORRIS 47            50Fly     INDY  01/15  WVU      32.58
+RICH NORRIS 47            100Fly    INDY  09/14  BFY    1:26.08
+RICH NORRIS 47            200Fly    INDY  10/14  HAHS   3:50.28
+RICH NORRIS 47            100IM     INDY  01/15  WVU    1:17.00
+RICH NORRIS 47            200IM     INDY  12/14  SEWY   2:55.11
+RICH NORRIS 47            400IM     INDY  09/14  BFY    6:55.02
+RICH NORRIS 47            25Free    INDY  01/15  GROV     12.68
+RICH NORRIS 47            50Free    INDY  04/15  SPIR     29.31
+RICH NORRIS 47            100Free   INDY  12/14  SEWY   1:06.09
+RICH NORRIS 47            200Free   INDY  01/15  GROV   2:35.57
+RICH NORRIS 47            500Free   INDY  10/14  HAHS   7:13.03
+RICH NORRIS 47            1650Free  INDY  03/15  MAIL  25:05.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTY KESSLER 57          25Back    INDY  10/14  HAHS     21.58
+MARTY KESSLER 57          25Brst    INDY  11/14  GRBG     19.44
+MARTY KESSLER 57          50Brst    INDY  10/14  HAHS     45.53
+MARTY KESSLER 57          25Fly     INDY  10/14  HAHS     20.27
+MARTY KESSLER 57          100IM     INDY  11/14  GRBG   1:49.91
+MARTY KESSLER 57          25Free    INDY  11/14  GRBG     16.56
+MARTY KESSLER 57          50Free    INDY  10/14  HAHS     39.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAYMOND REINBOLD 62       25Back    INDY  10/14  INDY     15.43
+RAYMOND REINBOLD 62       50Back    INDY  03/15  EDIN     33.67
+RAYMOND REINBOLD 62       100Back   INDY  04/15  SPIR   1:15.76
+RAYMOND REINBOLD 62       200Back   INDY  04/15  SPIR   2:51.97
+RAYMOND REINBOLD 62       25Brst    INDY  01/15  WVU      23.66
+RAYMOND REINBOLD 62       200Brst   INDY  01/15  WVU    4:37.53
+RAYMOND REINBOLD 62       50Fly     INDY  01/15  WVU      41.37
+RAYMOND REINBOLD 62       100IM     INDY  11/14  CLFD   1:25.87
+RAYMOND REINBOLD 62       25Free    INDY  11/14  CLFD     12.99
+RAYMOND REINBOLD 62       50Free    INDY  04/15  SPIR     28.43
+RAYMOND REINBOLD 62       100Free   INDY  04/15  SPIR   1:06.60

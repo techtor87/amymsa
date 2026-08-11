@@ -1,0 +1,54 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY YOHE 49             25Back    AVY   12/06  ALGC     19.25
+TAMMY YOHE 49             50Back    AVY   11/06  ERIE     40.99
+TAMMY YOHE 49             25Brst    AVY   01/07  GROV     20.61
+TAMMY YOHE 49             50Brst    AVY   12/06  ALGC     47.18
+TAMMY YOHE 49             25Fly     AVY   04/07  CLAR     16.45
+TAMMY YOHE 49             25Free    AVY   11/06  ERIE     14.80
+TAMMY YOHE 49             50Free    AVY   04/07  CLAR     33.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 69         25Back    AVY   02/07  HLBG     37.10
+ODESSA GARLITZ 69         50Back    AVY   09/06  SEWY   1:16.49
+ODESSA GARLITZ 69         25Free    AVY   09/06  SEWY     30.40
+ODESSA GARLITZ 69         50Free    AVY   02/07  HLBG   1:15.92
+ODESSA GARLITZ 69         100Free   AVY   02/07  HLBG   2:52.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 75            50Back    AVY   01/07  GROV     51.73
+ALICE SLUSS 75            100Back   AVY   04/07  CLAR   1:58.75
+ALICE SLUSS 75            50Brst    AVY   12/06  ALGC   1:13.18
+ALICE SLUSS 75            25Fly     AVY   12/06  ALGC     21.20
+ALICE SLUSS 75            50Fly     AVY   01/07  GROV     54.75
+ALICE SLUSS 75            100IM     AVY   04/07  CLAR   2:07.85
+ALICE SLUSS 75            50Free    AVY   04/07  CLAR     41.35
+ALICE SLUSS 75            100Free   AVY   02/07  JMST   1:43.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CARRIE PLUMBO 75          50Back    AVY   01/07  AVY    1:11.97
+CARRIE PLUMBO 75          25Brst    AVY   01/07  AVY      33.53
+CARRIE PLUMBO 75          25Free    AVY   01/07  AVY      25.71
+CARRIE PLUMBO 75          200Free   AVY   01/07  AVY    5:39.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 39             25Back    AVY   10/06  UNIO     14.56
+BRAD SLUSS 39             50Back    AVY   01/07  GROV     30.84
+BRAD SLUSS 39             25Brst    AVY   04/07  CLAR     15.56
+BRAD SLUSS 39             50Brst    AVY   04/07  CLAR     33.99
+BRAD SLUSS 39             100Brst   AVY   02/07  HLBG   1:18.91
+BRAD SLUSS 39             25Fly     AVY   10/06  JMST     13.11
+BRAD SLUSS 39             50Fly     AVY   01/07  AVY      27.40
+BRAD SLUSS 39             100IM     AVY   01/07  AVY    1:05.72
+BRAD SLUSS 39             25Free    AVY   11/06  ERIE     10.00
+BRAD SLUSS 39             50Free    AVY   10/06  UNIO     26.20
+BRAD SLUSS 39             100Free   AVY   04/07  CLAR     59.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE PLUMBO 78          25Free    AVY   01/07  AVY      23.30

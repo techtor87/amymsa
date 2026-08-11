@@ -1,0 +1,52 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTHA DANIEL 67          25Back    PHY   10/20  VIR1     24.00
+MARTHA DANIEL 67          50Back    BFY   11/21  VIR1     50.34
+MARTHA DANIEL 67          25Fly     BFY   12/20  VIR1     19.66
+MARTHA DANIEL 67          100IM     BFY   11/21  VIR1   1:44.56
+MARTHA DANIEL 67          25Free    BFY   11/21  VIR1     16.12
+MARTHA DANIEL 67          50Free    BFY   12/20  VIR1     34.99
+MARTHA DANIEL 67          100Free   BFY   12/20  VIR1   1:20.66
+MARTHA DANIEL 67          200Free   BFY   11/21  VIR1   3:09.78
+MARTHA DANIEL 67          500Free   PHY   10/20  VIR1   8:27.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTT TRESER 57           50Back    BFY   11/21  VIR1     35.63
+SCOTT TRESER 57           25Brst    BFY   11/21  VIR1     17.52
+SCOTT TRESER 57           25Fly     BFY   12/20  VIR1     13.93
+SCOTT TRESER 57           50Fly     BFY   09/20  VIR1     32.00
+SCOTT TRESER 57           100IM     BFY   11/21  VIR1   1:14.54
+SCOTT TRESER 57           200IM     BFY   12/20  VIR1   2:59.42
+SCOTT TRESER 57           25Free    BFY   11/21  VIR1     13.31
+SCOTT TRESER 57           50Free    BFY   12/20  VIR1     27.74
+SCOTT TRESER 57           100Free   BFY   12/20  VIR1   1:02.20
+SCOTT TRESER 57           200Free   BFY   09/20  VIR1   2:26.00
+SCOTT TRESER 57           500Free   BFY   10/20  VIR1   5:55.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATRICK KENNEDY 60        50Back    BFY   11/21  VIR1   1:27.79
+PATRICK KENNEDY 60        100Back   BFY   09/20  VIR1   3:32.00
+PATRICK KENNEDY 60        200Back   BFY   10/20  VIR1   5:43.23
+PATRICK KENNEDY 60        50Brst    BFY   12/20  VIR1   1:29.80
+PATRICK KENNEDY 60        100Brst   BFY   12/20  VIR1   3:06.98
+PATRICK KENNEDY 60        200Brst   BFY   09/20  VIR1   5:37.00
+PATRICK KENNEDY 60        50Fly     BFY   11/21  VIR1   1:09.90
+PATRICK KENNEDY 60        100Fly    BFY   11/21  VIR1   2:32.78
+PATRICK KENNEDY 60        200Fly    BFY   10/20  VIR1   5:17.96
+PATRICK KENNEDY 60        100IM     BFY   11/21  VIR1   2:31.46
+PATRICK KENNEDY 60        200IM     BFY   10/20  VIR1   4:40.21
+PATRICK KENNEDY 60        400IM     BFY   09/20  VIR1  10:23.00
+PATRICK KENNEDY 60        50Free    BFY   12/20  VIR1   1:10.57
+PATRICK KENNEDY 60        100Free   BFY   12/20  VIR1   2:27.16
+PATRICK KENNEDY 60        200Free   BFY   09/20  VIR1   4:19.00
+PATRICK KENNEDY 60        500Free   BFY   10/20  VIR1  11:18.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HARRY KUNZE 62            50Brst    BFY   12/20  VIR1     40.31
+HARRY KUNZE 62            100Brst   BFY   12/20  VIR1   1:31.13
+HARRY KUNZE 62            25Fly     BFY   12/20  VIR1     15.20
+HARRY KUNZE 62            50Free    BFY   12/20  VIR1     29.72

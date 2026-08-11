@@ -1,0 +1,16 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALEX FERTELMES 28         25Back    BUTL  03/10  CORN     13.79
+ALEX FERTELMES 28         50Back    BUTL  12/09  SEWY     29.12
+ALEX FERTELMES 28         100Back   BUTL  12/09  SEWY   1:03.07
+ALEX FERTELMES 28         200Back   BUTL  10/09  ERIE   2:18.24
+ALEX FERTELMES 28         50Brst    BUTL  09/09  BFY      31.60
+ALEX FERTELMES 28         100Brst   BUTL  10/09  ERIE   1:13.92
+ALEX FERTELMES 28         25Fly     BUTL  09/09  BFY      12.36
+ALEX FERTELMES 28         50Fly     BUTL  12/09  SEWY     27.62
+ALEX FERTELMES 28         100Fly    BUTL  12/09  SEWY   1:01.53
+ALEX FERTELMES 28         200IM     BUTL  11/09  GRBG   2:19.03
+ALEX FERTELMES 28         50Free    BUTL  09/09  BFY      24.99
+ALEX FERTELMES 28         100Free   BUTL  03/10  CORN     54.93
+ALEX FERTELMES 28         500Free   BUTL  11/09  GRBG   5:39.93

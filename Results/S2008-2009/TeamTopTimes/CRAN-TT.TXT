@@ -1,0 +1,451 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY WALCZAK 25          50Brst    CRAN  12/08  SEWY     40.95
+BECKY WALCZAK 25          200Brst   CRAN  11/08  GRBG   2:58.51
+BECKY WALCZAK 25          25Fly     CRAN  04/09  CLAR     16.31
+BECKY WALCZAK 25          100Fly    CRAN  11/08  GRBG   1:13.98
+BECKY WALCZAK 25          200Fly    CRAN  12/08  SEWY   2:45.16
+BECKY WALCZAK 25          100IM     CRAN  09/08  BARL   1:14.81
+BECKY WALCZAK 25          200IM     CRAN  04/09  CLAR   2:45.49
+BECKY WALCZAK 25          400IM     CRAN  11/08  GRBG   5:41.57
+BECKY WALCZAK 25          50Free    CRAN  12/08  SEWY     30.24
+BECKY WALCZAK 25          200Free   CRAN  11/08  GRBG   2:17.76
+BECKY WALCZAK 25          500Free   CRAN  04/09  CLAR   6:01.69
+BECKY WALCZAK 25          1000Free  CRAN  04/09  CLAR  12:28.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JILLIAN LAVELLE 29        25Back    CRAN  12/08  SEWY     16.77
+JILLIAN LAVELLE 29        50Back    CRAN  09/08  BARL     34.72
+JILLIAN LAVELLE 29        100Back   CRAN  04/09  CLAR   1:11.58
+JILLIAN LAVELLE 29        200Back   CRAN  04/09  CLAR   2:32.12
+JILLIAN LAVELLE 29        25Brst    CRAN  09/08  BARL     19.25
+JILLIAN LAVELLE 29        50Brst    CRAN  10/08  UNIO     45.17
+JILLIAN LAVELLE 29        100Brst   CRAN  10/08  JMST   1:32.97
+JILLIAN LAVELLE 29        200Brst   CRAN  11/08  GRBG   3:14.93
+JILLIAN LAVELLE 29        25Fly     CRAN  12/08  SEWY     14.27
+JILLIAN LAVELLE 29        50Fly     CRAN  04/09  CLAR     31.73
+JILLIAN LAVELLE 29        100Fly    CRAN  04/09  CLAR   1:10.62
+JILLIAN LAVELLE 29        200Fly    CRAN  04/09  CLAR   2:39.78
+JILLIAN LAVELLE 29        100IM     CRAN  03/09  CAST   1:12.88
+JILLIAN LAVELLE 29        200IM     CRAN  10/08  JMST   2:41.67
+JILLIAN LAVELLE 29        400IM     CRAN  11/08  GRBG   5:41.53
+JILLIAN LAVELLE 29        25Free    CRAN  01/09  GROV     13.40
+JILLIAN LAVELLE 29        50Free    CRAN  10/08  UNIO     29.95
+JILLIAN LAVELLE 29        100Free   CRAN  04/09  CLAR   1:02.97
+JILLIAN LAVELLE 29        200Free   CRAN  04/09  CLAR   2:17.11
+JILLIAN LAVELLE 29        500Free   CRAN  10/08  JMST   6:25.00
+JILLIAN LAVELLE 29        1650Free  CRAN  03/09  MAIL  22:59.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERRILYN TOMASZEWSKI 27   25Back    CRAN  04/09  CLAR     15.58
+TERRILYN TOMASZEWSKI 27   50Back    CRAN  04/09  CLAR     32.42
+TERRILYN TOMASZEWSKI 27   100Back   CRAN  04/09  CLAR   1:08.68
+TERRILYN TOMASZEWSKI 27   200Back   CRAN  12/08  SEWY   2:36.63
+TERRILYN TOMASZEWSKI 27   25Brst    CRAN  10/08  ERIE     17.54
+TERRILYN TOMASZEWSKI 27   50Brst    CRAN  02/09  FRNK     38.96
+TERRILYN TOMASZEWSKI 27   100Brst   CRAN  12/08  SEWY   1:24.48
+TERRILYN TOMASZEWSKI 27   200Brst   CRAN  03/09  CAST   3:03.60
+TERRILYN TOMASZEWSKI 27   50Fly     CRAN  01/09  AVY      32.82
+TERRILYN TOMASZEWSKI 27   100Fly    CRAN  03/09  CAST   1:17.65
+TERRILYN TOMASZEWSKI 27   200Fly    CRAN  02/09  FRNK   2:58.91
+TERRILYN TOMASZEWSKI 27   100IM     CRAN  04/09  CLAR   1:11.07
+TERRILYN TOMASZEWSKI 27   200IM     CRAN  04/09  CLAR   2:36.29
+TERRILYN TOMASZEWSKI 27   400IM     CRAN  03/09  CAST   5:47.85
+TERRILYN TOMASZEWSKI 27   25Free    CRAN  01/09  AVY      13.25
+TERRILYN TOMASZEWSKI 27   50Free    CRAN  04/09  CLAR     28.52
+TERRILYN TOMASZEWSKI 27   100Free   CRAN  04/09  CLAR   1:01.83
+TERRILYN TOMASZEWSKI 27   200Free   CRAN  11/08  GRBG   2:19.31
+TERRILYN TOMASZEWSKI 27   500Free   CRAN  02/09  FRNK   6:19.48
+TERRILYN TOMASZEWSKI 27   1650Free  CRAN  03/09  MAIL  23:35.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CORRIE PICCIRILLO 27      25Back    CRAN  04/09  CLAR     18.06
+CORRIE PICCIRILLO 27      25Brst    CRAN  04/09  CLAR     17.60
+CORRIE PICCIRILLO 27      50Brst    CRAN  04/09  CLAR     38.59
+CORRIE PICCIRILLO 27      100Brst   CRAN  04/09  CLAR   1:28.24
+CORRIE PICCIRILLO 27      25Free    CRAN  04/09  CLAR     14.51
+CORRIE PICCIRILLO 27      50Free    CRAN  04/09  CLAR     32.54
+CORRIE PICCIRILLO 27      100Free   CRAN  12/08  SEWY   1:14.95
+CORRIE PICCIRILLO 27      200Free   CRAN  11/08  GRBG   2:48.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE HEIL 31             25Back    CRAN  12/08  SEWY     16.95
+JAMIE HEIL 31             50Back    CRAN  11/08  GRBG     35.59
+JAMIE HEIL 31             100Back   CRAN  01/09  AVY    1:14.67
+JAMIE HEIL 31             200Back   CRAN  04/09  CLAR   2:44.00
+JAMIE HEIL 31             25Brst    CRAN  03/09  CAST     18.06
+JAMIE HEIL 31             50Brst    CRAN  12/08  SEWY     39.95
+JAMIE HEIL 31             100Brst   CRAN  04/09  CLAR   1:23.82
+JAMIE HEIL 31             200Brst   CRAN  11/08  GRBG   2:59.48
+JAMIE HEIL 31             25Fly     CRAN  02/09  FRNK     14.53
+JAMIE HEIL 31             50Fly     CRAN  01/09  AVY      33.11
+JAMIE HEIL 31             100Fly    CRAN  11/08  GRBG   1:19.81
+JAMIE HEIL 31             200Fly    CRAN  02/09  FRNK   2:55.40
+JAMIE HEIL 31             100IM     CRAN  01/09  GROV   1:14.32
+JAMIE HEIL 31             200IM     CRAN  02/09  HLBG   2:40.33
+JAMIE HEIL 31             400IM     CRAN  01/09  GROV   5:44.27
+JAMIE HEIL 31             25Free    CRAN  01/09  GROV     13.24
+JAMIE HEIL 31             50Free    CRAN  10/08  UNIO     28.68
+JAMIE HEIL 31             100Free   CRAN  04/09  CLAR   1:01.89
+JAMIE HEIL 31             200Free   CRAN  04/09  CLAR   2:14.68
+JAMIE HEIL 31             500Free   CRAN  02/09  HLBG   6:06.96
+JAMIE HEIL 31             1000Free  CRAN  04/09  CLAR  12:36.82
+JAMIE HEIL 31             1650Free  CRAN  03/09  MAIL  21:25.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JODY GEYER 32             50Back    CRAN  03/09  CAST     39.65
+JODY GEYER 32             100Back   CRAN  10/08  ERIE   1:30.00
+JODY GEYER 32             200Back   CRAN  12/08  SEWY   3:21.88
+JODY GEYER 32             25Brst    CRAN  01/09  AVY      19.18
+JODY GEYER 32             50Brst    CRAN  04/09  CLAR     41.93
+JODY GEYER 32             100Brst   CRAN  10/08  UNIO   1:37.83
+JODY GEYER 32             200Brst   CRAN  04/09  CLAR   3:17.38
+JODY GEYER 32             25Fly     CRAN  04/09  CLAR     15.37
+JODY GEYER 32             50Fly     CRAN  03/09  CAST     34.14
+JODY GEYER 32             100Fly    CRAN  10/08  ERIE   1:35.03
+JODY GEYER 32             200Fly    CRAN  10/08  UNIO   3:43.62
+JODY GEYER 32             100IM     CRAN  09/08  BARL   1:22.68
+JODY GEYER 32             200IM     CRAN  12/08  SEWY   3:11.53
+JODY GEYER 32             400IM     CRAN  10/08  ERIE   7:05.98
+JODY GEYER 32             25Free    CRAN  01/09  AVY      14.09
+JODY GEYER 32             50Free    CRAN  12/08  SEWY     30.44
+JODY GEYER 32             100Free   CRAN  12/08  SEWY   1:07.92
+JODY GEYER 32             200Free   CRAN  09/08  BARL   2:49.96
+JODY GEYER 32             500Free   CRAN  10/08  UNIO   7:50.45
+JODY GEYER 32             1650Free  CRAN  03/09  MAIL  27:46.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+REBECCA SCHULZ 32         25Back    CRAN  04/09  CLAR     16.77
+REBECCA SCHULZ 32         50Back    CRAN  09/08  BARL     34.50
+REBECCA SCHULZ 32         100Back   CRAN  11/08  GRBG   1:16.16
+REBECCA SCHULZ 32         200Back   CRAN  12/08  SEWY   2:47.66
+REBECCA SCHULZ 32         50Brst    CRAN  02/09  FRNK     40.08
+REBECCA SCHULZ 32         100Brst   CRAN  12/08  SEWY   1:27.14
+REBECCA SCHULZ 32         200Brst   CRAN  11/08  GRBG   3:02.13
+REBECCA SCHULZ 32         50Fly     CRAN  09/08  BARL     32.25
+REBECCA SCHULZ 32         100Fly    CRAN  11/08  GRBG   1:16.00
+REBECCA SCHULZ 32         200Fly    CRAN  02/09  FRNK   2:58.37
+REBECCA SCHULZ 32         100IM     CRAN  04/09  CLAR   1:14.48
+REBECCA SCHULZ 32         200IM     CRAN  02/09  FRNK   2:45.59
+REBECCA SCHULZ 32         400IM     CRAN  04/09  CLAR   5:56.37
+REBECCA SCHULZ 32         50Free    CRAN  04/09  CLAR     29.55
+REBECCA SCHULZ 32         100Free   CRAN  12/08  SEWY   1:06.10
+REBECCA SCHULZ 32         200Free   CRAN  09/08  BARL   2:28.95
+REBECCA SCHULZ 32         500Free   CRAN  12/08  SEWY   7:20.36
+REBECCA SCHULZ 32         1650Free  CRAN  03/09  MAIL  24:42.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+COLLEEN ACERRA 31         50Brst    CRAN  12/08  SEWY     46.34
+COLLEEN ACERRA 31         100IM     CRAN  09/08  BARL   1:20.82
+COLLEEN ACERRA 31         50Free    CRAN  12/08  SEWY     35.71
+COLLEEN ACERRA 31         100Free   CRAN  12/08  SEWY   1:18.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TRISH MCCARTHY 35         25Brst    CRAN  09/08  BARL     22.13
+TRISH MCCARTHY 35         50Fly     CRAN  09/08  BARL     38.56
+TRISH MCCARTHY 35         100IM     CRAN  09/08  BARL   1:29.47
+TRISH MCCARTHY 35         200IM     CRAN  12/08  SEWY   3:26.87
+TRISH MCCARTHY 35         50Free    CRAN  12/08  SEWY     34.81
+TRISH MCCARTHY 35         100Free   CRAN  12/08  SEWY   1:17.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SARAH ANTAL 41            100Free   CRAN  12/08  SEWY   1:23.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GWEN NULPH 40             50Back    CRAN  11/08  GRBG     43.18
+GWEN NULPH 40             25Brst    CRAN  09/08  BARL     19.03
+GWEN NULPH 40             50Brst    CRAN  12/08  SEWY     41.92
+GWEN NULPH 40             100Brst   CRAN  12/08  SEWY   1:33.38
+GWEN NULPH 40             200Brst   CRAN  04/09  CLAR   3:24.18
+GWEN NULPH 40             25Fly     CRAN  12/08  SEWY     19.21
+GWEN NULPH 40             100IM     CRAN  11/08  GRBG   1:31.24
+GWEN NULPH 40             25Free    CRAN  04/09  CLAR     14.75
+GWEN NULPH 40             50Free    CRAN  04/09  CLAR     33.63
+GWEN NULPH 40             100Free   CRAN  12/08  SEWY   1:18.66
+GWEN NULPH 40             200Free   CRAN  11/08  GRBG   3:05.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTEN SAUER 43         50Back    CRAN  01/09  AVY    1:10.90
+CHRISTEN SAUER 43         25Free    CRAN  01/09  GROV     17.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA MYERS 45             25Back    CRAN  04/09  CLAR     24.51
+LISA MYERS 45             25Brst    CRAN  01/09  AVY      30.31
+LISA MYERS 45             50Fly     CRAN  01/09  AVY      42.83
+LISA MYERS 45             25Free    CRAN  09/08  BARL     17.25
+LISA MYERS 45             50Free    CRAN  12/08  SEWY     38.86
+LISA MYERS 45             100Free   CRAN  12/08  SEWY   1:22.89
+LISA MYERS 45             200Free   CRAN  01/09  AVY    3:00.73
+LISA MYERS 45             500Free   CRAN  12/08  SEWY   8:01.49
+LISA MYERS 45             1000Free  CRAN  04/09  CLAR  16:41.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA TODD 47              25Back    CRAN  12/08  SEWY     21.11
+LISA TODD 47              50Back    CRAN  10/08  ERIE     44.37
+LISA TODD 47              100Back   CRAN  04/09  CLAR   1:42.14
+LISA TODD 47              25Brst    CRAN  03/09  CAST     21.82
+LISA TODD 47              50Brst    CRAN  04/09  CLAR     47.90
+LISA TODD 47              100Brst   CRAN  04/09  CLAR   1:44.46
+LISA TODD 47              200Brst   CRAN  03/09  CAST   3:47.06
+LISA TODD 47              25Fly     CRAN  12/08  SEWY     19.62
+LISA TODD 47              100IM     CRAN  04/09  CLAR   1:40.01
+LISA TODD 47              25Free    CRAN  03/09  CAST     17.22
+LISA TODD 47              50Free    CRAN  12/08  SEWY     40.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+COLLEEN MALONE 50         25Brst    CRAN  01/09  AVY      21.21
+COLLEEN MALONE 50         25Free    CRAN  01/09  AVY      15.81
+COLLEEN MALONE 50         50Free    CRAN  02/09  HLBG     35.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANN LASCUOLA 51           25Brst    CRAN  01/09  AVY      18.04
+ANN LASCUOLA 51           50Brst    CRAN  02/09  FRNK     39.67
+ANN LASCUOLA 51           100Brst   CRAN  04/09  CLAR   1:29.43
+ANN LASCUOLA 51           200Brst   CRAN  04/09  CLAR   3:18.89
+ANN LASCUOLA 51           25Fly     CRAN  02/09  HLBG     16.18
+ANN LASCUOLA 51           50Fly     CRAN  01/09  GROV     38.74
+ANN LASCUOLA 51           100Fly    CRAN  04/09  CLAR   1:32.81
+ANN LASCUOLA 51           100IM     CRAN  03/09  CAST   1:26.44
+ANN LASCUOLA 51           200IM     CRAN  02/09  FRNK   3:13.03
+ANN LASCUOLA 51           25Free    CRAN  03/09  CAST     14.40
+ANN LASCUOLA 51           50Free    CRAN  02/09  HLBG     32.32
+ANN LASCUOLA 51           100Free   CRAN  02/09  HLBG   1:14.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANET MCDONOUGH 50        25Back    CRAN  04/09  CLAR     14.87
+JANET MCDONOUGH 50        50Back    CRAN  04/09  CLAR     32.18
+JANET MCDONOUGH 50        100Back   CRAN  04/09  CLAR   1:09.96
+JANET MCDONOUGH 50        200Back   CRAN  04/09  CLAR   2:33.01
+JANET MCDONOUGH 50        25Brst    CRAN  01/09  AVY      17.75
+JANET MCDONOUGH 50        50Brst    CRAN  04/09  CLAR     37.57
+JANET MCDONOUGH 50        100Brst   CRAN  10/08  UNIO   1:26.57
+JANET MCDONOUGH 50        200Brst   CRAN  01/09  AVY    3:02.15
+JANET MCDONOUGH 50        25Fly     CRAN  10/08  JMST     15.11
+JANET MCDONOUGH 50        50Fly     CRAN  01/09  GROV     32.94
+JANET MCDONOUGH 50        100Fly    CRAN  01/09  AVY    1:14.69
+JANET MCDONOUGH 50        200Fly    CRAN  02/09  FRNK   2:58.73
+JANET MCDONOUGH 50        100IM     CRAN  04/09  CLAR   1:10.34
+JANET MCDONOUGH 50        200IM     CRAN  10/08  JMST   2:39.45
+JANET MCDONOUGH 50        400IM     CRAN  11/08  GRBG   5:49.04
+JANET MCDONOUGH 50        25Free    CRAN  03/09  CAST     13.24
+JANET MCDONOUGH 50        50Free    CRAN  12/08  SEWY     29.61
+JANET MCDONOUGH 50        100Free   CRAN  04/09  CLAR   1:02.16
+JANET MCDONOUGH 50        200Free   CRAN  01/09  GROV   2:21.58
+JANET MCDONOUGH 50        500Free   CRAN  12/08  SEWY   6:26.83
+JANET MCDONOUGH 50        1650Free  CRAN  03/09  MAIL  22:51.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEIGH RIEMER 53           25Back    CRAN  02/09  FRNK     22.31
+LEIGH RIEMER 53           25Brst    CRAN  04/09  CLAR     24.49
+LEIGH RIEMER 53           25Fly     CRAN  02/09  FRNK     18.63
+LEIGH RIEMER 53           25Free    CRAN  01/09  GROV     15.68
+LEIGH RIEMER 53           50Free    CRAN  02/09  FRNK     36.51
+LEIGH RIEMER 53           100Free   CRAN  04/09  CLAR   1:22.08
+LEIGH RIEMER 53           200Free   CRAN  04/09  CLAR   3:08.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAY STEWART 72            25Free    CRAN  09/08  BARL     30.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RYAN SANDERS 28           50Back    CRAN  09/08  BARL     34.06
+RYAN SANDERS 28           100Back   CRAN  03/09  CAST   1:10.49
+RYAN SANDERS 28           200Back   CRAN  12/08  SEWY   2:35.21
+RYAN SANDERS 28           25Brst    CRAN  03/09  CAST     13.22
+RYAN SANDERS 28           50Brst    CRAN  10/08  UNIO     30.68
+RYAN SANDERS 28           100Brst   CRAN  10/08  JMST   1:08.17
+RYAN SANDERS 28           200Brst   CRAN  04/09  CLAR   2:36.78
+RYAN SANDERS 28           25Fly     CRAN  12/08  SEWY     12.18
+RYAN SANDERS 28           50Fly     CRAN  11/08  GRBG     28.56
+RYAN SANDERS 28           100Fly    CRAN  03/09  CAST   1:07.68
+RYAN SANDERS 28           200Fly    CRAN  10/08  UNIO   2:34.56
+RYAN SANDERS 28           100IM     CRAN  09/08  BARL   1:03.59
+RYAN SANDERS 28           200IM     CRAN  10/08  JMST   2:19.77
+RYAN SANDERS 28           400IM     CRAN  09/08  BARL   5:17.97
+RYAN SANDERS 28           25Free    CRAN  04/09  CLAR     10.92
+RYAN SANDERS 28           50Free    CRAN  10/08  JMST     23.52
+RYAN SANDERS 28           100Free   CRAN  04/09  CLAR     52.77
+RYAN SANDERS 28           200Free   CRAN  11/08  GRBG   2:06.61
+RYAN SANDERS 28           500Free   CRAN  10/08  JMST   5:44.94
+RYAN SANDERS 28           1650Free  CRAN  03/09  MAIL  21:10.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TROY KROLL 25             50Back    CRAN  04/09  CLAR     33.40
+TROY KROLL 25             100Back   CRAN  09/08  BARL   1:12.83
+TROY KROLL 25             25Brst    CRAN  01/09  GROV     15.52
+TROY KROLL 25             50Brst    CRAN  12/08  SEWY     34.00
+TROY KROLL 25             100Brst   CRAN  04/09  CLAR   1:18.03
+TROY KROLL 25             25Fly     CRAN  12/08  SEWY     13.37
+TROY KROLL 25             50Fly     CRAN  04/09  CLAR     28.15
+TROY KROLL 25             100IM     CRAN  04/09  CLAR   1:06.39
+TROY KROLL 25             25Free    CRAN  04/09  CLAR     10.78
+TROY KROLL 25             50Free    CRAN  04/09  CLAR     24.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMIAH FRIDAY 30        25Back    CRAN  02/09  HLBG     16.82
+JEREMIAH FRIDAY 30        50Back    CRAN  10/08  ERIE     34.75
+JEREMIAH FRIDAY 30        100Back   CRAN  10/08  ERIE   1:13.80
+JEREMIAH FRIDAY 30        200Back   CRAN  10/08  JMST   2:36.04
+JEREMIAH FRIDAY 30        25Brst    CRAN  04/09  CLAR     17.50
+JEREMIAH FRIDAY 30        50Brst    CRAN  10/08  UNIO     40.22
+JEREMIAH FRIDAY 30        100Brst   CRAN  10/08  JMST   1:29.66
+JEREMIAH FRIDAY 30        200Brst   CRAN  09/08  BARL   3:12.85
+JEREMIAH FRIDAY 30        50Fly     CRAN  03/09  CAST     31.91
+JEREMIAH FRIDAY 30        100Fly    CRAN  10/08  ERIE   1:14.32
+JEREMIAH FRIDAY 30        200Fly    CRAN  10/08  JMST   2:55.84
+JEREMIAH FRIDAY 30        100IM     CRAN  09/08  BARL   1:11.68
+JEREMIAH FRIDAY 30        200IM     CRAN  10/08  JMST   2:41.02
+JEREMIAH FRIDAY 30        400IM     CRAN  09/08  BARL   5:41.87
+JEREMIAH FRIDAY 30        25Free    CRAN  03/09  CAST     12.07
+JEREMIAH FRIDAY 30        50Free    CRAN  02/09  HLBG     27.39
+JEREMIAH FRIDAY 30        100Free   CRAN  10/08  UNIO     59.82
+JEREMIAH FRIDAY 30        200Free   CRAN  10/08  ERIE   2:13.67
+JEREMIAH FRIDAY 30        500Free   CRAN  04/09  CLAR   6:00.30
+JEREMIAH FRIDAY 30        1000Free  CRAN  04/09  CLAR  12:29.78
+JEREMIAH FRIDAY 30        1650Free  CRAN  03/09  MAIL  21:30.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE ANDERSON 30           25Back    CRAN  12/08  SEWY     15.57
+LEE ANDERSON 30           50Back    CRAN  11/08  GRBG     33.09
+LEE ANDERSON 30           25Fly     CRAN  12/08  SEWY     12.43
+LEE ANDERSON 30           50Fly     CRAN  04/09  CLAR     28.61
+LEE ANDERSON 30           100Fly    CRAN  04/09  CLAR   1:05.37
+LEE ANDERSON 30           100IM     CRAN  04/09  CLAR   1:04.43
+LEE ANDERSON 30           25Free    CRAN  04/09  CLAR     11.16
+LEE ANDERSON 30           50Free    CRAN  04/09  CLAR     24.89
+LEE ANDERSON 30           100Free   CRAN  04/09  CLAR     54.16
+LEE ANDERSON 30           200Free   CRAN  11/08  GRBG   2:29.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED SAUER 41               50Back    CRAN  01/09  AVY      27.74
+ED SAUER 41               100Back   CRAN  01/09  AVY    1:00.49
+ED SAUER 41               50Fly     CRAN  01/09  GROV     26.44
+ED SAUER 41               100Fly    CRAN  09/08  BARL   1:01.85
+ED SAUER 41               100IM     CRAN  01/09  AVY    1:02.07
+ED SAUER 41               25Free    CRAN  01/09  GROV     10.86
+ED SAUER 41               200Free   CRAN  01/09  GROV   1:57.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOE BEITER 44             25Brst    CRAN  03/09  CAST     15.98
+JOE BEITER 44             200Brst   CRAN  03/09  CAST   3:08.32
+JOE BEITER 44             25Free    CRAN  03/09  CAST     13.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL MATHEW 44            50Fly     CRAN  09/08  BARL     30.34
+PHIL MATHEW 44            25Free    CRAN  09/08  BARL     11.56
+PHIL MATHEW 44            200Free   CRAN  09/08  BARL   2:06.78
+PHIL MATHEW 44            1650Free  CRAN  03/09  MAIL  23:47.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANA STEWART 40           50Back    CRAN  11/08  GRBG     32.38
+DANA STEWART 40           100Back   CRAN  10/08  ERIE   1:12.04
+DANA STEWART 40           200Back   CRAN  10/08  JMST   2:37.03
+DANA STEWART 40           25Brst    CRAN  01/09  AVY      15.09
+DANA STEWART 40           50Brst    CRAN  04/09  CLAR     35.13
+DANA STEWART 40           100Brst   CRAN  04/09  CLAR   1:17.68
+DANA STEWART 40           200Brst   CRAN  09/08  BARL   2:46.79
+DANA STEWART 40           50Fly     CRAN  09/08  BARL     29.82
+DANA STEWART 40           100Fly    CRAN  09/08  BARL   1:07.03
+DANA STEWART 40           200Fly    CRAN  04/09  CLAR   2:48.84
+DANA STEWART 40           100IM     CRAN  11/08  GRBG   1:08.27
+DANA STEWART 40           200IM     CRAN  04/09  CLAR   2:35.21
+DANA STEWART 40           400IM     CRAN  04/09  CLAR   5:44.01
+DANA STEWART 40           25Free    CRAN  01/09  GROV     12.20
+DANA STEWART 40           50Free    CRAN  12/08  SEWY     27.22
+DANA STEWART 40           100Free   CRAN  10/08  JMST   1:00.11
+DANA STEWART 40           200Free   CRAN  10/08  ERIE   2:19.76
+DANA STEWART 40           500Free   CRAN  10/08  JMST   6:04.67
+DANA STEWART 40           1650Free  CRAN  03/09  MAIL  22:34.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DALE WAGNER 52            25Back    CRAN  04/09  CLAR     14.20
+DALE WAGNER 52            50Back    CRAN  04/09  CLAR     31.18
+DALE WAGNER 52            100Back   CRAN  01/09  GROV   1:07.34
+DALE WAGNER 52            200Back   CRAN  02/09  FRNK   2:32.55
+DALE WAGNER 52            50Fly     CRAN  11/08  GRBG     32.87
+DALE WAGNER 52            25Free    CRAN  04/09  CLAR     11.02
+DALE WAGNER 52            50Free    CRAN  04/09  CLAR     24.59
+DALE WAGNER 52            100Free   CRAN  04/09  CLAR     54.29
+DALE WAGNER 52            200Free   CRAN  04/09  CLAR   2:04.69
+DALE WAGNER 52            500Free   CRAN  12/08  SEWY   5:56.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE GAVIN 53             50Back    CRAN  11/08  GRBG     37.75
+MIKE GAVIN 53             100Back   CRAN  11/08  GRBG   1:22.49
+MIKE GAVIN 53             200Back   CRAN  02/09  FRNK   3:04.82
+MIKE GAVIN 53             25Brst    CRAN  10/08  ERIE     14.92
+MIKE GAVIN 53             50Brst    CRAN  02/09  HLBG     33.55
+MIKE GAVIN 53             100Brst   CRAN  04/09  CLAR   1:12.80
+MIKE GAVIN 53             200Brst   CRAN  04/09  CLAR   2:41.64
+MIKE GAVIN 53             50Fly     CRAN  01/09  GROV     31.77
+MIKE GAVIN 53             100Fly    CRAN  11/08  GRBG   1:16.96
+MIKE GAVIN 53             200Fly    CRAN  02/09  FRNK   2:57.96
+MIKE GAVIN 53             100IM     CRAN  10/08  ERIE   1:11.48
+MIKE GAVIN 53             200IM     CRAN  02/09  FRNK   2:37.86
+MIKE GAVIN 53             400IM     CRAN  04/09  CLAR   5:43.43
+MIKE GAVIN 53             25Free    CRAN  10/08  ERIE     12.96
+MIKE GAVIN 53             50Free    CRAN  02/09  FRNK     28.72
+MIKE GAVIN 53             100Free   CRAN  02/09  HLBG   1:01.35
+MIKE GAVIN 53             200Free   CRAN  01/09  GROV   2:23.04
+MIKE GAVIN 53             500Free   CRAN  04/09  CLAR   6:12.02
+MIKE GAVIN 53             1650Free  CRAN  03/09  MAIL  24:09.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVEN HARRINGTON 50      25Back    CRAN  12/08  SEWY     17.37
+STEVEN HARRINGTON 50      50Back    CRAN  03/09  CAST     37.27
+STEVEN HARRINGTON 50      100Back   CRAN  03/09  CAST   1:20.71
+STEVEN HARRINGTON 50      200Back   CRAN  02/09  FRNK   2:49.72
+STEVEN HARRINGTON 50      25Brst    CRAN  01/09  GROV     19.67
+STEVEN HARRINGTON 50      50Brst    CRAN  02/09  HLBG     42.75
+STEVEN HARRINGTON 50      100Brst   CRAN  02/09  HLBG   1:31.72
+STEVEN HARRINGTON 50      200Brst   CRAN  01/09  AVY    3:19.28
+STEVEN HARRINGTON 50      25Fly     CRAN  04/09  CLAR     14.39
+STEVEN HARRINGTON 50      50Fly     CRAN  04/09  CLAR     33.10
+STEVEN HARRINGTON 50      100Fly    CRAN  04/09  CLAR   1:15.91
+STEVEN HARRINGTON 50      200Fly    CRAN  02/09  FRNK   3:07.99
+STEVEN HARRINGTON 50      100IM     CRAN  04/09  CLAR   1:16.41
+STEVEN HARRINGTON 50      200IM     CRAN  02/09  FRNK   2:48.47
+STEVEN HARRINGTON 50      400IM     CRAN  03/09  CAST   6:14.27
+STEVEN HARRINGTON 50      50Free    CRAN  12/08  SEWY     32.30
+STEVEN HARRINGTON 50      100Free   CRAN  04/09  CLAR   1:05.82
+STEVEN HARRINGTON 50      200Free   CRAN  01/09  AVY    2:30.87
+STEVEN HARRINGTON 50      500Free   CRAN  02/09  FRNK   6:41.02
+STEVEN HARRINGTON 50      1000Free  CRAN  04/09  CLAR  13:16.97
+STEVEN HARRINGTON 50      1650Free  CRAN  03/09  MAIL  22:58.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL FUGATE 73            25Free    CRAN  01/09  AVY      19.94
+BILL FUGATE 73            50Free    CRAN  04/09  CLAR     46.30
+BILL FUGATE 73            100Free   CRAN  04/09  CLAR   1:43.58
+BILL FUGATE 73            200Free   CRAN  04/09  CLAR   3:53.60
+BILL FUGATE 73            500Free   CRAN  04/09  CLAR  11:01.35

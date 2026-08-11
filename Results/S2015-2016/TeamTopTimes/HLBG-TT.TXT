@@ -1,0 +1,14 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE GORMAN 57            25Fly     HLBG  04/16  SPIR     15.82
+DAVE GORMAN 57            50Fly     HLBG  02/16  CRAN     36.68
+DAVE GORMAN 57            100Fly    HLBG  02/16  CRAN   1:24.33
+DAVE GORMAN 57            200Fly    HLBG  04/16  SPIR   3:23.84
+DAVE GORMAN 57            25Free    HLBG  02/16  CRAN     13.91
+DAVE GORMAN 57            50Free    HLBG  04/16  SPIR     30.85
+DAVE GORMAN 57            100Free   HLBG  04/16  SPIR   1:09.67
+DAVE GORMAN 57            200Free   HLBG  02/16  CRAN   2:33.75
+DAVE GORMAN 57            500Free   HLBG  11/15  CLFD   6:42.65
+DAVE GORMAN 57            1000Free  HLBG  04/16  SPIR  13:50.91
+DAVE GORMAN 57            1650Free  HLBG  03/16  03/16 23:07.00

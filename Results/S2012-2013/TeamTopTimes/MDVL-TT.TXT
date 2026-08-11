@@ -1,0 +1,140 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TYLER AKAM 19             50Back    MDVL  04/13  INDY     34.98
+TYLER AKAM 19             100Back   MDVL  09/12  BFY    1:19.31
+TYLER AKAM 19             200Back   MDVL  02/13  FRNK   3:04.21
+TYLER AKAM 19             50Brst    MDVL  04/13  INDY     37.35
+TYLER AKAM 19             100Brst   MDVL  02/13  CRAN   1:25.58
+TYLER AKAM 19             200Brst   MDVL  03/13  IUP    3:20.85
+TYLER AKAM 19             25Fly     MDVL  10/12  EDIN     15.08
+TYLER AKAM 19             50Fly     MDVL  01/13  GROV     34.97
+TYLER AKAM 19             100Fly    MDVL  03/13  IUP    1:19.79
+TYLER AKAM 19             200Fly    MDVL  02/13  FRNK   3:18.19
+TYLER AKAM 19             100IM     MDVL  04/13  INDY   1:17.32
+TYLER AKAM 19             200IM     MDVL  02/13  FRNK   2:55.43
+TYLER AKAM 19             400IM     MDVL  03/13  IUP    6:20.27
+TYLER AKAM 19             50Free    MDVL  04/13  INDY     29.03
+TYLER AKAM 19             100Free   MDVL  04/13  INDY   1:03.92
+TYLER AKAM 19             200Free   MDVL  03/13  IUP    2:34.32
+TYLER AKAM 19             500Free   MDVL  02/13  CRAN   7:17.01
+TYLER AKAM 19             1000Free  MDVL  04/13  INDY  16:23.47
+TYLER AKAM 19             1650Free  MDVL  03/13  MAIL  28:07.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ADAM GOLEMBIOSKI 20       50Brst    MDVL  12/12  SEWY     36.67
+ADAM GOLEMBIOSKI 20       50Free    MDVL  12/12  SEWY     24.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DREW SAPP 23              200IM     MDVL  02/13  CRAN   2:09.27
+DREW SAPP 23              100Free   MDVL  02/13  CRAN     51.59
+DREW SAPP 23              500Free   MDVL  02/13  CRAN   4:56.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TODD SLOBODNYAK 23        25Back    MDVL  02/13  CRAN     12.99
+TODD SLOBODNYAK 23        200Back   MDVL  02/13  CRAN   2:14.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RYAN LAWRENCE 26          25Back    MDVL  04/13  INDY     13.07
+RYAN LAWRENCE 26          100Back   MDVL  03/13  IUP    1:03.56
+RYAN LAWRENCE 26          200Back   MDVL  04/13  INDY   2:07.78
+RYAN LAWRENCE 26          50Brst    MDVL  02/13  CRAN     32.61
+RYAN LAWRENCE 26          100Brst   MDVL  02/13  CRAN   1:13.14
+RYAN LAWRENCE 26          200Brst   MDVL  09/12  BFY    2:46.56
+RYAN LAWRENCE 26          25Fly     MDVL  04/13  INDY     11.20
+RYAN LAWRENCE 26          50Fly     MDVL  01/13  GROV     25.99
+RYAN LAWRENCE 26          100Fly    MDVL  03/13  IUP      57.96
+RYAN LAWRENCE 26          200Fly    MDVL  02/13  FRNK   2:19.55
+RYAN LAWRENCE 26          100IM     MDVL  03/13  IUP    1:01.63
+RYAN LAWRENCE 26          200IM     MDVL  04/13  INDY   2:08.55
+RYAN LAWRENCE 26          400IM     MDVL  03/13  IUP    4:53.17
+RYAN LAWRENCE 26          50Free    MDVL  04/13  INDY     22.80
+RYAN LAWRENCE 26          100Free   MDVL  02/13  CRAN     52.88
+RYAN LAWRENCE 26          200Free   MDVL  09/12  BFY    2:00.87
+RYAN LAWRENCE 26          500Free   MDVL  04/13  INDY   5:25.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG GEROULD 27           25Brst    MDVL  04/13  INDY     13.44
+DOUG GEROULD 27           50Brst    MDVL  04/13  INDY     29.69
+DOUG GEROULD 27           100Brst   MDVL  04/13  INDY   1:04.08
+DOUG GEROULD 27           200Brst   MDVL  04/13  INDY   2:25.00
+DOUG GEROULD 27           100IM     MDVL  04/13  INDY   1:02.34
+DOUG GEROULD 27           200IM     MDVL  04/13  INDY   2:17.54
+DOUG GEROULD 27           400IM     MDVL  04/13  INDY   5:02.31
+DOUG GEROULD 27           50Free    MDVL  02/13  FRNK     25.77
+DOUG GEROULD 27           100Free   MDVL  02/13  CRAN     57.70
+DOUG GEROULD 27           200Free   MDVL  01/13  GROV   2:19.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEREK SAPP 25             50Brst    MDVL  02/13  CRAN     30.59
+DEREK SAPP 25             100Brst   MDVL  02/13  CRAN   1:05.63
+DEREK SAPP 25             50Free    MDVL  02/13  CRAN     24.64
+DEREK SAPP 25             100Free   MDVL  02/13  CRAN     56.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL OYLER 47             100Back   MDVL  11/12  CLFD   1:07.09
+PAUL OYLER 47             25Brst    MDVL  11/12  CLFD     15.83
+PAUL OYLER 47             50Brst    MDVL  10/12  EDIN     36.24
+PAUL OYLER 47             100Brst   MDVL  12/12  SEWY   1:32.03
+PAUL OYLER 47             25Fly     MDVL  12/12  SEWY     12.39
+PAUL OYLER 47             50Fly     MDVL  04/13  INDY     26.60
+PAUL OYLER 47             100Fly    MDVL  03/13  IUP      59.14
+PAUL OYLER 47             200Fly    MDVL  12/12  SEWY   2:21.64
+PAUL OYLER 47             100IM     MDVL  01/13  GROV   1:06.16
+PAUL OYLER 47             200IM     MDVL  04/13  INDY   2:15.64
+PAUL OYLER 47             400IM     MDVL  03/13  IUP    4:54.76
+PAUL OYLER 47             50Free    MDVL  04/13  INDY     24.82
+PAUL OYLER 47             100Free   MDVL  04/13  INDY     54.14
+PAUL OYLER 47             200Free   MDVL  11/12  CLFD   2:09.42
+PAUL OYLER 47             500Free   MDVL  02/13  FRNK   5:51.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER FERRY 45            25Back    MDVL  02/13  CRAN     23.23
+ROGER FERRY 45            50Back    MDVL  09/12  BFY      52.87
+ROGER FERRY 45            100Back   MDVL  09/12  BFY    1:53.75
+ROGER FERRY 45            200Back   MDVL  10/12  EDIN   3:50.33
+ROGER FERRY 45            50Brst    MDVL  02/13  CRAN     44.94
+ROGER FERRY 45            100Brst   MDVL  10/12  EDIN   1:37.74
+ROGER FERRY 45            200Brst   MDVL  04/13  INDY   3:28.59
+ROGER FERRY 45            50Fly     MDVL  01/13  GROV     51.37
+ROGER FERRY 45            100Fly    MDVL  01/13  GROV   2:00.62
+ROGER FERRY 45            200Fly    MDVL  12/12  SEWY   4:37.00
+ROGER FERRY 45            100IM     MDVL  01/13  GROV   1:34.33
+ROGER FERRY 45            200IM     MDVL  04/13  INDY   3:22.75
+ROGER FERRY 45            400IM     MDVL  01/13  GROV   7:39.82
+ROGER FERRY 45            50Free    MDVL  12/12  SEWY     38.49
+ROGER FERRY 45            100Free   MDVL  02/13  CRAN   1:22.71
+ROGER FERRY 45            200Free   MDVL  04/13  INDY   3:00.24
+ROGER FERRY 45            500Free   MDVL  12/12  SEWY   8:01.58
+ROGER FERRY 45            1000Free  MDVL  04/13  INDY  17:11.83
+ROGER FERRY 45            1650Free  MDVL  03/13  MAIL  29:23.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 60          25Back    MDVL  02/13  CRAN     18.02
+BILL LAWRENCE 60          50Back    MDVL  01/13  GROV     39.49
+BILL LAWRENCE 60          25Brst    MDVL  01/13  GROV     16.43
+BILL LAWRENCE 60          50Brst    MDVL  02/13  FRNK     37.61
+BILL LAWRENCE 60          100Brst   MDVL  04/13  INDY   1:22.07
+BILL LAWRENCE 60          25Fly     MDVL  02/13  FRNK     15.69
+BILL LAWRENCE 60          100IM     MDVL  04/13  INDY   1:18.84
+BILL LAWRENCE 60          25Free    MDVL  04/13  INDY     13.47
+BILL LAWRENCE 60          50Free    MDVL  02/13  CRAN     29.52
+BILL LAWRENCE 60          100Free   MDVL  04/13  INDY   1:08.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB PEARS 70              25Back    MDVL  02/13  FRNK     39.91
+BOB PEARS 70              50Back    MDVL  11/12  CLFD   1:29.93
+BOB PEARS 70              25Free    MDVL  11/12  CLFD     36.19
+BOB PEARS 70              50Free    MDVL  02/13  FRNK   1:09.48
+BOB PEARS 70              100Free   MDVL  02/13  FRNK   2:33.01
+BOB PEARS 70              200Free   MDVL  11/12  CLFD   5:57.87

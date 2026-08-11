@@ -1,0 +1,194 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CANDACE KESSELRING 19     50Back    HCY   01/15  WVU      48.69
+CANDACE KESSELRING 19     25Free    HCY   01/15  WVU      16.87
+CANDACE KESSELRING 19     200Free   HCY   01/15  WVU    3:05.70
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAYLEA DULANEY 22         50Back    HCY   01/15  WVU      30.00
+KAYLEA DULANEY 22         100Back   HCY   01/15  WVU    1:05.61
+KAYLEA DULANEY 22         50Fly     HCY   01/15  WVU      29.31
+KAYLEA DULANEY 22         100IM     HCY   01/15  WVU    1:06.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELSEY SHINGLETON 24      50Back    HCY   01/15  WVU      31.75
+KELSEY SHINGLETON 24      50Fly     HCY   01/15  WVU      29.15
+KELSEY SHINGLETON 24      100IM     HCY   01/15  WVU    1:09.00
+KELSEY SHINGLETON 24      25Free    HCY   01/15  WVU      12.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BAILEY COVAL 20           25Free    HCY   01/15  WVU      14.09
+BAILEY COVAL 20           200Free   HCY   01/15  WVU    2:42.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRENDA FREEMAN 49         50Back    HCY   09/14  BFY      36.92
+BRENDA FREEMAN 49         100Back   HCY   09/14  BFY    1:20.52
+BRENDA FREEMAN 49         200Back   HCY   10/14  INDY   3:04.42
+BRENDA FREEMAN 49         50Brst    HCY   10/14  HAHS     42.00
+BRENDA FREEMAN 49         100Brst   HCY   10/14  INDY   1:38.43
+BRENDA FREEMAN 49         200Brst   HCY   09/14  BFY    3:12.03
+BRENDA FREEMAN 49         25Fly     HCY   10/14  HAHS     16.69
+BRENDA FREEMAN 49         100IM     HCY   01/15  WVU    1:22.23
+BRENDA FREEMAN 49         200IM     HCY   10/14  HAHS   3:06.41
+BRENDA FREEMAN 49         400IM     HCY   09/14  BFY    6:15.83
+BRENDA FREEMAN 49         50Free    HCY   10/14  INDY     29.28
+BRENDA FREEMAN 49         100Free   HCY   10/14  INDY   1:03.18
+BRENDA FREEMAN 49         500Free   HCY   10/14  HAHS   6:45.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GLADYS WILLIAMS 61        25Brst    HCY   01/15  WVU      21.84
+GLADYS WILLIAMS 61        200Brst   HCY   11/14  GRBG   3:57.46
+GLADYS WILLIAMS 61        25Free    HCY   11/14  GRBG     17.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 86           50Back    HCY   11/14  GRBG     56.00
+PHYL CHARNES 86           100Back   HCY   11/14  GRBG   2:07.76
+PHYL CHARNES 86           25Brst    HCY   09/14  BFY      33.49
+PHYL CHARNES 86           25Free    HCY   11/14  GRBG     22.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIEL BERKLEY 19         50Back    HCY   01/15  WVU      31.07
+DANIEL BERKLEY 19         25Brst    HCY   01/15  WVU      16.12
+DANIEL BERKLEY 19         100IM     HCY   01/15  WVU    1:05.79
+DANIEL BERKLEY 19         25Free    HCY   01/15  WVU      12.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMY WILSON 23          25Brst    HCY   01/15  WVU      13.96
+JEREMY WILSON 23          100IM     HCY   01/15  WVU      58.19
+JEREMY WILSON 23          25Free    HCY   01/15  WVU      10.62
+JEREMY WILSON 23          200Free   HCY   01/15  WVU    1:48.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEVIN PEAKE 21            100IM     HCY   01/15  WVU    1:12.40
+KEVIN PEAKE 21            25Free    HCY   01/15  WVU      12.04
+KEVIN PEAKE 21            200Free   HCY   01/15  WVU    2:22.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROB ORZEWICZ 21           200Free   HCY   01/15  WVU    2:42.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREW BARTLETT 29        25Back    HCY   04/15  SPIR     13.40
+ANDREW BARTLETT 29        50Back    HCY   11/14  GRBG     29.47
+ANDREW BARTLETT 29        25Brst    HCY   01/15  WVU      16.09
+ANDREW BARTLETT 29        25Fly     HCY   04/15  SPIR     12.57
+ANDREW BARTLETT 29        50Fly     HCY   01/15  WVU      28.59
+ANDREW BARTLETT 29        100IM     HCY   11/14  GRBG   1:06.48
+ANDREW BARTLETT 29        25Free    HCY   04/15  SPIR     11.24
+ANDREW BARTLETT 29        50Free    HCY   04/15  SPIR     25.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAT SNELL 29              50Back    HCY   01/15  WVU      28.24
+PAT SNELL 29              200Brst   HCY   01/15  WVU    2:35.34
+PAT SNELL 29              100IM     HCY   01/15  WVU    1:04.23
+PAT SNELL 29              25Free    HCY   01/15  WVU      11.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL PHILLIPS 29       50Back    HCY   01/15  GROV     33.25
+MICHAEL PHILLIPS 29       25Brst    HCY   04/15  SPIR     14.17
+MICHAEL PHILLIPS 29       50Brst    HCY   04/15  SPIR     31.97
+MICHAEL PHILLIPS 29       100Brst   HCY   04/15  SPIR   1:11.74
+MICHAEL PHILLIPS 29       200Brst   HCY   04/15  SPIR   2:40.62
+MICHAEL PHILLIPS 29       25Fly     HCY   10/14  INDY     12.74
+MICHAEL PHILLIPS 29       50Fly     HCY   01/15  GROV     27.60
+MICHAEL PHILLIPS 29       100Fly    HCY   01/15  WVU    1:03.35
+MICHAEL PHILLIPS 29       100IM     HCY   01/15  GROV   1:03.80
+MICHAEL PHILLIPS 29       200IM     HCY   12/14  SEWY   2:33.91
+MICHAEL PHILLIPS 29       50Free    HCY   02/15  FRNK     26.11
+MICHAEL PHILLIPS 29       100Free   HCY   04/15  SPIR     56.78
+MICHAEL PHILLIPS 29       200Free   HCY   11/14  GRBG   2:09.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF OWENS 28             50Back    HCY   01/15  WVU      39.95
+JEFF OWENS 28             50Brst    HCY   04/15  SPIR     42.34
+JEFF OWENS 28             25Free    HCY   01/15  WVU      12.44
+JEFF OWENS 28             50Free    HCY   04/15  SPIR     28.62
+JEFF OWENS 28             100Free   HCY   04/15  SPIR   1:02.98
+JEFF OWENS 28             200Free   HCY   04/15  SPIR   2:22.82
+JEFF OWENS 28             500Free   HCY   04/15  SPIR   6:37.28
+JEFF OWENS 28             1000Free  HCY   04/15  SPIR  14:12.11
+JEFF OWENS 28             1650Free  HCY   03/15  MAIL  24:04.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GABE WILSON 25            100Back   HCY   01/15  WVU      59.55
+GABE WILSON 25            50Fly     HCY   01/15  WVU      24.16
+GABE WILSON 25            100Fly    HCY   01/15  WVU      56.99
+GABE WILSON 25            25Free    HCY   01/15  WVU      10.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RYAN POST 33              50Brst    HCY   02/15  CRAN     43.59
+RYAN POST 33              50Free    HCY   02/15  CRAN     29.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRIAN LEVAKE 40           50Back    HCY   11/14  GRBG     33.73
+BRIAN LEVAKE 40           200Back   HCY   04/15  SPIR   2:23.62
+BRIAN LEVAKE 40           25Brst    HCY   04/15  SPIR     14.70
+BRIAN LEVAKE 40           50Brst    HCY   04/15  SPIR     32.08
+BRIAN LEVAKE 40           100Brst   HCY   04/15  SPIR   1:11.24
+BRIAN LEVAKE 40           200Brst   HCY   04/15  SPIR   2:36.85
+BRIAN LEVAKE 40           1650Free  HCY   03/15  MAIL  46:14.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MERINAR 52           50Fly     HCY   01/15  WVU      30.52
+JACK MERINAR 52           100Fly    HCY   01/15  WVU    1:09.21
+JACK MERINAR 52           200Fly    HCY   04/15  SPIR   2:59.80
+JACK MERINAR 52           200IM     HCY   04/15  SPIR   2:49.68
+JACK MERINAR 52           50Free    HCY   04/15  SPIR     26.59
+JACK MERINAR 52           200Free   HCY   01/15  WVU    2:21.81
+JACK MERINAR 52           1650Free  HCY   03/15  MAIL  23:40.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICHARD SNELL 57          25Free    HCY   01/15  WVU      14.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 60            25Brst    HCY   04/15  SPIR     17.02
+GARY ABBATE 60            50Brst    HCY   04/15  SPIR     35.94
+GARY ABBATE 60            100Brst   HCY   04/15  SPIR   1:19.27
+GARY ABBATE 60            200Brst   HCY   04/15  SPIR   3:02.76
+GARY ABBATE 60            25Fly     HCY   04/15  SPIR     15.47
+GARY ABBATE 60            50Fly     HCY   04/15  SPIR     35.70
+GARY ABBATE 60            100Fly    HCY   11/14  GRBG   1:30.75
+GARY ABBATE 60            100IM     HCY   03/15  EDIN   1:19.71
+GARY ABBATE 60            200Free   HCY   11/14  GRBG   2:56.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 63          50Back    HCY   11/14  GRBG     39.09
+LEE GUSTAFSON 63          200Brst   HCY   01/15  WVU    3:15.97
+LEE GUSTAFSON 63          50Fly     HCY   01/15  WVU      30.91
+LEE GUSTAFSON 63          100Fly    HCY   11/14  GRBG   1:16.95
+LEE GUSTAFSON 63          100IM     HCY   09/14  BFY    1:21.72
+LEE GUSTAFSON 63          400IM     HCY   11/14  GRBG   6:12.79
+LEE GUSTAFSON 63          200Free   HCY   09/14  BFY    2:25.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LYNN NYE 80               25Back    HCY   02/15  CRAN     40.17
+LYNN NYE 80               50Back    HCY   01/15  WVU    1:24.97
+LYNN NYE 80               25Brst    HCY   01/15  WVU      43.03
+LYNN NYE 80               50Brst    HCY   02/15  CRAN   1:44.01
+LYNN NYE 80               100IM     HCY   11/14  GRBG   3:18.96
+LYNN NYE 80               25Free    HCY   01/15  WVU      23.43
+LYNN NYE 80               50Free    HCY   02/15  CRAN     58.88
+LYNN NYE 80               100Free   HCY   02/15  CRAN   2:18.30
+LYNN NYE 80               200Free   HCY   01/15  WVU    5:25.87

@@ -1,0 +1,164 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ARIANNE WINKLEBLECH 21    50Back    GRBG  10/19  CRAN     33.63
+ARIANNE WINKLEBLECH 21    100Back   GRBG  10/19  CRAN   1:13.77
+ARIANNE WINKLEBLECH 21    200Back   GRBG  11/19  GRBG   2:43.57
+ARIANNE WINKLEBLECH 21    50Brst    GRBG  01/20  DUQU     44.57
+ARIANNE WINKLEBLECH 21    100Brst   GRBG  11/19  GRBG   1:28.20
+ARIANNE WINKLEBLECH 21    200Brst   GRBG  10/19  CRAN   3:13.26
+ARIANNE WINKLEBLECH 21    50Fly     GRBG  12/19  SEWY     33.66
+ARIANNE WINKLEBLECH 21    100Fly    GRBG  12/19  SEWY   1:18.51
+ARIANNE WINKLEBLECH 21    200Fly    GRBG  01/20  DUQU   2:56.85
+ARIANNE WINKLEBLECH 21    100IM     GRBG  02/20  FRNK   1:15.75
+ARIANNE WINKLEBLECH 21    200IM     GRBG  01/20  DUQU   2:50.92
+ARIANNE WINKLEBLECH 21    400IM     GRBG  02/20  FRNK   5:55.27
+ARIANNE WINKLEBLECH 21    50Free    GRBG  01/20  DUQU     31.16
+ARIANNE WINKLEBLECH 21    100Free   GRBG  11/19  GRBG   1:09.74
+ARIANNE WINKLEBLECH 21    200Free   GRBG  02/20  AVY    2:33.37
+ARIANNE WINKLEBLECH 21    500Free   GRBG  03/20  THEL   6:57.85
+ARIANNE WINKLEBLECH 21    1650Free  GRBG  03/20  MAIL  25:30.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SOPHIA MINTAS 27          50Back    GRBG  10/19  CRAN     38.28
+SOPHIA MINTAS 27          100Back   GRBG  02/20  FRNK   1:25.64
+SOPHIA MINTAS 27          200Back   GRBG  03/20  THEL   3:12.17
+SOPHIA MINTAS 27          50Brst    GRBG  09/19  EDIN     48.06
+SOPHIA MINTAS 27          100Brst   GRBG  09/19  EDIN   1:45.69
+SOPHIA MINTAS 27          200Brst   GRBG  10/19  OILC   3:57.43
+SOPHIA MINTAS 27          50Fly     GRBG  10/19  CRAN     37.75
+SOPHIA MINTAS 27          100Fly    GRBG  10/19  OILC   1:31.40
+SOPHIA MINTAS 27          200Fly    GRBG  11/19  GRBG   3:42.06
+SOPHIA MINTAS 27          100IM     GRBG  02/20  AVY    1:26.56
+SOPHIA MINTAS 27          200IM     GRBG  03/20  THEL   3:17.17
+SOPHIA MINTAS 27          400IM     GRBG  10/19  CRAN   7:17.24
+SOPHIA MINTAS 27          50Free    GRBG  09/19  EDIN     34.33
+SOPHIA MINTAS 27          100Free   GRBG  09/19  EDIN   1:13.50
+SOPHIA MINTAS 27          200Free   GRBG  10/19  OILC   2:51.88
+SOPHIA MINTAS 27          500Free   GRBG  03/20  THEL   7:59.44
+SOPHIA MINTAS 27          1650Free  GRBG  03/20  MAIL  28:09.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNAN KELLAM 45         50Back    GRBG  10/19  CRAN     46.16
+SHANNAN KELLAM 45         100Back   GRBG  02/20  AVY    1:46.29
+SHANNAN KELLAM 45         200Back   GRBG  01/20  DUQU   3:42.89
+SHANNAN KELLAM 45         50Brst    GRBG  09/19  EDIN   1:00.63
+SHANNAN KELLAM 45         100Brst   GRBG  09/19  EDIN   2:08.01
+SHANNAN KELLAM 45         200Brst   GRBG  10/19  CRAN   4:21.38
+SHANNAN KELLAM 45         50Fly     GRBG  10/19  CRAN     51.87
+SHANNAN KELLAM 45         100Fly    GRBG  02/20  FRNK   1:54.31
+SHANNAN KELLAM 45         200Fly    GRBG  01/20  GROV   4:03.31
+SHANNAN KELLAM 45         100IM     GRBG  12/19  SEWY   1:48.93
+SHANNAN KELLAM 45         200IM     GRBG  01/20  DUQU   3:47.29
+SHANNAN KELLAM 45         400IM     GRBG  02/20  FRNK   7:54.43
+SHANNAN KELLAM 45         50Free    GRBG  09/19  EDIN     42.40
+SHANNAN KELLAM 45         100Free   GRBG  09/19  EDIN   1:33.05
+SHANNAN KELLAM 45         200Free   GRBG  02/20  AVY    3:12.15
+SHANNAN KELLAM 45         500Free   GRBG  01/20  DUQU   8:29.95
+SHANNAN KELLAM 45         1650Free  GRBG  03/20  MAIL  28:37.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALEX IVORY 20             100Back   GRBG  02/20  AVY    1:07.55
+ALEX IVORY 20             25Brst    GRBG  02/20  AVY      16.95
+ALEX IVORY 20             50Brst    GRBG  03/20  THEL     37.19
+ALEX IVORY 20             100Brst   GRBG  01/20  DUQU   1:23.74
+ALEX IVORY 20             25Fly     GRBG  03/20  THEL     13.72
+ALEX IVORY 20             50Fly     GRBG  02/20  FRNK     30.04
+ALEX IVORY 20             100IM     GRBG  02/20  AVY    1:07.75
+ALEX IVORY 20             25Free    GRBG  02/20  AVY      12.40
+ALEX IVORY 20             50Free    GRBG  03/20  THEL     25.99
+ALEX IVORY 20             100Free   GRBG  03/20  THEL     59.09
+ALEX IVORY 20             200Free   GRBG  02/20  FRNK   2:25.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CIAN COULTER 23           25Back    GRBG  09/19  EDIN     19.91
+CIAN COULTER 23           50Back    GRBG  10/19  OILC     45.44
+CIAN COULTER 23           100Back   GRBG  02/20  FRNK   1:45.33
+CIAN COULTER 23           200Back   GRBG  03/20  THEL   4:05.88
+CIAN COULTER 23           25Brst    GRBG  10/19  OILC     19.13
+CIAN COULTER 23           50Brst    GRBG  09/19  EDIN     43.54
+CIAN COULTER 23           100Brst   GRBG  03/20  THEL   2:00.19
+CIAN COULTER 23           200Brst   GRBG  02/20  AVY    4:23.54
+CIAN COULTER 23           50Fly     GRBG  10/19  CRAN     38.10
+CIAN COULTER 23           100Fly    GRBG  02/20  FRNK   2:01.47
+CIAN COULTER 23           200Fly    GRBG  11/19  GRBG   4:10.82
+CIAN COULTER 23           100IM     GRBG  02/20  FRNK   1:36.01
+CIAN COULTER 23           200IM     GRBG  03/20  THEL   4:05.87
+CIAN COULTER 23           400IM     GRBG  02/20  AVY    9:13.86
+CIAN COULTER 23           25Free    GRBG  10/19  CRAN     13.20
+CIAN COULTER 23           50Free    GRBG  09/19  EDIN     29.99
+CIAN COULTER 23           100Free   GRBG  03/20  THEL   1:20.33
+CIAN COULTER 23           200Free   GRBG  10/19  CRAN   3:31.66
+CIAN COULTER 23           500Free   GRBG  09/19  EDIN  11:20.75
+CIAN COULTER 23           1650Free  GRBG  03/20  MAIL  44:05.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM KELLAM 45             25Back    GRBG  01/20  GROV     17.27
+JIM KELLAM 45             50Back    GRBG  12/19  SEWY     39.42
+JIM KELLAM 45             100Back   GRBG  02/20  FRNK   1:29.89
+JIM KELLAM 45             25Brst    GRBG  12/19  SEWY     19.65
+JIM KELLAM 45             50Brst    GRBG  03/20  THEL     40.10
+JIM KELLAM 45             100Brst   GRBG  11/19  GRBG   1:29.00
+JIM KELLAM 45             25Fly     GRBG  09/19  EDIN     15.87
+JIM KELLAM 45             50Fly     GRBG  10/19  CRAN     32.75
+JIM KELLAM 45             100Fly    GRBG  10/19  CRAN   1:22.25
+JIM KELLAM 45             200IM     GRBG  03/20  THEL   3:05.74
+JIM KELLAM 45             400IM     GRBG  02/20  AVY    6:44.68
+JIM KELLAM 45             25Free    GRBG  02/20  AVY      13.30
+JIM KELLAM 45             50Free    GRBG  01/20  DUQU     28.62
+JIM KELLAM 45             100Free   GRBG  01/20  DUQU   1:06.97
+JIM KELLAM 45             200Free   GRBG  02/20  AVY    2:35.23
+JIM KELLAM 45             500Free   GRBG  01/20  GROV   7:40.41
+JIM KELLAM 45             1650Free  GRBG  03/20  MAIL  28:15.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 52          25Back    INDY  01/20  DUQU     18.68
+GIAN PAGNUCCI 52          50Back    GRBG  02/20  FRNK     40.55
+GIAN PAGNUCCI 52          25Brst    GRBG  02/20  FRNK     19.55
+GIAN PAGNUCCI 52          50Brst    GRBG  03/20  THEL     45.52
+GIAN PAGNUCCI 52          25Fly     GRBG  03/20  THEL     15.22
+GIAN PAGNUCCI 52          50Fly     GRBG  02/20  AVY      36.32
+GIAN PAGNUCCI 52          100IM     GRBG  02/20  AVY    1:26.35
+GIAN PAGNUCCI 52          25Free    GRBG  02/20  FRNK     14.72
+GIAN PAGNUCCI 52          50Free    GRBG  03/20  THEL     30.75
+GIAN PAGNUCCI 52          100Free   INDY  01/20  DUQU   1:11.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG HAGY 63              50Back    GRBG  02/20  AVY      46.06
+DOUG HAGY 63              100Back   GRBG  02/20  FRNK   1:51.83
+DOUG HAGY 63              200Back   GRBG  11/19  EDIN   4:08.10
+DOUG HAGY 63              50Brst    GRBG  01/20  GROV     51.60
+DOUG HAGY 63              100Brst   GRBG  01/20  DUQU   1:55.82
+DOUG HAGY 63              200Brst   GRBG  12/19  SEWY   4:23.68
+DOUG HAGY 63              50Fly     GRBG  02/20  AVY      41.64
+DOUG HAGY 63              100Fly    GRBG  12/19  SEWY   1:57.15
+DOUG HAGY 63              200Fly    GRBG  03/20  THEL   4:47.19
+DOUG HAGY 63              100IM     GRBG  02/20  AVY    1:34.36
+DOUG HAGY 63              200IM     GRBG  03/20  THEL   3:41.63
+DOUG HAGY 63              400IM     GRBG  02/20  AVY    8:48.71
+DOUG HAGY 63              50Free    GRBG  01/20  GROV     33.77
+DOUG HAGY 63              100Free   GRBG  01/20  DUQU   1:16.90
+DOUG HAGY 63              200Free   GRBG  12/19  SEWY   3:25.45
+DOUG HAGY 63              500Free   GRBG  03/20  THEL   9:32.22
+DOUG HAGY 63              1650Free  GRBG  03/20  MAIL  32:29.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARNHART 73          25Back    GRBG  11/19  GRBG     29.26
+MARK BARNHART 73          200Brst   GRBG  02/20  AVY    5:15.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID ROBINSON 79         25Back    GRBG  11/19  GRBG     21.59
+DAVID ROBINSON 79         50Back    GRBG  02/20  AVY      51.59
+DAVID ROBINSON 79         100Back   GRBG  02/20  AVY    2:06.03
+DAVID ROBINSON 79         25Free    GRBG  02/20  AVY      22.21
+DAVID ROBINSON 79         50Free    GRBG  01/20  DUQU     52.27
+DAVID ROBINSON 79         100Free   GRBG  01/20  DUQU   2:05.65

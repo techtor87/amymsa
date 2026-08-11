@@ -1,0 +1,44 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY BATES 50            25Back    JMST  12/20  VIR1     21.90
+KELLY BATES 50            50Back    JMST  11/21  VIR1     49.01
+KELLY BATES 50            25Fly     JMST  12/20  VIR1     25.10
+KELLY BATES 50            25Free    JMST  11/21  VIR1     18.02
+KELLY BATES 50            50Free    JMST  12/20  VIR1     39.90
+KELLY BATES 50            100Free   JMST  12/20  VIR1   1:25.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN WILLIAMS 60         200Back   JMST  10/20  VIR1   3:47.89
+KAREN WILLIAMS 60         50Brst    JMST  12/20  VIR1     46.20
+KAREN WILLIAMS 60         100Brst   JMST  10/20  VIR1   1:43.96
+KAREN WILLIAMS 60         200Brst   JMST  11/21  VIR1   3:46.50
+KAREN WILLIAMS 60         50Fly     JMST  11/21  VIR1     40.20
+KAREN WILLIAMS 60         100IM     JMST  11/21  VIR1   1:32.99
+KAREN WILLIAMS 60         200IM     JMST  12/20  VIR1   3:28.07
+KAREN WILLIAMS 60         50Free    JMST  12/20  VIR1     33.34
+KAREN WILLIAMS 60         100Free   JMST  12/20  VIR1   1:20.21
+KAREN WILLIAMS 60         200Free   JMST  11/21  VIR1   3:00.98
+KAREN WILLIAMS 60         500Free   JMST  10/20  VIR1   7:59.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 94             25Back    JMST  12/20  VIR1     35.28
+JUDY YOUNG 94             50Back    JMST  09/20  VIR1   1:17.93
+JUDY YOUNG 94             100Back   JMST  09/20  VIR1   2:44.22
+JUDY YOUNG 94             200Back   JMST  12/20  VIR1   5:38.26
+JUDY YOUNG 94             25Free    JMST  09/20  VIR1     32.75
+JUDY YOUNG 94             50Free    JMST  12/20  VIR1   1:09.52
+JUDY YOUNG 94             100Free   JMST  12/20  VIR1   2:43.39
+JUDY YOUNG 94             200Free   JMST  09/20  VIR1   6:14.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT SWANZ 52             50Free    JMST  12/20  VIR1     36.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROY NEWMAN 67             25Back    JMST  12/20  VIR1     20.82
+ROY NEWMAN 67             25Fly     JMST  12/20  VIR1     21.53
+ROY NEWMAN 67             50Free    JMST  12/20  VIR1     39.18

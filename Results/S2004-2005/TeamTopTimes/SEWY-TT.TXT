@@ -1,0 +1,217 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEPHANIE ROLL 20         25Back    SEWY  04/05  CLAR     15.21
+STEPHANIE ROLL 20         50Back    SEWY  04/05  CLAR     32.52
+STEPHANIE ROLL 20         100Back   SEWY  04/05  CLAR   1:11.78
+STEPHANIE ROLL 20         50Brst    SEWY  02/05  UNIO     41.05
+STEPHANIE ROLL 20         25Free    SEWY  01/05  AVY      14.02
+STEPHANIE ROLL 20         200Free   SEWY  04/05  CLAR   2:26.39
+STEPHANIE ROLL 20         500Free   SEWY  04/05  CLAR   6:35.24
+STEPHANIE ROLL 20         1650Free  SEWY  03/05  MAIL  24:00.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURI WROBLEWSKI 40       50Back    SEWY  01/05  GCY      40.08
+LAURI WROBLEWSKI 40       100Back   SEWY  11/04  ERIE   1:26.64
+LAURI WROBLEWSKI 40       200Back   SEWY  10/04  JMST   3:08.19
+LAURI WROBLEWSKI 40       25Brst    SEWY  09/04  SEWY     18.87
+LAURI WROBLEWSKI 40       50Brst    SEWY  10/04  JMST     42.00
+LAURI WROBLEWSKI 40       100Brst   SEWY  10/04  JMST   1:28.86
+LAURI WROBLEWSKI 40       200Brst   SEWY  11/04  ERIE   3:08.88
+LAURI WROBLEWSKI 40       50Fly     SEWY  11/04  ERIE     35.63
+LAURI WROBLEWSKI 40       100Fly    SEWY  11/04  GRBG   1:22.91
+LAURI WROBLEWSKI 40       200Fly    SEWY  12/04  MDVL   3:10.14
+LAURI WROBLEWSKI 40       100IM     SEWY  01/05  GCY    1:20.68
+LAURI WROBLEWSKI 40       200IM     SEWY  12/04  MDVL   2:58.23
+LAURI WROBLEWSKI 40       400IM     SEWY  01/05  GCY    6:14.77
+LAURI WROBLEWSKI 40       25Free    SEWY  11/04  ERIE     14.33
+LAURI WROBLEWSKI 40       50Free    SEWY  12/04  MDVL     31.67
+LAURI WROBLEWSKI 40       100Free   SEWY  10/04  JMST   1:11.05
+LAURI WROBLEWSKI 40       200Free   SEWY  11/04  GRBG   2:35.57
+LAURI WROBLEWSKI 40       500Free   SEWY  12/04  MDVL   7:12.35
+LAURI WROBLEWSKI 40       1650Free  SEWY  03/05  MAIL  24:55.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROL METZGER 48          25Back    SEWY  10/04  JMST     19.55
+CAROL METZGER 48          50Back    SEWY  09/04  SEWY     41.47
+CAROL METZGER 48          25Brst    SEWY  09/04  SEWY     20.06
+CAROL METZGER 48          100Brst   SEWY  10/04  CUMB   1:39.46
+CAROL METZGER 48          25Fly     SEWY  10/04  CUMB     16.45
+CAROL METZGER 48          100IM     SEWY  09/04  SEWY   1:26.95
+CAROL METZGER 48          200IM     SEWY  10/04  JMST   3:19.44
+CAROL METZGER 48          25Free    SEWY  09/04  SEWY     14.55
+CAROL METZGER 48          50Free    SEWY  10/04  CUMB     33.78
+CAROL METZGER 48          100Free   SEWY  10/04  JMST   1:17.60
+CAROL METZGER 48          500Free   SEWY  09/04  SEWY   7:48.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMES GORDIST 24          500Free   SEWY  09/04  SEWY   7:08.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMY CORNMAN 25         50Back    SEWY  09/04  SEWY     29.91
+JEREMY CORNMAN 25         25Fly     SEWY  10/04  JMST     11.14
+JEREMY CORNMAN 25         50Fly     SEWY  01/05  AVY      24.96
+JEREMY CORNMAN 25         100Fly    SEWY  01/05  GCY      58.20
+JEREMY CORNMAN 25         100IM     SEWY  03/05  CMU    1:00.38
+JEREMY CORNMAN 25         200IM     SEWY  10/04  JMST   2:19.47
+JEREMY CORNMAN 25         400IM     SEWY  01/05  GCY    5:12.50
+JEREMY CORNMAN 25         25Free    SEWY  03/05  CMU      10.37
+JEREMY CORNMAN 25         50Free    SEWY  10/04  JMST     23.34
+JEREMY CORNMAN 25         100Free   SEWY  10/04  JMST     53.26
+JEREMY CORNMAN 25         1650Free  SEWY  03/05  MAIL  21:10.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WHITE 34             50Back    SEWY  11/04  GRBG     27.78
+BILL WHITE 34             100Back   SEWY  11/04  GRBG     58.51
+BILL WHITE 34             200Back   SEWY  04/05  CLAR   2:09.00
+BILL WHITE 34             25Brst    SEWY  09/04  SEWY     13.22
+BILL WHITE 34             50Brst    SEWY  02/05  UNIO     28.96
+BILL WHITE 34             100Brst   SEWY  12/04  MDVL   1:02.37
+BILL WHITE 34             200Brst   SEWY  04/05  CLAR   2:13.88
+BILL WHITE 34             25Fly     SEWY  04/05  CLAR     11.99
+BILL WHITE 34             100Fly    SEWY  11/04  ERIE     57.24
+BILL WHITE 34             200Fly    SEWY  04/05  CLAR   2:08.21
+BILL WHITE 34             100IM     SEWY  11/04  GRBG     57.50
+BILL WHITE 34             200IM     SEWY  10/04  CUMB   2:09.58
+BILL WHITE 34             400IM     SEWY  11/04  GRBG   4:38.07
+BILL WHITE 34             25Free    SEWY  09/04  SEWY     10.93
+BILL WHITE 34             50Free    SEWY  02/05  UNIO     23.06
+BILL WHITE 34             100Free   SEWY  12/04  MDVL     50.26
+BILL WHITE 34             200Free   SEWY  04/05  CLAR   1:55.45
+BILL WHITE 34             500Free   SEWY  04/05  CLAR   5:17.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWN SNOOK 32            100Back   SEWY  09/04  SEWY   1:09.01
+SHAWN SNOOK 32            200Free   SEWY  09/04  SEWY   2:08.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHREEKAR RANADE 33        25Brst    SEWY  03/05  CMU      23.75
+SHREEKAR RANADE 33        25Free    SEWY  03/05  CMU      16.70
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEVIN HARKIN 39           100IM     SEWY  09/04  SEWY   1:20.16
+KEVIN HARKIN 39           25Free    SEWY  09/04  SEWY     12.70
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEVIN ROBERTSON 40        25Back    SEWY  02/05  UNIO     15.17
+KEVIN ROBERTSON 40        50Back    SEWY  03/05  CMU      34.40
+KEVIN ROBERTSON 40        25Fly     SEWY  02/05  UNIO     13.00
+KEVIN ROBERTSON 40        50Fly     SEWY  03/05  CMU      28.97
+KEVIN ROBERTSON 40        100Fly    SEWY  03/05  CMU    1:07.85
+KEVIN ROBERTSON 40        100IM     SEWY  03/05  CMU    1:07.92
+KEVIN ROBERTSON 40        25Free    SEWY  01/05  GCY      12.09
+KEVIN ROBERTSON 40        50Free    SEWY  04/05  CLAR     26.99
+KEVIN ROBERTSON 40        100Free   SEWY  02/05  UNIO     58.82
+KEVIN ROBERTSON 40        200Free   SEWY  11/04  GRBG   2:18.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENNIS SCHAUMAN 43        50Back    SEWY  09/04  SEWY     38.69
+DENNIS SCHAUMAN 43        100Back   SEWY  11/04  GRBG   1:24.76
+DENNIS SCHAUMAN 43        200Back   SEWY  02/05  UNIO   3:02.27
+DENNIS SCHAUMAN 43        25Brst    SEWY  01/05  GCY      17.38
+DENNIS SCHAUMAN 43        50Brst    SEWY  02/05  UNIO     38.52
+DENNIS SCHAUMAN 43        100Brst   SEWY  10/04  JMST   1:29.88
+DENNIS SCHAUMAN 43        200Brst   SEWY  11/04  GRBG   3:10.46
+DENNIS SCHAUMAN 43        25Fly     SEWY  10/04  CUMB     15.44
+DENNIS SCHAUMAN 43        50Fly     SEWY  04/05  CLAR     34.95
+DENNIS SCHAUMAN 43        100Fly    SEWY  11/04  GRBG   1:27.35
+DENNIS SCHAUMAN 43        200Fly    SEWY  02/05  UNIO   3:41.48
+DENNIS SCHAUMAN 43        100IM     SEWY  01/05  GCY    1:19.29
+DENNIS SCHAUMAN 43        200IM     SEWY  10/04  JMST   3:06.83
+DENNIS SCHAUMAN 43        400IM     SEWY  01/05  GCY    7:06.49
+DENNIS SCHAUMAN 43        25Free    SEWY  01/05  AVY      12.28
+DENNIS SCHAUMAN 43        50Free    SEWY  10/04  CUMB     28.56
+DENNIS SCHAUMAN 43        100Free   SEWY  04/05  CLAR   1:05.39
+DENNIS SCHAUMAN 43        200Free   SEWY  04/05  CLAR   2:27.94
+DENNIS SCHAUMAN 43        500Free   SEWY  04/05  CLAR   6:51.17
+DENNIS SCHAUMAN 43        1000Free  SEWY  04/05  CLAR  14:32.07
+DENNIS SCHAUMAN 43        1650Free  SEWY  03/05  MAIL  26:09.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE KOGELSCHATZ 47       50Back    SEWY  09/04  SEWY     31.42
+MIKE KOGELSCHATZ 47       100IM     SEWY  09/04  SEWY   1:07.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM VANBUSKIRK 52         25Back    SEWY  10/04  JMST     20.75
+JIM VANBUSKIRK 52         100Back   SEWY  11/04  GRBG   2:05.45
+JIM VANBUSKIRK 52         25Brst    SEWY  03/05  CMU      17.59
+JIM VANBUSKIRK 52         50Brst    SEWY  04/05  CLAR     39.83
+JIM VANBUSKIRK 52         200Brst   SEWY  04/05  CLAR   3:12.73
+JIM VANBUSKIRK 52         50Fly     SEWY  03/05  CMU      32.34
+JIM VANBUSKIRK 52         400IM     SEWY  11/04  ERIE   7:20.72
+JIM VANBUSKIRK 52         25Free    SEWY  11/04  ERIE     14.12
+JIM VANBUSKIRK 52         50Free    SEWY  04/05  CLAR     31.11
+JIM VANBUSKIRK 52         100Free   SEWY  10/04  JMST   1:11.36
+JIM VANBUSKIRK 52         200Free   SEWY  03/05  CMU    2:45.58
+JIM VANBUSKIRK 52         500Free   SEWY  10/04  JMST   7:42.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DON MOLENAAR 54           100Brst   SEWY  02/05  UNIO   1:52.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM THORNTON 52           100Back   SEWY  09/04  SEWY   1:05.13
+JIM THORNTON 52           25Brst    SEWY  03/05  CMU      15.68
+JIM THORNTON 52           200Brst   SEWY  03/05  CMU    2:46.75
+JIM THORNTON 52           25Free    SEWY  09/04  SEWY     10.84
+JIM THORNTON 52           50Free    SEWY  04/05  CLAR     24.92
+JIM THORNTON 52           100Free   SEWY  04/05  CLAR     54.09
+JIM THORNTON 52           200Free   SEWY  09/04  SEWY   1:58.33
+JIM THORNTON 52           500Free   SEWY  04/05  CLAR   5:24.30
+JIM THORNTON 52           1000Free  SEWY  04/05  CLAR  11:32.91
+JIM THORNTON 52           1650Free  SEWY  03/05  MAIL  20:41.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DALE SIRINEK 59           25Back    SEWY  04/05  CLAR     17.15
+DALE SIRINEK 59           50Back    SEWY  04/05  CLAR     34.73
+DALE SIRINEK 59           100Back   SEWY  04/05  CLAR   1:22.27
+DALE SIRINEK 59           200Back   SEWY  02/05  UNIO   3:24.62
+DALE SIRINEK 59           25Brst    SEWY  09/04  SEWY     17.64
+DALE SIRINEK 59           50Brst    SEWY  12/04  MDVL     41.94
+DALE SIRINEK 59           100Brst   SEWY  12/04  MDVL   1:39.55
+DALE SIRINEK 59           200Brst   SEWY  11/04  GRBG   3:34.04
+DALE SIRINEK 59           25Fly     SEWY  04/05  CLAR     14.75
+DALE SIRINEK 59           50Fly     SEWY  01/05  GCY      34.37
+DALE SIRINEK 59           100Fly    SEWY  11/04  GRBG   1:36.01
+DALE SIRINEK 59           200Fly    SEWY  02/05  UNIO   3:47.67
+DALE SIRINEK 59           100IM     SEWY  01/05  GCY    1:19.25
+DALE SIRINEK 59           200IM     SEWY  02/05  UNIO   3:18.05
+DALE SIRINEK 59           400IM     SEWY  01/05  GCY    6:55.75
+DALE SIRINEK 59           25Free    SEWY  09/04  SEWY     13.89
+DALE SIRINEK 59           50Free    SEWY  04/05  CLAR     28.65
+DALE SIRINEK 59           100Free   SEWY  12/04  MDVL   1:10.02
+DALE SIRINEK 59           200Free   SEWY  11/04  GRBG   2:43.20
+DALE SIRINEK 59           500Free   SEWY  04/05  CLAR   7:17.75
+DALE SIRINEK 59           1000Free  SEWY  04/05  CLAR  14:49.69
+DALE SIRINEK 59           1650Free  SEWY  03/05  MAIL  25:24.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDRE WEISBROD 55         25Back    SEWY  04/05  CLAR     13.81
+ANDRE WEISBROD 55         50Back    SEWY  04/05  CLAR     30.88
+ANDRE WEISBROD 55         100Back   SEWY  04/05  CLAR   1:08.32
+ANDRE WEISBROD 55         200Back   SEWY  04/05  CLAR   2:36.72
+ANDRE WEISBROD 55         25Brst    SEWY  01/05  GCY      16.86
+ANDRE WEISBROD 55         50Fly     SEWY  04/05  CLAR     29.81
+ANDRE WEISBROD 55         100Fly    SEWY  03/05  CMU    1:20.22
+ANDRE WEISBROD 55         100IM     SEWY  04/05  CLAR   1:09.60
+ANDRE WEISBROD 55         200IM     SEWY  02/05  UNIO   2:47.36
+ANDRE WEISBROD 55         400IM     SEWY  01/05  GCY    6:13.19
+ANDRE WEISBROD 55         25Free    SEWY  11/04  GRBG     12.91
+ANDRE WEISBROD 55         100Free   SEWY  02/05  UNIO   1:03.33
+ANDRE WEISBROD 55         200Free   SEWY  03/05  CMU    2:26.69
+ANDRE WEISBROD 55         500Free   SEWY  04/05  CLAR   6:35.19

@@ -1,0 +1,42 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERI FORNER 43            25Back    BVY   11/07  ERIE     16.46
+TERI FORNER 43            50Back    BVY   10/07  UNIO     37.16
+TERI FORNER 43            100Back   BVY   02/08  FRNK   1:21.44
+TERI FORNER 43            25Brst    BVY   12/07  BARL     16.75
+TERI FORNER 43            50Brst    BVY   11/07  ERIE     37.97
+TERI FORNER 43            25Fly     BVY   11/07  ERIE     12.67
+TERI FORNER 43            50Fly     BVY   02/08  FRNK     31.78
+TERI FORNER 43            100IM     BVY   02/08  FRNK   1:13.65
+TERI FORNER 43            25Free    BVY   12/07  BARL     12.35
+TERI FORNER 43            50Free    BVY   03/08  CAST     27.73
+TERI FORNER 43            100Free   BVY   03/08  CAST   1:02.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 42          25Back    BVY   01/08  GROV     17.15
+PHIL THOMPSON 42          25Brst    BVY   04/08  CLAR     15.65
+PHIL THOMPSON 42          50Brst    BVY   01/08  GROV     36.37
+PHIL THOMPSON 42          100Brst   BVY   04/08  CLAR   1:16.72
+PHIL THOMPSON 42          100IM     BVY   04/08  CLAR   1:06.17
+PHIL THOMPSON 42          200IM     BVY   04/08  CLAR   2:27.93
+PHIL THOMPSON 42          25Free    BVY   04/08  CLAR     12.09
+PHIL THOMPSON 42          50Free    BVY   01/08  GROV     27.01
+PHIL THOMPSON 42          100Free   BVY   04/08  CLAR     57.37
+PHIL THOMPSON 42          200Free   BVY   04/08  CLAR   2:07.20
+PHIL THOMPSON 42          1650Free  BVY   03/08  MAIL  22:32.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 43            25Back    BVY   01/08  GROV     16.82
+MARK MURTHA 43            25Brst    BVY   12/07  BARL     17.97
+MARK MURTHA 43            50Brst    BVY   11/07  ERIE     39.57
+MARK MURTHA 43            200Brst   BVY   04/08  CLAR   3:19.43
+MARK MURTHA 43            100IM     BVY   10/07  UNIO   1:18.57
+MARK MURTHA 43            25Free    BVY   12/07  BARL     12.56
+MARK MURTHA 43            50Free    BVY   01/08  GROV     28.50
+MARK MURTHA 43            100Free   BVY   11/07  GRBG   1:04.16
+MARK MURTHA 43            200Free   BVY   12/07  BARL   2:30.65
+MARK MURTHA 43            500Free   BVY   11/07  ERIE   6:57.75
+MARK MURTHA 43            1000Free  BVY   04/08  CLAR  14:55.37

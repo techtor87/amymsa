@@ -1,0 +1,135 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JESSICA BELOWICH 36       50Back    SEWY  04/19  SPIR     38.84
+JESSICA BELOWICH 36       50Brst    SEWY  04/19  SPIR     43.30
+JESSICA BELOWICH 36       50Fly     SEWY  09/18  BFY      36.87
+JESSICA BELOWICH 36       100IM     SEWY  04/19  SPIR   1:23.58
+JESSICA BELOWICH 36       25Free    SEWY  09/18  BFY      14.34
+JESSICA BELOWICH 36       50Free    SEWY  04/19  SPIR     31.95
+JESSICA BELOWICH 36       100Free   SEWY  10/18  CRAN   1:10.53
+JESSICA BELOWICH 36       1650Free  SEWY  03/19  MAIL  34:41.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY BARRON 40             25Brst    SEWY  01/19  GROV     19.19
+AMY BARRON 40             50Fly     SEWY  11/18  EDIN     37.08
+AMY BARRON 40             100IM     SEWY  09/18  BFY    1:22.19
+AMY BARRON 40             200IM     SEWY  10/18  OCY    3:01.30
+AMY BARRON 40             400IM     SEWY  11/18  GRBG   6:32.41
+AMY BARRON 40             25Free    SEWY  09/18  BFY      14.41
+AMY BARRON 40             50Free    SEWY  04/19  SPIR     31.72
+AMY BARRON 40             100Free   SEWY  02/19  AVY    1:10.56
+AMY BARRON 40             200Free   SEWY  11/18  EDIN   2:38.09
+AMY BARRON 40             500Free   SEWY  02/19  AVY    6:52.25
+AMY BARRON 40             1000Free  SEWY  04/19  SPIR  14:21.06
+AMY BARRON 40             1650Free  SEWY  03/19  MAIL  23:58.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SEAN BELOWICH 38          25Back    SEWY  04/19  SPIR     13.59
+SEAN BELOWICH 38          50Back    SEWY  04/19  SPIR     27.81
+SEAN BELOWICH 38          100Back   SEWY  04/19  SPIR   1:03.50
+SEAN BELOWICH 38          50Fly     SEWY  09/18  BFY      26.72
+SEAN BELOWICH 38          100IM     SEWY  04/19  SPIR   1:05.58
+SEAN BELOWICH 38          25Free    SEWY  09/18  BFY      11.12
+SEAN BELOWICH 38          50Free    SEWY  04/19  SPIR     25.53
+SEAN BELOWICH 38          100Free   SEWY  10/18  CRAN     56.06
+SEAN BELOWICH 38          500Free   SEWY  04/19  SPIR   6:03.07
+SEAN BELOWICH 38          1650Free  SEWY  03/19  MAIL  22:57.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN MAYHEW 43             25Back    SEWY  02/19  AVY      14.85
+BEN MAYHEW 43             50Back    SEWY  04/19  SPIR     32.50
+BEN MAYHEW 43             100Back   SEWY  09/18  BFY    1:15.68
+BEN MAYHEW 43             200Back   SEWY  10/18  CRAN   2:50.79
+BEN MAYHEW 43             25Brst    SEWY  11/18  EDIN     17.38
+BEN MAYHEW 43             50Brst    SEWY  10/18  CRAN     36.05
+BEN MAYHEW 43             100Brst   SEWY  10/18  OCY    1:18.75
+BEN MAYHEW 43             200Brst   SEWY  09/18  BFY    3:02.65
+BEN MAYHEW 43             50Fly     SEWY  01/19  GROV     31.57
+BEN MAYHEW 43             100Fly    SEWY  04/19  SPIR   1:12.65
+BEN MAYHEW 43             200Fly    SEWY  02/19  FRNK   2:54.79
+BEN MAYHEW 43             100IM     SEWY  04/19  SPIR   1:10.25
+BEN MAYHEW 43             200IM     SEWY  04/19  SPIR   2:41.78
+BEN MAYHEW 43             400IM     SEWY  11/18  EDIN   5:52.64
+BEN MAYHEW 43             25Free    SEWY  03/19  FRAN     13.02
+BEN MAYHEW 43             50Free    SEWY  12/18  SEWY     28.62
+BEN MAYHEW 43             100Free   SEWY  10/18  CRAN   1:04.06
+BEN MAYHEW 43             200Free   SEWY  11/18  EDIN   2:26.82
+BEN MAYHEW 43             500Free   SEWY  10/18  OCY    6:49.55
+BEN MAYHEW 43             1650Free  SEWY  03/19  MAIL  24:50.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RODRIGO DAUD 41           25Back    SEWY  12/18  SEWY     14.89
+RODRIGO DAUD 41           50Brst    SEWY  12/18  SEWY     36.65
+RODRIGO DAUD 41           25Fly     SEWY  12/18  SEWY     12.75
+RODRIGO DAUD 41           50Free    SEWY  12/18  SEWY     26.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WHITE 48             50Back    SEWY  01/19  GROV     28.65
+BILL WHITE 48             100Back   SEWY  11/18  GRBG   1:01.10
+BILL WHITE 48             25Brst    SEWY  11/18  EDIN     14.50
+BILL WHITE 48             50Brst    SEWY  04/19  SPIR     29.88
+BILL WHITE 48             100Brst   SEWY  04/19  SPIR   1:03.12
+BILL WHITE 48             200Brst   SEWY  11/18  GRBG   2:25.49
+BILL WHITE 48             25Fly     SEWY  10/18  OCY      12.50
+BILL WHITE 48             50Fly     SEWY  09/18  BFY      26.32
+BILL WHITE 48             100Fly    SEWY  09/18  BFY      58.10
+BILL WHITE 48             200Fly    SEWY  12/18  SEWY   2:17.88
+BILL WHITE 48             100IM     SEWY  09/18  BFY      58.00
+BILL WHITE 48             200IM     SEWY  10/18  CRAN   2:11.28
+BILL WHITE 48             400IM     SEWY  11/18  EDIN   4:44.83
+BILL WHITE 48             25Free    SEWY  01/19  GROV     10.98
+BILL WHITE 48             50Free    SEWY  10/18  OCY      24.00
+BILL WHITE 48             100Free   SEWY  04/19  SPIR     51.59
+BILL WHITE 48             200Free   SEWY  11/18  EDIN   1:59.22
+BILL WHITE 48             500Free   SEWY  10/18  OCY    5:30.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN GALLANT 58           25Back    SEWY  10/18  CRAN     13.88
+JOHN GALLANT 58           50Back    SEWY  09/18  BFY      30.53
+JOHN GALLANT 58           25Brst    SEWY  01/19  GROV     15.08
+JOHN GALLANT 58           50Brst    SEWY  10/18  CRAN     33.79
+JOHN GALLANT 58           25Fly     SEWY  10/18  OCY      12.38
+JOHN GALLANT 58           50Fly     SEWY  11/18  GRBG     26.34
+JOHN GALLANT 58           100Fly    SEWY  04/19  SPIR     59.03
+JOHN GALLANT 58           200Fly    SEWY  04/19  SPIR   2:21.49
+JOHN GALLANT 58           100IM     SEWY  09/18  BFY    1:04.44
+JOHN GALLANT 58           200IM     SEWY  12/18  SEWY   2:18.57
+JOHN GALLANT 58           25Free    SEWY  11/18  GRBG     12.28
+JOHN GALLANT 58           50Free    SEWY  10/18  CRAN     25.65
+JOHN GALLANT 58           100Free   SEWY  02/19  AVY      55.00
+JOHN GALLANT 58           200Free   SEWY  11/18  GRBG   2:02.00
+JOHN GALLANT 58           500Free   SEWY  10/18  OCY    5:33.77
+JOHN GALLANT 58           1650Free  SEWY  03/19  MAIL  19:18.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM THORNTON 66           25Back    SEWY  10/18  CRAN     15.59
+JIM THORNTON 66           25Brst    SEWY  09/18  BFY      16.53
+JIM THORNTON 66           50Brst    SEWY  04/19  SPIR     36.23
+JIM THORNTON 66           100Brst   SEWY  12/18  SEWY   1:19.63
+JIM THORNTON 66           200Brst   SEWY  04/19  SPIR   2:59.67
+JIM THORNTON 66           25Fly     SEWY  12/18  SEWY     13.49
+JIM THORNTON 66           50Fly     SEWY  09/18  BFY      28.41
+JIM THORNTON 66           200IM     SEWY  12/18  SEWY   2:26.61
+JIM THORNTON 66           25Free    SEWY  09/18  BFY      12.03
+JIM THORNTON 66           50Free    SEWY  10/18  CRAN     25.98
+JIM THORNTON 66           100Free   SEWY  12/18  SEWY     56.15
+JIM THORNTON 66           200Free   SEWY  09/18  BFY    2:06.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN NADLER 68             25Back    SEWY  12/18  SEWY     19.03
+DAN NADLER 68             50Back    SEWY  01/19  GROV     42.35
+DAN NADLER 68             25Fly     SEWY  12/18  SEWY     15.41
+DAN NADLER 68             50Fly     SEWY  01/19  GROV     36.14
+DAN NADLER 68             100IM     SEWY  01/19  GROV   1:26.36
+DAN NADLER 68             25Free    SEWY  01/19  GROV     13.80
+DAN NADLER 68             50Free    SEWY  10/18  CRAN     30.31
+DAN NADLER 68             100Free   SEWY  10/18  CRAN   1:10.19

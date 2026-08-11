@@ -1,0 +1,345 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIELLE KOCH 20          50Back    GRBG  04/04  CLAR     40.33
+DANIELLE KOCH 20          100Back   GRBG  04/04  CLAR   1:26.01
+DANIELLE KOCH 20          200Back   GRBG  04/04  CLAR   3:09.67
+DANIELLE KOCH 20          50Brst    GRBG  11/03  GRBG     49.05
+DANIELLE KOCH 20          100Brst   GRBG  01/04  GROV   1:46.08
+DANIELLE KOCH 20          25Fly     GRBG  03/04  ALTN     17.13
+DANIELLE KOCH 20          100IM     GRBG  04/04  CLAR   1:24.27
+DANIELLE KOCH 20          200IM     GRBG  01/04  AVY    3:26.59
+DANIELLE KOCH 20          25Free    GRBG  04/04  CLAR     13.88
+DANIELLE KOCH 20          50Free    GRBG  04/04  CLAR     31.59
+DANIELLE KOCH 20          100Free   GRBG  04/04  CLAR   1:12.10
+DANIELLE KOCH 20          200Free   GRBG  02/04  UNIO   2:56.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MAUREEN GAUL 44           100Back   GRBG  04/04  CLAR   1:39.13
+MAUREEN GAUL 44           200Back   GRBG  04/04  CLAR   3:28.73
+MAUREEN GAUL 44           50Brst    GRBG  01/04  AVY      46.71
+MAUREEN GAUL 44           100Brst   GRBG  01/04  AVY    1:42.45
+MAUREEN GAUL 44           100IM     GRBG  04/04  CLAR   1:33.08
+MAUREEN GAUL 44           200IM     GRBG  04/04  CLAR   3:19.62
+MAUREEN GAUL 44           100Free   GRBG  11/03  GRBG   1:20.28
+MAUREEN GAUL 44           200Free   GRBG  04/04  CLAR   2:58.85
+MAUREEN GAUL 44           500Free   GRBG  04/04  CLAR   7:41.86
+MAUREEN GAUL 44           1650Free  GRBG  03/04  MAIL  26:20.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM GOLDSTROHM 46         25Back    GRBG  04/04  CLAR     16.67
+KIM GOLDSTROHM 46         50Brst    GRBG  04/04  CLAR     43.57
+KIM GOLDSTROHM 46         100Brst   GRBG  04/04  CLAR   1:33.87
+KIM GOLDSTROHM 46         25Fly     GRBG  04/04  CLAR     14.85
+KIM GOLDSTROHM 46         50Fly     GRBG  02/04  UNIO     34.10
+KIM GOLDSTROHM 46         100IM     GRBG  02/04  UNIO   1:20.18
+KIM GOLDSTROHM 46         50Free    GRBG  01/04  AVY      28.27
+KIM GOLDSTROHM 46         100Free   GRBG  04/04  CLAR   1:04.04
+KIM GOLDSTROHM 46         1650Free  GRBG  03/04  MAIL  24:24.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NANCY GORINSKI 48         100Back   GRBG  02/04  UNIO   1:18.13
+NANCY GORINSKI 48         200Back   GRBG  11/03  GRBG   2:49.03
+NANCY GORINSKI 48         50Brst    GRBG  11/03  ERIE     36.25
+NANCY GORINSKI 48         100Brst   GRBG  11/03  ERIE   1:21.10
+NANCY GORINSKI 48         200Brst   GRBG  02/04  UNIO   2:55.90
+NANCY GORINSKI 48         200Fly    GRBG  11/03  ERIE   2:58.51
+NANCY GORINSKI 48         50Free    GRBG  11/03  ERIE     31.00
+NANCY GORINSKI 48         100Free   GRBG  11/03  GRBG   1:10.08
+NANCY GORINSKI 48         500Free   GRBG  11/03  GRBG   7:13.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAULA BOSSART 48          25Back    GRBG  03/04  ALTN     20.20
+PAULA BOSSART 48          200Back   GRBG  04/04  CLAR   3:14.54
+PAULA BOSSART 48          50Brst    GRBG  04/04  CLAR     52.81
+PAULA BOSSART 48          100Brst   GRBG  04/04  CLAR   1:50.76
+PAULA BOSSART 48          50Free    GRBG  04/04  CLAR     36.24
+PAULA BOSSART 48          100Free   GRBG  03/04  ALTN   1:20.77
+PAULA BOSSART 48          500Free   GRBG  03/04  ALTN   8:08.74
+PAULA BOSSART 48          1000Free  GRBG  04/04  CLAR  16:31.27
+PAULA BOSSART 48          1650Free  GRBG  03/04  MAIL  27:58.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NORA HIGGINS 48           25Back    GRBG  11/03  GRBG     25.96
+NORA HIGGINS 48           50Back    GRBG  02/04  ALGC     52.99
+NORA HIGGINS 48           100Back   GRBG  02/04  UNIO   1:53.50
+NORA HIGGINS 48           200Back   GRBG  03/04  ALTN   4:08.05
+NORA HIGGINS 48           25Brst    GRBG  12/03  MEAD     22.41
+NORA HIGGINS 48           50Brst    GRBG  11/03  ERIE     59.93
+NORA HIGGINS 48           100Brst   GRBG  01/04  AVY    2:08.37
+NORA HIGGINS 48           200Brst   GRBG  10/03  CUMB   4:44.58
+NORA HIGGINS 48           25Fly     GRBG  01/04  GROV     21.16
+NORA HIGGINS 48           50Fly     GRBG  02/04  ALGC     45.74
+NORA HIGGINS 48           100Fly    GRBG  12/03  MEAD   1:58.68
+NORA HIGGINS 48           200Fly    GRBG  01/04  GROV   4:56.74
+NORA HIGGINS 48           100IM     GRBG  02/04  ALGC   1:44.52
+NORA HIGGINS 48           200IM     GRBG  01/04  AVY    4:00.71
+NORA HIGGINS 48           400IM     GRBG  02/04  UNIO   9:01.63
+NORA HIGGINS 48           25Free    GRBG  04/04  CLAR     16.88
+NORA HIGGINS 48           50Free    GRBG  01/04  GROV     38.31
+NORA HIGGINS 48           100Free   GRBG  01/04  AVY    1:27.28
+NORA HIGGINS 48           200Free   GRBG  02/04  UNIO   3:33.16
+NORA HIGGINS 48           500Free   GRBG  09/03  SEWY   9:52.49
+NORA HIGGINS 48           1650Free  GRBG  03/04  MAIL  33:42.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN NAGY-KEMP 54     25Back    GRBG  11/03  ERIE     19.47
+KATHLEEN NAGY-KEMP 54     50Back    GRBG  02/04  UNIO     43.42
+KATHLEEN NAGY-KEMP 54     100Back   GRBG  02/04  UNIO   1:43.32
+KATHLEEN NAGY-KEMP 54     200Back   GRBG  11/03  ERIE   3:57.45
+KATHLEEN NAGY-KEMP 54     25Brst    GRBG  02/04  UNIO     20.75
+KATHLEEN NAGY-KEMP 54     50Brst    GRBG  11/03  GRBG     45.48
+KATHLEEN NAGY-KEMP 54     100Brst   GRBG  11/03  GRBG   1:43.69
+KATHLEEN NAGY-KEMP 54     200Brst   GRBG  04/04  CLAR   3:55.75
+KATHLEEN NAGY-KEMP 54     25Fly     GRBG  01/04  AVY      18.66
+KATHLEEN NAGY-KEMP 54     50Fly     GRBG  02/04  ALGC     43.77
+KATHLEEN NAGY-KEMP 54     100IM     GRBG  02/04  ALGC   1:36.12
+KATHLEEN NAGY-KEMP 54     200IM     GRBG  11/03  ERIE   3:48.00
+KATHLEEN NAGY-KEMP 54     25Free    GRBG  02/04  ALGC     15.34
+KATHLEEN NAGY-KEMP 54     50Free    GRBG  04/04  CLAR     37.97
+KATHLEEN NAGY-KEMP 54     100Free   GRBG  11/03  GRBG   1:24.19
+KATHLEEN NAGY-KEMP 54     500Free   GRBG  11/03  ERIE   9:22.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHIRLEY BELL 51           25Back    GRBG  11/03  GRBG     28.06
+SHIRLEY BELL 51           25Brst    GRBG  02/04  UNIO     26.06
+SHIRLEY BELL 51           50Brst    GRBG  11/03  GRBG     56.17
+SHIRLEY BELL 51           100Brst   GRBG  11/03  GRBG   2:00.90
+SHIRLEY BELL 51           200Brst   GRBG  02/04  UNIO   4:17.51
+SHIRLEY BELL 51           25Free    GRBG  10/03  CUMB     18.26
+SHIRLEY BELL 51           100Free   GRBG  11/03  GRBG   1:40.32
+SHIRLEY BELL 51           200Free   GRBG  10/03  CUMB   3:53.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOTTY STEENSON 62         25Back    GRBG  11/03  GRBG     20.46
+DOTTY STEENSON 62         50Back    GRBG  04/04  CLAR     44.58
+DOTTY STEENSON 62         100Back   GRBG  02/04  UNIO   1:38.56
+DOTTY STEENSON 62         200Back   GRBG  04/04  CLAR   3:33.44
+DOTTY STEENSON 62         25Brst    GRBG  02/04  UNIO     22.33
+DOTTY STEENSON 62         50Brst    GRBG  01/04  AVY      50.72
+DOTTY STEENSON 62         100Brst   GRBG  11/03  ERIE   1:55.30
+DOTTY STEENSON 62         200Brst   GRBG  02/04  UNIO   3:56.76
+DOTTY STEENSON 62         25Fly     GRBG  01/04  GROV     20.53
+DOTTY STEENSON 62         50Fly     GRBG  02/04  ALGC     52.26
+DOTTY STEENSON 62         100Fly    GRBG  02/04  UNIO   2:07.36
+DOTTY STEENSON 62         200Fly    GRBG  01/04  AVY    5:11.09
+DOTTY STEENSON 62         100IM     GRBG  02/04  ALGC   1:40.05
+DOTTY STEENSON 62         200IM     GRBG  01/04  AVY    3:45.40
+DOTTY STEENSON 62         400IM     GRBG  02/04  ALGC   7:58.31
+DOTTY STEENSON 62         50Free    GRBG  01/04  AVY      40.02
+DOTTY STEENSON 62         100Free   GRBG  01/04  GROV   1:32.09
+DOTTY STEENSON 62         200Free   GRBG  02/04  ALGC   3:17.79
+DOTTY STEENSON 62         500Free   GRBG  04/04  CLAR   8:35.65
+DOTTY STEENSON 62         1000Free  GRBG  04/04  CLAR  17:53.46
+DOTTY STEENSON 62         1650Free  GRBG  03/04  MAIL  29:54.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATRICIA HART 66          25Back    GRBG  03/04  ALTN     30.13
+PATRICIA HART 66          50Back    GRBG  10/03  CUMB   1:08.38
+PATRICIA HART 66          100Back   GRBG  02/04  ALGC   2:24.25
+PATRICIA HART 66          200Back   GRBG  04/04  CLAR   5:03.87
+PATRICIA HART 66          25Brst    GRBG  02/04  UNIO     48.79
+PATRICIA HART 66          50Brst    GRBG  03/04  ALTN   1:16.23
+PATRICIA HART 66          100Brst   GRBG  03/04  ALTN   2:45.79
+PATRICIA HART 66          200Brst   GRBG  10/03  JMST   5:54.00
+PATRICIA HART 66          25Fly     GRBG  04/04  CLAR     43.50
+PATRICIA HART 66          50Fly     GRBG  10/03  CUMB   1:50.58
+PATRICIA HART 66          100Fly    GRBG  10/03  JMST   3:58.00
+PATRICIA HART 66          200Fly    GRBG  11/03  GRBG   8:39.97
+PATRICIA HART 66          100IM     GRBG  10/03  JMST   2:39.99
+PATRICIA HART 66          200IM     GRBG  01/04  GROV   5:45.15
+PATRICIA HART 66          400IM     GRBG  02/04  UNIO  12:12.62
+PATRICIA HART 66          25Free    GRBG  02/04  UNIO     27.61
+PATRICIA HART 66          50Free    GRBG  09/03  SEWY   1:00.13
+PATRICIA HART 66          100Free   GRBG  11/03  ERIE   2:10.58
+PATRICIA HART 66          200Free   GRBG  02/04  ALGC   4:39.93
+PATRICIA HART 66          500Free   GRBG  11/03  GRBG  12:18.70
+PATRICIA HART 66          1650Free  GRBG  03/04  MAIL  42:33.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETTY SCHULTE 78          25Back    GRBG  04/04  CLAR     36.51
+BETTY SCHULTE 78          50Back    GRBG  02/04  UNIO   1:19.55
+BETTY SCHULTE 78          100Back   GRBG  02/04  UNIO   2:46.95
+BETTY SCHULTE 78          200Back   GRBG  09/03  SEWY   5:49.15
+BETTY SCHULTE 78          25Brst    GRBG  02/04  UNIO     35.03
+BETTY SCHULTE 78          50Brst    GRBG  11/03  ERIE   1:15.25
+BETTY SCHULTE 78          100Brst   GRBG  11/03  ERIE   2:39.51
+BETTY SCHULTE 78          200Brst   GRBG  10/03  CUMB   5:47.21
+BETTY SCHULTE 78          25Free    GRBG  04/04  CLAR     36.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETTY PRYCL 82            25Back    GRBG  11/03  GRBG     35.71
+BETTY PRYCL 82            50Back    GRBG  10/03  CUMB   1:23.08
+BETTY PRYCL 82            100Back   GRBG  10/03  JMST   3:03.86
+BETTY PRYCL 82            200Back   GRBG  09/03  SEWY   6:38.42
+BETTY PRYCL 82            25Brst    GRBG  02/04  UNIO     32.41
+BETTY PRYCL 82            50Brst    GRBG  11/03  GRBG   1:13.31
+BETTY PRYCL 82            100Brst   GRBG  11/03  ERIE   2:44.78
+BETTY PRYCL 82            200Brst   GRBG  10/03  JMST   6:05.15
+BETTY PRYCL 82            50Fly     GRBG  02/04  UNIO   1:20.30
+BETTY PRYCL 82            100Fly    GRBG  10/03  JMST   3:35.68
+BETTY PRYCL 82            200Fly    GRBG  09/03  SEWY   7:23.71
+BETTY PRYCL 82            100IM     GRBG  10/03  CUMB   2:42.86
+BETTY PRYCL 82            200IM     GRBG  09/03  SEWY   6:03.88
+BETTY PRYCL 82            400IM     GRBG  10/03  CUMB  13:06.16
+BETTY PRYCL 82            25Free    GRBG  04/04  CLAR     23.43
+BETTY PRYCL 82            50Free    GRBG  11/03  ERIE     56.17
+BETTY PRYCL 82            100Free   GRBG  01/04  GROV   2:02.66
+BETTY PRYCL 82            200Free   GRBG  10/03  JMST   4:44.83
+BETTY PRYCL 82            500Free   GRBG  11/03  GRBG  12:50.56
+BETTY PRYCL 82            1650Free  GRBG  03/04  MAIL  46:00.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN PRUZINSKY 28          50Back    GRBG  10/03  CUMB     37.15
+DAN PRUZINSKY 28          100Back   GRBG  10/03  JMST   1:28.26
+DAN PRUZINSKY 28          200Back   GRBG  11/03  ERIE   3:00.70
+DAN PRUZINSKY 28          25Brst    GRBG  02/04  UNIO     15.59
+DAN PRUZINSKY 28          50Brst    GRBG  09/03  SEWY     35.12
+DAN PRUZINSKY 28          100Brst   GRBG  09/03  SEWY   1:20.46
+DAN PRUZINSKY 28          200Brst   GRBG  10/03  JMST   3:00.69
+DAN PRUZINSKY 28          50Fly     GRBG  04/04  CLAR     31.92
+DAN PRUZINSKY 28          100Fly    GRBG  04/04  CLAR   1:23.04
+DAN PRUZINSKY 28          200Fly    GRBG  11/03  GRBG   3:21.25
+DAN PRUZINSKY 28          100IM     GRBG  04/04  CLAR   1:12.10
+DAN PRUZINSKY 28          200IM     GRBG  11/03  ERIE   2:54.57
+DAN PRUZINSKY 28          400IM     GRBG  02/04  ALGC   6:34.00
+DAN PRUZINSKY 28          50Free    GRBG  11/03  ERIE     26.19
+DAN PRUZINSKY 28          100Free   GRBG  11/03  ERIE   1:02.51
+DAN PRUZINSKY 28          200Free   GRBG  10/03  CUMB   2:29.34
+DAN PRUZINSKY 28          500Free   GRBG  11/03  GRBG   7:05.38
+DAN PRUZINSKY 28          1650Free  GRBG  03/04  MAIL  25:17.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROB REDA 32               25Back    GRBG  04/04  CLAR     14.06
+ROB REDA 32               50Back    GRBG  10/03  CUMB     29.95
+ROB REDA 32               100Back   GRBG  10/03  CUMB   1:06.35
+ROB REDA 32               200Back   GRBG  11/03  GRBG   2:27.69
+ROB REDA 32               25Fly     GRBG  04/04  CLAR     12.74
+ROB REDA 32               100IM     GRBG  04/04  CLAR   1:09.07
+ROB REDA 32               25Free    GRBG  10/03  CUMB     12.07
+ROB REDA 32               50Free    GRBG  01/04  AVY      26.54
+ROB REDA 32               100Free   GRBG  04/04  CLAR     57.09
+ROB REDA 32               500Free   GRBG  09/03  SEWY   6:31.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL GIUNTA 36         25Brst    GRBG  02/04  ALGC     16.18
+MICHAEL GIUNTA 36         50Brst    GRBG  11/03  GRBG     37.03
+MICHAEL GIUNTA 36         25Free    GRBG  02/04  ALGC     12.34
+MICHAEL GIUNTA 36         50Free    GRBG  01/04  AVY      27.50
+MICHAEL GIUNTA 36         100Free   GRBG  11/03  GRBG     59.59
+MICHAEL GIUNTA 36         200Free   GRBG  02/04  ALGC   2:14.27
+MICHAEL GIUNTA 36         500Free   GRBG  11/03  GRBG   6:19.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ARDALAN SADEGHI 43        100Back   GRBG  02/04  ALGC   1:16.67
+ARDALAN SADEGHI 43        200Back   GRBG  04/04  CLAR   2:50.48
+ARDALAN SADEGHI 43        100Free   GRBG  04/04  CLAR   1:05.08
+ARDALAN SADEGHI 43        200Free   GRBG  04/04  CLAR   2:29.01
+ARDALAN SADEGHI 43        500Free   GRBG  04/04  CLAR   6:46.67
+ARDALAN SADEGHI 43        1650Free  GRBG  03/04  MAIL  24:53.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG HAGY 47              25Fly     GRBG  04/04  CLAR     15.54
+DOUG HAGY 47              50Fly     GRBG  02/04  ALGC     35.12
+DOUG HAGY 47              100Fly    GRBG  04/04  CLAR   1:22.16
+DOUG HAGY 47              200Fly    GRBG  11/03  GRBG   3:23.29
+DOUG HAGY 47              25Free    GRBG  04/04  CLAR     12.13
+DOUG HAGY 47              50Free    GRBG  04/04  CLAR     28.30
+DOUG HAGY 47              500Free   GRBG  04/04  CLAR   7:24.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE LOVE 49             100Back   GRBG  04/04  CLAR   1:05.49
+STEVE LOVE 49             200Back   GRBG  04/04  CLAR   2:19.10
+STEVE LOVE 49             25Brst    GRBG  04/04  CLAR     16.61
+STEVE LOVE 49             50Brst    GRBG  09/03  SEWY     36.59
+STEVE LOVE 49             100Brst   GRBG  09/03  SEWY   1:18.72
+STEVE LOVE 49             200Fly    GRBG  11/03  GRBG   2:48.51
+STEVE LOVE 49             200IM     GRBG  04/04  CLAR   2:24.26
+STEVE LOVE 49             25Free    GRBG  02/04  UNIO     12.31
+STEVE LOVE 49             100Free   GRBG  09/03  SEWY     57.63
+STEVE LOVE 49             200Free   GRBG  04/04  CLAR   1:59.65
+STEVE LOVE 49             500Free   GRBG  04/04  CLAR   5:31.69
+STEVE LOVE 49             1000Free  GRBG  04/04  CLAR  11:50.73
+STEVE LOVE 49             1650Free  GRBG  03/04  MAIL  19:58.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM NAGY 53               25Fly     GRBG  01/04  GROV     12.67
+TOM NAGY 53               200IM     GRBG  01/04  GROV   2:33.48
+TOM NAGY 53               50Free    GRBG  01/04  GROV     27.83
+TOM NAGY 53               100Free   GRBG  01/04  GROV   1:03.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GREG BELL 55              25Back    GRBG  11/03  GRBG     16.80
+GREG BELL 55              50Back    GRBG  10/03  CUMB     35.70
+GREG BELL 55              25Brst    GRBG  10/03  CUMB     17.07
+GREG BELL 55              50Brst    GRBG  11/03  GRBG     38.45
+GREG BELL 55              100Brst   GRBG  11/03  GRBG   1:27.75
+GREG BELL 55              25Fly     GRBG  11/03  GRBG     15.11
+GREG BELL 55              50Fly     GRBG  02/04  UNIO     33.57
+GREG BELL 55              100IM     GRBG  02/04  UNIO   1:17.13
+GREG BELL 55              25Free    GRBG  10/03  CUMB     12.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN ANDRUS 55             25Back    GRBG  11/03  ERIE     19.35
+DAN ANDRUS 55             50Back    GRBG  10/03  CUMB     50.31
+DAN ANDRUS 55             100Back   GRBG  12/03  MEAD   1:57.50
+DAN ANDRUS 55             200Back   GRBG  09/03  SEWY   3:58.00
+DAN ANDRUS 55             25Brst    GRBG  12/03  MEAD     16.28
+DAN ANDRUS 55             50Brst    GRBG  11/03  ERIE     37.59
+DAN ANDRUS 55             100Brst   GRBG  04/04  CLAR   1:26.25
+DAN ANDRUS 55             200Brst   GRBG  04/04  CLAR   3:26.10
+DAN ANDRUS 55             25Fly     GRBG  09/03  SEWY     17.17
+DAN ANDRUS 55             50Fly     GRBG  10/03  CUMB     42.50
+DAN ANDRUS 55             100Fly    GRBG  12/03  MEAD   1:33.95
+DAN ANDRUS 55             200Fly    GRBG  11/03  GRBG   3:30.51
+DAN ANDRUS 55             100IM     GRBG  10/03  CUMB   1:29.40
+DAN ANDRUS 55             200IM     GRBG  11/03  ERIE   3:28.88
+DAN ANDRUS 55             400IM     GRBG  12/03  MEAD   7:24.51
+DAN ANDRUS 55             25Free    GRBG  10/03  JMST     13.20
+DAN ANDRUS 55             50Free    GRBG  11/03  ERIE     30.42
+DAN ANDRUS 55             100Free   GRBG  03/04  ALTN   1:11.86
+DAN ANDRUS 55             200Free   GRBG  10/03  JMST   2:51.10
+DAN ANDRUS 55             500Free   GRBG  01/04  GROV   7:46.80
+DAN ANDRUS 55             1000Free  GRBG  04/04  CLAR  15:44.11
+DAN ANDRUS 55             1650Free  GRBG  03/04  MAIL  26:18.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARNHART 57          50Back    GRBG  10/03  CUMB     57.72
+MARK BARNHART 57          100Back   GRBG  10/03  CUMB   2:19.36
+MARK BARNHART 57          200Back   GRBG  01/04  AVY    3:51.71
+MARK BARNHART 57          50Brst    GRBG  03/04  ALTN     45.24
+MARK BARNHART 57          100Brst   GRBG  04/04  CLAR   1:44.72
+MARK BARNHART 57          200Brst   GRBG  04/04  CLAR   3:43.69
+MARK BARNHART 57          50Fly     GRBG  12/03  MEAD   1:01.84
+MARK BARNHART 57          100Fly    GRBG  12/03  MEAD   1:59.98
+MARK BARNHART 57          200Fly    GRBG  04/04  CLAR   4:12.54
+MARK BARNHART 57          100IM     GRBG  12/03  MEAD   2:07.50
+MARK BARNHART 57          200IM     GRBG  11/03  ERIE   4:38.33
+MARK BARNHART 57          400IM     GRBG  12/03  MEAD   8:15.86
+MARK BARNHART 57          50Free    GRBG  11/03  ERIE     59.27
+MARK BARNHART 57          100Free   GRBG  01/04  AVY    1:46.98
+MARK BARNHART 57          200Free   GRBG  10/03  CUMB   4:38.37
+MARK BARNHART 57          500Free   GRBG  04/04  CLAR   9:13.30
+MARK BARNHART 57          1000Free  GRBG  04/04  CLAR  19:36.89
+MARK BARNHART 57          1650Free  GRBG  03/04  MAIL  36:46.42

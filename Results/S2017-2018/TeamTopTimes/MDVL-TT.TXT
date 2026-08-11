@@ -1,0 +1,127 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DONNA OVERMOYER 45        25Back    MDVL  03/18  OILC     43.13
+DONNA OVERMOYER 45        50Free    MDVL  03/18  OILC   1:12.77
+DONNA OVERMOYER 45        100Free   MDVL  03/18  OILC   2:57.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANA RUTTENBERG 60        25Back    MDVL  11/17  EDIN     19.30
+DANA RUTTENBERG 60        50Back    MDVL  10/17  AVY      41.31
+DANA RUTTENBERG 60        100Back   MDVL  10/17  AVY    1:30.76
+DANA RUTTENBERG 60        200Back   MDVL  04/18  SPIR   3:19.85
+DANA RUTTENBERG 60        25Brst    MDVL  02/18  CRAN     24.24
+DANA RUTTENBERG 60        50Brst    MDVL  11/17  GRBG     49.81
+DANA RUTTENBERG 60        100Brst   MDVL  11/17  EDIN   1:52.61
+DANA RUTTENBERG 60        200Brst   MDVL  12/17  SEWY   4:02.00
+DANA RUTTENBERG 60        25Fly     MDVL  03/18  OILC     19.19
+DANA RUTTENBERG 60        50Fly     MDVL  10/17  CLFD     48.68
+DANA RUTTENBERG 60        100Fly    MDVL  12/17  SEWY   1:46.93
+DANA RUTTENBERG 60        200Fly    MDVL  11/17  GRBG   4:03.26
+DANA RUTTENBERG 60        100IM     MDVL  04/18  SPIR   1:34.80
+DANA RUTTENBERG 60        200IM     MDVL  03/18  OILC   3:33.82
+DANA RUTTENBERG 60        400IM     MDVL  10/17  AVY    7:38.43
+DANA RUTTENBERG 60        25Free    MDVL  12/17  SEWY     16.25
+DANA RUTTENBERG 60        50Free    MDVL  11/17  GRBG     39.61
+DANA RUTTENBERG 60        100Free   MDVL  04/18  SPIR   1:24.84
+DANA RUTTENBERG 60        200Free   MDVL  01/18  FRNK   3:13.83
+DANA RUTTENBERG 60        500Free   MDVL  11/17  EDIN   8:38.25
+DANA RUTTENBERG 60        1000Free  MDVL  04/18  SPIR  17:12.28
+DANA RUTTENBERG 60        1650Free  MDVL  03/18  MAIL  29:47.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANNA CATALANO 60        25Back    MDVL  01/18  GROV     23.00
+DIANNA CATALANO 60        50Back    MDVL  02/18  CRAN     50.28
+DIANNA CATALANO 60        100Back   MDVL  02/18  CRAN   1:51.59
+DIANNA CATALANO 60        200Back   MDVL  04/18  SPIR   4:05.67
+DIANNA CATALANO 60        25Brst    MDVL  02/18  CRAN     22.43
+DIANNA CATALANO 60        50Brst    MDVL  01/18  GROV     49.17
+DIANNA CATALANO 60        100Brst   MDVL  04/18  SPIR   1:50.14
+DIANNA CATALANO 60        25Free    MDVL  02/18  CRAN     18.61
+DIANNA CATALANO 60        50Free    MDVL  03/18  OILC     41.04
+DIANNA CATALANO 60        100Free   MDVL  04/18  SPIR   1:36.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GRETCHEN MYERS 61         25Back    MDVL  04/18  SPIR     17.29
+GRETCHEN MYERS 61         50Back    MDVL  02/18  CRAN     37.01
+GRETCHEN MYERS 61         100Back   MDVL  02/18  CRAN   1:21.59
+GRETCHEN MYERS 61         200Back   MDVL  04/18  SPIR   3:00.29
+GRETCHEN MYERS 61         25Brst    MDVL  01/18  FRNK     20.32
+GRETCHEN MYERS 61         200Brst   MDVL  01/18  FRNK   3:39.59
+GRETCHEN MYERS 61         25Fly     MDVL  09/17  BFY      15.47
+GRETCHEN MYERS 61         50Fly     MDVL  10/17  AVY      36.11
+GRETCHEN MYERS 61         100Fly    MDVL  01/18  FRNK   1:42.44
+GRETCHEN MYERS 61         100IM     MDVL  10/17  AVY    1:22.11
+GRETCHEN MYERS 61         200IM     MDVL  03/18  OILC   3:10.61
+GRETCHEN MYERS 61         25Free    MDVL  10/17  AVY      14.28
+GRETCHEN MYERS 61         50Free    MDVL  03/18  OILC     31.60
+GRETCHEN MYERS 61         100Free   MDVL  04/18  SPIR   1:09.80
+GRETCHEN MYERS 61         200Free   MDVL  10/17  AVY    2:45.37
+GRETCHEN MYERS 61         500Free   MDVL  09/17  BFY    7:57.60
+GRETCHEN MYERS 61         1000Free  MDVL  04/18  SPIR  15:59.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RYAN EVANS 32             25Brst    MDVL  12/17  SEWY     14.40
+RYAN EVANS 32             50Brst    MDVL  04/18  SPIR     32.63
+RYAN EVANS 32             100Brst   MDVL  04/18  SPIR   1:12.52
+RYAN EVANS 32             200Brst   MDVL  12/17  SEWY   2:49.04
+RYAN EVANS 32             50Fly     MDVL  01/18  FRNK     29.96
+RYAN EVANS 32             100IM     MDVL  01/18  FRNK   1:07.52
+RYAN EVANS 32             25Free    MDVL  12/17  SEWY     11.34
+RYAN EVANS 32             50Free    MDVL  04/18  SPIR     25.81
+RYAN EVANS 32             100Free   MDVL  04/18  SPIR     57.46
+RYAN EVANS 32             200Free   MDVL  12/17  SEWY   2:17.80
+RYAN EVANS 32             500Free   MDVL  11/17  EDIN   6:45.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL OYLER 52             25Back    MDVL  11/17  GRBG     15.06
+PAUL OYLER 52             100Back   MDVL  12/17  SEWY   1:05.30
+PAUL OYLER 52             100Brst   MDVL  01/18  GROV   1:13.98
+PAUL OYLER 52             200Brst   MDVL  02/18  CRAN   2:43.85
+PAUL OYLER 52             100Fly    MDVL  02/18  CRAN   1:00.49
+PAUL OYLER 52             200Fly    MDVL  03/18  OILC   2:28.35
+PAUL OYLER 52             100IM     MDVL  12/17  SEWY   1:05.23
+PAUL OYLER 52             200IM     MDVL  01/18  DUQU   2:20.03
+PAUL OYLER 52             400IM     MDVL  02/18  CRAN   5:03.49
+PAUL OYLER 52             25Free    MDVL  12/17  SEWY     12.02
+PAUL OYLER 52             50Free    MDVL  01/18  GROV     25.18
+PAUL OYLER 52             100Free   MDVL  01/18  DUQU     55.39
+PAUL OYLER 52             200Free   MDVL  01/18  FRNK   2:03.56
+PAUL OYLER 52             500Free   MDVL  03/18  OILC   5:43.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER FERRY 50            50Back    MDVL  12/17  SEWY     54.23
+ROGER FERRY 50            25Brst    MDVL  12/17  SEWY     24.37
+ROGER FERRY 50            50Fly     MDVL  12/17  SEWY     53.40
+ROGER FERRY 50            100IM     MDVL  12/17  SEWY   1:44.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEN CHALLENER 53          25Brst    MDVL  01/18  FRNK     18.25
+KEN CHALLENER 53          50Brst    MDVL  04/18  SPIR     39.50
+KEN CHALLENER 53          100Brst   MDVL  04/18  SPIR   1:28.29
+KEN CHALLENER 53          200Brst   MDVL  01/18  FRNK   3:24.27
+KEN CHALLENER 53          25Free    MDVL  01/18  FRNK     13.72
+KEN CHALLENER 53          50Free    MDVL  01/18  DUQU     31.33
+KEN CHALLENER 53          100Free   MDVL  01/18  DUQU   1:10.55
+KEN CHALLENER 53          200Free   MDVL  01/18  FRNK   2:50.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 65          25Back    MDVL  03/18  OILC     19.34
+BILL LAWRENCE 65          50Back    MDVL  01/18  FRNK     39.33
+BILL LAWRENCE 65          100Back   MDVL  04/18  SPIR   1:26.77
+BILL LAWRENCE 65          50Brst    MDVL  11/17  EDIN     38.68
+BILL LAWRENCE 65          100Brst   MDVL  04/18  SPIR   1:27.52
+BILL LAWRENCE 65          25Fly     MDVL  03/18  OILC     16.84
+BILL LAWRENCE 65          50Fly     MDVL  10/17  CLFD     39.91
+BILL LAWRENCE 65          100IM     MDVL  04/18  SPIR   1:20.79
+BILL LAWRENCE 65          50Free    MDVL  03/18  OILC     30.66
+BILL LAWRENCE 65          100Free   MDVL  04/18  SPIR   1:11.80
+BILL LAWRENCE 65          200Free   MDVL  10/17  CLFD   2:50.77

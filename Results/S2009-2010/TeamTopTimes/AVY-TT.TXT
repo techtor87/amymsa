@@ -1,0 +1,121 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JODY GEYER 33             50Back    CRAN  02/10  FRKN     42.41
+JODY GEYER 33             100Back   CRAN  02/10  FRKN   1:33.59
+JODY GEYER 33             200Back   CRAN  10/09  ERIE   3:29.53
+JODY GEYER 33             25Brst    CRAN  04/10  CLAR     18.43
+JODY GEYER 33             50Brst    CRAN  03/10  CORN     41.30
+JODY GEYER 33             100Brst   CRAN  09/09  BFY    1:33.96
+JODY GEYER 33             200Brst   CRAN  02/10  FRKN   3:30.05
+JODY GEYER 33             25Fly     CRAN  03/10  CORN     15.59
+JODY GEYER 33             50Fly     CRAN  04/10  CLAR     35.94
+JODY GEYER 33             100Fly    CRAN  12/09  SEWY   1:39.32
+JODY GEYER 33             200Fly    CRAN  10/10  AVY    3:41.58
+JODY GEYER 33             100IM     CRAN  04/10  CLAR   1:21.37
+JODY GEYER 33             200IM     CRAN  04/10  CLAR   3:08.47
+JODY GEYER 33             400IM     CRAN  02/10  FRKN   7:07.72
+JODY GEYER 33             25Free    CRAN  02/10  CRAN     13.94
+JODY GEYER 33             50Free    CRAN  10/10  AVY      31.74
+JODY GEYER 33             100Free   CRAN  03/10  CORN   1:11.19
+JODY GEYER 33             200Free   CRAN  12/09  SEWY   2:51.33
+JODY GEYER 33             500Free   CRAN  10/09  ERIE   8:14.81
+JODY GEYER 33             1650Free  AVY   03/10  MAIL  28:52.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY ROSS 38             25Back    AVY   10/10  AVY      16.95
+BECKY ROSS 38             50Back    AVY   04/10  CLAR     36.48
+BECKY ROSS 38             100Back   AVY   04/10  CLAR   1:23.48
+BECKY ROSS 38             200Back   AVY   10/10  AVY    3:02.59
+BECKY ROSS 38             25Fly     AVY   10/10  AVY      16.01
+BECKY ROSS 38             50Fly     AVY   02/10  CRAN     36.89
+BECKY ROSS 38             100IM     AVY   02/10  CRAN   1:22.43
+BECKY ROSS 38             100Free   AVY   04/10  CLAR   1:14.94
+BECKY ROSS 38             500Free   AVY   10/10  AVY    7:25.98
+BECKY ROSS 38             1650Free  AVY   03/10  MAIL  25:16.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRENDA FREEMAN 44         25Back    AVY   01/10  GROV     15.80
+BRENDA FREEMAN 44         50Back    AVY   04/10  CLAR     34.74
+BRENDA FREEMAN 44         100Back   AVY   12/09  SEWY   1:22.06
+BRENDA FREEMAN 44         200Back   AVY   09/09  BFY    3:05.52
+BRENDA FREEMAN 44         50Brst    AVY   10/10  AVY      38.83
+BRENDA FREEMAN 44         100Brst   AVY   11/09  GRBG   1:28.19
+BRENDA FREEMAN 44         200Brst   AVY   02/10  FRKN   3:06.27
+BRENDA FREEMAN 44         25Fly     AVY   01/10  GROV     14.95
+BRENDA FREEMAN 44         50Fly     AVY   04/10  CLAR     33.09
+BRENDA FREEMAN 44         100Fly    AVY   02/10  FRKN   1:21.99
+BRENDA FREEMAN 44         200Fly    AVY   10/10  AVY    3:26.53
+BRENDA FREEMAN 44         100IM     AVY   04/10  CLAR   1:13.45
+BRENDA FREEMAN 44         200IM     AVY   09/09  BFY    3:01.73
+BRENDA FREEMAN 44         400IM     AVY   12/09  SEWY   6:21.75
+BRENDA FREEMAN 44         25Free    AVY   04/10  CLAR     12.72
+BRENDA FREEMAN 44         50Free    AVY   04/10  CLAR     28.22
+BRENDA FREEMAN 44         100Free   AVY   04/10  CLAR   1:03.66
+BRENDA FREEMAN 44         200Free   AVY   02/10  FRKN   2:30.24
+BRENDA FREEMAN 44         500Free   AVY   10/10  AVY    7:09.07
+BRENDA FREEMAN 44         1650Free  AVY   03/10  MAIL  24:45.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY YOHE 52             25Back    AVY   10/09  ERIE     20.63
+TAMMY YOHE 52             50Back    AVY   12/09  SEWY     45.84
+TAMMY YOHE 52             25Brst    AVY   10/09  HLBG     23.55
+TAMMY YOHE 52             50Brst    AVY   03/10  CORN     52.19
+TAMMY YOHE 52             25Fly     AVY   11/09  GRBG     19.95
+TAMMY YOHE 52             25Free    AVY   10/09  HLBG     16.96
+TAMMY YOHE 52             50Free    AVY   03/10  CORN     37.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NANCY DAYLIDA 73          25Back    AVY   01/10  GROV     38.93
+NANCY DAYLIDA 73          50Back    AVY   02/10  CRAN   1:33.25
+NANCY DAYLIDA 73          100Back   AVY   02/10  CRAN   3:19.14
+NANCY DAYLIDA 73          25Brst    AVY   02/10  CRAN     51.82
+NANCY DAYLIDA 73          50Brst    AVY   01/10  GROV   1:55.37
+NANCY DAYLIDA 73          25Free    AVY   02/10  CRAN     32.24
+NANCY DAYLIDA 73          50Free    AVY   10/10  AVY    1:13.88
+NANCY DAYLIDA 73          100Free   AVY   10/10  AVY    2:46.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ODESSA GARLITZ 73         25Back    AVY   10/10  AVY      38.91
+ODESSA GARLITZ 73         50Free    AVY   03/10  CORN   1:13.58
+ODESSA GARLITZ 73         100Free   AVY   03/10  CORN   2:54.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 78            50Back    AVY   12/09  SEWY     54.32
+ALICE SLUSS 78            100Back   AVY   12/09  SEWY   2:01.09
+ALICE SLUSS 78            200Back   AVY   01/10  GROV   4:16.98
+ALICE SLUSS 78            50Brst    AVY   03/10  CORN   1:19.58
+ALICE SLUSS 78            25Fly     AVY   10/10  AVY      23.00
+ALICE SLUSS 78            50Fly     AVY   04/10  CLAR   1:02.65
+ALICE SLUSS 78            100IM     AVY   12/09  SEWY   2:15.26
+ALICE SLUSS 78            50Free    AVY   11/09  GRBG     43.76
+ALICE SLUSS 78            100Free   AVY   01/10  GROV   1:50.01
+ALICE SLUSS 78            50MBack   AVY   10/09  WRRN   1:05.29 SCM
+ALICE SLUSS 78            100MBack  AVY   10/09  WRRN   2:21.55 SCM
+ALICE SLUSS 78            50MFly    AVY   10/09  WRRN   1:17.01 SCM
+ALICE SLUSS 78            100MIM    AVY   10/09  WRRN   2:44.34 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 42             25Back    AVY   03/10  CORN     14.70
+BRAD SLUSS 42             50Back    AVY   04/10  CLAR     31.49
+BRAD SLUSS 42             50Brst    AVY   03/10  CORN     33.98
+BRAD SLUSS 42             50Fly     AVY   04/10  CLAR     28.87
+BRAD SLUSS 42             100IM     AVY   04/10  CLAR   1:08.52
+BRAD SLUSS 42             25Free    AVY   04/10  CLAR     12.63
+BRAD SLUSS 42             50Free    AVY   09/09  BFY      26.47
+BRAD SLUSS 42             100Free   AVY   04/10  CLAR   1:01.09
+BRAD SLUSS 42             50MBack   AVY   10/09  WRRN     38.29 SCM
+BRAD SLUSS 42             50MFly    AVY   10/09  WRRN     33.09 SCM
+BRAD SLUSS 42             100MIM    AVY   10/09  WRRN   1:18.37 SCM
+BRAD SLUSS 42             25MFree   AVY   10/09  WRRN     13.76 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAT CICIARELLI 68         25Free    AVY   02/10  CRAN     21.33

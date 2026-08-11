@@ -1,0 +1,181 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEANINE TIMON 45          25Back    ERIE  04/15  SPIR     22.88
+JEANINE TIMON 45          50Back    ERIE  01/15  GROV     48.71
+JEANINE TIMON 45          100Back   ERIE  01/15  GROV   1:52.58
+JEANINE TIMON 45          200Back   ERIE  02/15  FRNK   4:03.73
+JEANINE TIMON 45          50Brst    ERIE  02/15  CRAN     48.93
+JEANINE TIMON 45          100Brst   ERIE  02/15  FRNK   1:53.22
+JEANINE TIMON 45          200Brst   ERIE  09/14  BFY    4:12.69
+JEANINE TIMON 45          25Fly     ERIE  04/15  SPIR     21.12
+JEANINE TIMON 45          50Fly     ERIE  11/14  CLFD     49.89
+JEANINE TIMON 45          100Fly    ERIE  11/14  CLFD   2:00.51
+JEANINE TIMON 45          200Fly    ERIE  02/15  CRAN   4:30.12
+JEANINE TIMON 45          100IM     ERIE  01/15  GROV   1:43.38
+JEANINE TIMON 45          200IM     ERIE  04/15  SPIR   3:51.57
+JEANINE TIMON 45          400IM     ERIE  11/14  CLFD   8:48.20
+JEANINE TIMON 45          25Free    ERIE  01/15  GROV     16.73
+JEANINE TIMON 45          50Free    ERIE  02/15  CRAN     36.09
+JEANINE TIMON 45          100Free   ERIE  02/15  FRNK   1:20.91
+JEANINE TIMON 45          200Free   ERIE  11/14  CLFD   3:12.38
+JEANINE TIMON 45          500Free   ERIE  02/15  CRAN   8:25.10
+JEANINE TIMON 45          1000Free  ERIE  04/15  SPIR  17:26.61
+JEANINE TIMON 45          1650Free  ERIE  03/15  MAIL  29:51.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LIBBY KELLY 56            50Back    ERIE  04/15  SPIR     51.36
+LIBBY KELLY 56            100Back   ERIE  03/15  EDIN   1:44.04
+LIBBY KELLY 56            200Back   ERIE  02/15  FRNK   3:47.87
+LIBBY KELLY 56            25Brst    ERIE  04/15  SPIR     23.70
+LIBBY KELLY 56            50Brst    ERIE  12/14  SEWY     51.70
+LIBBY KELLY 56            100Brst   ERIE  10/14  INDY   1:54.27
+LIBBY KELLY 56            200Brst   ERIE  03/15  EDIN   4:04.60
+LIBBY KELLY 56            50Fly     ERIE  11/14  CLFD     52.06
+LIBBY KELLY 56            100Fly    ERIE  11/14  CLFD   2:02.94
+LIBBY KELLY 56            200Fly    ERIE  12/14  SEWY   4:24.87
+LIBBY KELLY 56            100IM     ERIE  03/15  EDIN   1:42.66
+LIBBY KELLY 56            200IM     ERIE  12/14  SEWY   3:51.77
+LIBBY KELLY 56            400IM     ERIE  11/14  CLFD   8:25.40
+LIBBY KELLY 56            25Free    ERIE  04/15  SPIR     17.00
+LIBBY KELLY 56            50Free    ERIE  02/15  FRNK     38.97
+LIBBY KELLY 56            100Free   ERIE  10/14  INDY   1:25.89
+LIBBY KELLY 56            200Free   ERIE  03/15  EDIN   3:10.74
+LIBBY KELLY 56            500Free   ERIE  02/15  FRNK   9:04.08
+LIBBY KELLY 56            1000Free  ERIE  04/15  SPIR  18:39.67
+LIBBY KELLY 56            1650Free  ERIE  03/15  MAIL  35:01.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LORETTA NELSON 55         50Back    ERIE  01/15  GROV     45.24
+LORETTA NELSON 55         100Back   ERIE  03/15  EDIN   1:37.87
+LORETTA NELSON 55         200Back   ERIE  12/14  SEWY   3:34.63
+LORETTA NELSON 55         50Brst    ERIE  02/15  CRAN     47.50
+LORETTA NELSON 55         100Brst   ERIE  12/14  SEWY   1:43.83
+LORETTA NELSON 55         200Brst   ERIE  11/14  GRBG   3:48.04
+LORETTA NELSON 55         50Fly     ERIE  01/15  GROV     39.96
+LORETTA NELSON 55         100Fly    ERIE  04/15  SPIR   1:36.48
+LORETTA NELSON 55         200Fly    ERIE  02/15  CRAN   3:44.58
+LORETTA NELSON 55         100IM     ERIE  04/15  SPIR   1:27.60
+LORETTA NELSON 55         200IM     ERIE  04/15  SPIR   3:12.05
+LORETTA NELSON 55         400IM     ERIE  11/14  CLFD   7:20.85
+LORETTA NELSON 55         50Free    ERIE  04/15  SPIR     31.56
+LORETTA NELSON 55         100Free   ERIE  04/15  SPIR   1:10.34
+LORETTA NELSON 55         200Free   ERIE  04/15  SPIR   2:40.22
+LORETTA NELSON 55         500Free   ERIE  02/15  CRAN   7:50.05
+LORETTA NELSON 55         1000Free  ERIE  04/15  SPIR  15:14.49
+LORETTA NELSON 55         1650Free  ERIE  03/15  MAIL  26:43.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHY SCHRECKENGOST 66    50Back    ERIE  01/15  GROV     51.15
+KATHY SCHRECKENGOST 66    100Back   ERIE  11/14  GRBG   1:57.53
+KATHY SCHRECKENGOST 66    200Back   ERIE  04/15  SPIR   4:11.44
+KATHY SCHRECKENGOST 66    50Brst    ERIE  04/15  SPIR     54.73
+KATHY SCHRECKENGOST 66    100Brst   ERIE  04/15  SPIR   2:02.99
+KATHY SCHRECKENGOST 66    200Brst   ERIE  11/14  GRBG   4:22.93
+KATHY SCHRECKENGOST 66    25Fly     ERIE  04/15  SPIR     24.47
+KATHY SCHRECKENGOST 66    50Fly     ERIE  11/14  GRBG     57.84
+KATHY SCHRECKENGOST 66    100Fly    ERIE  01/15  GROV   2:10.83
+KATHY SCHRECKENGOST 66    100IM     ERIE  11/14  GRBG   1:56.29
+KATHY SCHRECKENGOST 66    200IM     ERIE  04/15  SPIR   4:05.02
+KATHY SCHRECKENGOST 66    400IM     ERIE  01/15  GROV   9:01.19
+KATHY SCHRECKENGOST 66    50Free    ERIE  02/15  CRAN     39.82
+KATHY SCHRECKENGOST 66    100Free   ERIE  02/15  CRAN   1:33.51
+KATHY SCHRECKENGOST 66    200Free   ERIE  01/15  GROV   3:35.54
+KATHY SCHRECKENGOST 66    500Free   ERIE  02/15  CRAN   9:24.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELAINE KUZMA 77           25Back    ERIE  04/15  SPIR     36.44
+ELAINE KUZMA 77           50Back    ERIE  03/15  EDIN   1:26.83
+ELAINE KUZMA 77           100Back   ERIE  01/15  GROV   2:49.63
+ELAINE KUZMA 77           200Back   ERIE  12/14  SEWY   5:53.42
+ELAINE KUZMA 77           50Brst    ERIE  02/15  FRNK   1:46.13
+ELAINE KUZMA 77           100Brst   ERIE  12/14  SEWY   3:46.26
+ELAINE KUZMA 77           200Brst   ERIE  09/14  BFY    7:39.85
+ELAINE KUZMA 77           50Fly     ERIE  01/15  GROV   1:49.71
+ELAINE KUZMA 77           100Fly    ERIE  11/14  CLFD   4:23.87
+ELAINE KUZMA 77           200Fly    ERIE  12/14  SEWY   8:49.66
+ELAINE KUZMA 77           100IM     ERIE  01/15  GROV   3:09.18
+ELAINE KUZMA 77           200IM     ERIE  02/15  FRNK   6:56.19
+ELAINE KUZMA 77           400IM     ERIE  11/14  CLFD  13:54.33
+ELAINE KUZMA 77           25Free    ERIE  04/15  SPIR     28.52
+ELAINE KUZMA 77           50Free    ERIE  04/15  SPIR   1:05.60
+ELAINE KUZMA 77           100Free   ERIE  12/14  SEWY   2:15.50
+ELAINE KUZMA 77           200Free   ERIE  11/14  CLFD   4:53.54
+ELAINE KUZMA 77           500Free   ERIE  02/15  FRNK  13:41.70
+ELAINE KUZMA 77           1650Free  ERIE  03/15  MAIL  42:19.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE GENZ 56              50Back    ERIE  01/15  GROV     41.19
+MIKE GENZ 56              100Back   ERIE  09/14  BFY    1:28.16
+MIKE GENZ 56              200Back   ERIE  12/14  SEWY   3:04.06
+MIKE GENZ 56              50Brst    ERIE  12/14  SEWY     40.78
+MIKE GENZ 56              100Brst   ERIE  02/15  FRNK   1:28.13
+MIKE GENZ 56              200Brst   ERIE  09/14  BFY    3:15.84
+MIKE GENZ 56              50Fly     ERIE  01/15  GROV     36.87
+MIKE GENZ 56              100Fly    ERIE  01/15  GROV   1:25.04
+MIKE GENZ 56              200Fly    ERIE  02/15  FRNK   3:29.19
+MIKE GENZ 56              100IM     ERIE  09/14  BFY    1:22.21
+MIKE GENZ 56              200IM     ERIE  02/15  FRNK   2:50.54
+MIKE GENZ 56              400IM     ERIE  01/15  GROV   6:02.99
+MIKE GENZ 56              50Free    ERIE  12/14  SEWY     28.51
+MIKE GENZ 56              100Free   ERIE  12/14  SEWY   1:04.31
+MIKE GENZ 56              200Free   ERIE  09/14  BFY    2:28.08
+MIKE GENZ 56              500Free   ERIE  02/15  FRNK   6:21.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RON MERSKI 59             50Back    ERIE  03/15  EDIN     46.64
+RON MERSKI 59             50Fly     ERIE  03/15  EDIN     37.19
+RON MERSKI 59             100IM     ERIE  03/15  EDIN   1:28.30
+RON MERSKI 59             25Free    ERIE  03/15  EDIN     15.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK KUZMA 82            25Back    ERIE  04/15  SPIR     27.87
+FRANK KUZMA 82            50Back    ERIE  11/14  CLFD   1:07.61
+FRANK KUZMA 82            100Back   ERIE  01/15  GROV   2:34.95
+FRANK KUZMA 82            200Back   ERIE  10/14  INDY   5:27.79
+FRANK KUZMA 82            25Brst    ERIE  04/15  SPIR     33.54
+FRANK KUZMA 82            50Brst    ERIE  04/15  SPIR   1:19.97
+FRANK KUZMA 82            100Brst   ERIE  10/14  INDY   2:54.14
+FRANK KUZMA 82            200Brst   ERIE  01/15  GROV   6:13.63
+FRANK KUZMA 82            25Fly     ERIE  02/15  FRNK     49.91
+FRANK KUZMA 82            50Fly     ERIE  09/14  BFY    2:11.99
+FRANK KUZMA 82            100Fly    ERIE  11/14  CLFD   4:46.62
+FRANK KUZMA 82            200Fly    ERIE  12/14  SEWY   9:31.85
+FRANK KUZMA 82            100IM     ERIE  01/15  GROV   2:56.47
+FRANK KUZMA 82            200IM     ERIE  02/15  FRNK   7:05.90
+FRANK KUZMA 82            400IM     ERIE  11/14  CLFD  13:23.60
+FRANK KUZMA 82            25Free    ERIE  01/15  GROV     26.66
+FRANK KUZMA 82            50Free    ERIE  02/15  FRNK   1:05.50
+FRANK KUZMA 82            100Free   ERIE  10/14  INDY   2:12.82
+FRANK KUZMA 82            200Free   ERIE  11/14  CLFD   4:53.34
+FRANK KUZMA 82            500Free   ERIE  02/15  FRNK  12:48.34
+FRANK KUZMA 82            1650Free  ERIE  03/15  MAIL  40:28.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN PAMULA 85             25Back    ERIE  10/14  INDY     28.49
+BEN PAMULA 85             50Back    ERIE  11/14  CLFD   1:02.55
+BEN PAMULA 85             100Back   ERIE  04/15  SPIR   2:24.73
+BEN PAMULA 85             200Back   ERIE  12/14  SEWY   6:22.00
+BEN PAMULA 85             25Brst    ERIE  11/14  CLFD     33.07
+BEN PAMULA 85             50Brst    ERIE  10/14  INDY   1:20.02
+BEN PAMULA 85             100Brst   ERIE  12/14  SEWY   3:23.64
+BEN PAMULA 85             200Brst   ERIE  09/14  BFY    7:04.17
+BEN PAMULA 85             25Fly     ERIE  02/15  FRNK     48.07
+BEN PAMULA 85             50Fly     ERIE  01/15  GROV   1:44.18
+BEN PAMULA 85             100Fly    ERIE  01/15  GROV   4:19.00
+BEN PAMULA 85             200Fly    ERIE  12/14  SEWY   8:30.69
+BEN PAMULA 85             100IM     ERIE  01/15  GROV   3:17.57
+BEN PAMULA 85             200IM     ERIE  02/15  FRNK   8:17.71
+BEN PAMULA 85             25Free    ERIE  04/15  SPIR     29.02
+BEN PAMULA 85             50Free    ERIE  10/14  INDY   1:05.93
+BEN PAMULA 85             100Free   ERIE  10/14  INDY   2:43.39
+BEN PAMULA 85             200Free   ERIE  03/15  EDIN   5:49.19
+BEN PAMULA 85             500Free   ERIE  02/15  FRNK  18:16.21

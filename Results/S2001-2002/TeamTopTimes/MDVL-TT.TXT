@@ -1,0 +1,160 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NINA BELL 35              50Back    MDVL  10-01  CORY     47.00
+NINA BELL 35              100Back   MDVL  12/01  GROV   1:48.25
+NINA BELL 35              200Back   MDVL  01/02  MDVL   3:40.93
+NINA BELL 35              50Brst    MDVL  01/02  MDVL     48.34
+NINA BELL 35              100Brst   MDVL  01/02  MDVL   1:58.31
+NINA BELL 35              200Brst   MDVL  10-01  CORY   3:48.31
+NINA BELL 35              50Fly     MDVL  12/01  GROV     47.27
+NINA BELL 35              100Fly    MDVL  12/01  GROV   1:50.29
+NINA BELL 35              200Fly    MDVL  01/02  MDVL   3:57.86
+NINA BELL 35              100IM     MDVL  10-01  CORY   1:36.05
+NINA BELL 35              200IM     MDVL  11-01  ERIE   3:40.24
+NINA BELL 35              400IM     MDVL  12/01  GROV   7:19.51
+NINA BELL 35              50Free    MDVL  11-01  ERIE     35.05
+NINA BELL 35              100Free   MDVL  04/02  CLAR   1:18.66
+NINA BELL 35              200Free   MDVL  10-01  CORY   2:53.70
+NINA BELL 35              500Free   MDVL  11-01  ERIE   8:06.53
+NINA BELL 35              1000Free  MDVL  04/02  CLAR  14:53.69
+NINA BELL 35              1650Free  MDVL  03/02  MAIL  28:32.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETH VUKMER 41            200Back   MDVL  01/02  MDVL   2:58.02
+BETH VUKMER 41            100Free   MDVL  01/02  MDVL   1:06.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOCELYN MIZNER 42         50Free    MDVL  11-01  ERIE     54.43
+JOCELYN MIZNER 42         100Free   MDVL  11-01  ERIE   2:08.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIT CONCILUS 41           50Brst    MDVL  01/02  MDVL     38.57
+KIT CONCILUS 41           100Brst   MDVL  01/02  MDVL   1:22.62
+KIT CONCILUS 41           50Free    MDVL  01/02  MDVL     28.47
+KIT CONCILUS 41           100Free   MDVL  01/02  MDVL   1:00.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LORI LAWRENCE 46          25Back    MDVL  01/02  MDVL     25.30
+LORI LAWRENCE 46          50Free    MDVL  01/02  MDVL     44.56
+LORI LAWRENCE 46          100Free   MDVL  11-01  ERIE   1:50.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CLIFF WELSH 38            25Fly     MDVL  01/02  MDVL     17.97
+CLIFF WELSH 38            50Free    MDVL  01/02  MDVL     35.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE MICHAELSON 38        100Back   MDVL  02/02  JMST   1:27.07
+MIKE MICHAELSON 38        25Brst    MDVL  02/02  JMST     22.13
+MIKE MICHAELSON 38        50Brst    MDVL  04/02  CLAR     46.55
+MIKE MICHAELSON 38        25Free    MDVL  04/02  CLAR     12.62
+MIKE MICHAELSON 38        50Free    MDVL  04/02  CLAR     28.77
+MIKE MICHAELSON 38        100Free   MDVL  04/02  CLAR   1:02.31
+MIKE MICHAELSON 38        200Free   MDVL  04/02  CLAR   2:23.29
+MIKE MICHAELSON 38        500Free   MDVL  04/02  CLAR   6:37.62
+MIKE MICHAELSON 38        1000Free  MDVL  04/02  CLAR  14:13.87
+MIKE MICHAELSON 38        1650Free  MDVL  03/02  MAIL  24:56.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MIZNER 40           25Back    MDVL  11-01  ERIE     22.39
+STEVE MIZNER 40           50Free    MDVL  11-01  ERIE     36.86
+STEVE MIZNER 40           100Free   MDVL  11-01  ERIE   1:19.49
+STEVE MIZNER 40           500Free   MDVL  11-01  ERIE   7:54.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER GILDEA 42           25Back    MDVL  01/02  MDVL     14.90
+ROGER GILDEA 42           25Fly     MDVL  01/02  MDVL     14.75
+ROGER GILDEA 42           50Free    MDVL  01/02  MDVL     27.00
+ROGER GILDEA 42           100Free   MDVL  01/02  MDVL   1:02.98
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 49          50Back    MDVL  10-01  CORY     36.59
+BILL LAWRENCE 49          100Back   MDVL  02/02  ALDC   1:12.64
+BILL LAWRENCE 49          200Back   MDVL  04/02  CLAR   2:36.83
+BILL LAWRENCE 49          25Brst    MDVL  12/01  GROV     15.31
+BILL LAWRENCE 49          50Brst    MDVL  01/02  AVY      33.83
+BILL LAWRENCE 49          100Brst   MDVL  01/02  AVY    1:14.45
+BILL LAWRENCE 49          200Brst   MDVL  02/02  ALDC   2:45.06
+BILL LAWRENCE 49          25Fly     MDVL  01/02  AVY      14.37
+BILL LAWRENCE 49          50Fly     MDVL  10-01  CORY     31.80
+BILL LAWRENCE 49          100Fly    MDVL  02/02  ALDC   1:16.09
+BILL LAWRENCE 49          200Fly    MDVL  11/01  GRBG   3:02.77
+BILL LAWRENCE 49          100IM     MDVL  02/02  JMST   1:09.09
+BILL LAWRENCE 49          200IM     MDVL  04/02  CLAR   2:32.67
+BILL LAWRENCE 49          400IM     MDVL  04/02  CLAR   5:44.84
+BILL LAWRENCE 49          25Free    MDVL  10-01  CORY     12.35
+BILL LAWRENCE 49          50Free    MDVL  11/01  GRBG     27.04
+BILL LAWRENCE 49          100Free   MDVL  04/02  CLAR     59.26
+BILL LAWRENCE 49          200Free   MDVL  02/02  ALDC   2:15.34
+BILL LAWRENCE 49          500Free   MDVL  11/01  GRBG   6:30.80
+BILL LAWRENCE 49          1650Free  MDVL  03/02  MAIL  23:15.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB CONCILUS 54           200Back   MDVL  01/02  MDVL   3:14.09
+BOB CONCILUS 54           25Fly     MDVL  01/02  MDVL     15.20
+BOB CONCILUS 54           50Free    MDVL  01/02  MDVL     30.24
+BOB CONCILUS 54           100Free   MDVL  01/02  MDVL   1:08.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE BELL 51             50Free    MDVL  01/02  MDVL     37.78
+STEVE BELL 51             100Free   MDVL  01/02  MDVL   1:25.25
+STEVE BELL 51             500Free   MDVL  01/02  MDVL   8:50.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE HALL 51             50Brst    MDVL  11-01  ERIE     37.28
+STEVE HALL 51             100Brst   MDVL  11-01  ERIE   1:22.55
+STEVE HALL 51             100Free   MDVL  11-01  ERIE   1:14.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB BOSWELL 51            50Free    MDVL  11-01  ERIE     38.30
+BOB BOSWELL 51            100Free   MDVL  01/02  MDVL   1:25.68
+BOB BOSWELL 51            500Free   MDVL  11-01  ERIE   9:45.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK MCCUNE 52            25Back    MDVL  01/02  MDVL     15.47
+RICK MCCUNE 52            50Back    MDVL  12/01  GROV     33.10
+RICK MCCUNE 52            100Back   MDVL  10/01  CUMB   1:17.79
+RICK MCCUNE 52            200Back   MDVL  09/01  SEWY   2:52.02
+RICK MCCUNE 52            25Brst    MDVL  02/02  ALDC     14.03
+RICK MCCUNE 52            50Brst    MDVL  01/02  MDVL     31.93
+RICK MCCUNE 52            100Brst   MDVL  11-01  ERIE   1:14.40
+RICK MCCUNE 52            200Brst   MDVL  02/02  ALDC   2:51.95
+RICK MCCUNE 52            25Fly     MDVL  01/02  MDVL     13.31
+RICK MCCUNE 52            50Fly     MDVL  10-01  CORY     32.43
+RICK MCCUNE 52            100Fly    MDVL  02/02  ALDC   1:13.34
+RICK MCCUNE 52            200Fly    MDVL  09/01  SEWY   2:54.03
+RICK MCCUNE 52            100IM     MDVL  12/01  GROV   1:07.36
+RICK MCCUNE 52            200IM     MDVL  11/01  GRBG   2:39.70
+RICK MCCUNE 52            400IM     MDVL  10-01  CORY   6:05.74
+RICK MCCUNE 52            25Free    MDVL  02/02  JMST     11.50
+RICK MCCUNE 52            50Free    MDVL  01/02  MDVL     25.30
+RICK MCCUNE 52            100Free   MDVL  11-01  ERIE     57.39
+RICK MCCUNE 52            200Free   MDVL  10/01  CUMB   2:22.09
+RICK MCCUNE 52            500Free   MDVL  09/01  SEWY   6:45.11
+RICK MCCUNE 52            1650Free  MDVL  03/02  MAIL  22:36.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL KENNEDY 74           25Back    MDVL  11-01  ERIE     28.20
+BILL KENNEDY 74           50Back    MDVL  12/01  GROV   1:06.80
+BILL KENNEDY 74           25Brst    MDVL  12/01  GROV     23.18
+BILL KENNEDY 74           50Brst    MDVL  11-01  ERIE     57.34
+BILL KENNEDY 74           100Brst   MDVL  11-01  ERIE   2:31.44
+BILL KENNEDY 74           100IM     MDVL  12/01  GROV   2:25.56
+BILL KENNEDY 74           25Free    MDVL  12/01  GROV     21.27
+BILL KENNEDY 74           50Free    MDVL  01/02  MDVL     48.80
+BILL KENNEDY 74           100Free   MDVL  01/02  MDVL   2:09.93

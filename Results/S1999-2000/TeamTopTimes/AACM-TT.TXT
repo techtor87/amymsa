@@ -1,0 +1,13 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHERYL KINNEY 33          50Back    AACM  10-99  CUMB     53.83
+CHERYL KINNEY 33          25Fly     AACM  03-00  HLBG     25.41
+CHERYL KINNEY 33          50Fly     AACM  10-99  CUMB     52.80
+CHERYL KINNEY 33          100Fly    AACM  04-00  CLAR   2:06.50
+CHERYL KINNEY 33          100IM     AACM  04-00  CLAR   1:52.19
+CHERYL KINNEY 33          50Free    AACM  04-00  CLAR     42.75
+CHERYL KINNEY 33          100Free   AACM  04-00  CLAR   1:34.02
+CHERYL KINNEY 33          200Free   AACM  10-99  CUMB   3:48.37
+CHERYL KINNEY 33          500Free   AACM  03-00  HLBG  10:25.19
+CHERYL KINNEY 33          1650Free  AACM  02-00  MAIL  33:33.07

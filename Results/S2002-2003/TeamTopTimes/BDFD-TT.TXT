@@ -1,0 +1,102 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELANIE VARNER 36         50Brst    BDFD  10/02  CUMB     37.80
+MELANIE VARNER 36         100Brst   BDFD  10/02  CUMB   1:26.33
+MELANIE VARNER 36         200Brst   BDFD  11/02  GRBG   3:10.55
+MELANIE VARNER 36         50Fly     BDFD  11/02  GRBG     32.99
+MELANIE VARNER 36         100IM     BDFD  11/02  GRBG   1:16.86
+MELANIE VARNER 36         25Free    BDFD  11/02  GRBG     12.94
+MELANIE VARNER 36         50Free    BDFD  10/02  CUMB     27.95
+MELANIE VARNER 36         100Free   BDFD  10/02  CUMB   1:02.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RITA DIEHL 73             25Back    BDFD  04/03  CLAR     36.02
+RITA DIEHL 73             50Back    BDFD  04/03  CLAR   1:23.98
+RITA DIEHL 73             25Brst    BDFD  11/02  ERIE     41.08
+RITA DIEHL 73             50Brst    BDFD  04/03  CLAR   1:46.29
+RITA DIEHL 73             25Free    BDFD  04/03  CLAR     24.71
+RITA DIEHL 73             50Free    BDFD  02/03  JMST   1:05.04
+RITA DIEHL 73             100Free   BDFD  02/03  JMST   2:33.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK WEIS 32              25Fly     BDFD  04/03  CLAR     11.37
+NICK WEIS 32              50Fly     BDFD  04/03  CLAR     26.01
+NICK WEIS 32              100Fly    BDFD  04/03  CLAR     57.71
+NICK WEIS 32              100IM     BDFD  04/03  CLAR   1:01.18
+NICK WEIS 32              200IM     BDFD  04/03  CLAR   2:16.19
+NICK WEIS 32              25Free    BDFD  01/03  MEAD     11.15
+NICK WEIS 32              50Free    BDFD  04/03  CLAR     23.70
+NICK WEIS 32              1650Free  BDFD  03/03  MAIL  25:30.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRIAN EDMISTER 33         25Back    BDFD  02/03  JMST     12.90
+BRIAN EDMISTER 33         50Back    BDFD  04/03  CLAR     27.53
+BRIAN EDMISTER 33         100Back   BDFD  04/03  CLAR     59.86
+BRIAN EDMISTER 33         200Back   BDFD  02/03  JMST   2:21.41
+BRIAN EDMISTER 33         100Brst   BDFD  02/03  UNIO   1:11.35
+BRIAN EDMISTER 33         200Brst   BDFD  04/03  CLAR   2:29.57
+BRIAN EDMISTER 33         100IM     BDFD  04/03  CLAR     58.77
+BRIAN EDMISTER 33         200IM     BDFD  04/03  CLAR   2:13.46
+BRIAN EDMISTER 33         100Free   BDFD  04/03  CLAR     52.98
+BRIAN EDMISTER 33         500Free   BDFD  04/03  CLAR   5:27.01
+BRIAN EDMISTER 33         1650Free  BDFD  03/03  MAIL  19:48.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN CONFER 33             50Back    BDFD  04/03  CLAR     27.78
+DAN CONFER 33             50Brst    BDFD  02/03  JMST     33.01
+DAN CONFER 33             25Fly     BDFD  04/03  CLAR     11.54
+DAN CONFER 33             50Fly     BDFD  04/03  CLAR     25.84
+DAN CONFER 33             100IM     BDFD  04/03  CLAR     59.37
+DAN CONFER 33             400IM     BDFD  04/03  CLAR   5:05.78
+DAN CONFER 33             25Free    BDFD  04/03  CLAR     10.37
+DAN CONFER 33             50Free    BDFD  04/03  CLAR     22.64
+DAN CONFER 33             100Free   BDFD  02/03  JMST     55.85
+DAN CONFER 33             1650Free  BDFD  03/03  MAIL  23:24.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE CONFER 41            25Brst    BDFD  11/02  ERIE     16.39
+DAVE CONFER 41            50Brst    BDFD  04/03  CLAR     37.76
+DAVE CONFER 41            25Fly     BDFD  02/03  JMST     12.97
+DAVE CONFER 41            50Fly     BDFD  04/03  CLAR     29.40
+DAVE CONFER 41            100IM     BDFD  04/03  CLAR   1:11.60
+DAVE CONFER 41            400IM     BDFD  04/03  CLAR   6:09.54
+DAVE CONFER 41            25Free    BDFD  11/02  ERIE     11.29
+DAVE CONFER 41            50Free    BDFD  02/03  JMST     25.09
+DAVE CONFER 41            100Free   BDFD  04/03  CLAR     55.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEN FROMKNECHT 53         50Back    BDFD  11/02  ERIE     47.31
+KEN FROMKNECHT 53         100Back   BDFD  11/02  ERIE   1:46.85
+KEN FROMKNECHT 53         200Brst   BDFD  11/02  ERIE   4:41.88
+KEN FROMKNECHT 53         200Free   BDFD  11/02  ERIE   3:36.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL SACHSE 67            25Brst    BDFD  01/03  MEAD     30.47
+BILL SACHSE 67            50Brst    BDFD  12/02  GCAC   1:02.64
+BILL SACHSE 67            100Brst   BDFD  10/02  BUTL   2:23.48
+BILL SACHSE 67            200Brst   BDFD  01/03  MEAD   5:39.15
+BILL SACHSE 67            25Fly     BDFD  12/02  GCAC     24.36
+BILL SACHSE 67            50Fly     BDFD  01/03  MEAD   1:04.95
+BILL SACHSE 67            100Fly    BDFD  04/03  CLAR   3:31.10
+BILL SACHSE 67            200Fly    BDFD  12/02  GCAC   5:40.62
+BILL SACHSE 67            200Free   BDFD  01/03  MEAD   4:27.33
+BILL SACHSE 67            1000Free  BDFD  04/03  CLAR  30:22.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GUS DIEHL 73              25Back    BDFD  02/03  JMST     19.01
+GUS DIEHL 73              50Back    BDFD  11/02  ERIE     42.30
+GUS DIEHL 73              100Back   BDFD  04/03  CLAR   1:36.97
+GUS DIEHL 73              200Back   BDFD  10/02  BUTL   3:33.32
+GUS DIEHL 73              100IM     BDFD  04/03  CLAR   1:35.94
+GUS DIEHL 73              50Free    BDFD  10/02  BUTL     31.84
+GUS DIEHL 73              100Free   BDFD  02/03  JMST   1:17.23
+GUS DIEHL 73              200Free   BDFD  04/03  CLAR   3:12.45

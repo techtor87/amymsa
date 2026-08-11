@@ -1,0 +1,23 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 37          25Back    BCY   01/20  GROV     21.01
+JULIE RONCONE 37          50Brst    BCY   01/20  DUQU     41.86
+JULIE RONCONE 37          100Brst   BCY   01/20  DUQU   1:30.31
+JULIE RONCONE 37          200IM     BCY   01/20  DUQU   3:08.28
+JULIE RONCONE 37          50Free    BCY   01/20  GROV     36.06
+JULIE RONCONE 37          100Free   BCY   01/20  GROV   1:14.54
+JULIE RONCONE 37          1650Free  BCY   03/20  MAIL  21:42.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNON OSMON 45          50Brst    BCY   01/20  DUQU     47.41
+SHANNON OSMON 45          25Fly     BCY   01/20  DUQU     18.68
+SHANNON OSMON 45          50Free    BCY   01/20  DUQU     33.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 55            25Back    BCY   01/20  DUQU     18.86
+MARK MURTHA 55            25Free    BCY   12/19  SEWY     14.41
+MARK MURTHA 55            50Free    BCY   01/20  DUQU     31.35
+MARK MURTHA 55            100Free   BCY   01/20  DUQU   1:11.57

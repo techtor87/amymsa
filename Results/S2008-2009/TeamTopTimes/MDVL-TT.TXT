@@ -1,0 +1,22 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL OYLER 43             50Fly     MDVL  03/09  CAST     28.31
+PAUL OYLER 43             100Fly    MDVL  03/09  CAST   1:02.43
+PAUL OYLER 43             100IM     MDVL  03/09  CAST   1:03.62
+PAUL OYLER 43             200Free   MDVL  03/09  CAST   2:11.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 56          50Back    MDVL  03/09  CAST     39.19
+BILL LAWRENCE 56          100Back   MDVL  04/09  CLAR   1:26.25
+BILL LAWRENCE 56          200Back   MDVL  02/09  FRNK   3:15.27
+BILL LAWRENCE 56          50Brst    MDVL  10/08  JMST     38.00
+BILL LAWRENCE 56          100Brst   MDVL  10/08  JMST   1:24.12
+BILL LAWRENCE 56          50Fly     MDVL  04/09  CLAR     36.39
+BILL LAWRENCE 56          100IM     MDVL  04/09  CLAR   1:17.24
+BILL LAWRENCE 56          400IM     MDVL  04/09  CLAR   6:38.97
+BILL LAWRENCE 56          50Free    MDVL  10/08  JMST     29.75
+BILL LAWRENCE 56          100Free   MDVL  02/09  FRNK   1:12.80
+BILL LAWRENCE 56          200Free   MDVL  04/09  CLAR   2:41.48
+BILL LAWRENCE 56          500Free   MDVL  02/09  FRNK   7:43.78

@@ -1,0 +1,13 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 52          25Back    INDY  01/20  DUQU     18.68
+GIAN PAGNUCCI 52          50Back    GRBG  02/20  FRNK     40.55
+GIAN PAGNUCCI 52          25Brst    GRBG  02/20  FRNK     19.55
+GIAN PAGNUCCI 52          50Brst    GRBG  03/20  THEL     45.52
+GIAN PAGNUCCI 52          25Fly     GRBG  03/20  THEL     15.22
+GIAN PAGNUCCI 52          50Fly     GRBG  02/20  AVY      36.32
+GIAN PAGNUCCI 52          100IM     GRBG  02/20  AVY    1:26.35
+GIAN PAGNUCCI 52          25Free    GRBG  02/20  FRNK     14.72
+GIAN PAGNUCCI 52          50Free    GRBG  03/20  THEL     30.75
+GIAN PAGNUCCI 52          100Free   INDY  01/20  DUQU   1:11.86

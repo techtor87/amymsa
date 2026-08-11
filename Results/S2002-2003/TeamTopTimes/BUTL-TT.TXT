@@ -1,0 +1,89 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELIZABETH SOMERVILLE 42   25Fly     BUTL  12/02  GCAC     14.53
+ELIZABETH SOMERVILLE 42   50Fly     BUTL  04/03  CLAR     33.61
+ELIZABETH SOMERVILLE 42   100Fly    BUTL  04/03  CLAR   1:15.04
+ELIZABETH SOMERVILLE 42   200Fly    BUTL  04/03  CLAR   2:54.53
+ELIZABETH SOMERVILLE 42   25Free    BUTL  04/03  CLAR     13.84
+ELIZABETH SOMERVILLE 42   50Free    BUTL  12/02  GCAC     30.49
+ELIZABETH SOMERVILLE 42   100Free   BUTL  10/02  BUTL   1:08.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY JANE ZIEGLER 43      50Brst    BUTL  10/02  BUTL     47.28
+MARY JANE ZIEGLER 43      50Free    BUTL  10/02  BUTL     36.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY GANNON 50           25Back    BUTL  10/02  BUTL     18.98
+BECKY GANNON 50           50Back    BUTL  11/02  ERIE     41.45
+BECKY GANNON 50           100Back   BUTL  04/03  CLAR   1:29.35
+BECKY GANNON 50           200Back   BUTL  04/03  CLAR   3:15.00
+BECKY GANNON 50           25Fly     BUTL  12/02  GCAC     17.60
+BECKY GANNON 50           50Fly     BUTL  01/03  AVY      41.54
+BECKY GANNON 50           100IM     BUTL  04/03  CLAR   1:28.02
+BECKY GANNON 50           200IM     BUTL  10/02  BUTL   3:18.31
+BECKY GANNON 50           25Free    BUTL  01/03  AVY      15.00
+BECKY GANNON 50           50Free    BUTL  04/03  CLAR     32.38
+BECKY GANNON 50           100Free   BUTL  04/03  CLAR   1:11.55
+BECKY GANNON 50           200Free   BUTL  04/03  CLAR   2:40.42
+BECKY GANNON 50           500Free   BUTL  04/03  CLAR   7:13.40
+BECKY GANNON 50           1650Free  BUTL  03/03  MAIL  25:15.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT DRUHAN 34            50Free    BUTL  12/02  GCAC     28.41
+MATT DRUHAN 34            100Free   BUTL  12/02  GCAC   1:04.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY MCELWAIN 38         100Back   BUTL  11/02  GRBG   1:05.92
+RANDY MCELWAIN 38         200Back   BUTL  10/02  BUTL   2:25.02
+RANDY MCELWAIN 38         25Fly     BUTL  10/02  BUTL     12.60
+RANDY MCELWAIN 38         50Fly     BUTL  11/02  GRBG     28.01
+RANDY MCELWAIN 38         100IM     BUTL  11/02  GRBG   1:03.93
+RANDY MCELWAIN 38         200IM     BUTL  10/02  BUTL   2:23.88
+RANDY MCELWAIN 38         100Free   BUTL  10/02  BUTL     58.04
+RANDY MCELWAIN 38         200Free   BUTL  11/02  GRBG   2:08.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRUCE ZIEGLER 44          25Brst    BUTL  11/02  GRBG     13.58
+BRUCE ZIEGLER 44          50Brst    BUTL  10/02  BUTL     30.19
+BRUCE ZIEGLER 44          100Brst   BUTL  12/02  GCAC   1:08.66
+BRUCE ZIEGLER 44          25Fly     BUTL  12/02  GCAC     12.59
+BRUCE ZIEGLER 44          50Fly     BUTL  11/02  GRBG     28.88
+BRUCE ZIEGLER 44          25Free    BUTL  11/02  GRBG     11.48
+BRUCE ZIEGLER 44          50Free    BUTL  12/02  GCAC     25.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENNIS JACK 43            200Back   BUTL  10/02  BUTL   2:48.33
+DENNIS JACK 43            25Fly     BUTL  10/02  BUTL     13.42
+DENNIS JACK 43            50Fly     BUTL  11/02  GRBG     30.59
+DENNIS JACK 43            100Fly    BUTL  11/02  GRBG   1:08.19
+DENNIS JACK 43            100IM     BUTL  11/02  GRBG   1:11.10
+DENNIS JACK 43            400IM     BUTL  11/02  GRBG   5:48.42
+DENNIS JACK 43            50Free    BUTL  10/02  BUTL     27.03
+DENNIS JACK 43            100Free   BUTL  10/02  BUTL   1:01.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK CICCO 42            25Brst    BUTL  11/02  GRBG     15.91
+FRANK CICCO 42            50Brst    BUTL  12/02  GCAC     34.96
+FRANK CICCO 42            100Brst   BUTL  10/02  BUTL   1:19.08
+FRANK CICCO 42            25Fly     BUTL  10/02  BUTL     13.31
+FRANK CICCO 42            50Fly     BUTL  11/02  GRBG     33.93
+FRANK CICCO 42            100IM     BUTL  09/02  SEWY   1:11.23
+FRANK CICCO 42            25Free    BUTL  11/02  GRBG     12.25
+FRANK CICCO 42            50Free    BUTL  12/02  GCAC     26.86
+FRANK CICCO 42            100Free   BUTL  12/02  GCAC   1:02.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY WYMER 46            25Fly     BUTL  10/02  BUTL     13.84
+RANDY WYMER 46            100IM     BUTL  09/02  SEWY   1:12.88
+RANDY WYMER 46            25Free    BUTL  09/02  SEWY     12.13
+RANDY WYMER 46            50Free    BUTL  10/02  BUTL     26.66
+RANDY WYMER 46            100Free   BUTL  10/02  BUTL   1:01.70

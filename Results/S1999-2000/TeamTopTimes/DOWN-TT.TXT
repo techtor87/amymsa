@@ -1,0 +1,35 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID BRUGGER 34          25Back    DOWN  11-99  GRBG     14.89
+DAVID BRUGGER 34          50Back    DOWN  12-99  SRU      32.76
+DAVID BRUGGER 34          50Brst    DOWN  01-00  LGVY     37.00
+DAVID BRUGGER 34          50Fly     DOWN  02-00  PITT     28.98
+DAVID BRUGGER 34          100Fly    DOWN  02-00  PITT   1:10.95
+DAVID BRUGGER 34          100IM     DOWN  02-00  PITT   1:09.03
+DAVID BRUGGER 34          200IM     DOWN  01-00  LGVY   2:40.94
+DAVID BRUGGER 34          50Free    DOWN  11-99  GRBG     26.28
+DAVID BRUGGER 34          100Free   DOWN  01-00  LGVY     57.88
+DAVID BRUGGER 34          200Free   DOWN  12-99  SRU    2:18.73
+DAVID BRUGGER 34          500Free   DOWN  11-99  GRBG   6:41.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK STACHEL 39           25Back    DOWN  01-00  MDVL     16.45
+RICK STACHEL 39           50Back    DOWN  02-00  PITT     34.93
+RICK STACHEL 39           25Fly     DOWN  01-00  MDVL     14.21
+RICK STACHEL 39           50Fly     DOWN  12-99  SRU      32.44
+RICK STACHEL 39           100IM     DOWN  02-00  PITT   1:11.62
+RICK STACHEL 39           25Free    DOWN  02-00  PITT     12.12
+RICK STACHEL 39           50Free    DOWN  01-00  LGVY     27.03
+RICK STACHEL 39           100Free   DOWN  01-00  MDVL   1:02.13
+RICK STACHEL 39           500Free   DOWN  01-00  LGVY   6:39.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM BRESLIN 43            50Brst    DOWN  01-00  MDVL     35.83
+TIM BRESLIN 43            100Brst   DOWN  01-00  MDVL   1:16.19
+TIM BRESLIN 43            200Brst   DOWN  12-99  SRU    2:46.41
+TIM BRESLIN 43            25Free    DOWN  12-99  SRU      15.23
+TIM BRESLIN 43            50Free    DOWN  01-00  MDVL     33.24
+TIM BRESLIN 43            100Free   DOWN  01-00  MDVL   1:13.63

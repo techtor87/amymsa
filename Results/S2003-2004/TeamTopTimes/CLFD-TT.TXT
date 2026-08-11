@@ -1,0 +1,33 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WENDY MAZZINI 48          50Fly     MCKP  02/04  UNIO     34.24
+WENDY MAZZINI 48          100Fly    MCKP  04/04  CLAR   1:20.99
+WENDY MAZZINI 48          100IM     MCKP  02/04  UNIO   1:19.90
+WENDY MAZZINI 48          200IM     MCKP  04/04  CLAR   2:56.01
+WENDY MAZZINI 48          50Free    MCKP  01/04  GROV     31.49
+WENDY MAZZINI 48          100Free   MCKP  01/04  GROV   1:09.57
+WENDY MAZZINI 48          200Free   MCKP  04/04  CLAR   2:32.81
+WENDY MAZZINI 48          500Free   MCKP  01/04  GROV   6:49.42
+WENDY MAZZINI 48          1650Free  CLFD  03/04  MAIL  24:41.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 42          50Back    CLFD  10/03  CUMB     37.00
+MARK KUCHERER 42          100Back   CLFD  10/03  JMST   1:17.71
+MARK KUCHERER 42          200Back   CLFD  01/04  GROV   2:44.32
+MARK KUCHERER 42          50Brst    CLFD  09/03  SEWY     46.04
+MARK KUCHERER 42          100Brst   CLFD  04/04  CLAR   1:32.41
+MARK KUCHERER 42          200Brst   CLFD  02/04  UNIO   3:13.68
+MARK KUCHERER 42          50Fly     CLFD  10/03  CUMB     34.67
+MARK KUCHERER 42          100Fly    CLFD  10/03  CUMB   1:21.12
+MARK KUCHERER 42          200Fly    CLFD  01/04  GROV   2:53.36
+MARK KUCHERER 42          100IM     CLFD  10/03  CUMB   1:19.02
+MARK KUCHERER 42          200IM     CLFD  03/04  ALTN   2:45.31
+MARK KUCHERER 42          400IM     CLFD  02/04  UNIO   5:50.03
+MARK KUCHERER 42          50Free    CLFD  04/04  CLAR     30.05
+MARK KUCHERER 42          100Free   CLFD  04/04  CLAR   1:14.15
+MARK KUCHERER 42          200Free   CLFD  02/04  UNIO   2:25.54
+MARK KUCHERER 42          500Free   CLFD  01/04  GROV   6:14.72
+MARK KUCHERER 42          1000Free  CLFD  04/04  CLAR  13:05.78
+MARK KUCHERER 42          1650Free  CLFD  03/04  MAIL  22:03.14

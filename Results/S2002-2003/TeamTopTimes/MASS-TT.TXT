@@ -1,0 +1,33 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KURT MOYER 42             25Back    MASS  12/02  GCAC     17.64
+KURT MOYER 42             50Back    MASS  11/02  ERIE     38.01
+KURT MOYER 42             50Brst    MASS  12/02  GCAC     41.70
+KURT MOYER 42             25Fly     MASS  12/02  GCAC     15.44
+KURT MOYER 42             50Free    MASS  12/02  GCAC     30.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH MAZON 53             25Back    MASS  12/02  GCAC     20.46
+RICH MAZON 53             50Back    MASS  04/03  CLAR     43.75
+RICH MAZON 53             25Brst    MASS  04/03  CLAR     24.30
+RICH MAZON 53             25Fly     MASS  12/02  GCAC     21.21
+RICH MAZON 53             100IM     MASS  04/03  CLAR   1:39.52
+RICH MAZON 53             25Free    MASS  04/03  CLAR     14.42
+RICH MAZON 53             50Free    MASS  12/02  GCAC     34.03
+RICH MAZON 53             100Free   MASS  12/02  GCAC   1:20.27
+RICH MAZON 53             1650Free  MASS  03/03  MAIL  38:58.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM SMITH 62              25Back    MASS  12/02  GCAC     18.67
+TOM SMITH 62              50Back    MASS  04/03  CLAR     44.78
+TOM SMITH 62              25Brst    MASS  04/03  CLAR     19.99
+TOM SMITH 62              25Fly     MASS  12/02  GCAC     17.21
+TOM SMITH 62              50Fly     MASS  04/03  CLAR     40.74
+TOM SMITH 62              100IM     MASS  11/02  ERIE   1:25.85
+TOM SMITH 62              25Free    MASS  04/03  CLAR     14.42
+TOM SMITH 62              50Free    MASS  12/02  GCAC     31.26
+TOM SMITH 62              100Free   MASS  12/02  GCAC   1:12.78
+TOM SMITH 62              1650Free  SHY   03/03  MAIL  28:38.02

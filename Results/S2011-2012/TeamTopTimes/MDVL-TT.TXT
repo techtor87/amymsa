@@ -1,0 +1,139 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+VICKY MATTESON 18         100Back   MDVL  02/12  CLFD   1:32.42
+VICKY MATTESON 18         50Brst    MDVL  01/12  AVY      42.66
+VICKY MATTESON 18         100Brst   MDVL  01/12  AVY    1:30.06
+VICKY MATTESON 18         50Fly     MDVL  02/12  CLFD     35.75
+VICKY MATTESON 18         100IM     MDVL  02/12  CLFD   1:22.63
+VICKY MATTESON 18         50Free    MDVL  01/12  AVY      33.43
+VICKY MATTESON 18         100Free   MDVL  01/12  AVY    1:11.95
+VICKY MATTESON 18         200Free   MDVL  02/12  CLFD   2:37.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEBBIE MATTHEWS 45        50Back    MDVL  02/12  CLFD     57.21
+DEBBIE MATTHEWS 45        25Brst    MDVL  02/12  CLFD     24.15
+DEBBIE MATTHEWS 45        50Brst    MDVL  01/12  GROV     52.81
+DEBBIE MATTHEWS 45        100Brst   MDVL  01/12  AVY    1:52.38
+DEBBIE MATTHEWS 45        50Fly     MDVL  02/12  CLFD     52.79
+DEBBIE MATTHEWS 45        25Free    MDVL  02/12  CLFD     17.50
+DEBBIE MATTHEWS 45        50Free    MDVL  01/12  AVY      39.37
+DEBBIE MATTHEWS 45        100Free   MDVL  01/12  AVY    1:27.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL KNAPP 19          25Fly     MDVL  01/12  GROV     13.62
+MICHAEL KNAPP 19          200Fly    MDVL  01/12  GROV   3:25.68
+MICHAEL KNAPP 19          50Free    MDVL  01/12  GROV     30.24
+MICHAEL KNAPP 19          100Free   MDVL  01/12  GROV   1:03.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TYLER AKAM 18             25Back    MDVL  01/12  AVY      16.25
+TYLER AKAM 18             50Back    MDVL  02/12  CLFD     35.19
+TYLER AKAM 18             100Back   MDVL  04/12  CLAR   1:18.11
+TYLER AKAM 18             50Brst    MDVL  03/12  DUQN     38.54
+TYLER AKAM 18             100Brst   MDVL  03/12  DUQN   1:28.79
+TYLER AKAM 18             25Fly     MDVL  04/12  CLAR     13.82
+TYLER AKAM 18             100IM     MDVL  04/12  CLAR   1:15.37
+TYLER AKAM 18             50Free    MDVL  04/12  CLAR     28.76
+TYLER AKAM 18             100Free   MDVL  04/12  CLAR   1:04.64
+TYLER AKAM 18             200Free   MDVL  04/12  CLAR   2:32.45
+TYLER AKAM 18             500Free   MDVL  03/12  DUQN   7:08.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID EDDY 20             25Back    MDVL  01/12  GROV     22.09
+DAVID EDDY 20             25Fly     MDVL  01/12  GROV     17.43
+DAVID EDDY 20             50Free    MDVL  01/12  GROV     37.70
+DAVID EDDY 20             100Free   MDVL  01/12  GROV   1:22.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAMERON EDDY 21           25Brst    MDVL  04/12  CLAR     14.84
+CAMERON EDDY 21           50Brst    MDVL  04/12  CLAR     34.19
+CAMERON EDDY 21           25Fly     MDVL  04/12  CLAR     12.44
+CAMERON EDDY 21           50Fly     MDVL  04/12  CLAR     28.96
+CAMERON EDDY 21           100Fly    MDVL  02/12  CLFD   1:19.75
+CAMERON EDDY 21           100IM     MDVL  04/12  CLAR   1:08.72
+CAMERON EDDY 21           200IM     MDVL  01/12  AVY    2:39.21
+CAMERON EDDY 21           25Free    MDVL  02/12  CLFD     12.09
+CAMERON EDDY 21           50Free    MDVL  01/12  GROV     26.41
+CAMERON EDDY 21           100Free   MDVL  04/12  CLAR   1:00.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RYAN LAWRENCE 25          100Back   MDVL  02/12  CLFD   1:02.36
+RYAN LAWRENCE 25          200Back   MDVL  01/12  GROV   2:15.94
+RYAN LAWRENCE 25          50Fly     MDVL  04/12  CLAR     26.91
+RYAN LAWRENCE 25          100Fly    MDVL  02/12  CLFD     59.45
+RYAN LAWRENCE 25          200Fly    MDVL  04/12  CLAR   2:15.39
+RYAN LAWRENCE 25          100IM     MDVL  02/12  CLFD     59.14
+RYAN LAWRENCE 25          200IM     MDVL  03/12  DUQN   2:14.29
+RYAN LAWRENCE 25          400IM     MDVL  02/12  CLFD   5:06.21
+RYAN LAWRENCE 25          50Free    MDVL  03/12  DUQN     23.02
+RYAN LAWRENCE 25          100Free   MDVL  01/12  AVY      51.13
+RYAN LAWRENCE 25          500Free   MDVL  01/12  GROV   5:35.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN MATTESON 43          100Back   MDVL  02/12  CLFD   1:47.39
+JOHN MATTESON 43          100Brst   MDVL  01/12  AVY    1:48.20
+JOHN MATTESON 43          50Fly     MDVL  02/12  CLFD     38.99
+JOHN MATTESON 43          100IM     MDVL  02/12  CLFD   1:33.07
+JOHN MATTESON 43          200IM     MDVL  01/12  AVY    3:38.31
+JOHN MATTESON 43          50Free    MDVL  01/12  AVY      35.02
+JOHN MATTESON 43          100Free   MDVL  01/12  AVY    1:19.76
+JOHN MATTESON 43          200Free   MDVL  02/12  CLFD   2:57.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER FERRY 44            50Back    MDVL  02/12  CRAN     50.43
+ROGER FERRY 44            100Back   MDVL  02/12  CLFD   1:41.02
+ROGER FERRY 44            200Back   MDVL  01/12  AVY    3:38.26
+ROGER FERRY 44            50Brst    MDVL  11/11  ERIE     43.96
+ROGER FERRY 44            100Brst   MDVL  04/12  CLAR   1:35.38
+ROGER FERRY 44            200Brst   MDVL  02/12  CRAN   3:32.03
+ROGER FERRY 44            50Fly     MDVL  02/12  CRAN     53.03
+ROGER FERRY 44            100Fly    MDVL  02/12  CRAN   2:03.25
+ROGER FERRY 44            200Fly    MDVL  01/12  AVY    4:48.30
+ROGER FERRY 44            100IM     MDVL  02/12  CLFD   1:31.70
+ROGER FERRY 44            200IM     MDVL  04/12  CLAR   3:18.20
+ROGER FERRY 44            400IM     MDVL  04/12  CLAR   7:09.35
+ROGER FERRY 44            50Free    MDVL  11/11  ERIE     36.32
+ROGER FERRY 44            100Free   MDVL  11/11  ERIE   1:20.05
+ROGER FERRY 44            200Free   MDVL  02/12  CLFD   2:56.75
+ROGER FERRY 44            500Free   MDVL  03/12  DUQN   7:55.14
+ROGER FERRY 44            1000Free  MDVL  04/12  CLAR  16:08.39
+ROGER FERRY 44            1650Free  MDVL  03/12  MAIL  28:07.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL OYLER 46             200Back   MDVL  01/12  GROV   2:21.90
+PAUL OYLER 46             100Brst   MDVL  11/11  ERIE   1:15.80
+PAUL OYLER 46             200Brst   MDVL  02/12  CLFD   2:45.28
+PAUL OYLER 46             50Fly     MDVL  04/12  CLAR     26.55
+PAUL OYLER 46             100Fly    MDVL  04/12  CLAR     59.84
+PAUL OYLER 46             200Fly    MDVL  01/12  GROV   2:19.77
+PAUL OYLER 46             100IM     MDVL  02/12  CRAN   1:06.90
+PAUL OYLER 46             200IM     MDVL  04/12  CLAR   2:19.98
+PAUL OYLER 46             400IM     MDVL  04/12  CLAR   5:05.77
+PAUL OYLER 46             50Free    MDVL  04/12  CLAR     24.94
+PAUL OYLER 46             100Free   MDVL  11/11  ERIE     56.50
+PAUL OYLER 46             200Free   MDVL  02/12  CRAN   2:23.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 59          25Back    MDVL  04/12  CLAR     17.92
+BILL LAWRENCE 59          50Back    MDVL  04/12  CLAR     38.29
+BILL LAWRENCE 59          100Back   MDVL  02/12  CRAN   1:26.68
+BILL LAWRENCE 59          25Brst    MDVL  02/12  CRAN     16.30
+BILL LAWRENCE 59          50Brst    MDVL  01/12  GROV     38.27
+BILL LAWRENCE 59          25Fly     MDVL  04/12  CLAR     15.59
+BILL LAWRENCE 59          50Fly     MDVL  02/12  CRAN     36.63
+BILL LAWRENCE 59          100IM     MDVL  04/12  CLAR   1:17.31
+BILL LAWRENCE 59          25Free    MDVL  02/12  CLFD     13.29
+BILL LAWRENCE 59          50Free    MDVL  04/12  CLAR     29.71
+BILL LAWRENCE 59          100Free   MDVL  01/12  GROV   1:11.24
+BILL LAWRENCE 59          200Free   MDVL  02/12  CLFD   2:51.14

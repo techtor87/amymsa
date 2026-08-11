@@ -1,0 +1,5 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL CRAGO 82             50Fly     WHLG  09/02  SEWY     59.20
+PAUL CRAGO 82             100IM     WHLG  09/02  SEWY   2:18.37

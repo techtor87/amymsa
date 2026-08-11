@@ -1,0 +1,80 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTHA YOUNG 45           50Back    JMST  04-00  CLAR     51.42
+MARTHA YOUNG 45           100Back   JMST  12-99  SRU    1:49.17
+MARTHA YOUNG 45           200Back   JMST  11-99  ERIE   4:07.23
+MARTHA YOUNG 45           25Brst    JMST  04-00  CLAR     25.40
+MARTHA YOUNG 45           50Brst    JMST  01-00  MDVL     55.38
+MARTHA YOUNG 45           100Brst   JMST  01-00  MDVL   2:01.72
+MARTHA YOUNG 45           200Brst   JMST  10-99  JMST   4:20.90
+MARTHA YOUNG 45           50Fly     JMST  02-00  BDFD     50.90
+MARTHA YOUNG 45           100Fly    JMST  12-99  SRU    2:04.49
+MARTHA YOUNG 45           200Fly    JMST  01-00  MDVL   4:26.35
+MARTHA YOUNG 45           100IM     JMST  04-00  CLAR   1:47.50
+MARTHA YOUNG 45           200IM     JMST  11-99  ERIE   3:59.49
+MARTHA YOUNG 45           400IM     JMST  10-99  JMST   8:38.59
+MARTHA YOUNG 45           25Free    JMST  02-00  BDFD     18.96
+MARTHA YOUNG 45           50Free    JMST  01-00  MDVL     42.39
+MARTHA YOUNG 45           100Free   JMST  11-99  ERIE   1:36.46
+MARTHA YOUNG 45           200Free   JMST  04-00  CLAR   3:19.66
+MARTHA YOUNG 45           500Free   JMST  04-00  CLAR   8:44.37
+MARTHA YOUNG 45           1650Free  JMST  02-00  MAIL  30:01.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 73             50Back    JMST  02-00  BDFD     52.32
+JUDY YOUNG 73             100Back   JMST  02-00  BDFD   1:56.79
+JUDY YOUNG 73             25Free    JMST  02-00  BDFD     20.16
+JUDY YOUNG 73             200Free   JMST  02-00  BDFD   3:45.82
+JUDY YOUNG 73             1650Free  JMST  02-00  MAIL  38:34.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID YOUNG 47            50Back    JMST  04-00  CLAR     36.64
+DAVID YOUNG 47            100Back   JMST  04-00  CLAR   1:19.25
+DAVID YOUNG 47            200Back   JMST  11-99  ERIE   3:07.47
+DAVID YOUNG 47            25Brst    JMST  04-00  CLAR     19.56
+DAVID YOUNG 47            50Brst    JMST  01-00  MDVL     47.95
+DAVID YOUNG 47            100Brst   JMST  01-00  MDVL   1:44.21
+DAVID YOUNG 47            200Brst   JMST  10-99  JMST   3:50.03
+DAVID YOUNG 47            50Fly     JMST  10-99  JMST     44.70
+DAVID YOUNG 47            100Fly    JMST  12-99  SRU    1:43.56
+DAVID YOUNG 47            200Fly    JMST  01-00  MDVL   3:58.54
+DAVID YOUNG 47            100IM     JMST  04-00  CLAR   1:23.38
+DAVID YOUNG 47            200IM     JMST  11-99  ERIE   3:19.20
+DAVID YOUNG 47            400IM     JMST  10-99  JMST   7:08.68
+DAVID YOUNG 47            25Free    JMST  04-00  CLAR     13.91
+DAVID YOUNG 47            50Free    JMST  01-00  MDVL     30.87
+DAVID YOUNG 47            100Free   JMST  11-99  ERIE   1:17.11
+DAVID YOUNG 47            200Free   JMST  04-00  CLAR   2:44.20
+DAVID YOUNG 47            500Free   JMST  04-00  CLAR   7:30.14
+DAVID YOUNG 47            1650Free  JMST  02-00  MAIL  27:20.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 51               25Back    JMST  01-00  MDVL     15.09
+TOM MANN 51               25Brst    JMST  02-00  BDFD     15.41
+TOM MANN 51               50Brst    JMST  01-00  MDVL     35.41
+TOM MANN 51               25Fly     JMST  01-00  MDVL     13.27
+TOM MANN 51               50Fly     JMST  04-00  CLAR     30.44
+TOM MANN 51               100IM     JMST  04-00  CLAR   1:11.73
+TOM MANN 51               25Free    JMST  04-00  CLAR     12.43
+TOM MANN 51               500Free   JMST  04-00  CLAR   7:14.97
+TOM MANN 51               1650Free  JMST  02-00  MAIL  27:17.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL RADACK 62            25Back    JMST  04-00  CLAR     16.11
+BILL RADACK 62            50Back    JMST  04-00  CLAR     33.46
+BILL RADACK 62            100Back   JMST  02-00  BDFD   1:21.78
+BILL RADACK 62            200Back   JMST  01-00  MDVL   3:05.27
+BILL RADACK 62            25Brst    JMST  12-99  SRU      17.36
+BILL RADACK 62            50Brst    JMST  01-00  MDVL     39.19
+BILL RADACK 62            100Brst   JMST  01-00  MDVL   1:29.71
+BILL RADACK 62            200Brst   JMST  10-99  JMST   3:19.66
+BILL RADACK 62            50Fly     JMST  04-00  CLAR     32.12
+BILL RADACK 62            100IM     JMST  04-00  CLAR   1:14.42
+BILL RADACK 62            25Free    JMST  04-00  CLAR     12.29
+BILL RADACK 62            100Free   JMST  01-00  MDVL   1:09.02
+BILL RADACK 62            200Free   JMST  10-99  JMST   2:49.59

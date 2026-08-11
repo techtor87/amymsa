@@ -1,0 +1,63 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHELE QUICK 40          25Back    CLFD  10/12  HLBG     23.24
+MICHELE QUICK 40          50Back    CLFD  11/12  CLFD     51.73
+MICHELE QUICK 40          100Back   CLFD  11/12  CLFD   1:52.53
+MICHELE QUICK 40          200Back   CLFD  10/12  HLBG   4:01.88
+MICHELE QUICK 40          50Brst    CLFD  12/12  SEWY     56.70
+MICHELE QUICK 40          100Brst   CLFD  12/12  SEWY   2:05.73
+MICHELE QUICK 40          200Brst   CLFD  01/13  GROV   4:24.74
+MICHELE QUICK 40          25Fly     CLFD  10/12  HLBG     32.17
+MICHELE QUICK 40          50Fly     CLFD  01/13  GROV     57.75
+MICHELE QUICK 40          100Fly    CLFD  01/13  GROV   2:13.34
+MICHELE QUICK 40          200Fly    CLFD  02/13  CRAN   4:52.55
+MICHELE QUICK 40          100IM     CLFD  11/12  CLFD   1:59.06
+MICHELE QUICK 40          200IM     CLFD  02/13  CRAN   4:21.40
+MICHELE QUICK 40          400IM     CLFD  01/13  GROV   9:21.46
+MICHELE QUICK 40          50Free    CLFD  12/12  SEWY     49.74
+MICHELE QUICK 40          100Free   CLFD  10/12  HLBG   1:49.27
+MICHELE QUICK 40          200Free   CLFD  11/12  CLFD   4:03.02
+MICHELE QUICK 40          500Free   CLFD  12/12  SEWY  10:38.98
+MICHELE QUICK 40          1650Free  CLFD  03/13  MAIL  39:26.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM QUICK 41              50Back    CLFD  11/12  CLFD     46.58
+JIM QUICK 41              100Back   CLFD  01/13  GROV   1:54.59
+JIM QUICK 41              200Back   CLFD  12/12  SEWY   4:14.68
+JIM QUICK 41              50Brst    CLFD  12/12  SEWY     46.78
+JIM QUICK 41              100Brst   CLFD  10/12  HLBG   1:59.34
+JIM QUICK 41              200Brst   CLFD  03/13  IUP    4:10.00
+JIM QUICK 41              50Fly     CLFD  01/13  GROV     48.84
+JIM QUICK 41              100Fly    CLFD  01/13  AVY    1:55.60
+JIM QUICK 41              200Fly    CLFD  12/12  SEWY   5:04.02
+JIM QUICK 41              100IM     CLFD  01/13  AVY    1:40.52
+JIM QUICK 41              200IM     CLFD  02/13  CRAN   3:55.69
+JIM QUICK 41              400IM     CLFD  01/13  GROV   8:17.05
+JIM QUICK 41              50Free    CLFD  02/13  CRAN     36.14
+JIM QUICK 41              100Free   CLFD  02/13  CRAN   1:29.08
+JIM QUICK 41              200Free   CLFD  03/13  IUP    3:12.59
+JIM QUICK 41              500Free   CLFD  02/13  CRAN   9:00.20
+JIM QUICK 41              1650Free  CLFD  03/13  MAIL  33:06.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 51          50Back    CLFD  11/12  CLFD     39.10
+MARK KUCHERER 51          100Back   CLFD  04/13  INDY   1:25.36
+MARK KUCHERER 51          200Back   CLFD  12/12  SEWY   3:00.53
+MARK KUCHERER 51          50Brst    CLFD  10/12  EDIN     46.84
+MARK KUCHERER 51          100Brst   CLFD  10/12  HLBG   1:43.75
+MARK KUCHERER 51          200Brst   CLFD  11/12  CLFD   3:23.26
+MARK KUCHERER 51          50Fly     CLFD  11/12  GRBG     39.13
+MARK KUCHERER 51          100Fly    CLFD  04/13  INDY   1:24.38
+MARK KUCHERER 51          200Fly    CLFD  02/13  FRNK   3:13.78
+MARK KUCHERER 51          100IM     CLFD  01/13  AVY    1:21.29
+MARK KUCHERER 51          200IM     CLFD  02/13  CRAN   3:04.24
+MARK KUCHERER 51          400IM     CLFD  11/12  CLFD   6:18.45
+MARK KUCHERER 51          50Free    CLFD  10/12  EDIN     33.72
+MARK KUCHERER 51          100Free   CLFD  10/12  HLBG   1:21.40
+MARK KUCHERER 51          200Free   CLFD  04/13  INDY   2:37.73
+MARK KUCHERER 51          500Free   CLFD  12/12  SEWY   7:04.78
+MARK KUCHERER 51          1000Free  CLFD  04/13  INDY  14:06.09
+MARK KUCHERER 51          1650Free  CLFD  03/13  MAIL  24:03.81

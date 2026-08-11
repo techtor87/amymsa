@@ -1,0 +1,33 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GREG LILLY 45             50Back    JOHN  11-00  GRBG     40.59
+GREG LILLY 45             100Back   JOHN  09-00  SEWY   1:25.99
+GREG LILLY 45             200Back   JOHN  12/00  GRBG   3:14.62
+GREG LILLY 45             50Brst    JOHN  12/00  GRBG     44.53
+GREG LILLY 45             100Brst   JOHN  02-01  CMU    1:45.56
+GREG LILLY 45             200Brst   JOHN  09-00  SEWY   3:33.17
+GREG LILLY 45             50Fly     JOHN  11-00  GRBG     38.63
+GREG LILLY 45             100Fly    JOHN  09-00  SEWY   1:35.57
+GREG LILLY 45             200Fly    JOHN  02-01  CMU    3:53.25
+GREG LILLY 45             100IM     JOHN  09-00  SEWY   1:25.47
+GREG LILLY 45             200IM     JOHN  12/00  GRBG   3:07.88
+GREG LILLY 45             400IM     JOHN  11-00  GRBG   7:06.67
+GREG LILLY 45             50Free    JOHN  02-01  CMU      34.81
+GREG LILLY 45             100Free   JOHN  02-01  CMU    1:15.18
+GREG LILLY 45             200Free   JOHN  11-00  GRBG   2:56.44
+GREG LILLY 45             500Free   JOHN  12/00  GRBG   7:35.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+VINCENT KRISTOBECK 47     25Free    JOHN  11-00  GRBG     12.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+J.D. GRIFFITH 57          25Back    JOHN  12/00  GRBG     21.31
+J.D. GRIFFITH 57          50Brst    JOHN  12/00  GRBG     41.04
+J.D. GRIFFITH 57          100Brst   JOHN  12/00  GRBG   1:27.82
+J.D. GRIFFITH 57          200Brst   JOHN  11-00  GRBG   3:06.51
+J.D. GRIFFITH 57          50Fly     JOHN  11-00  GRBG     36.50
+J.D. GRIFFITH 57          100IM     JOHN  11-00  GRBG   1:21.97
+J.D. GRIFFITH 57          200IM     JOHN  12/00  GRBG   3:06.07

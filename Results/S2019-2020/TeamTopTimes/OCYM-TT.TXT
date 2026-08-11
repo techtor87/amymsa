@@ -1,0 +1,166 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMILY REISER 32           25Brst    OCYM  10/19  OILC     19.42
+EMILY REISER 32           50Brst    OCYM  11/19  EDIN     43.43
+EMILY REISER 32           25Fly     OCYM  09/19  EDIN     14.96
+EMILY REISER 32           50Fly     OCYM  10/19  CRAN     34.90
+EMILY REISER 32           100IM     OCYM  02/20  FRNK   1:21.49
+EMILY REISER 32           200IM     OCYM  11/19  EDIN   3:00.88
+EMILY REISER 32           25Free    OCYM  10/19  OILC     13.10
+EMILY REISER 32           50Free    OCYM  09/19  EDIN     30.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNA SUTLEY 34           25Back    OCYM  01/20  GROV     17.16
+JENNA SUTLEY 34           50Back    OCYM  10/19  OILC     35.04
+JENNA SUTLEY 34           25Brst    OCYM  10/19  OILC     16.74
+JENNA SUTLEY 34           50Brst    OCYM  01/20  GROV     39.57
+JENNA SUTLEY 34           50Fly     OCYM  02/20  FRNK     34.34
+JENNA SUTLEY 34           100IM     OCYM  02/20  FRNK   1:15.25
+JENNA SUTLEY 34           25Free    OCYM  10/19  OILC     13.68
+JENNA SUTLEY 34           50Free    OCYM  01/20  GROV     31.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GLYNNIS FLORES 38         25Back    OCYM  01/20  GROV     17.73
+GLYNNIS FLORES 38         50Back    OCYM  12/19  SEWY     39.48
+GLYNNIS FLORES 38         100Back   OCYM  02/20  FRNK   1:22.66
+GLYNNIS FLORES 38         200Back   OCYM  01/20  GROV   3:01.71
+GLYNNIS FLORES 38         25Brst    OCYM  02/20  AVY      20.03
+GLYNNIS FLORES 38         50Brst    OCYM  11/19  GRBG     46.78
+GLYNNIS FLORES 38         100Brst   OCYM  11/19  EDIN   1:35.91
+GLYNNIS FLORES 38         200Brst   OCYM  10/19  OILC   3:31.04
+GLYNNIS FLORES 38         25Fly     OCYM  03/20  THEL     16.55
+GLYNNIS FLORES 38         50Fly     OCYM  02/20  AVY      36.81
+GLYNNIS FLORES 38         100Fly    OCYM  02/20  FRNK   1:29.78
+GLYNNIS FLORES 38         200Fly    OCYM  11/19  GRBG   3:42.78
+GLYNNIS FLORES 38         100IM     OCYM  02/20  AVY    1:22.14
+GLYNNIS FLORES 38         200IM     OCYM  01/20  DUQU   2:57.69
+GLYNNIS FLORES 38         400IM     OCYM  02/20  FRNK   6:29.61
+GLYNNIS FLORES 38         25Free    OCYM  10/19  OILC     15.03
+GLYNNIS FLORES 38         50Free    OCYM  01/20  DUQU     32.81
+GLYNNIS FLORES 38         100Free   OCYM  01/20  DUQU   1:12.50
+GLYNNIS FLORES 38         200Free   OCYM  10/19  OILC   2:49.40
+GLYNNIS FLORES 38         500Free   OCYM  11/19  EDIN   7:20.14
+GLYNNIS FLORES 38         1650Free  OCYM  03/20  MAIL  26:16.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY CAMPBELL 35          25Back    OCYM  01/20  GROV     23.07
+MARY CAMPBELL 35          50Back    OCYM  02/20  FRNK     48.73
+MARY CAMPBELL 35          100Back   OCYM  02/20  FRNK   1:45.29
+MARY CAMPBELL 35          25Brst    OCYM  10/19  OILC     25.97
+MARY CAMPBELL 35          50Brst    OCYM  01/20  GROV     55.09
+MARY CAMPBELL 35          100IM     OCYM  02/20  FRNK   1:47.57
+MARY CAMPBELL 35          25Free    OCYM  10/19  OILC     19.22
+MARY CAMPBELL 35          50Free    OCYM  01/20  GROV     41.52
+MARY CAMPBELL 35          100Free   OCYM  01/20  GROV   1:35.33
+MARY CAMPBELL 35          200Free   OCYM  10/19  CRAN   3:32.11
+MARY CAMPBELL 35          1650Free  OCYM  03/20  MAIL  39:26.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNIFER KISSELL-DUDEK 39 25Back    OCYM  09/19  EDIN     15.50
+JENNIFER KISSELL-DUDEK 39 50Back    OCYM  12/19  SEWY     33.67
+JENNIFER KISSELL-DUDEK 39 100Back   OCYM  10/19  CRAN   1:09.75
+JENNIFER KISSELL-DUDEK 39 200Back   OCYM  11/19  GRBG   2:29.83
+JENNIFER KISSELL-DUDEK 39 25Brst    OCYM  02/20  FRNK     15.90
+JENNIFER KISSELL-DUDEK 39 50Brst    OCYM  01/20  GROV     34.65
+JENNIFER KISSELL-DUDEK 39 100Brst   OCYM  11/19  EDIN   1:16.47
+JENNIFER KISSELL-DUDEK 39 200Brst   OCYM  10/19  OILC   2:51.72
+JENNIFER KISSELL-DUDEK 39 25Fly     OCYM  01/20  GROV     12.89
+JENNIFER KISSELL-DUDEK 39 50Fly     OCYM  02/20  AVY      29.49
+JENNIFER KISSELL-DUDEK 39 100Fly    OCYM  02/20  FRNK   1:08.73
+JENNIFER KISSELL-DUDEK 39 200Fly    OCYM  11/19  GRBG   2:45.97
+JENNIFER KISSELL-DUDEK 39 100IM     OCYM  12/19  SEWY   1:06.63
+JENNIFER KISSELL-DUDEK 39 200IM     OCYM  11/19  EDIN   2:28.26
+JENNIFER KISSELL-DUDEK 39 400IM     OCYM  10/19  OILC   5:21.82
+JENNIFER KISSELL-DUDEK 39 50Free    OCYM  09/19  EDIN     26.04
+JENNIFER KISSELL-DUDEK 39 100Free   OCYM  01/20  GROV     57.35
+JENNIFER KISSELL-DUDEK 39 200Free   OCYM  10/19  CRAN   2:11.32
+JENNIFER KISSELL-DUDEK 39 500Free   OCYM  09/19  EDIN   6:04.43
+JENNIFER KISSELL-DUDEK 39 1650Free  OCYM  03/20  MAIL  22:27.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JILL MCMILLIN 40          50Back    OCYM  02/20  FRNK     33.71
+JILL MCMILLIN 40          100Back   OCYM  02/20  FRNK   1:10.36
+JILL MCMILLIN 40          200Back   OCYM  01/20  GROV   2:35.35
+JILL MCMILLIN 40          25Brst    OCYM  02/20  FRNK     17.14
+JILL MCMILLIN 40          50Brst    OCYM  11/19  EDIN     38.09
+JILL MCMILLIN 40          100Brst   OCYM  09/19  EDIN   1:22.75
+JILL MCMILLIN 40          25Fly     OCYM  11/19  GRBG     14.86
+JILL MCMILLIN 40          100IM     OCYM  02/20  FRNK   1:10.84
+JILL MCMILLIN 40          25Free    OCYM  12/19  SEWY     12.44
+JILL MCMILLIN 40          50Free    OCYM  09/19  EDIN     26.49
+JILL MCMILLIN 40          100Free   OCYM  09/19  EDIN     57.94
+JILL MCMILLIN 40          200Free   OCYM  10/19  OILC   2:11.91
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMIE WENCIL 51          50Back    OCYM  10/19  OILC     46.24
+TAMMIE WENCIL 51          25Brst    OCYM  10/19  OILC     22.00
+TAMMIE WENCIL 51          100IM     OCYM  10/19  OILC   1:48.66
+TAMMIE WENCIL 51          25Free    OCYM  10/19  OILC     15.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARB CASZATT 62           25Brst    OCYM  02/20  FRNK     23.27
+BARB CASZATT 62           50Brst    OCYM  01/20  GROV     51.04
+BARB CASZATT 62           25Free    OCYM  10/19  OILC     18.41
+BARB CASZATT 62           50Free    OCYM  01/20  GROV     42.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMES PATTISON 28         25Brst    OCYM  02/20  FRNK     17.01
+JAMES PATTISON 28         25Fly     OCYM  01/20  GROV     12.37
+JAMES PATTISON 28         50Fly     OCYM  02/20  FRNK     29.46
+JAMES PATTISON 28         100IM     OCYM  02/20  FRNK   1:13.40
+JAMES PATTISON 28         200IM     OCYM  01/20  DUQU   2:49.57
+JAMES PATTISON 28         25Free    OCYM  02/20  FRNK     11.49
+JAMES PATTISON 28         50Free    OCYM  01/20  DUQU     25.08
+JAMES PATTISON 28         100Free   OCYM  01/20  DUQU     58.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BJ FREDERICK 27           100Brst   OCYM  03/20  THEL   1:08.45
+BJ FREDERICK 27           200Brst   OCYM  02/20  AVY    2:31.23
+BJ FREDERICK 27           100IM     OCYM  02/20  AVY    1:01.45
+BJ FREDERICK 27           200IM     OCYM  03/20  THEL   2:18.64
+BJ FREDERICK 27           25Free    OCYM  02/20  AVY      11.14
+BJ FREDERICK 27           50Free    OCYM  03/20  THEL     24.12
+BJ FREDERICK 27           100Free   OCYM  03/20  THEL     53.08
+BJ FREDERICK 27           200Free   OCYM  02/20  AVY    1:58.82
+BJ FREDERICK 27           1650Free  OCYM  03/20  MAIL  21:05.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RYAN LAWRENCE 33          50Back    OCYM  10/19  CRAN     30.15
+RYAN LAWRENCE 33          100Back   OCYM  10/19  OILC   1:05.90
+RYAN LAWRENCE 33          200Back   OCYM  01/20  GROV   2:20.09
+RYAN LAWRENCE 33          50Brst    OCYM  01/20  DUQU     34.94
+RYAN LAWRENCE 33          100Brst   OCYM  01/20  GROV   1:20.29
+RYAN LAWRENCE 33          200Brst   OCYM  10/19  CRAN   2:54.00
+RYAN LAWRENCE 33          50Fly     OCYM  10/19  CRAN     26.42
+RYAN LAWRENCE 33          100Fly    OCYM  10/19  OILC   1:03.87
+RYAN LAWRENCE 33          200Fly    OCYM  01/20  GROV   2:28.57
+RYAN LAWRENCE 33          100IM     OCYM  10/19  CRAN   1:03.38
+RYAN LAWRENCE 33          200IM     OCYM  09/19  EDIN   2:27.62
+RYAN LAWRENCE 33          400IM     OCYM  10/19  OILC   5:01.44
+RYAN LAWRENCE 33          50Free    OCYM  01/20  DUQU     24.98
+RYAN LAWRENCE 33          100Free   OCYM  09/19  EDIN     55.30
+RYAN LAWRENCE 33          200Free   OCYM  02/20  FRNK   2:01.46
+RYAN LAWRENCE 33          500Free   OCYM  09/19  EDIN   5:38.97
+RYAN LAWRENCE 33          1650Free  OCYM  03/20  MAIL  19:39.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT SHILEY 35            50Back    OCYM  10/19  OILC     41.66
+MATT SHILEY 35            25Brst    OCYM  10/19  OILC     15.40
+MATT SHILEY 35            50Brst    OCYM  01/20  GROV     34.62
+MATT SHILEY 35            100Brst   OCYM  01/20  GROV   1:19.78
+MATT SHILEY 35            200Brst   OCYM  02/20  FRNK   3:01.52
+MATT SHILEY 35            100IM     OCYM  10/19  OILC   1:31.66
+MATT SHILEY 35            25Free    OCYM  02/20  FRNK     12.58
+MATT SHILEY 35            50Free    OCYM  01/20  GROV     29.50

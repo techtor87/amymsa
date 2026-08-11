@@ -1,0 +1,41 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMANDA WALTERS 20         100Back   WRN   11/12  CLFD   1:29.12
+AMANDA WALTERS 20         100IM     WRN   11/12  CLFD   1:23.46
+AMANDA WALTERS 20         25Free    WRN   11/12  CLFD     14.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JILL BUNCE 24             25Free    WRN   11/12  CLFD     13.02
+JILL BUNCE 24             200Free   WRN   11/12  CLFD   2:20.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY CORBRAN 25            25Brst    WRN   11/12  CLFD     16.57
+AMY CORBRAN 25            50Fly     WRN   01/13  GROV     28.40
+AMY CORBRAN 25            100Fly    WRN   11/12  CLFD   1:05.95
+AMY CORBRAN 25            100IM     WRN   01/13  AVY    1:07.01
+AMY CORBRAN 25            25Free    WRN   01/13  GROV     11.83
+AMY CORBRAN 25            200Free   WRN   01/13  AVY    2:08.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE TENNEY 19            50Fly     WRN   01/13  GROV     30.44
+MIKE TENNEY 19            100Fly    WRN   11/12  CLFD   1:09.60
+MIKE TENNEY 19            100IM     WRN   11/12  CLFD   1:09.68
+MIKE TENNEY 19            25Free    WRN   01/13  GROV     11.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID BROOK 42            25Brst    WRN   01/13  AVY      14.91
+DAVID BROOK 42            100IM     WRN   01/13  AVY    1:12.37
+DAVID BROOK 42            25Free    WRN   11/12  CLFD     12.90
+DAVID BROOK 42            200Free   WRN   01/13  AVY    2:20.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRIS SNYDER 42           25Brst    WRN   11/12  CLFD     17.39
+CHRIS SNYDER 42           200Brst   WRN   11/12  CLFD   3:18.32
+CHRIS SNYDER 42           100IM     WRN   01/13  AVY    1:25.26
+CHRIS SNYDER 42           25Free    WRN   11/12  CLFD     14.51

@@ -1,0 +1,25 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 69          50Back    JSY   09/20  VIR1     35.24
+STEVE MUTHLER 69          100Back   JSY   09/20  VIR1   1:17.45
+STEVE MUTHLER 69          200Back   JSY   10/20  VIR1   2:43.56
+STEVE MUTHLER 69          50Brst    JSY   12/20  VIR1     43.27
+STEVE MUTHLER 69          100Brst   JSY   12/20  VIR1   1:34.74
+STEVE MUTHLER 69          200Brst   JSY   09/20  VIR1   3:16.42
+STEVE MUTHLER 69          50Fly     JSY   11/21  VIR1     36.62
+STEVE MUTHLER 69          100Fly    JSY   11/21  VIR1   1:30.91
+STEVE MUTHLER 69          200Fly    JSY   10/20  VIR1   3:18.36
+STEVE MUTHLER 69          100IM     JSY   11/21  VIR1   1:20.89
+STEVE MUTHLER 69          200IM     JSY   10/20  VIR1   3:15.29
+STEVE MUTHLER 69          400IM     JSY   11/21  VIR1   6:38.39
+STEVE MUTHLER 69          50Free    JSY   12/20  VIR1     30.95
+STEVE MUTHLER 69          100Free   JSY   12/20  VIR1   1:12.63
+STEVE MUTHLER 69          200Free   JSY   09/20  VIR1   2:30.72
+STEVE MUTHLER 69          500Free   JSY   10/20  VIR1   7:20.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 71          200Brst   JSY   11/21  VIR1   3:19.13
+MIKE CAMPBELL 71          50Free    JSY   10/20  VIR1     29.61
+MIKE CAMPBELL 71          100Free   JSY   10/20  VIR1   1:06.77

@@ -1,0 +1,61 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEBORAH SAGAN 66          25Back    CRAN  09/19  EDIN     25.13
+DEBORAH SAGAN 66          50Back    CRAN  12/19  SEWY     56.88
+DEBORAH SAGAN 66          100Back   CRAN  10/19  CRAN   2:07.99
+DEBORAH SAGAN 66          200Back   CRAN  11/19  EDIN   4:36.55
+DEBORAH SAGAN 66          50Brst    CRAN  01/20  GROV     56.95
+DEBORAH SAGAN 66          100Brst   CRAN  09/19  EDIN   2:02.76
+DEBORAH SAGAN 66          200Brst   CRAN  12/19  SEWY   4:20.01
+DEBORAH SAGAN 66          25Fly     CRAN  01/20  GROV     22.41
+DEBORAH SAGAN 66          50Fly     CRAN  10/19  OILC     54.46
+DEBORAH SAGAN 66          100Fly    CRAN  10/19  CRAN   2:02.56
+DEBORAH SAGAN 66          200Fly    CRAN  01/20  GROV   4:33.04
+DEBORAH SAGAN 66          100IM     CRAN  10/19  CRAN   1:53.79
+DEBORAH SAGAN 66          200IM     CRAN  11/19  EDIN   4:00.22
+DEBORAH SAGAN 66          400IM     CRAN  10/19  OILC   8:35.13
+DEBORAH SAGAN 66          25Free    CRAN  12/19  SEWY     17.79
+DEBORAH SAGAN 66          50Free    CRAN  01/20  GROV     40.46
+DEBORAH SAGAN 66          100Free   CRAN  09/19  EDIN   1:33.95
+DEBORAH SAGAN 66          200Free   CRAN  12/19  SEWY   3:25.96
+DEBORAH SAGAN 66          500Free   CRAN  11/19  EDIN   9:13.29
+DEBORAH SAGAN 66          1650Free  CORY  03/20  MAIL  31:48.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JARED LABOWSKI 19         25Back    CORY  01/20  DUQU     13.53
+JARED LABOWSKI 19         25Brst    CORY  02/20  FRNK     15.16
+JARED LABOWSKI 19         50Brst    CORY  01/20  DUQU     32.68
+JARED LABOWSKI 19         25Fly     CORY  01/20  GROV     11.83
+JARED LABOWSKI 19         50Fly     CORY  02/20  FRNK     27.77
+JARED LABOWSKI 19         100IM     CORY  02/20  FRNK   1:06.93
+JARED LABOWSKI 19         200IM     CORY  01/20  DUQU   2:33.06
+JARED LABOWSKI 19         50Free    CORY  01/20  GROV     25.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NATHAN LABOWSKI 20        25Back    CORY  01/20  GROV     14.68
+NATHAN LABOWSKI 20        25Brst    CORY  02/20  FRNK     14.88
+NATHAN LABOWSKI 20        50Brst    CORY  01/20  DUQU     33.36
+NATHAN LABOWSKI 20        100Brst   CORY  01/20  DUQU   1:13.47
+NATHAN LABOWSKI 20        200Brst   CORY  02/20  FRNK   2:48.58
+NATHAN LABOWSKI 20        25Fly     CORY  01/20  DUQU     12.20
+NATHAN LABOWSKI 20        50Fly     CORY  02/20  FRNK     31.26
+NATHAN LABOWSKI 20        25Free    CORY  02/20  FRNK     11.49
+NATHAN LABOWSKI 20        50Free    CORY  01/20  DUQU     26.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 49         25Back    CORY  01/20  DUQU     15.08
+LARRY LABOWSKI 49         50Back    CORY  02/20  FRNK     36.82
+LARRY LABOWSKI 49         50Brst    CORY  01/20  GROV     37.17
+LARRY LABOWSKI 49         25Fly     CORY  01/20  GROV     13.50
+LARRY LABOWSKI 49         50Fly     CORY  02/20  FRNK     32.94
+LARRY LABOWSKI 49         100IM     CORY  02/20  FRNK   1:15.43
+LARRY LABOWSKI 49         25Free    CORY  02/20  FRNK     12.97
+LARRY LABOWSKI 49         50Free    CORY  01/20  DUQU     28.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 73          25Free    CORY  02/20  FRNK     21.23

@@ -1,0 +1,149 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ASHLEY KRIEG 19           50Back    MVY   09/12  BFY      35.40
+ASHLEY KRIEG 19           100Back   MVY   01/13  AVY    1:12.51
+ASHLEY KRIEG 19           200Back   MVY   02/13  CRAN   2:39.93
+ASHLEY KRIEG 19           25Brst    MVY   09/12  BFY      18.19
+ASHLEY KRIEG 19           50Brst    MVY   02/13  FRNK     39.69
+ASHLEY KRIEG 19           100Brst   MVY   10/12  HLBG   1:26.78
+ASHLEY KRIEG 19           200Brst   MVY   01/13  GROV   2:58.60
+ASHLEY KRIEG 19           25Fly     MVY   10/12  HLBG     14.35
+ASHLEY KRIEG 19           50Fly     MVY   09/12  BFY      32.28
+ASHLEY KRIEG 19           100Fly    MVY   01/13  GROV   1:09.25
+ASHLEY KRIEG 19           200Fly    MVY   02/13  FRNK   2:44.35
+ASHLEY KRIEG 19           100IM     MVY   11/12  GRBG   1:12.43
+ASHLEY KRIEG 19           200IM     MVY   10/12  HLBG   2:38.29
+ASHLEY KRIEG 19           400IM     MVY   01/13  AVY    5:46.60
+ASHLEY KRIEG 19           50Free    MVY   02/13  CRAN     28.87
+ASHLEY KRIEG 19           100Free   MVY   10/12  HLBG   2:10.00
+ASHLEY KRIEG 19           200Free   MVY   01/13  AVY    2:17.01
+ASHLEY KRIEG 19           500Free   MVY   12/12  SEWY   6:15.91
+ASHLEY KRIEG 19           1000Free  MVY   04/13  INDY  13:27.46
+ASHLEY KRIEG 19           1650Free  MVY   03/13  MAIL  21:19.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY DUNAY 27              25Back    MVY   12/12  SEWY     17.73
+AMY DUNAY 27              50Back    MVY   03/13  IUP      40.12
+AMY DUNAY 27              100Back   MVY   04/13  INDY   1:29.97
+AMY DUNAY 27              25Brst    MVY   09/12  BFY      19.85
+AMY DUNAY 27              25Fly     MVY   12/12  SEWY     15.58
+AMY DUNAY 27              50Fly     MVY   09/12  BFY      34.87
+AMY DUNAY 27              100Fly    MVY   04/13  INDY   1:28.71
+AMY DUNAY 27              100IM     MVY   04/13  INDY   1:23.55
+AMY DUNAY 27              25Free    MVY   09/12  BFY      14.22
+AMY DUNAY 27              50Free    MVY   12/12  SEWY     31.80
+AMY DUNAY 27              100Free   MVY   12/12  SEWY   1:16.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ASHLEY SCHUETZ 28         25Brst    MVY   01/13  AVY      17.44
+ASHLEY SCHUETZ 28         200Brst   MVY   03/13  IUP    3:18.99
+ASHLEY SCHUETZ 28         100IM     MVY   03/13  IUP    1:33.58
+ASHLEY SCHUETZ 28         25Free    MVY   01/13  AVY      14.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARCY SARBER 40           25Brst    MVY   03/13  IUP      20.87
+MARCY SARBER 40           50Brst    MVY   02/13  FRNK     46.71
+MARCY SARBER 40           100Brst   MVY   02/13  FRNK   1:41.02
+MARCY SARBER 40           200Brst   MVY   03/13  IUP    3:30.19
+MARCY SARBER 40           25Fly     MVY   12/12  SEWY     21.14
+MARCY SARBER 40           100IM     MVY   03/13  IUP    1:40.59
+MARCY SARBER 40           25Free    MVY   03/13  IUP      17.49
+MARCY SARBER 40           50Free    MVY   02/13  FRNK     41.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOSH MAYER 19             25Back    MVY   12/12  SEWY     18.02
+JOSH MAYER 19             25Brst    MVY   09/12  BFY      19.50
+JOSH MAYER 19             50Brst    MVY   12/12  SEWY     51.75
+JOSH MAYER 19             25Fly     MVY   12/12  SEWY     18.09
+JOSH MAYER 19             100IM     MVY   01/13  GROV   1:44.99
+JOSH MAYER 19             25Free    MVY   01/13  GROV     13.65
+JOSH MAYER 19             50Free    MVY   12/12  SEWY     39.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+COLE QUATTRONE 19         25Brst    MVY   01/13  AVY      16.46
+COLE QUATTRONE 19         25Fly     MVY   10/12  HLBG     13.20
+COLE QUATTRONE 19         50Fly     MVY   01/13  GROV     28.67
+COLE QUATTRONE 19         25Free    MVY   01/13  GROV     11.58
+COLE QUATTRONE 19         50Free    MVY   12/12  SEWY     25.84
+COLE QUATTRONE 19         100Free   MVY   12/12  SEWY   1:00.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAXTON STEDMAN 29        25Back    MVY   04/13  INDY     18.11
+BRAXTON STEDMAN 29        50Back    MVY   01/13  GROV     39.16
+BRAXTON STEDMAN 29        100Back   MVY   04/13  INDY   1:25.18
+BRAXTON STEDMAN 29        200Back   MVY   04/13  INDY   2:57.79
+BRAXTON STEDMAN 29        25Brst    MVY   09/12  BFY      19.04
+BRAXTON STEDMAN 29        50Brst    MVY   10/12  HLBG     41.86
+BRAXTON STEDMAN 29        200Brst   MVY   03/13  IUP    3:39.23
+BRAXTON STEDMAN 29        25Fly     MVY   10/12  HLBG     17.85
+BRAXTON STEDMAN 29        100IM     MVY   11/12  CLFD   1:29.21
+BRAXTON STEDMAN 29        400IM     MVY   03/13  IUP    7:43.09
+BRAXTON STEDMAN 29        25Free    MVY   04/13  INDY     13.76
+BRAXTON STEDMAN 29        50Free    MVY   04/13  INDY     28.98
+BRAXTON STEDMAN 29        100Free   MVY   04/13  INDY   1:06.55
+BRAXTON STEDMAN 29        200Free   MVY   03/13  IUP    2:45.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTT CASTEEL 37          25Brst    MVY   09/12  BFY      21.41
+SCOTT CASTEEL 37          25Free    MVY   09/12  BFY      15.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE HOFFMAN 42           25Back    MVY   02/13  FRNK     15.23
+DAVE HOFFMAN 42           50Back    MVY   01/13  GROV     31.90
+DAVE HOFFMAN 42           100Back   MVY   11/12  GRBG   1:15.16
+DAVE HOFFMAN 42           25Brst    MVY   03/13  IUP      15.86
+DAVE HOFFMAN 42           50Brst    MVY   02/13  CRAN     36.95
+DAVE HOFFMAN 42           100Brst   MVY   02/13  CRAN   1:22.63
+DAVE HOFFMAN 42           25Fly     MVY   12/12  SEWY     13.25
+DAVE HOFFMAN 42           50Fly     MVY   03/13  IUP      30.25
+DAVE HOFFMAN 42           100IM     MVY   01/13  GROV   1:09.24
+DAVE HOFFMAN 42           25Free    MVY   01/13  GROV     12.00
+DAVE HOFFMAN 42           50Free    MVY   04/13  INDY     26.14
+DAVE HOFFMAN 42           100Free   MVY   12/12  SEWY   1:01.59
+DAVE HOFFMAN 42           200Free   MVY   11/12  GRBG   2:21.02
+DAVE HOFFMAN 42           500Free   MVY   02/13  FRNK   6:42.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEAN SIMPSON 50           100IM     MVY   01/13  GROV   1:16.11
+DEAN SIMPSON 50           25Free    MVY   01/13  GROV     12.68
+DEAN SIMPSON 50           200Free   MVY   11/12  GRBG   2:16.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK WESLAGER 56          25Back    MVY   02/13  CRAN     17.58
+RICK WESLAGER 56          50Back    MVY   11/12  GRBG     41.07
+RICK WESLAGER 56          25Brst    MVY   01/13  AVY      20.07
+RICK WESLAGER 56          50Brst    MVY   02/13  CRAN     48.48
+RICK WESLAGER 56          25Free    MVY   01/13  AVY      14.75
+RICK WESLAGER 56          50Free    MVY   12/12  SEWY     33.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICHARD DICK 69           25Back    MVY   02/13  FRNK     19.70
+RICHARD DICK 69           50Back    MVY   01/13  GROV     48.03
+RICHARD DICK 69           25Brst    MVY   03/13  IUP      18.61
+RICHARD DICK 69           50Brst    MVY   12/12  SEWY     42.56
+RICHARD DICK 69           100Brst   MVY   04/13  INDY   1:46.23
+RICHARD DICK 69           25Free    MVY   03/13  IUP      15.09
+RICHARD DICK 69           50Free    MVY   02/13  CRAN     35.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EDWARD BISHOP 72          25Back    MVY   12/12  SEWY     22.05
+EDWARD BISHOP 72          50Back    MVY   01/13  AVY      45.83
+EDWARD BISHOP 72          100Back   MVY   01/13  AVY    1:42.84
+EDWARD BISHOP 72          25Brst    MVY   01/13  AVY      19.15
+EDWARD BISHOP 72          50Brst    MVY   12/12  SEWY     43.60
+EDWARD BISHOP 72          25Free    MVY   01/13  GROV     14.75
+EDWARD BISHOP 72          50Free    MVY   02/13  CRAN     34.27
+EDWARD BISHOP 72          100Free   MVY   02/13  CRAN   1:18.82

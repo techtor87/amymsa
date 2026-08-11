@@ -1,0 +1,113 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICOLE PARISH 19          25Back    BFY   02/17  CRAN     14.74
+NICOLE PARISH 19          50Back    BFY   04/17  SPIR     30.71
+NICOLE PARISH 19          25Brst    BFY   09/16  BFY      16.72
+NICOLE PARISH 19          50Brst    BFY   04/17  SPIR     35.94
+NICOLE PARISH 19          25Fly     BFY   12/16  SEWY     13.25
+NICOLE PARISH 19          50Fly     BFY   04/17  SPIR     28.03
+NICOLE PARISH 19          100Fly    BFY   04/17  SPIR   1:02.97
+NICOLE PARISH 19          25Free    BFY   09/16  BFY      12.56
+NICOLE PARISH 19          50Free    BFY   04/17  SPIR     26.30
+NICOLE PARISH 19          100Free   BFY   04/17  SPIR     58.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY CHARLEY 31            25Back    BFY   12/16  SEWY     16.86
+AMY CHARLEY 31            200Back   BFY   12/16  SEWY   2:38.94
+AMY CHARLEY 31            100Free   BFY   12/16  SEWY   1:07.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTI NERONI 49         25Back    BFY   12/16  SEWY     25.34
+CHRISTI NERONI 49         50Back    BFY   09/16  BFY      56.91
+CHRISTI NERONI 49         25Brst    BFY   09/16  BFY      22.68
+CHRISTI NERONI 49         50Brst    BFY   12/16  SEWY     50.61
+CHRISTI NERONI 49         25Free    BFY   09/16  BFY      18.35
+CHRISTI NERONI 49         50Free    BFY   12/16  SEWY     42.86
+CHRISTI NERONI 49         100Free   BFY   12/16  SEWY   1:35.13
+CHRISTI NERONI 49         200Free   BFY   09/16  BFY    3:27.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUE MITTERMEIER 59        100Free   BFY   12/16  SEWY   1:10.77
+SUE MITTERMEIER 59        500Free   BFY   12/16  SEWY   6:33.71
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ROWAN 60             50Back    BFY   09/16  BFY      37.78
+JEAN ROWAN 60             25Brst    BFY   09/16  BFY      18.84
+JEAN ROWAN 60             50Fly     BFY   09/16  BFY      37.00
+JEAN ROWAN 60             100IM     BFY   09/16  BFY    1:20.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN TOBIN 51              50Back    BFY   11/16  GRBG     38.27
+DAN TOBIN 51              100Back   BFY   09/16  BFY    1:21.32
+DAN TOBIN 51              200Back   BFY   02/17  CRAN   3:07.62
+DAN TOBIN 51              50Brst    BFY   02/17  CRAN     39.06
+DAN TOBIN 51              100Brst   BFY   02/17  CRAN   1:31.76
+DAN TOBIN 51              200Brst   BFY   09/16  BFY    2:57.41
+DAN TOBIN 51              50Fly     BFY   09/16  BFY      33.97
+DAN TOBIN 51              100Fly    BFY   11/16  GRBG   1:19.10
+DAN TOBIN 51              200Fly    BFY   12/16  SEWY   2:46.46
+DAN TOBIN 51              100IM     BFY   09/16  BFY    1:17.00
+DAN TOBIN 51              200IM     BFY   12/16  SEWY   2:40.48
+DAN TOBIN 51              400IM     BFY   11/16  GRBG   5:39.20
+DAN TOBIN 51              50Free    BFY   12/16  SEWY     27.33
+DAN TOBIN 51              100Free   BFY   02/17  CRAN   1:17.59
+DAN TOBIN 51              200Free   BFY   11/16  GRBG   2:18.81
+DAN TOBIN 51              500Free   BFY   12/16  SEWY   6:12.06
+DAN TOBIN 51              1650Free  BFY   03/17  MAIL  24:51.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVEN WILDE 58           25Brst    BFY   09/16  BFY      18.44
+STEVEN WILDE 58           25Fly     BFY   02/17  CRAN     14.12
+STEVEN WILDE 58           50Fly     BFY   09/16  BFY      30.91
+STEVEN WILDE 58           100Fly    BFY   04/17  SPIR   1:15.69
+STEVEN WILDE 58           100IM     BFY   04/17  SPIR   1:17.89
+STEVEN WILDE 58           200IM     BFY   04/17  SPIR   2:43.91
+STEVEN WILDE 58           50Free    BFY   04/17  SPIR     27.48
+STEVEN WILDE 58           100Free   BFY   04/17  SPIR   1:02.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATRICK KENNEDY 56        50Back    BFY   11/16  GRBG   1:11.41
+PATRICK KENNEDY 56        100Back   BFY   09/16  BFY    3:06.32
+PATRICK KENNEDY 56        200Back   BFY   10/16  INDY   6:29.81
+PATRICK KENNEDY 56        25Brst    BFY   04/17  SPIR     28.69
+PATRICK KENNEDY 56        50Brst    BFY   04/17  SPIR   1:00.51
+PATRICK KENNEDY 56        100Brst   BFY   04/17  SPIR   2:13.16
+PATRICK KENNEDY 56        200Brst   BFY   11/16  GRBG   4:49.24
+PATRICK KENNEDY 56        25Fly     BFY   04/17  SPIR     25.48
+PATRICK KENNEDY 56        50Fly     BFY   04/17  SPIR     55.21
+PATRICK KENNEDY 56        100Fly    BFY   11/16  CLFD   1:58.56
+PATRICK KENNEDY 56        200Fly    BFY   12/16  SEWY   4:31.56
+PATRICK KENNEDY 56        100IM     BFY   04/17  SPIR   2:07.25
+PATRICK KENNEDY 56        200IM     BFY   10/16  EDIN   4:48.85
+PATRICK KENNEDY 56        400IM     BFY   11/16  CLFD  10:14.85
+PATRICK KENNEDY 56        50Free    BFY   10/16  EDIN     50.57
+PATRICK KENNEDY 56        100Free   BFY   02/17  CRAN   1:57.00
+PATRICK KENNEDY 56        200Free   BFY   11/16  CLFD   4:17.51
+PATRICK KENNEDY 56        500Free   BFY   12/16  SEWY  11:19.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HARRY KUNZE 58            50Brst    BFY   02/17  CRAN     44.02
+HARRY KUNZE 58            200Brst   BFY   01/17  DUQU   3:47.95
+HARRY KUNZE 58            25Fly     BFY   04/17  SPIR     15.79
+HARRY KUNZE 58            50Fly     BFY   04/17  SPIR     35.31
+HARRY KUNZE 58            100Fly    BFY   04/17  SPIR   1:37.53
+HARRY KUNZE 58            100IM     BFY   11/16  GRBG   1:25.15
+HARRY KUNZE 58            25Free    BFY   01/17  DUQU     13.50
+HARRY KUNZE 58            50Free    BFY   04/17  SPIR     29.86
+HARRY KUNZE 58            100Free   BFY   04/17  SPIR   1:10.50
+HARRY KUNZE 58            200Free   BFY   04/17  SPIR   2:54.98
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARRY MITTERMEIER 60      50Free    BFY   12/16  SEWY     32.66
+BARRY MITTERMEIER 60      100Free   BFY   12/16  SEWY   1:15.43
+BARRY MITTERMEIER 60      500Free   BFY   12/16  SEWY   8:13.54

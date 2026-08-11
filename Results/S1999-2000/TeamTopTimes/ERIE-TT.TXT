@@ -1,0 +1,568 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LIZ MAKAROWSKI 24         25Back    ERIE  09-99  SEWY     15.62
+LIZ MAKAROWSKI 24         200Back   ERIE  04-00  CLAR   2:39.91
+LIZ MAKAROWSKI 24         50Brst    ERIE  11-99  ERIE     42.89
+LIZ MAKAROWSKI 24         25Fly     ERIE  09-99  SEWY     15.37
+LIZ MAKAROWSKI 24         50Fly     ERIE  10-99  JMST     33.10
+LIZ MAKAROWSKI 24         100Fly    ERIE  10-99  JMST   1:18.81
+LIZ MAKAROWSKI 24         100IM     ERIE  10-99  JMST   1:15.81
+LIZ MAKAROWSKI 24         200IM     ERIE  09-99  SEWY   2:47.99
+LIZ MAKAROWSKI 24         50Free    ERIE  04-00  CLAR     29.25
+LIZ MAKAROWSKI 24         100Free   ERIE  04-00  CLAR   1:04.37
+LIZ MAKAROWSKI 24         200Free   ERIE  10-99  JMST   2:32.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY WYSOCKI 23          25Brst    GE    10-99  JMST     26.09
+BECKY WYSOCKI 23          50Brst    ERIE  11-99  ERIE     59.68
+BECKY WYSOCKI 23          100Brst   ERIE  11-99  ERIE   2:04.88
+BECKY WYSOCKI 23          200Brst   GE    10-99  JMST   4:35.25
+BECKY WYSOCKI 23          25Free    GE    10-99  JMST     21.15
+BECKY WYSOCKI 23          100Free   ERIE  11-99  ERIE   1:40.21
+BECKY WYSOCKI 23          500Free   ERIE  11-99  ERIE   9:47.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CATHERINE WELCH 20        25Back    ERIE  11-99  ERIE     18.69
+CATHERINE WELCH 20        50Free    ERIE  11-99  ERIE     32.47
+CATHERINE WELCH 20        100Free   ERIE  11-99  ERIE   1:15.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KARI PALLATO 23           25Back    ERIE  11-99  ERIE     16.00
+KARI PALLATO 23           50Brst    ERIE  11-99  ERIE     34.97
+KARI PALLATO 23           100Brst   ERIE  11-99  ERIE   1:17.35
+KARI PALLATO 23           25Fly     ERIE  11-99  ERIE     13.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RACHEL HARRIS 21          50Brst    ERIE  11-99  ERIE     40.55
+RACHEL HARRIS 21          100Brst   ERIE  11-99  ERIE   1:30.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY SCHRECKENGOST 27    25Back    ERIE  11-99  ERIE     18.92
+KELLY SCHRECKENGOST 27    50Brst    ERIE  11-99  ERIE     47.33
+KELLY SCHRECKENGOST 27    50Free    ERIE  11-99  ERIE     33.36
+KELLY SCHRECKENGOST 27    100Free   ERIE  11-99  ERIE   1:14.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANE BROSIUS 25          25Back    ERIE  11-99  ERIE     19.96
+DIANE BROSIUS 25          50Brst    ERIE  11-99  ERIE     55.84
+DIANE BROSIUS 25          25Fly     ERIE  11-99  ERIE     18.77
+DIANE BROSIUS 25          100Free   ERIE  11-99  ERIE   1:34.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY HUGHEY 25             25Back    ERIE  09-99  SEWY     17.66
+AMY HUGHEY 25             50Back    ERIE  12-99  SRU      37.15
+AMY HUGHEY 25             100Back   ERIE  04-00  CLAR   1:21.04
+AMY HUGHEY 25             200Back   ERIE  11-99  ERIE   2:53.80
+AMY HUGHEY 25             50Brst    ERIE  11-99  ERIE     43.99
+AMY HUGHEY 25             25Fly     ERIE  09-99  SEWY     17.70
+AMY HUGHEY 25             100IM     ERIE  12-99  SRU    1:24.05
+AMY HUGHEY 25             50Free    ERIE  11-99  ERIE     32.15
+AMY HUGHEY 25             100Free   ERIE  11-99  ERIE   1:11.33
+AMY HUGHEY 25             200Free   ERIE  12-99  SRU    2:39.67
+AMY HUGHEY 25             1000Free  ERIE  04-00  CLAR  14:47.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHELE CHERESON 38       25Back    ERIE  11-99  ERIE     23.08
+MICHELE CHERESON 38       50Back    ERIE  04-00  CLAR     49.76
+MICHELE CHERESON 38       25Brst    ERIE  04-00  CLAR     20.98
+MICHELE CHERESON 38       50Brst    ERIE  11-99  ERIE     46.69
+MICHELE CHERESON 38       25Fly     ERIE  11-99  ERIE     19.00
+MICHELE CHERESON 38       50Fly     ERIE  04-00  CLAR     44.76
+MICHELE CHERESON 38       25Free    ERIE  04-00  CLAR     17.03
+MICHELE CHERESON 38       50Free    ERIE  11-99  ERIE     39.20
+MICHELE CHERESON 38       100Free   ERIE  09-99  SEWY   1:44.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RENEE SIMON 36            100Back   ERIE  12-99  SRU    1:36.72
+RENEE SIMON 36            25Brst    GE    10-99  JMST     20.00
+RENEE SIMON 36            100Brst   ERIE  11-99  ERIE   1:38.18
+RENEE SIMON 36            25Fly     ERIE  11-99  ERIE     18.33
+RENEE SIMON 36            50Fly     ERIE  12-99  SRU      43.28
+RENEE SIMON 36            100IM     ERIE  12-99  SRU    1:32.54
+RENEE SIMON 36            200IM     ERIE  11-99  ERIE   3:24.68
+RENEE SIMON 36            25Free    ERIE  12-99  SRU      15.44
+RENEE SIMON 36            200Free   GE    10-99  JMST   3:01.99
+RENEE SIMON 36            500Free   ERIE  11-99  ERIE   8:03.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GRACE BOJARSKI 39         25Back    ERIE  11-99  ERIE     17.56
+GRACE BOJARSKI 39         100Back   ERIE  12-99  SRU    1:21.23
+GRACE BOJARSKI 39         200Back   ERIE  11-99  ERIE   2:56.74
+GRACE BOJARSKI 39         50Fly     ERIE  12-99  SRU      37.56
+GRACE BOJARSKI 39         100IM     ERIE  12-99  SRU    1:22.12
+GRACE BOJARSKI 39         25Free    ERIE  12-99  SRU      14.08
+GRACE BOJARSKI 39         50Free    GE    01-00  MDVL     31.41
+GRACE BOJARSKI 39         100Free   ERIE  11-99  ERIE   1:09.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELANIE FORSBERG 40       25Back    ERIE  11-99  ERIE     20.27
+MELANIE FORSBERG 40       50Back    ERIE  10-99  JMST     47.11
+MELANIE FORSBERG 40       25Brst    ERIE  10-99  JMST     23.07
+MELANIE FORSBERG 40       50Brst    ERIE  11-99  ERIE     49.13
+MELANIE FORSBERG 40       100IM     ERIE  10-99  JMST   1:42.03
+MELANIE FORSBERG 40       25Free    ERIE  10-99  JMST     15.90
+MELANIE FORSBERG 40       50Free    ERIE  11-99  ERIE     35.28
+MELANIE FORSBERG 40       100Free   ERIE  11-99  ERIE   1:21.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BIRDIE HULLEY 41          25Back    ERIE  01-00  LGVY     27.16
+BIRDIE HULLEY 41          50Back    ERIE  12-99  SRU    1:01.53
+BIRDIE HULLEY 41          25Brst    ERIE  04-00  CLAR     24.06
+BIRDIE HULLEY 41          50Brst    ERIE  03-00  HLBG     56.73
+BIRDIE HULLEY 41          100Brst   ERIE  03-00  HLBG   2:14.91
+BIRDIE HULLEY 41          25Free    ERIE  04-00  CLAR     21.13
+BIRDIE HULLEY 41          50Free    ERIE  04-00  CLAR     49.60
+BIRDIE HULLEY 41          100Free   ERIE  04-00  CLAR   2:07.85
+BIRDIE HULLEY 41          500Free   ERIE  04-00  CLAR  11:50.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHERI RAMBISH 43          25Back    ERIE  01-00  MDVL     19.50
+CHERI RAMBISH 43          50Back    ERIE  12-99  SRU      39.86
+CHERI RAMBISH 43          100Back   ERIE  02-00  PITT   1:27.41
+CHERI RAMBISH 43          200Back   ERIE  11-99  GRBG   3:07.58
+CHERI RAMBISH 43          50Brst    ERIE  11-99  ERIE     46.49
+CHERI RAMBISH 43          100Brst   ERIE  01-00  LGVY   1:42.22
+CHERI RAMBISH 43          200Brst   ERIE  12-99  SRU    3:33.64
+CHERI RAMBISH 43          25Fly     ERIE  01-00  MDVL     16.21
+CHERI RAMBISH 43          50Fly     ERIE  10-99  JMST     36.53
+CHERI RAMBISH 43          100Fly    ERIE  02-00  PITT   1:29.78
+CHERI RAMBISH 43          200Fly    ERIE  11-99  ERIE   3:49.15
+CHERI RAMBISH 43          100IM     ERIE  02-00  BDFD   1:25.70
+CHERI RAMBISH 43          200IM     ERIE  11-99  GRBG   3:08.64
+CHERI RAMBISH 43          400IM     ERIE  02-00  PITT   7:02.38
+CHERI RAMBISH 43          50Free    ERIE  11-99  ERIE     32.94
+CHERI RAMBISH 43          100Free   ERIE  01-00  LGVY   1:14.68
+CHERI RAMBISH 43          200Free   ERIE  10-99  JMST   2:57.74
+CHERI RAMBISH 43          500Free   ERIE  11-99  GRBG   7:59.36
+CHERI RAMBISH 43          1650Free  ERIE  02-00  MAIL  27:56.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+THERESA LETKIEWICZ 45     25Back    ERIE  04-00  CLAR     20.92
+THERESA LETKIEWICZ 45     50Back    ERIE  04-00  CLAR     51.58
+THERESA LETKIEWICZ 45     100Back   ERIE  12-99  SRU    1:48.09
+THERESA LETKIEWICZ 45     100Brst   ERIE  04-00  CLAR   1:45.87
+THERESA LETKIEWICZ 45     200Brst   ERIE  04-00  CLAR   3:48.83
+THERESA LETKIEWICZ 45     25Free    ERIE  12-99  SRU      17.47
+THERESA LETKIEWICZ 45     50Free    ERIE  04-00  CLAR     38.21
+THERESA LETKIEWICZ 45     100Free   ERIE  11-99  GRBG   1:33.01
+THERESA LETKIEWICZ 45     1650Free  ERIE  02-00  MAIL  40:57.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MAUREEN DWYER 49          50Brst    ERIE  01-00  MDVL     52.04
+MAUREEN DWYER 49          100Brst   ERIE  01-00  MDVL   1:52.12
+MAUREEN DWYER 49          50Free    ERIE  11-99  ERIE     41.36
+MAUREEN DWYER 49          100Free   ERIE  09-99  SEWY   1:08.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GAYE DOMSIC 47            25Back    ERIE  11-99  ERIE     28.60
+GAYE DOMSIC 47            50Back    ERIE  04-00  CLAR   1:05.00
+GAYE DOMSIC 47            25Brst    ERIE  04-00  CLAR     24.79
+GAYE DOMSIC 47            50Brst    ERIE  03-00  HLBG     57.41
+GAYE DOMSIC 47            100Brst   ERIE  01-00  MDVL   2:16.31
+GAYE DOMSIC 47            200Brst   ERIE  04-00  CLAR   4:38.57
+GAYE DOMSIC 47            25Free    ERIE  10-99  JMST     20.17
+GAYE DOMSIC 47            50Free    ERIE  01-00  MDVL     46.97
+GAYE DOMSIC 47            100Free   ERIE  01-00  MDVL   1:46.10
+GAYE DOMSIC 47            200Free   ERIE  12-99  SRU    4:01.77
+GAYE DOMSIC 47            1650Free  ERIE  02-00  MAIL  39:41.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANA EVANOFF 45           25Back    ERIE  03-00  HLBG     19.94
+RANA EVANOFF 45           25Brst    ERIE  04-00  CLAR     19.25
+RANA EVANOFF 45           50Brst    ERIE  03-00  HLBG     43.10
+RANA EVANOFF 45           100Brst   ERIE  11-99  ERIE   1:34.06
+RANA EVANOFF 45           200Brst   ERIE  02-00  PITT   3:26.12
+RANA EVANOFF 45           25Fly     ERIE  01-00  MDVL     20.00
+RANA EVANOFF 45           50Fly     ERIE  02-00  BDFD     42.05
+RANA EVANOFF 45           100IM     ERIE  10-99  JMST   1:33.25
+RANA EVANOFF 45           25Free    ERIE  12-99  SRU      16.34
+RANA EVANOFF 45           50Free    ERIE  04-00  CLAR     37.12
+RANA EVANOFF 45           100Free   ERIE  04-00  CLAR   1:24.80
+RANA EVANOFF 45           200Free   ERIE  04-00  CLAR   3:16.70
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAN SWENY 46              25Back    ERIE  11-99  ERIE     26.83
+JAN SWENY 46              50Back    ERIE  10-99  JMST   1:01.53
+JAN SWENY 46              25Brst    ERIE  10-99  JMST     29.69
+JAN SWENY 46              50Brst    ERIE  11-99  ERIE   1:03.78
+JAN SWENY 46              100IM     ERIE  10-99  JMST   2:19.50
+JAN SWENY 46              25Free    ERIE  10-99  JMST     20.28
+JAN SWENY 46              50Free    ERIE  11-99  ERIE     49.93
+JAN SWENY 46              100Free   ERIE  11-99  ERIE   1:59.42
+JAN SWENY 46              1650Free  ERIE  02-00  MAIL  38:58.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARB HALMI 51             25Back    ERIE  11-99  ERIE     27.46
+BARB HALMI 51             50Back    ERIE  04-00  CLAR     56.96
+BARB HALMI 51             100Back   ERIE  04-00  CLAR   2:06.05
+BARB HALMI 51             200Back   ERIE  11-99  ERIE   4:43.31
+BARB HALMI 51             25Brst    ERIE  04-00  CLAR     30.89
+BARB HALMI 51             50Free    ERIE  01-00  MDVL     45.02
+BARB HALMI 51             100Free   ERIE  11-99  ERIE   1:40.30
+BARB HALMI 51             200Free   ERIE  04-00  CLAR   3:53.65
+BARB HALMI 51             500Free   ERIE  01-00  MDVL  11:06.47
+BARB HALMI 51             1650Free  ERIE  02-00  MAIL  51:32.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHY SCHRECKENGOST 51    25Back    ERIE  11-99  GRBG     22.15
+KATHY SCHRECKENGOST 51    50Back    ERIE  04-00  CLAR     50.08
+KATHY SCHRECKENGOST 51    100Back   ERIE  10-99  CUMB   1:51.35
+KATHY SCHRECKENGOST 51    200Back   ERIE  01-00  MDVL   4:22.03
+KATHY SCHRECKENGOST 51    25Brst    ERIE  04-00  CLAR     21.14
+KATHY SCHRECKENGOST 51    50Brst    ERIE  11-99  GRBG     47.95
+KATHY SCHRECKENGOST 51    100Brst   ERIE  11-99  ERIE   1:45.86
+KATHY SCHRECKENGOST 51    200Brst   ERIE  04-00  CLAR   3:47.53
+KATHY SCHRECKENGOST 51    25Fly     ERIE  11-99  ERIE     19.99
+KATHY SCHRECKENGOST 51    50Fly     ERIE  04-00  CLAR     46.11
+KATHY SCHRECKENGOST 51    100Fly    ERIE  10-99  CUMB   1:52.82
+KATHY SCHRECKENGOST 51    200Fly    ERIE  11-99  ERIE   4:41.33
+KATHY SCHRECKENGOST 51    100IM     ERIE  04-00  CLAR   1:38.05
+KATHY SCHRECKENGOST 51    200IM     ERIE  11-99  GRBG   3:44.19
+KATHY SCHRECKENGOST 51    400IM     ERIE  12-99  SRU    8:00.59
+KATHY SCHRECKENGOST 51    25Free    ERIE  10-99  JMST     15.36
+KATHY SCHRECKENGOST 51    50Free    ERIE  11-99  ERIE     36.78
+KATHY SCHRECKENGOST 51    100Free   ERIE  01-00  MDVL   1:24.75
+KATHY SCHRECKENGOST 51    200Free   ERIE  04-00  CLAR   3:04.63
+KATHY SCHRECKENGOST 51    500Free   ERIE  01-00  MDVL   9:00.08
+KATHY SCHRECKENGOST 51    1650Free  ERIE  02-00  MAIL  32:19.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELAINE KUZMA 62           50Back    ERIE  10-99  JMST   1:06.40
+ELAINE KUZMA 62           100Back   ERIE  10-99  CUMB   2:25.74
+ELAINE KUZMA 62           200Back   ERIE  11-99  ERIE   5:21.78
+ELAINE KUZMA 62           25Brst    ERIE  12-99  SRU      37.96
+ELAINE KUZMA 62           50Brst    ERIE  03-00  HLBG   1:16.35
+ELAINE KUZMA 62           100Brst   ERIE  04-00  CLAR   2:44.57
+ELAINE KUZMA 62           200Brst   ERIE  02-00  PITT   5:56.65
+ELAINE KUZMA 62           25Fly     ERIE  01-00  MDVL     33.06
+ELAINE KUZMA 62           50Fly     ERIE  10-99  JMST   1:13.99
+ELAINE KUZMA 62           100Fly    ERIE  10-99  CUMB   3:11.89
+ELAINE KUZMA 62           200Fly    ERIE  09-99  SEWY   8:09.96
+ELAINE KUZMA 62           100IM     ERIE  02-00  BDFD   2:29.75
+ELAINE KUZMA 62           200IM     ERIE  11-99  GRBG   5:29.15
+ELAINE KUZMA 62           400IM     ERIE  12-99  SRU   11:55.64
+ELAINE KUZMA 62           25Free    ERIE  02-00  PITT     22.91
+ELAINE KUZMA 62           50Free    ERIE  11-99  ERIE     49.97
+ELAINE KUZMA 62           100Free   ERIE  11-99  ERIE   2:00.60
+ELAINE KUZMA 62           200Free   ERIE  10-99  JMST   4:33.91
+ELAINE KUZMA 62           500Free   ERIE  09-99  SEWY  12:10.12
+ELAINE KUZMA 62           1650Free  ERIE  02-00  MAIL  38:51.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUE WEBER 60              25Back    ERIE  11-99  GRBG     25.13
+SUE WEBER 60              50Back    ERIE  02-00  BDFD     56.23
+SUE WEBER 60              100Back   ERIE  12-99  SRU    2:12.56
+SUE WEBER 60              200Back   ERIE  11-99  GRBG   4:43.75
+SUE WEBER 60              25Brst    ERIE  04-00  CLAR     23.18
+SUE WEBER 60              50Brst    ERIE  11-99  ERIE     53.42
+SUE WEBER 60              100Brst   ERIE  04-00  CLAR   1:52.44
+SUE WEBER 60              200Brst   ERIE  12-99  SRU    4:05.72
+SUE WEBER 60              25Fly     ERIE  09-99  SEWY     23.91
+SUE WEBER 60              25Free    ERIE  02-00  BDFD     18.33
+SUE WEBER 60              50Free    ERIE  09-99  SEWY     45.31
+SUE WEBER 60              100Free   ERIE  11-99  GRBG   1:36.00
+SUE WEBER 60              200Free   ERIE  02-00  BDFD   3:50.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOYCE QUADRI 65           25Back    ERIE  11-99  ERIE     26.07
+JOYCE QUADRI 65           25Free    ERIE  12-99  SRU      24.42
+JOYCE QUADRI 65           50Free    ERIE  11-99  ERIE     51.67
+JOYCE QUADRI 65           100Free   ERIE  01-00  MDVL   1:57.91
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DARIO KIS 18              50Back    ERIE  12-99  SRU      39.93
+DARIO KIS 18              25Brst    ERIE  12-99  SRU      15.83
+DARIO KIS 18              50Brst    ERIE  01-00  MDVL     35.97
+DARIO KIS 18              100Brst   ERIE  01-00  MDVL   1:18.33
+DARIO KIS 18              200Brst   ERIE  12-99  SRU    2:59.59
+DARIO KIS 18              50Fly     ERIE  04-00  CLAR     34.60
+DARIO KIS 18              25Free    ERIE  12-99  SRU      12.46
+DARIO KIS 18              50Free    ERIE  09-99  SEWY     29.60
+DARIO KIS 18              100Free   ERIE  09-99  SEWY   1:05.00
+DARIO KIS 18              200Free   ERIE  04-00  CLAR   2:43.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE KERN 22              50Brst    ERIE  11-99  ERIE     31.47
+MIKE KERN 22              100Brst   ERIE  11-99  ERIE   1:12.87
+MIKE KERN 22              25Fly     ERIE  11-99  ERIE     13.65
+MIKE KERN 22              200IM     ERIE  11-99  ERIE   3:08.30
+MIKE KERN 22              100Free   GE    09-99  SEWY   1:05.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+IAN DAVIS 23              25Back    ERIE  03-00  HLBG     16.33
+IAN DAVIS 23              50Back    ERIE  02-00  BDFD     37.10
+IAN DAVIS 23              50Brst    ERIE  03-00  HLBG     34.74
+IAN DAVIS 23              100Brst   ERIE  03-00  HLBG   1:17.14
+IAN DAVIS 23              200Brst   ERIE  02-00  BDFD   3:07.85
+IAN DAVIS 23              100IM     ERIE  02-00  BDFD   1:15.10
+IAN DAVIS 23              50Free    ERIE  03-00  HLBG     28.37
+IAN DAVIS 23              200Free   ERIE  02-00  BDFD   3:11.50
+IAN DAVIS 23              1650Free  ERIE  02-00  MAIL  31:37.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM DWYER 21              100Free   ERIE  01-00  MDVL     57.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JERRID WATSON 21          25Back    ERIE  11-99  ERIE     15.12
+JERRID WATSON 21          50Back    ERIE  10-99  JMST     33.87
+JERRID WATSON 21          200Back   ERIE  11-99  ERIE   2:47.58
+JERRID WATSON 21          25Brst    ERIE  10-99  JMST     15.39
+JERRID WATSON 21          100Brst   ERIE  11-99  ERIE   1:18.13
+JERRID WATSON 21          100IM     ERIE  10-99  JMST   1:10.09
+JERRID WATSON 21          25Free    ERIE  10-99  JMST     11.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWN WALSH 26            25Back    ERIE  11-99  ERIE     13.56
+SHAWN WALSH 26            50Brst    ERIE  11-99  ERIE     32.51
+SHAWN WALSH 26            25Fly     ERIE  11-99  ERIE     11.73
+SHAWN WALSH 26            50Free    ERIE  11-99  ERIE     27.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM RYAN 31               50Back    ERIE  12-99  SRU      32.98
+TIM RYAN 31               100Back   ERIE  12-99  SRU    1:13.58
+TIM RYAN 31               200Back   ERIE  03-00  HLBG   2:31.36
+TIM RYAN 31               50Brst    ERIE  11-99  ERIE     38.19
+TIM RYAN 31               100Brst   ERIE  11-99  ERIE   1:21.58
+TIM RYAN 31               200Brst   ERIE  10-99  JMST   2:54.75
+TIM RYAN 31               50Fly     ERIE  12-99  SRU      29.41
+TIM RYAN 31               100Fly    ERIE  02-00  PITT   1:07.73
+TIM RYAN 31               200Fly    ERIE  03-00  HLBG   2:26.96
+TIM RYAN 31               100IM     ERIE  12-99  SRU    1:11.00
+TIM RYAN 31               200IM     ERIE  01-00  MDVL   2:29.09
+TIM RYAN 31               400IM     ERIE  02-00  BDFD   5:17.05
+TIM RYAN 31               50Free    ERIE  11-99  GRBG     28.37
+TIM RYAN 31               100Free   ERIE  11-99  GRBG   1:01.31
+TIM RYAN 31               200Free   ERIE  02-00  BDFD   2:09.71
+TIM RYAN 31               500Free   ERIE  03-00  HLBG   5:45.49
+TIM RYAN 31               1000Free  ERIE  04-00  CLAR  11:49.56
+TIM RYAN 31               1650Free  ERIE  02-00  MAIL  19:49.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF CHERESON 39          25Back    ERIE  11-99  ERIE     17.06
+JEFF CHERESON 39          50Back    ERIE  04-00  CLAR     34.91
+JEFF CHERESON 39          100Back   ERIE  04-00  CLAR   1:17.39
+JEFF CHERESON 39          50Brst    ERIE  01-00  MDVL     39.48
+JEFF CHERESON 39          100IM     ERIE  04-00  CLAR   1:12.64
+JEFF CHERESON 39          400IM     ERIE  04-00  CLAR   6:13.50
+JEFF CHERESON 39          50Free    ERIE  01-00  MDVL     27.57
+JEFF CHERESON 39          100Free   ERIE  09-99  SEWY   1:07.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WAYNE PARMENTER 36        25Fly     GE    01-00  MDVL     11.50
+WAYNE PARMENTER 36        50Fly     ERIE  12-99  SRU      27.11
+WAYNE PARMENTER 36        25Free    ERIE  12-99  SRU      10.96
+WAYNE PARMENTER 36        50Free    GE    01-00  MDVL     23.84
+WAYNE PARMENTER 36        100Free   GE    01-00  MDVL     53.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHARLIE DAILEY 42         25Back    ERIE  11-99  ERIE     13.67
+CHARLIE DAILEY 42         50Brst    ERIE  11-99  ERIE     35.40
+CHARLIE DAILEY 42         200Brst   GROV  12-99  SRU    3:01.73
+CHARLIE DAILEY 42         50Fly     ERIE  12-99  SRU      35.67
+CHARLIE DAILEY 42         100IM     GROV  12-99  SRU    1:13.02
+CHARLIE DAILEY 42         50Free    ERIE  04-00  CLAR     24.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TED FORSBERG 45           50Back    ERIE  10-99  JMST     51.15
+TED FORSBERG 45           25Free    ERIE  10-99  JMST     14.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GREG TOWER 46             50Back    ERIE  12-99  SRU      40.03
+GREG TOWER 46             100Back   ERIE  02-00  BDFD   1:24.76
+GREG TOWER 46             200Back   ERIE  03-00  HLBG   3:11.99
+GREG TOWER 46             50Brst    ERIE  01-00  LGVY     42.32
+GREG TOWER 46             100Brst   ERIE  11-99  GRBG   1:40.90
+GREG TOWER 46             200Brst   ERIE  02-00  BDFD   3:39.15
+GREG TOWER 46             25Fly     ERIE  11-99  GRBG     15.34
+GREG TOWER 46             50Fly     ERIE  12-99  SRU      36.32
+GREG TOWER 46             100Fly    ERIE  02-00  PITT   1:26.83
+GREG TOWER 46             200Fly    ERIE  09-99  SEWY   3:08.11
+GREG TOWER 46             100IM     ERIE  02-00  PITT   1:20.76
+GREG TOWER 46             200IM     ERIE  11-99  ERIE   3:08.06
+GREG TOWER 46             400IM     ERIE  02-00  PITT   6:43.34
+GREG TOWER 46             50Free    ERIE  03-00  HLBG     29.85
+GREG TOWER 46             100Free   ERIE  11-99  ERIE   1:06.62
+GREG TOWER 46             200Free   ERIE  04-00  CLAR   2:30.99
+GREG TOWER 46             500Free   ERIE  03-00  HLBG   6:54.69
+GREG TOWER 46             1000Free  ERIE  04-00  CLAR  14:22.76
+GREG TOWER 46             1650Free  ERIE  02-00  MAIL  26:03.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY BROTHERSON 45        50Brst    ERIE  01-00  MDVL     35.95
+GARY BROTHERSON 45        100Brst   ERIE  04-00  CLAR   1:16.85
+GARY BROTHERSON 45        25Fly     ERIE  01-00  MDVL     14.45
+GARY BROTHERSON 45        50Free    ERIE  04-00  CLAR     26.84
+GARY BROTHERSON 45        100Free   ERIE  04-00  CLAR     59.70
+GARY BROTHERSON 45        1650Free  ERIE  02-00  MAIL  25:47.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRED EVANOFF 46           50Back    ERIE  02-00  BDFD     37.15
+FRED EVANOFF 46           50Brst    ERIE  11-99  ERIE     40.75
+FRED EVANOFF 46           100Brst   ERIE  04-00  CLAR   1:23.28
+FRED EVANOFF 46           25Fly     ERIE  01-00  MDVL     16.54
+FRED EVANOFF 46           100IM     ERIE  04-00  CLAR   1:19.58
+FRED EVANOFF 46           25Free    ERIE  04-00  CLAR     12.57
+FRED EVANOFF 46           50Free    ERIE  04-00  CLAR     28.59
+FRED EVANOFF 46           100Free   ERIE  04-00  CLAR   1:05.12
+FRED EVANOFF 46           200Free   ERIE  04-00  CLAR   2:37.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAY SCHRECKENGOST 56      25Back    ERIE  11-99  GRBG     25.69
+RAY SCHRECKENGOST 56      50Back    ERIE  12-99  SRU      58.69
+RAY SCHRECKENGOST 56      25Brst    ERIE  12-99  SRU      28.25
+RAY SCHRECKENGOST 56      50Brst    ERIE  11-99  GRBG   1:11.96
+RAY SCHRECKENGOST 56      25Free    ERIE  12-99  SRU      18.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAY BUYCE 60              25Back    ERIE  09-99  SEWY     17.98
+RAY BUYCE 60              50Back    ERIE  12-99  SRU      40.45
+RAY BUYCE 60              25Brst    ERIE  12-99  SRU      22.73
+RAY BUYCE 60              25Fly     ERIE  09-99  SEWY     19.03
+RAY BUYCE 60              100IM     ERIE  12-99  SRU    1:36.91
+RAY BUYCE 60              25Free    ERIE  12-99  SRU      16.19
+RAY BUYCE 60              50Free    ERIE  11-99  ERIE     34.19
+RAY BUYCE 60              100Free   ERIE  11-99  ERIE   1:20.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WARREN WEBER 61           25Back    ERIE  11-99  ERIE     20.89
+WARREN WEBER 61           50Back    ERIE  04-00  CLAR     49.70
+WARREN WEBER 61           25Brst    ERIE  02-00  BDFD     27.31
+WARREN WEBER 61           50Brst    ERIE  03-00  HLBG   1:02.34
+WARREN WEBER 61           25Fly     ERIE  11-99  GRBG     20.08
+WARREN WEBER 61           50Fly     ERIE  04-00  CLAR     47.71
+WARREN WEBER 61           100IM     ERIE  12-99  SRU    1:52.36
+WARREN WEBER 61           25Free    ERIE  10-99  JMST     13.87
+WARREN WEBER 61           50Free    ERIE  04-00  CLAR     31.99
+WARREN WEBER 61           100Free   ERIE  09-99  SEWY   1:24.28
+WARREN WEBER 61           200Free   ERIE  02-00  BDFD   3:33.39
+WARREN WEBER 61           500Free   ERIE  11-99  GRBG   9:48.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHET HEARN 67             50Back    ERIE  02-00  PITT     42.80
+CHET HEARN 67             100Back   ERIE  04-00  CLAR   1:26.27
+CHET HEARN 67             200Back   ERIE  03-00  HLBG   3:10.69
+CHET HEARN 67             25Brst    ERIE  02-00  BDFD     18.87
+CHET HEARN 67             50Brst    ERIE  01-00  MDVL     41.80
+CHET HEARN 67             100Brst   ERIE  01-00  MDVL   1:31.28
+CHET HEARN 67             200Brst   ERIE  02-00  PITT   3:19.95
+CHET HEARN 67             25Free    ERIE  12-99  SRU      14.65
+CHET HEARN 67             50Free    ERIE  01-00  MDVL     31.83
+CHET HEARN 67             100Free   ERIE  01-00  MDVL   1:12.14
+CHET HEARN 67             200Free   ERIE  12-99  SRU    2:43.67
+CHET HEARN 67             500Free   ERIE  04-00  CLAR   7:38.42
+CHET HEARN 67             1000Free  ERIE  04-00  CLAR  15:54.75
+CHET HEARN 67             1650Free  ERIE  02-00  MAIL  27:47.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK KUZMA 67            25Back    ERIE  03-00  HLBG     23.04
+FRANK KUZMA 67            50Back    ERIE  02-00  BDFD     53.72
+FRANK KUZMA 67            100Back   ERIE  12-99  SRU    2:02.49
+FRANK KUZMA 67            200Back   ERIE  01-00  MDVL   4:41.75
+FRANK KUZMA 67            50Brst    ERIE  11-99  ERIE     58.80
+FRANK KUZMA 67            100Brst   ERIE  11-99  GRBG   2:25.27
+FRANK KUZMA 67            200Brst   ERIE  10-99  CUMB   5:22.25
+FRANK KUZMA 67            25Fly     ERIE  01-00  MDVL     40.47
+FRANK KUZMA 67            50Fly     ERIE  02-00  PITT   1:23.29
+FRANK KUZMA 67            100Fly    ERIE  10-99  JMST   3:05.34
+FRANK KUZMA 67            200Fly    ERIE  03-00  HLBG   6:04.67
+FRANK KUZMA 67            100IM     ERIE  12-99  SRU    2:19.71
+FRANK KUZMA 67            200IM     ERIE  01-00  LGVY   5:11.69
+FRANK KUZMA 67            400IM     ERIE  10-99  JMST  11:40.69
+FRANK KUZMA 67            50Free    ERIE  11-99  ERIE     42.13
+FRANK KUZMA 67            100Free   ERIE  11-99  GRBG   1:41.43
+FRANK KUZMA 67            200Free   ERIE  10-99  CUMB   3:40.37
+FRANK KUZMA 67            500Free   ERIE  09-99  SEWY  10:13.88
+FRANK KUZMA 67            1650Free  ERIE  02-00  MAIL  35:01.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN PAMULA 70             25Back    ERIE  09-99  SEWY     23.60
+BEN PAMULA 70             50Back    ERIE  02-00  PITT     52.90
+BEN PAMULA 70             100Back   ERIE  10-99  CUMB   1:53.95
+BEN PAMULA 70             200Back   ERIE  01-00  MDVL   4:12.59
+BEN PAMULA 70             25Brst    ERIE  04-00  CLAR     26.09
+BEN PAMULA 70             50Brst    ERIE  09-99  SEWY   1:03.44
+BEN PAMULA 70             100Brst   ERIE  11-99  GRBG   2:28.86
+BEN PAMULA 70             200Brst   ERIE  12-99  SRU    5:38.28
+BEN PAMULA 70             25Fly     ERIE  09-99  SEWY     27.56
+BEN PAMULA 70             50Fly     ERIE  02-00  PITT   1:03.03
+BEN PAMULA 70             100IM     ERIE  10-99  JMST   2:10.40
+BEN PAMULA 70             200IM     ERIE  01-00  MDVL   4:55.89
+BEN PAMULA 70             25Free    ERIE  10-99  CUMB     19.72
+BEN PAMULA 70             100Free   ERIE  01-00  LGVY   1:54.22
+BEN PAMULA 70             200Free   ERIE  10-99  JMST   4:37.22
+BEN PAMULA 70             500Free   ERIE  11-99  ERIE  12:33.50
+BEN PAMULA 70             1000Free  ERIE  04-00  CLAR  25:21.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BERNIE KISIEL 74          25Back    ERIE  01-00  MDVL     25.85
+BERNIE KISIEL 74          50Back    ERIE  02-00  BDFD     56.60
+BERNIE KISIEL 74          25Free    ERIE  10-99  CUMB     19.49
+BERNIE KISIEL 74          50Free    ERIE  01-00  MDVL     47.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL HOGENMILLER 75       25Brst    GE    10-99  JMST     22.03
+BILL HOGENMILLER 75       50Brst    ERIE  11-99  ERIE     52.45
+BILL HOGENMILLER 75       100Brst   ERIE  11-99  ERIE   2:02.03
+BILL HOGENMILLER 75       200Brst   GE    10-99  JMST   4:26.90
+BILL HOGENMILLER 75       25Fly     GE    01-00  MDVL     25.68
+BILL HOGENMILLER 75       25Free    GE    10-99  JMST     16.95
+BILL HOGENMILLER 75       50Free    GE    01-00  MDVL     38.15
+BILL HOGENMILLER 75       100Free   ERIE  11-99  ERIE   1:32.19
+BILL HOGENMILLER 75       200Free   GE    10-99  JMST   3:39.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMIL DAESCHNER 82         25Back    ERIE  04-00  CLAR     27.25
+EMIL DAESCHNER 82         50Back    ERIE  02-00  BDFD   1:00.59
+EMIL DAESCHNER 82         25Brst    ERIE  04-00  CLAR     23.82
+EMIL DAESCHNER 82         50Brst    ERIE  01-00  MDVL     55.36
+EMIL DAESCHNER 82         100Brst   ERIE  11-99  ERIE   2:03.16
+EMIL DAESCHNER 82         200Brst   ERIE  04-00  CLAR   4:54.18
+EMIL DAESCHNER 82         25Free    ERIE  02-00  PITT     22.99
+EMIL DAESCHNER 82         50Free    ERIE  04-00  CLAR     49.19

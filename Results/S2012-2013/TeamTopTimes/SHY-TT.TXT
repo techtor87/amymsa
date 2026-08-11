@@ -1,0 +1,327 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHRYN FEHRING 34        25Back    SHY   04/13  INDY     18.34
+KATHRYN FEHRING 34        50Back    SHY   01/13  AVY      39.07
+KATHRYN FEHRING 34        100Back   SHY   04/13  INDY   1:25.22
+KATHRYN FEHRING 34        25Brst    SHY   04/13  INDY     18.44
+KATHRYN FEHRING 34        50Brst    SHY   04/13  INDY     41.78
+KATHRYN FEHRING 34        100Brst   SHY   02/13  CRAN   1:31.20
+KATHRYN FEHRING 34        25Fly     SHY   04/13  INDY     15.92
+KATHRYN FEHRING 34        50Fly     SHY   01/13  AVY      37.53
+KATHRYN FEHRING 34        100IM     SHY   01/13  AVY    1:23.44
+KATHRYN FEHRING 34        200IM     SHY   02/13  CRAN   3:07.31
+KATHRYN FEHRING 34        25Free    SHY   01/13  GROV     15.00
+KATHRYN FEHRING 34        100Free   SHY   02/13  CRAN   1:14.60
+KATHRYN FEHRING 34        200Free   SHY   01/13  GROV   2:48.70
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TATIANA GARCIA-BATES 34   100IM     SHY   01/13  AVY    1:21.82
+TATIANA GARCIA-BATES 34   25Free    SHY   01/13  AVY      15.06
+TATIANA GARCIA-BATES 34   200Free   SHY   01/13  AVY    2:33.40
+TATIANA GARCIA-BATES 34   500Free   SHY   12/12  SEWY   7:06.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TARA D'AGARO 37           50Back    SHY   04/13  INDY     41.96
+TARA D'AGARO 37           100Back   SHY   04/13  INDY   1:29.67
+TARA D'AGARO 37           25Brst    SHY   01/13  GROV     20.10
+TARA D'AGARO 37           50Brst    SHY   12/12  SEWY     44.31
+TARA D'AGARO 37           200Brst   SHY   01/13  GROV   3:26.60
+TARA D'AGARO 37           100IM     SHY   09/12  BFY    1:34.62
+TARA D'AGARO 37           25Free    SHY   09/12  BFY      16.74
+TARA D'AGARO 37           200Free   SHY   01/13  AVY    3:00.37
+TARA D'AGARO 37           500Free   SHY   12/12  SEWY   7:23.49
+TARA D'AGARO 37           1000Free  SHY   04/13  INDY  14:39.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROL IDE 46              25Back    SHY   12/12  SEWY     18.55
+CAROL IDE 46              50Back    SHY   11/12  CLFD     40.26
+CAROL IDE 46              100Back   SHY   11/12  GRBG   1:22.21
+CAROL IDE 46              25Brst    SHY   11/12  GRBG     19.06
+CAROL IDE 46              50Brst    SHY   10/12  EDIN     42.71
+CAROL IDE 46              100Brst   SHY   10/12  HLBG   1:32.54
+CAROL IDE 46              200Brst   SHY   11/12  CLFD   3:19.61
+CAROL IDE 46              25Fly     SHY   12/12  SEWY     15.22
+CAROL IDE 46              50Fly     SHY   04/13  INDY     34.07
+CAROL IDE 46              100Fly    SHY   01/13  AVY    1:29.86
+CAROL IDE 46              200Fly    SHY   02/13  CRAN   3:22.38
+CAROL IDE 46              100IM     SHY   04/13  INDY   1:15.48
+CAROL IDE 46              200IM     SHY   10/12  HLBG   2:51.01
+CAROL IDE 46              400IM     SHY   11/12  GRBG   6:15.00
+CAROL IDE 46              25Free    SHY   11/12  CLFD     13.66
+CAROL IDE 46              50Free    SHY   04/13  INDY     28.61
+CAROL IDE 46              100Free   SHY   04/13  INDY   1:04.48
+CAROL IDE 46              200Free   SHY   04/13  INDY   2:20.78
+CAROL IDE 46              500Free   SHY   04/13  INDY   6:24.19
+CAROL IDE 46              1000Free  SHY   04/13  INDY  13:29.24
+CAROL IDE 46              1650Free  SHY   03/13  MAIL  22:14.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY CAVES 52             25Free    SHY   09/12  BFY      14.97
+JUDY CAVES 52             200Free   SHY   04/13  INDY   2:39.68
+JUDY CAVES 52             500Free   SHY   12/12  SEWY   7:07.86
+JUDY CAVES 52             1000Free  SHY   04/13  INDY  14:04.65
+JUDY CAVES 52             1650Free  SHY   03/13  MAIL  23:52.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSANNA SIKORA 57         50Back    SHY   03/13  IUP      41.87
+ROSANNA SIKORA 57         100Back   SHY   01/13  AVY    1:33.14
+ROSANNA SIKORA 57         200Back   SHY   10/12  HLBG   3:14.46
+ROSANNA SIKORA 57         50Brst    SHY   12/12  SEWY     43.22
+ROSANNA SIKORA 57         100Brst   SHY   10/12  HLBG   1:35.30
+ROSANNA SIKORA 57         200Brst   SHY   11/12  GRBG   3:22.35
+ROSANNA SIKORA 57         50Fly     SHY   03/13  IUP      38.44
+ROSANNA SIKORA 57         100Fly    SHY   01/13  AVY    1:36.68
+ROSANNA SIKORA 57         200Fly    SHY   12/12  SEWY   3:22.23
+ROSANNA SIKORA 57         100IM     SHY   01/13  AVY    1:28.92
+ROSANNA SIKORA 57         200IM     SHY   02/13  CRAN   3:00.50
+ROSANNA SIKORA 57         400IM     SHY   11/12  GRBG   6:19.51
+ROSANNA SIKORA 57         50Free    SHY   12/12  SEWY     33.50
+ROSANNA SIKORA 57         100Free   SHY   02/13  CRAN   1:12.72
+ROSANNA SIKORA 57         200Free   SHY   03/13  IUP    2:35.97
+ROSANNA SIKORA 57         500Free   SHY   02/13  CRAN   6:47.47
+ROSANNA SIKORA 57         1650Free  SHY   03/13  MAIL  23:10.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN KAIGHIN 60          100Back   SHY   04/13  INDY   1:38.52
+KAREN KAIGHIN 60          200Brst   SHY   04/13  INDY   3:48.55
+KAREN KAIGHIN 60          50Fly     SHY   04/13  INDY     47.28
+KAREN KAIGHIN 60          100IM     SHY   04/13  INDY   1:37.23
+KAREN KAIGHIN 60          25Free    SHY   04/13  INDY     17.75
+KAREN KAIGHIN 60          500Free   SHY   12/12  SEWY   8:00.18
+KAREN KAIGHIN 60          1000Free  SHY   04/13  INDY  16:12.03
+KAREN KAIGHIN 60          1650Free  SHY   03/13  MAIL  28:00.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHY LEWIS 60            50Back    SHY   03/13  IUP      39.64
+KATHY LEWIS 60            100Back   SHY   09/12  BFY    1:24.16
+KATHY LEWIS 60            200Back   SHY   02/13  CRAN   2:51.96
+KATHY LEWIS 60            25Brst    SHY   03/13  IUP      17.98
+KATHY LEWIS 60            50Brst    SHY   02/13  CRAN     39.74
+KATHY LEWIS 60            100Brst   SHY   02/13  CRAN   1:26.86
+KATHY LEWIS 60            25Fly     SHY   12/12  SEWY     15.75
+KATHY LEWIS 60            50Fly     SHY   09/12  BFY      34.56
+KATHY LEWIS 60            100Fly    SHY   03/13  IUP    1:22.38
+KATHY LEWIS 60            100IM     SHY   09/12  BFY    1:17.75
+KATHY LEWIS 60            200IM     SHY   12/12  SEWY   2:48.41
+KATHY LEWIS 60            25Free    SHY   09/12  BFY      14.50
+KATHY LEWIS 60            50Free    SHY   12/12  SEWY     31.83
+KATHY LEWIS 60            100Free   SHY   02/13  CRAN   1:10.16
+KATHY LEWIS 60            200Free   SHY   03/13  IUP    2:29.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHY HOLTER 61           100Back   SHY   11/12  GRBG   2:21.52
+KATHY HOLTER 61           200Back   SHY   12/12  SEWY   4:58.74
+KATHY HOLTER 61           25Brst    SHY   11/12  GRBG     30.01
+KATHY HOLTER 61           50Brst    SHY   12/12  SEWY   1:05.89
+KATHY HOLTER 61           100Brst   SHY   12/12  SEWY   2:22.15
+KATHY HOLTER 61           25Fly     SHY   12/12  SEWY     35.31
+KATHY HOLTER 61           25Free    SHY   09/12  BFY      25.97
+KATHY HOLTER 61           200Free   SHY   09/12  BFY    4:24.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELSIE REEBY 72            25Back    SHY   04/13  INDY     37.99
+ELSIE REEBY 72            50Back    SHY   01/13  AVY    1:22.74
+ELSIE REEBY 72            100Back   SHY   11/12  GRBG   2:58.89
+ELSIE REEBY 72            25Brst    SHY   04/13  INDY     30.51
+ELSIE REEBY 72            50Brst    SHY   04/13  INDY   1:06.42
+ELSIE REEBY 72            100Brst   SHY   02/13  FRNK   2:17.61
+ELSIE REEBY 72            200Brst   SHY   04/13  INDY   4:56.55
+ELSIE REEBY 72            25Fly     SHY   04/13  INDY     36.80
+ELSIE REEBY 72            100IM     SHY   11/12  GRBG   2:27.09
+ELSIE REEBY 72            25Free    SHY   04/13  INDY     25.36
+ELSIE REEBY 72            50Free    SHY   02/13  FRNK     53.05
+ELSIE REEBY 72            100Free   SHY   02/13  CRAN   1:54.00
+ELSIE REEBY 72            200Free   SHY   01/13  AVY    4:17.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOTTY STEENSON 71         50Back    SHY   01/13  AVY      47.52
+DOTTY STEENSON 71         100Back   SHY   04/13  INDY   1:46.30
+DOTTY STEENSON 71         200Back   SHY   10/12  EDIN   3:51.91
+DOTTY STEENSON 71         25Brst    SHY   01/13  AVY      21.75
+DOTTY STEENSON 71         50Brst    SHY   02/13  CRAN     51.58
+DOTTY STEENSON 71         100Brst   SHY   10/12  EDIN   1:55.40
+DOTTY STEENSON 71         200Brst   SHY   11/12  GRBG   4:09.04
+DOTTY STEENSON 71         50Fly     SHY   09/12  BFY      54.75
+DOTTY STEENSON 71         100Fly    SHY   01/13  GROV   2:21.14
+DOTTY STEENSON 71         100IM     SHY   01/13  AVY    1:45.42
+DOTTY STEENSON 71         200IM     SHY   12/12  SEWY   4:00.83
+DOTTY STEENSON 71         400IM     SHY   11/12  GRBG   8:52.31
+DOTTY STEENSON 71         25Free    SHY   11/12  GRBG     18.71
+DOTTY STEENSON 71         50Free    SHY   12/12  SEWY     41.43
+DOTTY STEENSON 71         100Free   SHY   10/12  EDIN   1:32.69
+DOTTY STEENSON 71         200Free   SHY   09/12  BFY    3:30.69
+DOTTY STEENSON 71         500Free   SHY   02/13  CRAN   9:13.02
+DOTTY STEENSON 71         1000Free  SHY   04/13  INDY  18:38.71
+DOTTY STEENSON 71         1650Free  SHY   03/13  MAIL  30:59.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY SPAHR 72             50Brst    SHY   10/12  EDIN   1:00.90
+JUDY SPAHR 72             100Brst   SHY   10/12  EDIN   2:20.06
+JUDY SPAHR 72             25Fly     SHY   12/12  SEWY     29.81
+JUDY SPAHR 72             50Fly     SHY   11/12  GRBG   1:08.85
+JUDY SPAHR 72             100IM     SHY   04/13  INDY   2:20.72
+JUDY SPAHR 72             25Free    SHY   09/12  BFY      24.31
+JUDY SPAHR 72             50Free    SHY   02/13  CRAN     54.97
+JUDY SPAHR 72             100Free   SHY   10/12  EDIN   1:56.86
+JUDY SPAHR 72             200Free   SHY   11/12  GRBG   4:16.81
+JUDY SPAHR 72             500Free   SHY   12/12  SEWY  10:53.77
+JUDY SPAHR 72             1650Free  SHY   03/13  MAIL  36:23.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SALLY MARTIN 82           200Brst   SHY   11/12  GRBG   6:04.94
+SALLY MARTIN 82           100Fly    SHY   11/12  GRBG   3:07.13
+SALLY MARTIN 82           100IM     SHY   11/12  GRBG   2:29.42
+SALLY MARTIN 82           400IM     SHY   11/12  GRBG  11:49.54
+SALLY MARTIN 82           500Free   SHY   12/12  SEWY  11:24.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PEG MENGES 86             50Back    SHY   01/13  AVY    1:05.55
+PEG MENGES 86             100Back   SHY   09/12  BFY    2:23.50
+PEG MENGES 86             200Back   SHY   12/12  SEWY   5:19.13
+PEG MENGES 86             200Brst   SHY   01/13  AVY    6:37.25
+PEG MENGES 86             25Free    SHY   09/12  BFY      23.81
+PEG MENGES 86             50Free    SHY   10/12  EDIN     56.03
+PEG MENGES 86             200Free   SHY   09/12  BFY    5:06.87
+PEG MENGES 86             500Free   SHY   12/12  SEWY  13:39.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRIAN BOUVIER 22          100Fly    SHY   09/12  BFY      55.75
+BRIAN BOUVIER 22          200Fly    SHY   04/13  INDY   1:58.63
+BRIAN BOUVIER 22          400IM     SHY   09/12  BFY    4:47.25
+BRIAN BOUVIER 22          200Free   SHY   04/13  INDY   1:48.91
+BRIAN BOUVIER 22          500Free   SHY   04/13  INDY   4:56.67
+BRIAN BOUVIER 22          1000Free  SHY   04/13  INDY  10:19.97
+BRIAN BOUVIER 22          1650Free  SHY   03/13  MAIL  17:25.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PETE FEHRING 34           50Back    SHY   03/13  IUP      30.03
+PETE FEHRING 34           25Brst    SHY   04/13  INDY     12.92
+PETE FEHRING 34           50Brst    SHY   04/13  INDY     28.61
+PETE FEHRING 34           100Brst   SHY   04/13  INDY   1:02.83
+PETE FEHRING 34           200Brst   SHY   01/13  AVY    2:19.06
+PETE FEHRING 34           50Fly     SHY   01/13  GROV     26.42
+PETE FEHRING 34           100Fly    SHY   04/13  INDY     59.15
+PETE FEHRING 34           100IM     SHY   01/13  GROV     58.71
+PETE FEHRING 34           200IM     SHY   04/13  INDY   2:12.02
+PETE FEHRING 34           400IM     SHY   01/13  AVY    4:51.87
+PETE FEHRING 34           25Free    SHY   01/13  AVY      11.10
+PETE FEHRING 34           100Free   SHY   02/13  CRAN     54.32
+PETE FEHRING 34           200Free   SHY   01/13  GROV   2:00.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM FENSTERMACHER 49      25Back    SHY   04/13  INDY     13.43
+JIM FENSTERMACHER 49      50Back    SHY   04/13  INDY     28.73
+JIM FENSTERMACHER 49      100Back   SHY   09/12  BFY    1:10.49
+JIM FENSTERMACHER 49      25Brst    SHY   04/13  INDY     13.88
+JIM FENSTERMACHER 49      50Brst    SHY   04/13  INDY     31.87
+JIM FENSTERMACHER 49      100Brst   SHY   02/13  CRAN   1:11.54
+JIM FENSTERMACHER 49      200Brst   SHY   01/13  AVY    2:40.95
+JIM FENSTERMACHER 49      25Fly     SHY   04/13  INDY     11.90
+JIM FENSTERMACHER 49      50Fly     SHY   04/13  INDY     26.34
+JIM FENSTERMACHER 49      100Fly    SHY   03/13  IUP    1:02.20
+JIM FENSTERMACHER 49      100IM     SHY   04/13  INDY   1:00.23
+JIM FENSTERMACHER 49      200IM     SHY   02/13  CRAN   2:21.33
+JIM FENSTERMACHER 49      25Free    SHY   11/12  GRBG     11.38
+JIM FENSTERMACHER 49      50Free    SHY   12/12  SEWY     25.48
+JIM FENSTERMACHER 49      100Free   SHY   02/13  CRAN     57.56
+JIM FENSTERMACHER 49      200Free   SHY   11/12  GRBG   2:05.32
+JIM FENSTERMACHER 49      500Free   SHY   12/12  SEWY   6:05.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRED MUNSON 54            100Back   SHY   01/13  AVY    1:10.22
+FRED MUNSON 54            50Fly     SHY   01/13  AVY      31.48
+FRED MUNSON 54            100IM     SHY   09/12  BFY    1:17.79
+FRED MUNSON 54            50Free    SHY   04/13  INDY     26.25
+FRED MUNSON 54            100Free   SHY   04/13  INDY     58.16
+FRED MUNSON 54            200Free   SHY   01/13  AVY    2:10.13
+FRED MUNSON 54            500Free   SHY   04/13  INDY   5:49.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GLENN BATTLE 51           25Back    SHY   04/13  INDY     13.64
+GLENN BATTLE 51           50Back    SHY   09/12  BFY      29.25
+GLENN BATTLE 51           200Back   SHY   04/13  INDY   2:13.25
+GLENN BATTLE 51           50Brst    SHY   04/13  INDY     31.94
+GLENN BATTLE 51           100Brst   SHY   04/13  INDY   1:12.48
+GLENN BATTLE 51           200IM     SHY   04/13  INDY   2:17.36
+GLENN BATTLE 51           50Free    SHY   04/13  INDY     24.85
+GLENN BATTLE 51           100Free   SHY   04/13  INDY     53.99
+GLENN BATTLE 51           1650Free  SHY   03/13  MAIL  20:42.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EVAN NAUMOV 55            25Brst    SHY   01/13  GROV     16.18
+EVAN NAUMOV 55            50Brst    SHY   12/12  SEWY     36.83
+EVAN NAUMOV 55            100Brst   SHY   12/12  SEWY   1:23.53
+EVAN NAUMOV 55            200Brst   SHY   01/13  AVY    3:10.26
+EVAN NAUMOV 55            25Free    SHY   11/12  GRBG     14.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JON OLBUM 55              50Free    SHY   04/13  INDY     27.58
+JON OLBUM 55              100Free   SHY   04/13  INDY     58.57
+JON OLBUM 55              200Free   SHY   04/13  INDY   2:09.72
+JON OLBUM 55              500Free   SHY   04/13  INDY   5:54.35
+JON OLBUM 55              1000Free  SHY   04/13  INDY  12:15.09
+JON OLBUM 55              1650Free  SHY   03/13  MAIL  20:16.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARRY SHIELDS 60          100Back   SHY   04/13  INDY   1:22.87
+BARRY SHIELDS 60          50Fly     SHY   04/13  INDY     36.68
+BARRY SHIELDS 60          100IM     SHY   04/13  INDY   1:23.87
+BARRY SHIELDS 60          25Free    SHY   04/13  INDY     14.46
+BARRY SHIELDS 60          500Free   SHY   12/12  SEWY   6:57.65
+BARRY SHIELDS 60          1000Free  SHY   04/13  INDY  14:06.93
+BARRY SHIELDS 60          1650Free  SHY   03/13  MAIL  23:59.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GREG BELL 64              25Back    SHY   02/13  CRAN     19.36
+GREG BELL 64              50Back    SHY   04/13  INDY     42.54
+GREG BELL 64              25Brst    SHY   01/13  AVY      18.72
+GREG BELL 64              50Fly     SHY   04/13  INDY     38.77
+GREG BELL 64              100IM     SHY   04/13  INDY   1:27.81
+GREG BELL 64              25Free    SHY   01/13  AVY      15.06
+GREG BELL 64              1650Free  SHY   03/13  MAIL  32:10.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRUCE BRYCE 76            25Back    SHY   02/13  CRAN     26.06
+BRUCE BRYCE 76            25Brst    SHY   09/12  BFY      36.03
+BRUCE BRYCE 76            25Free    SHY   11/12  GRBG     23.13
+BRUCE BRYCE 76            50Free    SHY   12/12  SEWY     57.39
+BRUCE BRYCE 76            100Free   SHY   02/13  CRAN   2:05.20
+BRUCE BRYCE 76            200Free   SHY   11/12  GRBG   4:27.19
+BRUCE BRYCE 76            500Free   SHY   12/12  SEWY  11:44.80
+BRUCE BRYCE 76            1000Free  SHY   04/13  INDY  26:27.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIMMY GOLDMAN 75          50Back    SHY   04/13  INDY   1:03.96
+JIMMY GOLDMAN 75          100Back   SHY   09/12  BFY    2:06.53
+JIMMY GOLDMAN 75          200Back   SHY   12/12  SEWY   4:18.03
+JIMMY GOLDMAN 75          25Free    SHY   04/13  INDY     21.58
+JIMMY GOLDMAN 75          100Free   SHY   02/13  CRAN   1:36.73
+JIMMY GOLDMAN 75          200Free   SHY   04/13  INDY   3:37.06
+JIMMY GOLDMAN 75          500Free   SHY   12/12  SEWY   9:26.22
+JIMMY GOLDMAN 75          1000Free  SHY   04/13  INDY  20:30.89
+JIMMY GOLDMAN 75          1650Free  SHY   03/13  MAIL  33:50.00

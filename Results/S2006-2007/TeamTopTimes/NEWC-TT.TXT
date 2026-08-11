@@ -1,0 +1,31 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTIAN KCOMT 33        50Fly     NEWC  01/07  GROV     25.77
+CHRISTIAN KCOMT 33        25Free    NEWC  03/07  NEWC     11.50
+CHRISTIAN KCOMT 33        200Free   NEWC  01/07  GROV   2:05.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DARR MUSCARELLA 34        25Brst    NEWC  03/07  NEWC     18.86
+DARR MUSCARELLA 34        25Free    NEWC  01/07  GROV     12.95
+DARR MUSCARELLA 34        200Free   NEWC  03/07  NEWC   2:31.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE GARROW 47          50Back    NEWC  01/07  GROV     44.38
+GEORGE GARROW 47          25Brst    NEWC  01/07  GROV     19.53
+GEORGE GARROW 47          50Fly     NEWC  03/07  NEWC     34.11
+GEORGE GARROW 47          25Free    NEWC  03/07  NEWC     13.56
+GEORGE GARROW 47          200Free   NEWC  03/07  NEWC   2:47.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG PYLE 53              50Back    NEWC  03/07  NEWC     33.16
+DOUG PYLE 53              50Fly     NEWC  03/07  NEWC     30.90
+DOUG PYLE 53              100IM     NEWC  01/07  GROV   1:10.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 53               25Free    NEWC  03/07  NEWC     16.41
+ED MOVIC 53               200Free   NEWC  03/07  NEWC   3:18.39

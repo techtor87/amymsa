@@ -1,0 +1,42 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE MILLER 26           50Back    CUMB  04/07  CLAR     36.56
+JAMIE MILLER 26           100Back   CUMB  09/06  SEWY   1:17.09
+JAMIE MILLER 26           25Brst    CUMB  01/07  AVY      15.68
+JAMIE MILLER 26           50Brst    CUMB  10/06  UNIO     36.40
+JAMIE MILLER 26           25Fly     CUMB  10/06  UNIO     13.82
+JAMIE MILLER 26           50Fly     CUMB  04/07  CLAR     30.05
+JAMIE MILLER 26           100Fly    CUMB  04/07  CLAR   1:09.05
+JAMIE MILLER 26           200Fly    CUMB  02/07  HLBG   2:37.27
+JAMIE MILLER 26           100IM     CUMB  04/07  CLAR   1:10.78
+JAMIE MILLER 26           200IM     CUMB  02/07  HLBG   2:32.65
+JAMIE MILLER 26           50Free    CUMB  10/06  UNIO     29.59
+JAMIE MILLER 26           200Free   CUMB  04/07  CLAR   2:22.99
+JAMIE MILLER 26           500Free   CUMB  02/07  HLBG   6:21.28
+JAMIE MILLER 26           1650Free  CUMB  03/07  MAIL  22:19.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS HERMAN 21            50Back    CUMB  04/07  CLAR     27.86
+ROSS HERMAN 21            100Back   CUMB  01/07  AVY    1:02.21
+ROSS HERMAN 21            25Brst    CUMB  09/06  SEWY     16.92
+ROSS HERMAN 21            50Fly     CUMB  04/07  CLAR     26.19
+ROSS HERMAN 21            100Fly    CUMB  11/06  GRBG   1:07.08
+ROSS HERMAN 21            100IM     CUMB  04/07  CLAR   1:02.21
+ROSS HERMAN 21            200IM     CUMB  10/06  UNIO   2:27.14
+ROSS HERMAN 21            50Free    CUMB  02/07  HLBG     24.19
+ROSS HERMAN 21            100Free   CUMB  02/07  HLBG     53.35
+ROSS HERMAN 21            200Free   CUMB  01/07  AVY    2:06.11
+ROSS HERMAN 21            500Free   CUMB  02/07  HLBG   6:15.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB GARDNER 65            25Back    CUMB  10/06  UNIO     18.58
+BOB GARDNER 65            100Back   CUMB  11/06  GRBG   1:26.82
+BOB GARDNER 65            200Back   CUMB  10/06  UNIO   3:19.63
+BOB GARDNER 65            100Fly    CUMB  11/06  GRBG   1:45.06
+BOB GARDNER 65            100IM     CUMB  11/06  GRBG   1:28.19
+BOB GARDNER 65            200IM     CUMB  10/06  UNIO   3:20.01
+BOB GARDNER 65            400IM     CUMB  11/06  GRBG   7:15.74
+BOB GARDNER 65            100Free   CUMB  10/06  UNIO   1:17.27

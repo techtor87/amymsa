@@ -1,0 +1,82 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SANDI WILD 40             50Back    HLBG  03/05  CMU      40.91
+SANDI WILD 40             200Back   HLBG  02/05  HLBG   2:58.88
+SANDI WILD 40             100Brst   HLBG  02/05  HLBG   1:30.27
+SANDI WILD 40             200Brst   HLBG  01/05  AVY    3:16.62
+SANDI WILD 40             50Fly     HLBG  03/05  CMU      33.34
+SANDI WILD 40             100Fly    HLBG  04/05  CLAR   1:18.60
+SANDI WILD 40             200Fly    HLBG  02/05  HLBG   3:10.32
+SANDI WILD 40             100IM     HLBG  04/05  CLAR   1:17.21
+SANDI WILD 40             25Free    HLBG  04/05  CLAR     13.90
+SANDI WILD 40             200Free   HLBG  04/05  CLAR   2:26.93
+SANDI WILD 40             500Free   HLBG  02/05  HLBG   6:36.70
+SANDI WILD 40             1000Free  HLBG  04/05  CLAR  13:35.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG CHADBOURN 38         25Back    HLBG  02/05  HLBG     14.09
+DOUG CHADBOURN 38         50Free    HLBG  10/04  CUMB     25.03
+DOUG CHADBOURN 38         100Free   HLBG  10/04  CUMB     57.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LOREN HERSHBERGER 48      50Back    HLBG  09/04  SEWY     38.12
+LOREN HERSHBERGER 48      100Back   HLBG  09/04  SEWY   1:24.80
+LOREN HERSHBERGER 48      200Back   HLBG  10/04  CUMB   2:54.16
+LOREN HERSHBERGER 48      25Brst    HLBG  04/05  CLAR     14.50
+LOREN HERSHBERGER 48      50Brst    HLBG  12/04  MDVL     32.83
+LOREN HERSHBERGER 48      100Brst   HLBG  04/05  CLAR   1:13.74
+LOREN HERSHBERGER 48      200Brst   HLBG  04/05  CLAR   2:44.64
+LOREN HERSHBERGER 48      50Fly     HLBG  01/05  GCY      31.37
+LOREN HERSHBERGER 48      100Fly    HLBG  01/05  GCY    1:15.84
+LOREN HERSHBERGER 48      200Fly    HLBG  04/05  CLAR   2:55.29
+LOREN HERSHBERGER 48      100IM     HLBG  03/05  CMU    1:08.73
+LOREN HERSHBERGER 48      200IM     HLBG  02/05  HLBG   2:46.80
+LOREN HERSHBERGER 48      400IM     HLBG  09/04  SEWY   6:13.84
+LOREN HERSHBERGER 48      50Free    HLBG  10/04  CUMB     28.06
+LOREN HERSHBERGER 48      100Free   HLBG  10/04  CUMB   1:02.56
+LOREN HERSHBERGER 48      200Free   HLBG  09/04  SEWY   2:33.51
+LOREN HERSHBERGER 48      500Free   HLBG  02/05  HLBG   7:41.09
+LOREN HERSHBERGER 48      1650Free  HLBG  03/05  MAIL  24:36.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE GORMAN 46            200Back   HLBG  02/05  HLBG   2:38.40
+DAVE GORMAN 46            50Free    HLBG  02/05  HLBG     28.21
+DAVE GORMAN 46            100Free   HLBG  02/05  HLBG   1:03.53
+DAVE GORMAN 46            500Free   HLBG  02/05  HLBG   6:20.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BUTERBAUGH 53        25Back    HLBG  02/05  UNIO     19.05
+JOHN BUTERBAUGH 53        50Back    HLBG  03/05  CMU      42.23
+JOHN BUTERBAUGH 53        100Back   HLBG  04/05  CLAR   1:34.46
+JOHN BUTERBAUGH 53        200Back   HLBG  02/05  UNIO   3:22.81
+JOHN BUTERBAUGH 53        25Fly     HLBG  02/05  UNIO     17.31
+JOHN BUTERBAUGH 53        25Free    HLBG  03/05  CMU      13.03
+JOHN BUTERBAUGH 53        200Free   HLBG  04/05  CLAR   2:53.16
+JOHN BUTERBAUGH 53        500Free   HLBG  04/05  CLAR   8:32.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK HARTYE 56           25Fly     HLBG  10/04  CUMB     12.53
+FRANK HARTYE 56           50Fly     HLBG  11/04  GRBG     27.42
+FRANK HARTYE 56           400IM     HLBG  11/04  GRBG   5:27.48
+FRANK HARTYE 56           25Free    HLBG  11/04  GRBG     11.71
+FRANK HARTYE 56           50Free    HLBG  10/04  CUMB     24.56
+FRANK HARTYE 56           100Free   HLBG  02/05  HLBG     54.15
+FRANK HARTYE 56           200Free   HLBG  11/04  GRBG   2:04.07
+FRANK HARTYE 56           500Free   HLBG  02/05  HLBG   5:45.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DON NORRIS 78             25Back    HLBG  02/05  UNIO     28.35
+DON NORRIS 78             50Back    HLBG  11/04  GRBG   1:01.12
+DON NORRIS 78             100Back   HLBG  11/04  GRBG   2:14.24
+DON NORRIS 78             25Brst    HLBG  04/05  CLAR     27.53
+DON NORRIS 78             50Brst    HLBG  12/04  MDVL   1:02.77
+DON NORRIS 78             100Brst   HLBG  02/05  HLBG   2:14.28
+DON NORRIS 78             25Free    HLBG  03/05  CMU      25.09
+DON NORRIS 78             50Free    HLBG  02/05  UNIO     54.96

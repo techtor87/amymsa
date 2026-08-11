@@ -1,0 +1,156 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMILY PREIS 24            25Brst    WILY  09/08  BARL     20.07
+EMILY PREIS 24            50Fly     WILY  09/08  BARL     42.43
+EMILY PREIS 24            100IM     WILY  09/08  BARL   1:32.80
+EMILY PREIS 24            200Free   WILY  09/08  BARL   2:49.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KALLEY BISKO 21           25Back    WILY  12/08  SEWY     17.43
+KALLEY BISKO 21           200Back   WILY  12/08  SEWY   2:52.33
+KALLEY BISKO 21           50Brst    WILY  10/08  UNIO     42.56
+KALLEY BISKO 21           100Brst   WILY  10/08  UNIO   1:30.95
+KALLEY BISKO 21           25Fly     WILY  12/08  SEWY     15.12
+KALLEY BISKO 21           50Fly     WILY  09/08  BARL     31.56
+KALLEY BISKO 21           100Fly    WILY  09/08  BARL   1:12.93
+KALLEY BISKO 21           100IM     WILY  09/08  BARL   1:14.74
+KALLEY BISKO 21           50Free    WILY  10/08  UNIO     30.42
+KALLEY BISKO 21           100Free   WILY  10/08  UNIO   1:06.49
+KALLEY BISKO 21           200Free   WILY  11/08  GRBG   2:32.99
+KALLEY BISKO 21           500Free   WILY  12/08  SEWY   7:11.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE BRANDON 29          25Back    WILY  10/08  UNIO     19.16
+JAMIE BRANDON 29          50Back    WILY  09/08  BARL     46.78
+JAMIE BRANDON 29          25Brst    WILY  09/08  BARL     21.68
+JAMIE BRANDON 29          50Brst    WILY  10/08  UNIO     52.44
+JAMIE BRANDON 29          25Fly     WILY  10/08  UNIO     20.76
+JAMIE BRANDON 29          100IM     WILY  09/08  BARL   1:40.90
+JAMIE BRANDON 29          25Free    WILY  09/08  BARL     15.91
+JAMIE BRANDON 29          50Free    WILY  10/08  UNIO     35.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNE THOMAS 51          25Back    WILY  02/09  HLBG     28.70
+JOANNE THOMAS 51          50Back    WILY  04/09  CLAR   1:02.03
+JOANNE THOMAS 51          100Back   WILY  04/09  CLAR   2:17.32
+JOANNE THOMAS 51          25Brst    WILY  09/08  BARL     28.66
+JOANNE THOMAS 51          50Brst    WILY  12/08  SEWY   1:03.16
+JOANNE THOMAS 51          25Fly     WILY  10/08  UNIO     30.55
+JOANNE THOMAS 51          50Fly     WILY  01/09  AVY    1:08.75
+JOANNE THOMAS 51          100IM     WILY  04/09  CLAR   2:10.55
+JOANNE THOMAS 51          200IM     WILY  02/09  HLBG   4:54.43
+JOANNE THOMAS 51          25Free    WILY  09/08  BARL     23.03
+JOANNE THOMAS 51          50Free    WILY  02/09  HLBG     52.17
+JOANNE THOMAS 51          100Free   WILY  10/08  UNIO   1:55.62
+JOANNE THOMAS 51          200Free   WILY  01/09  AVY    4:24.03
+JOANNE THOMAS 51          500Free   WILY  04/09  CLAR  10:53.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+VICTOR CORDER 28          25Back    WILY  12/08  SEWY     13.84
+VICTOR CORDER 28          50Back    WILY  10/08  ERIE     29.19
+VICTOR CORDER 28          100Back   WILY  10/08  ERIE   1:02.19
+VICTOR CORDER 28          200Back   WILY  04/09  CLAR   2:20.54
+VICTOR CORDER 28          50Brst    WILY  10/08  UNIO     38.92
+VICTOR CORDER 28          100Brst   WILY  12/08  SEWY   1:19.48
+VICTOR CORDER 28          200Brst   WILY  09/08  BARL   2:56.34
+VICTOR CORDER 28          25Fly     WILY  02/09  HLBG     13.49
+VICTOR CORDER 28          50Fly     WILY  10/08  ERIE     31.37
+VICTOR CORDER 28          100Fly    WILY  11/08  GRBG   1:13.98
+VICTOR CORDER 28          200Fly    WILY  10/08  UNIO   3:05.46
+VICTOR CORDER 28          100IM     WILY  03/09  CAST   1:07.24
+VICTOR CORDER 28          200IM     WILY  04/09  CLAR   2:24.58
+VICTOR CORDER 28          400IM     WILY  04/09  CLAR   5:23.39
+VICTOR CORDER 28          25Free    WILY  03/09  CAST     11.47
+VICTOR CORDER 28          50Free    WILY  02/09  HLBG     26.40
+VICTOR CORDER 28          100Free   WILY  02/09  FRNK   1:00.01
+VICTOR CORDER 28          200Free   WILY  01/09  AVY    2:17.91
+VICTOR CORDER 28          500Free   WILY  12/08  SEWY   6:29.12
+VICTOR CORDER 28          1650Free  WILY  03/09  MAIL  22:08.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN PRUZINSKY 33          50Back    WILY  11/08  GRBG     39.69
+DAN PRUZINSKY 33          100Back   WILY  11/08  GRBG   1:28.66
+DAN PRUZINSKY 33          200Back   WILY  12/08  SEWY   3:14.47
+DAN PRUZINSKY 33          25Brst    WILY  10/08  ERIE     15.99
+DAN PRUZINSKY 33          50Brst    WILY  02/09  HLBG     36.46
+DAN PRUZINSKY 33          100Brst   WILY  02/09  HLBG   1:21.41
+DAN PRUZINSKY 33          200Brst   WILY  11/08  GRBG   3:05.39
+DAN PRUZINSKY 33          25Fly     WILY  02/09  FRNK     13.13
+DAN PRUZINSKY 33          50Fly     WILY  04/09  CLAR     29.90
+DAN PRUZINSKY 33          100Fly    WILY  04/09  CLAR   1:16.20
+DAN PRUZINSKY 33          200Fly    WILY  02/09  FRNK   3:26.55
+DAN PRUZINSKY 33          100IM     WILY  04/09  CLAR   1:10.78
+DAN PRUZINSKY 33          200IM     WILY  04/09  CLAR   2:45.54
+DAN PRUZINSKY 33          400IM     WILY  11/08  GRBG   6:32.90
+DAN PRUZINSKY 33          25Free    WILY  01/09  AVY      11.84
+DAN PRUZINSKY 33          50Free    WILY  04/09  CLAR     26.35
+DAN PRUZINSKY 33          100Free   WILY  04/09  CLAR   1:01.00
+DAN PRUZINSKY 33          200Free   WILY  01/09  GROV   2:28.21
+DAN PRUZINSKY 33          500Free   WILY  12/08  SEWY   7:08.42
+DAN PRUZINSKY 33          1650Free  WILY  03/09  MAIL  24:33.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENNIS MOFFAT 37          25Back    WILY  10/08  UNIO     15.87
+DENNIS MOFFAT 37          50Back    WILY  03/09  CAST     34.71
+DENNIS MOFFAT 37          100Back   WILY  01/09  AVY    1:18.76
+DENNIS MOFFAT 37          200Back   WILY  10/08  JMST   2:48.68
+DENNIS MOFFAT 37          25Brst    WILY  01/09  AVY      14.78
+DENNIS MOFFAT 37          50Brst    WILY  12/08  SEWY     34.00
+DENNIS MOFFAT 37          100Brst   WILY  04/09  CLAR   1:12.84
+DENNIS MOFFAT 37          200Brst   WILY  11/08  GRBG   2:44.16
+DENNIS MOFFAT 37          50Fly     WILY  03/09  CAST     30.51
+DENNIS MOFFAT 37          100Fly    WILY  10/08  ERIE   1:12.77
+DENNIS MOFFAT 37          200Fly    WILY  12/08  SEWY   2:55.11
+DENNIS MOFFAT 37          100IM     WILY  03/09  CAST   1:08.35
+DENNIS MOFFAT 37          200IM     WILY  04/09  CLAR   2:36.68
+DENNIS MOFFAT 37          400IM     WILY  11/08  GRBG   5:53.52
+DENNIS MOFFAT 37          25Free    WILY  03/09  CAST     12.50
+DENNIS MOFFAT 37          50Free    WILY  10/08  UNIO     27.33
+DENNIS MOFFAT 37          100Free   WILY  10/08  JMST   1:02.00
+DENNIS MOFFAT 37          200Free   WILY  10/08  ERIE   2:34.92
+DENNIS MOFFAT 37          500Free   WILY  10/08  UNIO   6:58.34
+DENNIS MOFFAT 37          1650Free  WILY  03/09  MAIL  27:58.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BAHNAK 57            50Back    WILY  01/09  GROV     36.56
+JOHN BAHNAK 57            25Brst    WILY  01/09  GROV     14.97
+JOHN BAHNAK 57            50Brst    WILY  04/09  CLAR     33.33
+JOHN BAHNAK 57            100Brst   WILY  04/09  CLAR   1:13.22
+JOHN BAHNAK 57            200Brst   WILY  01/09  GROV   2:42.11
+JOHN BAHNAK 57            25Fly     WILY  04/09  CLAR     14.24
+JOHN BAHNAK 57            50Fly     WILY  01/09  AVY      32.89
+JOHN BAHNAK 57            100IM     WILY  01/09  AVY    1:09.45
+JOHN BAHNAK 57            25Free    WILY  01/09  GROV     12.70
+JOHN BAHNAK 57            50Free    WILY  04/09  CLAR     28.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM BOSSE 58              25Back    WILY  10/08  UNIO     20.14
+TIM BOSSE 58              50Back    WILY  04/09  CLAR     43.48
+TIM BOSSE 58              100Back   WILY  04/09  CLAR   1:39.42
+TIM BOSSE 58              200Back   WILY  10/08  UNIO   3:30.25
+TIM BOSSE 58              25Brst    WILY  11/08  GRBG     20.74
+TIM BOSSE 58              50Brst    WILY  12/08  SEWY     46.04
+TIM BOSSE 58              100Brst   WILY  04/09  CLAR   1:41.08
+TIM BOSSE 58              200Brst   WILY  01/09  AVY    3:42.58
+TIM BOSSE 58              25Fly     WILY  10/08  UNIO     21.84
+TIM BOSSE 58              50Fly     WILY  01/09  GROV     52.35
+TIM BOSSE 58              100Fly    WILY  01/09  AVY    1:57.03
+TIM BOSSE 58              200Fly    WILY  02/09  HLBG   4:34.31
+TIM BOSSE 58              100IM     WILY  01/09  GROV   1:32.61
+TIM BOSSE 58              200IM     WILY  02/09  HLBG   3:35.30
+TIM BOSSE 58              400IM     WILY  01/09  GROV   7:48.10
+TIM BOSSE 58              25Free    WILY  01/09  AVY      14.33
+TIM BOSSE 58              50Free    WILY  04/09  CLAR     31.39
+TIM BOSSE 58              100Free   WILY  04/09  CLAR   1:11.84
+TIM BOSSE 58              200Free   WILY  01/09  AVY    2:43.78
+TIM BOSSE 58              500Free   WILY  12/08  SEWY   7:42.90
+TIM BOSSE 58              1650Free  WILY  03/09  MAIL  28:55.86

@@ -1,0 +1,30 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LESLIE CRAIG 31           50Back    NKEN  01/03  AVY      54.61
+LESLIE CRAIG 31           50Fly     NKEN  01/03  AVY      50.07
+LESLIE CRAIG 31           25Free    NKEN  01/03  AVY      17.66
+LESLIE CRAIG 31           200Free   NKEN  01/03  AVY    3:52.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 52         50Back    NKEN  11/02  GRBG     42.64
+KATHLEEN ALTER 52         100Back   NKEN  01/03  AVY    1:39.51
+KATHLEEN ALTER 52         200Back   NKEN  12/02  GCAC   3:40.60
+KATHLEEN ALTER 52         25Brst    NKEN  04/03  CLAR     21.13
+KATHLEEN ALTER 52         50Brst    NKEN  04/03  CLAR     46.28
+KATHLEEN ALTER 52         100Brst   NKEN  04/03  CLAR   1:43.94
+KATHLEEN ALTER 52         200Brst   NKEN  01/03  AVY    3:51.04
+KATHLEEN ALTER 52         25Fly     NKEN  04/03  CLAR     15.87
+KATHLEEN ALTER 52         50Fly     NKEN  11/02  GRBG     37.91
+KATHLEEN ALTER 52         100Fly    NKEN  01/03  AVY    1:44.34
+KATHLEEN ALTER 52         200Fly    NKEN  12/02  GCAC   4:18.21
+KATHLEEN ALTER 52         100IM     NKEN  11/02  GRBG   1:40.82
+KATHLEEN ALTER 52         200IM     NKEN  12/02  GCAC   3:40.37
+KATHLEEN ALTER 52         400IM     NKEN  11/02  GRBG   8:00.61
+KATHLEEN ALTER 52         25Free    NKEN  04/03  CLAR     15.17
+KATHLEEN ALTER 52         50Free    NKEN  10/02  BUTL     34.57
+KATHLEEN ALTER 52         100Free   NKEN  10/02  BUTL   1:30.83
+KATHLEEN ALTER 52         200Free   NKEN  01/03  AVY    3:24.42
+KATHLEEN ALTER 52         500Free   NKEN  10/02  BUTL  10:25.57
+KATHLEEN ALTER 52         1650Free  NKEN  03/03  MAIL  35:04.56

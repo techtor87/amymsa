@@ -1,0 +1,249 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANA BEERE 37            25Back    INDY  10/12  HLBG     17.44
+DIANA BEERE 37            25Free    INDY  03/13  IUP      16.68
+DIANA BEERE 37            50Free    INDY  12/12  SEWY     38.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CATHERINE KING 38         50Back    INDY  09/12  BFY      58.15
+CATHERINE KING 38         25Free    INDY  09/12  BFY      20.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERIN BAUER 35             50Back    INDY  03/13  IUP      38.13
+ERIN BAUER 35             25Brst    INDY  11/12  CLFD     18.85
+ERIN BAUER 35             50Fly     INDY  03/13  IUP      38.30
+ERIN BAUER 35             100IM     INDY  11/12  CLFD   1:22.33
+ERIN BAUER 35             25Free    INDY  01/13  AVY      14.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMMY GRIFFITH 36          50Back    INDY  09/12  BFY      47.72
+EMMY GRIFFITH 36          100Back   INDY  11/12  GRBG   1:33.70
+EMMY GRIFFITH 36          200Back   INDY  02/13  FRNK   3:35.78
+EMMY GRIFFITH 36          25Brst    INDY  04/13  INDY     17.69
+EMMY GRIFFITH 36          50Brst    INDY  04/13  INDY     39.27
+EMMY GRIFFITH 36          100Brst   INDY  04/13  INDY   1:23.54
+EMMY GRIFFITH 36          200Brst   INDY  03/13  IUP    3:02.17
+EMMY GRIFFITH 36          50Fly     INDY  09/12  BFY      41.43
+EMMY GRIFFITH 36          100Fly    INDY  11/12  GRBG   1:36.26
+EMMY GRIFFITH 36          200Fly    INDY  12/12  SEWY   3:40.33
+EMMY GRIFFITH 36          100IM     INDY  04/13  INDY   1:22.73
+EMMY GRIFFITH 36          200IM     INDY  02/13  FRNK   3:22.42
+EMMY GRIFFITH 36          400IM     INDY  11/12  CLFD   7:00.17
+EMMY GRIFFITH 36          25Free    INDY  03/13  IUP      15.76
+EMMY GRIFFITH 36          50Free    INDY  02/13  CRAN     33.20
+EMMY GRIFFITH 36          100Free   INDY  04/13  INDY   1:12.58
+EMMY GRIFFITH 36          200Free   INDY  11/12  CLFD   2:51.79
+EMMY GRIFFITH 36          500Free   INDY  12/12  SEWY   7:28.71
+EMMY GRIFFITH 36          1650Free  INDY  03/13  MAIL  27:41.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANET ICKES 39            25Back    INDY  02/13  CRAN     19.89
+JANET ICKES 39            25Brst    INDY  11/12  GRBG     22.30
+JANET ICKES 39            25Fly     INDY  02/13  CRAN     23.32
+JANET ICKES 39            25Free    INDY  11/12  GRBG     18.07
+JANET ICKES 39            50Free    INDY  02/13  CRAN     41.39
+JANET ICKES 39            100Free   INDY  02/13  CRAN   1:33.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SYLVIA NORONHA 44         25Back    INDY  04/13  INDY     26.42
+SYLVIA NORONHA 44         50Back    INDY  09/12  BFY    1:08.06
+SYLVIA NORONHA 44         25Brst    INDY  03/13  IUP      23.25
+SYLVIA NORONHA 44         50Brst    INDY  12/12  SEWY     54.56
+SYLVIA NORONHA 44         100Brst   INDY  12/12  SEWY   2:04.80
+SYLVIA NORONHA 44         25Fly     INDY  12/12  SEWY     27.71
+SYLVIA NORONHA 44         50Fly     INDY  11/12  GRBG   1:09.31
+SYLVIA NORONHA 44         100IM     INDY  09/12  BFY    2:13.13
+SYLVIA NORONHA 44         25Free    INDY  09/12  BFY      19.00
+SYLVIA NORONHA 44         50Free    INDY  10/12  HLBG     48.94
+SYLVIA NORONHA 44         100Free   INDY  12/12  SEWY   2:09.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREE PETRAS 44          25Back    INDY  10/12  HLBG     22.54
+ANDREE PETRAS 44          50Back    INDY  11/12  GRBG     53.04
+ANDREE PETRAS 44          25Brst    INDY  11/12  GRBG     21.46
+ANDREE PETRAS 44          50Brst    INDY  10/12  HLBG     50.71
+ANDREE PETRAS 44          25Free    INDY  11/12  GRBG     16.22
+ANDREE PETRAS 44          50Free    INDY  10/12  HLBG     39.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY KIMMEL 48            25Back    INDY  02/13  CRAN     22.46
+MARY KIMMEL 48            50Back    INDY  03/13  IUP      48.21
+MARY KIMMEL 48            25Brst    INDY  03/13  IUP      24.74
+MARY KIMMEL 48            50Brst    INDY  02/13  CRAN     56.32
+MARY KIMMEL 48            25Free    INDY  03/13  IUP      17.78
+MARY KIMMEL 48            50Free    INDY  02/13  CRAN     40.98
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+VICKI STELMA 45           25Back    INDY  10/12  HLBG     22.37
+VICKI STELMA 45           50Back    INDY  03/13  IUP      49.33
+VICKI STELMA 45           25Brst    INDY  03/13  IUP      20.49
+VICKI STELMA 45           50Brst    INDY  10/12  HLBG     48.64
+VICKI STELMA 45           100Brst   INDY  04/13  INDY   1:45.88
+VICKI STELMA 45           200Brst   INDY  09/12  BFY    3:44.47
+VICKI STELMA 45           25Fly     INDY  02/13  CRAN     27.38
+VICKI STELMA 45           100IM     INDY  04/13  INDY   1:42.28
+VICKI STELMA 45           25Free    INDY  09/12  BFY      18.14
+VICKI STELMA 45           50Free    INDY  10/12  HLBG     44.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM HARTL 49              25Brst    INDY  11/12  GRBG     22.01
+KIM HARTL 49              50Fly     INDY  11/12  GRBG     46.30
+KIM HARTL 49              100IM     INDY  03/13  IUP    1:40.08
+KIM HARTL 49              25Free    INDY  11/12  GRBG     17.36
+KIM HARTL 49              200Free   INDY  03/13  IUP    3:15.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURI SHOUP 50            50Back    INDY  11/12  GRBG     56.99
+LAURI SHOUP 50            25Brst    INDY  11/12  GRBG     27.91
+LAURI SHOUP 50            25Free    INDY  11/12  GRBG     21.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+OWEN EDWARDS 21           25Back    INDY  02/13  FRNK     15.18
+OWEN EDWARDS 21           50Back    INDY  01/13  AVY      30.67
+OWEN EDWARDS 21           100Back   INDY  11/12  GRBG   1:07.30
+OWEN EDWARDS 21           200Back   INDY  12/12  SEWY   2:38.03
+OWEN EDWARDS 21           25Brst    INDY  03/13  IUP      14.55
+OWEN EDWARDS 21           50Brst    INDY  02/13  FRNK     34.45
+OWEN EDWARDS 21           100Brst   INDY  12/12  SEWY   1:18.93
+OWEN EDWARDS 21           200Brst   INDY  01/13  GROV   2:54.54
+OWEN EDWARDS 21           25Fly     INDY  04/13  INDY     11.63
+OWEN EDWARDS 21           50Fly     INDY  04/13  INDY     25.85
+OWEN EDWARDS 21           100Fly    INDY  04/13  INDY     59.28
+OWEN EDWARDS 21           200Fly    INDY  02/13  CRAN   2:39.66
+OWEN EDWARDS 21           100IM     INDY  04/13  INDY   1:02.92
+OWEN EDWARDS 21           200IM     INDY  02/13  CRAN   2:29.12
+OWEN EDWARDS 21           400IM     INDY  11/12  GRBG   5:33.33
+OWEN EDWARDS 21           25Free    INDY  01/13  AVY      10.93
+OWEN EDWARDS 21           50Free    INDY  04/13  INDY     23.59
+OWEN EDWARDS 21           100Free   INDY  02/13  FRNK     53.68
+OWEN EDWARDS 21           200Free   INDY  01/13  GROV   2:11.23
+OWEN EDWARDS 21           500Free   INDY  04/13  INDY   5:30.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK DELLOBUONO 21        50Back    INDY  03/13  IUP      30.88
+NICK DELLOBUONO 21        100IM     INDY  03/13  IUP    1:03.50
+NICK DELLOBUONO 21        25Free    INDY  03/13  IUP      12.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMES WHITACRE 29         25Back    INDY  10/12  HLBG     17.24
+JAMES WHITACRE 29         50Back    INDY  03/13  IUP      34.93
+JAMES WHITACRE 29         100IM     INDY  03/13  IUP    1:17.57
+JAMES WHITACRE 29         25Free    INDY  03/13  IUP      12.46
+JAMES WHITACRE 29         50Free    INDY  10/12  HLBG     27.89
+JAMES WHITACRE 29         100Free   INDY  10/12  HLBG   1:05.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID KING 33             50Back    INDY  09/12  BFY      31.59
+DAVID KING 33             50Fly     INDY  09/12  BFY      34.15
+DAVID KING 33             100IM     INDY  09/12  BFY    1:16.71
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DONALD GRIFFITH 36        25Back    INDY  02/13  CRAN     14.71
+DONALD GRIFFITH 36        50Back    INDY  09/12  BFY      35.64
+DONALD GRIFFITH 36        100Back   INDY  11/12  GRBG   1:16.17
+DONALD GRIFFITH 36        200Back   INDY  02/13  FRNK   3:01.75
+DONALD GRIFFITH 36        25Brst    INDY  03/13  IUP      16.05
+DONALD GRIFFITH 36        50Brst    INDY  12/12  SEWY     37.82
+DONALD GRIFFITH 36        100Brst   INDY  02/13  FRNK   1:27.45
+DONALD GRIFFITH 36        200Brst   INDY  11/12  GRBG   3:18.50
+DONALD GRIFFITH 36        25Fly     INDY  04/13  INDY     12.91
+DONALD GRIFFITH 36        50Fly     INDY  03/13  IUP      29.96
+DONALD GRIFFITH 36        100Fly    INDY  11/12  GRBG   1:13.68
+DONALD GRIFFITH 36        200Fly    INDY  12/12  SEWY   3:18.20
+DONALD GRIFFITH 36        100IM     INDY  03/13  IUP    1:14.00
+DONALD GRIFFITH 36        200IM     INDY  02/13  FRNK   2:57.07
+DONALD GRIFFITH 36        400IM     INDY  11/12  CLFD   6:22.58
+DONALD GRIFFITH 36        25Free    INDY  03/13  IUP      11.79
+DONALD GRIFFITH 36        50Free    INDY  12/12  SEWY     25.93
+DONALD GRIFFITH 36        100Free   INDY  02/13  CRAN   1:00.76
+DONALD GRIFFITH 36        200Free   INDY  11/12  CLFD   2:24.85
+DONALD GRIFFITH 36        500Free   INDY  12/12  SEWY   6:44.29
+DONALD GRIFFITH 36        1650Free  INDY  03/13  MAIL  25:10.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MARGITA 41          50Fly     INDY  03/13  IUP      40.46
+STEVE MARGITA 41          100IM     INDY  11/12  CLFD   1:37.09
+STEVE MARGITA 41          25Free    INDY  03/13  IUP      14.24
+STEVE MARGITA 41          200Free   INDY  11/12  CLFD   3:14.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 45          25Back    INDY  10/12  HLBG     16.61
+GIAN PAGNUCCI 45          50Back    INDY  11/12  GRBG     37.82
+GIAN PAGNUCCI 45          100Back   INDY  11/12  GRBG   1:25.94
+GIAN PAGNUCCI 45          200Back   INDY  10/12  HLBG   2:59.97
+GIAN PAGNUCCI 45          25Brst    INDY  11/12  GRBG     18.51
+GIAN PAGNUCCI 45          50Brst    INDY  12/12  SEWY     41.29
+GIAN PAGNUCCI 45          100Brst   INDY  10/12  EDIN   1:29.94
+GIAN PAGNUCCI 45          200Brst   INDY  11/12  GRBG   3:21.27
+GIAN PAGNUCCI 45          25Fly     INDY  02/13  CRAN     14.05
+GIAN PAGNUCCI 45          50Fly     INDY  04/13  INDY     32.01
+GIAN PAGNUCCI 45          100Fly    INDY  01/13  GROV   1:19.19
+GIAN PAGNUCCI 45          200Fly    INDY  12/12  SEWY   3:40.88
+GIAN PAGNUCCI 45          100IM     INDY  04/13  INDY   1:14.61
+GIAN PAGNUCCI 45          200IM     INDY  04/13  INDY   2:53.25
+GIAN PAGNUCCI 45          400IM     INDY  03/13  IUP    6:30.26
+GIAN PAGNUCCI 45          25Free    INDY  03/13  IUP      13.67
+GIAN PAGNUCCI 45          50Free    INDY  10/12  EDIN     30.25
+GIAN PAGNUCCI 45          100Free   INDY  10/12  EDIN   1:02.38
+GIAN PAGNUCCI 45          200Free   INDY  04/13  INDY   2:24.64
+GIAN PAGNUCCI 45          500Free   INDY  04/13  INDY   6:34.35
+GIAN PAGNUCCI 45          1650Free  INDY  03/13  MAIL  25:49.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DON GIBBON 48             50Back    INDY  03/13  IUP      40.45
+DON GIBBON 48             100Back   INDY  11/12  CLFD   1:28.47
+DON GIBBON 48             50Fly     INDY  04/13  INDY     34.87
+DON GIBBON 48             100IM     INDY  04/13  INDY   1:21.59
+DON GIBBON 48             25Free    INDY  01/13  AVY      13.18
+DON GIBBON 48             50Free    INDY  04/13  INDY     27.54
+DON GIBBON 48             100Free   INDY  04/13  INDY   1:03.70
+DON GIBBON 48             200Free   INDY  03/13  IUP    2:22.69
+DON GIBBON 48             500Free   INDY  04/13  INDY   6:41.69
+DON GIBBON 48             1000Free  INDY  04/13  INDY  13:52.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MUSTAG SYED 47            25Back    INDY  02/13  FRNK     32.79
+MUSTAG SYED 47            25Free    INDY  03/13  IUP      18.27
+MUSTAG SYED 47            50Free    INDY  04/13  INDY     43.55
+MUSTAG SYED 47            100Free   INDY  02/13  FRNK   1:51.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTY KESSLER 55          25Back    INDY  02/13  CRAN     21.75
+MARTY KESSLER 55          50Back    INDY  03/13  IUP      47.35
+MARTY KESSLER 55          25Brst    INDY  03/13  IUP      18.81
+MARTY KESSLER 55          50Brst    INDY  04/13  INDY     42.62
+MARTY KESSLER 55          25Fly     INDY  04/13  INDY     20.72
+MARTY KESSLER 55          25Free    INDY  03/13  IUP      16.45
+MARTY KESSLER 55          50Free    INDY  04/13  INDY     40.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAYMOND REINBOLD 60       25Back    INDY  10/12  EDIN     14.68
+RAYMOND REINBOLD 60       50Back    INDY  03/13  IUP      31.95
+RAYMOND REINBOLD 60       100Back   INDY  11/12  GRBG   1:11.74
+RAYMOND REINBOLD 60       200Back   INDY  04/13  INDY   2:42.22
+RAYMOND REINBOLD 60       100IM     INDY  04/13  INDY   1:19.71
+RAYMOND REINBOLD 60       25Free    INDY  03/13  IUP      12.59
+RAYMOND REINBOLD 60       50Free    INDY  02/13  CRAN     28.53
+RAYMOND REINBOLD 60       100Free   INDY  04/13  INDY   1:04.22

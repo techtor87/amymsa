@@ -1,0 +1,134 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARLYN JENSEN 29          25Fly     GROV  01-00  MDVL     14.28
+MARLYN JENSEN 29          50Fly     GROV  04-00  CLAR     32.51
+MARLYN JENSEN 29          100Fly    GROV  04-00  CLAR   1:20.50
+MARLYN JENSEN 29          25Free    GROV  12-99  SRU      14.46
+MARLYN JENSEN 29          1650Free  GROV  02-00  MAIL  26:05.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANE GREGG 38             25Back    GROV  04-00  CLAR     18.02
+JANE GREGG 38             50Back    GROV  04-00  CLAR     40.46
+JANE GREGG 38             25Free    GROV  04-00  CLAR     14.50
+JANE GREGG 38             50Free    GROV  04-00  CLAR     31.38
+JANE GREGG 38             100Free   GROV  01-00  MDVL   1:13.56
+JANE GREGG 38             200Free   GROV  04-00  CLAR   2:52.65
+JANE GREGG 38             1650Free  SHY   02-00  MAIL  24:53.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CINDY MAGEE 41            25Back    GROV  01-00  MDVL     20.03
+CINDY MAGEE 41            50Back    GROV  12-99  SRU      47.29
+CINDY MAGEE 41            25Free    GROV  12-99  SRU      16.51
+CINDY MAGEE 41            50Free    GROV  01-00  MDVL     39.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATTY BROWN 42            25Back    GROV  11-99  ERIE     20.22
+PATTY BROWN 42            50Back    GROV  12-99  SRU      47.23
+PATTY BROWN 42            25Brst    GROV  12-99  SRU      21.44
+PATTY BROWN 42            50Brst    GROV  11-99  ERIE     46.23
+PATTY BROWN 42            25Fly     GROV  11-99  ERIE     18.31
+PATTY BROWN 42            50Fly     GROV  04-00  CLAR     42.17
+PATTY BROWN 42            100IM     GROV  04-00  CLAR   1:33.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNE GAYLORD 69         25Back    GROV  01-00  MDVL     45.36
+JOANNE GAYLORD 69         25Brst    GROV  12-99  SRU    1:05.22
+JOANNE GAYLORD 69         25Free    GROV  04-00  CLAR     34.92
+JOANNE GAYLORD 69         50Free    GROV  01-00  MDVL   1:24.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KURT MERSHIMER 29         50Brst    GROV  11-99  ERIE     35.34
+KURT MERSHIMER 29         50Free    GROV  11-99  ERIE     25.75
+KURT MERSHIMER 29         100Free   GROV  11-99  ERIE     58.87
+KURT MERSHIMER 29         500Free   GROV  09-99  SEWY   6:37.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMES ZAHN 40             25Back    GROV  01-00  MDVL     17.53
+JAMES ZAHN 40             25Brst    GROV  04-00  CLAR     17.46
+JAMES ZAHN 40             50Brst    GROV  01-00  MDVL     42.27
+JAMES ZAHN 40             25Free    GROV  02-00  PITT     12.83
+JAMES ZAHN 40             50Free    GROV  03-00  HLBG     29.55
+JAMES ZAHN 40             100Free   GROV  04-00  CLAR   1:08.74
+JAMES ZAHN 40             200Free   GROV  04-00  CLAR   2:44.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHARLIE DAILEY 42         25Back    ERIE  11-99  ERIE     13.67
+CHARLIE DAILEY 42         50Brst    ERIE  11-99  ERIE     35.40
+CHARLIE DAILEY 42         200Brst   GROV  12-99  SRU    3:01.73
+CHARLIE DAILEY 42         50Fly     ERIE  12-99  SRU      35.67
+CHARLIE DAILEY 42         100IM     GROV  12-99  SRU    1:13.02
+CHARLIE DAILEY 42         50Free    ERIE  04-00  CLAR     24.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN FERGUSON 42           25Free    GROV  12-99  SRU      14.15
+DAN FERGUSON 42           200Free   GROV  12-99  SRU    3:23.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM SAGINAK 45            100IM     GROV  04-00  CLAR   1:23.98
+TOM SAGINAK 45            25Free    GROV  04-00  CLAR     13.09
+TOM SAGINAK 45            50Free    GROV  01-00  MDVL     29.19
+TOM SAGINAK 45            100Free   GROV  04-00  CLAR   1:02.56
+TOM SAGINAK 45            200Free   GROV  04-00  CLAR   2:19.76
+TOM SAGINAK 45            500Free   GROV  04-00  CLAR   6:22.14
+TOM SAGINAK 45            1000Free  GROV  04-00  CLAR  13:15.35
+TOM SAGINAK 45            1650Free  GROV  02-00  MAIL  22:48.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM HARALAM 47            25Back    GROV  11-99  GRBG     17.95
+TOM HARALAM 47            50Back    GROV  04-00  CLAR     40.61
+TOM HARALAM 47            25Free    GROV  12-99  SRU      13.57
+TOM HARALAM 47            50Free    GROV  04-00  CLAR     29.50
+TOM HARALAM 47            100Free   GROV  04-00  CLAR   1:05.82
+TOM HARALAM 47            200Free   GROV  04-00  CLAR   2:39.07
+TOM HARALAM 47            500Free   GROV  01-00  MDVL   8:18.94
+TOM HARALAM 47            1650Free  GROV  02-00  MAIL  26:14.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PETER LAUER 56            50Back    GROV  12-99  SRU      43.71
+PETER LAUER 56            25Free    GROV  12-99  SRU      14.39
+PETER LAUER 56            50Free    GROV  01-00  MDVL     32.02
+PETER LAUER 56            100Free   GROV  01-00  MDVL   1:10.51
+PETER LAUER 56            200Free   GROV  04-00  CLAR   2:19.79
+PETER LAUER 56            500Free   GROV  01-00  MDVL   6:56.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM LONGNECKER 67         25Back    GROV  11-99  GRBG     17.12
+JIM LONGNECKER 67         50Back    GROV  02-00  PITT     37.87
+JIM LONGNECKER 67         100Back   GROV  02-00  PITT   1:24.26
+JIM LONGNECKER 67         200Back   GROV  11-99  GRBG   3:24.43
+JIM LONGNECKER 67         50Brst    GROV  09-99  SEWY     44.09
+JIM LONGNECKER 67         100Brst   GROV  09-99  SEWY   1:36.47
+JIM LONGNECKER 67         200Brst   GROV  02-00  PITT   3:33.56
+JIM LONGNECKER 67         25Fly     GROV  01-00  MDVL     16.54
+JIM LONGNECKER 67         50Fly     GROV  12-99  SRU      37.71
+JIM LONGNECKER 67         100Fly    GROV  04-00  CLAR   1:27.26
+JIM LONGNECKER 67         200Fly    GROV  11-99  ERIE   3:26.54
+JIM LONGNECKER 67         100IM     GROV  04-00  CLAR   1:23.09
+JIM LONGNECKER 67         200IM     GROV  01-00  MDVL   3:15.05
+JIM LONGNECKER 67         400IM     GROV  02-00  PITT   7:06.09
+JIM LONGNECKER 67         50Free    GROV  01-00  MDVL     29.19
+JIM LONGNECKER 67         100Free   GROV  04-00  CLAR   1:09.79
+JIM LONGNECKER 67         200Free   GROV  12-99  SRU    2:51.69
+JIM LONGNECKER 67         500Free   GROV  11-99  GRBG   8:03.78
+JIM LONGNECKER 67         1650Free  GROV  02-00  MAIL  26:46.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EBER GAYLORD 77           25Back    GROV  01-00  MDVL     31.05
+EBER GAYLORD 77           50Back    GROV  04-00  CLAR   1:13.65
+EBER GAYLORD 77           25Brst    GROV  12-99  SRU      35.22
+EBER GAYLORD 77           25Free    GROV  12-99  SRU      25.95
+EBER GAYLORD 77           50Free    GROV  01-00  MDVL     55.02

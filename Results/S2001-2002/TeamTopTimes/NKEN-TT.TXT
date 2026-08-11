@@ -1,0 +1,16 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 51         25Back    NKEN  11/01  GRBG     17.49
+KATHLEEN ALTER 51         50Back    NKEN  12/01  GROV     41.68
+KATHLEEN ALTER 51         100Back   NKEN  12/01  GROV   1:40.50
+KATHLEEN ALTER 51         50Brst    NKEN  01/02  AVY      46.54
+KATHLEEN ALTER 51         100Brst   NKEN  01/02  MDVL   1:40.55
+KATHLEEN ALTER 51         25Fly     NKEN  01/02  AVY      16.09
+KATHLEEN ALTER 51         50Fly     NKEN  12/01  GROV     36.91
+KATHLEEN ALTER 51         200Fly    NKEN  01/02  MDVL   4:04.02
+KATHLEEN ALTER 51         100IM     NKEN  12/01  GROV   1:31.08
+KATHLEEN ALTER 51         200IM     NKEN  01/02  MDVL   3:31.49
+KATHLEEN ALTER 51         50Free    NKEN  11/01  GRBG     33.44
+KATHLEEN ALTER 51         100Free   NKEN  11/01  GRBG   1:23.27
+KATHLEEN ALTER 51         500Free   NKEN  01/02  AVY    8:44.89

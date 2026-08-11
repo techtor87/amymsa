@@ -1,0 +1,186 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURA FISHER 18           25Back    CUMB  10-00  CUMB     15.69
+LAURA FISHER 18           50Brst    CUMB  10-00  CUMB     37.39
+LAURA FISHER 18           25Fly     CUMB  10-00  CUMB     14.41
+LAURA FISHER 18           50Free    CUMB  10-00  CUMB     28.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MISSY DOWLING 23          200Back   CUMB  10-00  CUMB   2:35.69
+MISSY DOWLING 23          25Fly     CUMB  10-00  CUMB     15.28
+MISSY DOWLING 23          200IM     CUMB  10-00  CUMB   2:42.32
+MISSY DOWLING 23          100Free   CUMB  10-00  CUMB   1:06.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CELESTE RAVER 20          25Back    CUMB  10-00  CUMB     15.56
+CELESTE RAVER 20          50Brst    CUMB  10-00  CUMB     41.11
+CELESTE RAVER 20          25Fly     CUMB  10-00  CUMB     15.75
+CELESTE RAVER 20          500Free   CUMB  10-00  CUMB   6:22.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURIE ROBINSON 44        25Back    CUMB  10-00  CUMB     15.88
+LAURIE ROBINSON 44        50Back    CUMB  11-00  GRBG     34.24
+LAURIE ROBINSON 44        200Back   CUMB  10-00  CUMB   2:44.20
+LAURIE ROBINSON 44        25Brst    CUMB  11-00  GRBG     17.37
+LAURIE ROBINSON 44        50Brst    CUMB  10-00  CUMB     36.80
+LAURIE ROBINSON 44        100Brst   CUMB  10-00  CUMB   1:21.71
+LAURIE ROBINSON 44        25Fly     CUMB  12/00  GRBG     14.72
+LAURIE ROBINSON 44        200IM     CUMB  12/00  GRBG   2:36.90
+LAURIE ROBINSON 44        50Free    CUMB  12/00  GRBG     29.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERRY PIHOS 40            25Fly     CUMB  10-00  CUMB     24.52
+TERRY PIHOS 40            50Free    CUMB  10-00  CUMB     44.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DONNA BROWN 41            50Back    CUMB  11-00  GRBG     45.46
+DONNA BROWN 41            100Back   CUMB  11-00  GRBG   1:41.66
+DONNA BROWN 41            200Back   CUMB  10-00  CUMB   3:40.71
+DONNA BROWN 41            100Brst   CUMB  10-00  CUMB   1:44.55
+DONNA BROWN 41            100IM     CUMB  11-00  GRBG   1:37.64
+DONNA BROWN 41            200IM     CUMB  10-00  CUMB   3:25.85
+DONNA BROWN 41            400IM     CUMB  11-00  GRBG   7:36.42
+DONNA BROWN 41            100Free   CUMB  10-00  CUMB   1:23.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSANNA SIKORA 45         50Back    CUMB  11-00  GRBG     38.57
+ROSANNA SIKORA 45         100Back   CUMB  11-00  GRBG   1:19.94
+ROSANNA SIKORA 45         200Back   CUMB  10-00  CUMB   2:53.21
+ROSANNA SIKORA 45         50Brst    CUMB  02-01  CMU      42.81
+ROSANNA SIKORA 45         100Brst   CUMB  10-00  CUMB   1:30.03
+ROSANNA SIKORA 45         200Fly    CUMB  02-01  CMU    3:13.28
+ROSANNA SIKORA 45         200IM     CUMB  02-01  CMU    2:57.62
+ROSANNA SIKORA 45         400IM     CUMB  11-00  GRBG   6:09.94
+ROSANNA SIKORA 45         50Free    CUMB  02-01  CMU      32.37
+ROSANNA SIKORA 45         100Free   CUMB  10-00  CUMB   1:09.19
+ROSANNA SIKORA 45         200Free   CUMB  11-00  GRBG   2:34.20
+ROSANNA SIKORA 45         500Free   CUMB  10-00  CUMB   6:48.99
+ROSANNA SIKORA 45         1650Free  SHY   02-01  MAIL  21:35.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SOLVEIG GRUBER 49         100Back   CUMB  11-00  GRBG   1:39.62
+SOLVEIG GRUBER 49         25Brst    CUMB  11-00  GRBG     20.79
+SOLVEIG GRUBER 49         50Brst    CUMB  10-00  CUMB     44.91
+SOLVEIG GRUBER 49         100Brst   CUMB  10-00  CUMB   1:36.58
+SOLVEIG GRUBER 49         100IM     CUMB  11-00  GRBG   1:30.45
+SOLVEIG GRUBER 49         50Free    CUMB  10-00  CUMB     34.23
+SOLVEIG GRUBER 49         100Free   CUMB  10-00  CUMB   1:17.09
+SOLVEIG GRUBER 49         200Free   CUMB  11-00  GRBG   2:55.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY WORKMAN 59            25Back    CUMB  10-00  CUMB     23.28
+AMY WORKMAN 59            25Fly     CUMB  10-00  CUMB     20.76
+AMY WORKMAN 59            50Free    CUMB  10-00  CUMB     39.18
+AMY WORKMAN 59            100Free   CUMB  10-00  CUMB   1:25.41
+AMY WORKMAN 59            1650Free  CUMB  02-01  MAIL  30:45.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHAR ST.AMAND 63          50Back    CUMB  11-00  GRBG     59.50
+CHAR ST.AMAND 63          100Back   CUMB  11-00  GRBG   2:05.82
+CHAR ST.AMAND 63          100IM     CUMB  11-00  GRBG   2:08.81
+CHAR ST.AMAND 63          200Free   CUMB  11-00  GRBG   4:08.29
+CHAR ST.AMAND 63          1650Free  CUMB  02-01  MAIL  36:38.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARYLEE MEDVE 65          50Back    CUMB  01-01  MEAD     52.41
+MARYLEE MEDVE 65          100Back   CUMB  04-01  CLAR   1:50.36
+MARYLEE MEDVE 65          200Back   CUMB  04-01  CLAR   3:52.40
+MARYLEE MEDVE 65          25Brst    CUMB  01-01  MEAD     24.19
+MARYLEE MEDVE 65          50Brst    CUMB  12/00  GRBG     55.07
+MARYLEE MEDVE 65          100Brst   CUMB  12/00  GRBG   2:04.01
+MARYLEE MEDVE 65          200Brst   CUMB  01-01  MEAD   4:42.13
+MARYLEE MEDVE 65          50Fly     CUMB  01-01  MEAD     56.03
+MARYLEE MEDVE 65          100IM     CUMB  11-00  GRBG   1:58.89
+MARYLEE MEDVE 65          100Free   CUMB  04-01  CLAR   1:32.83
+MARYLEE MEDVE 65          200Free   CUMB  04-01  CLAR   3:29.65
+MARYLEE MEDVE 65          500Free   CUMB  04-01  CLAR   9:09.87
+MARYLEE MEDVE 65          1000Free  CUMB  04-01  CLAR  18:40.31
+MARYLEE MEDVE 65          1650Free  CUMB  02-01  MAIL  32:15.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETTY ROBINSON 78         25Back    CUMB  10-00  CUMB     29.44
+BETTY ROBINSON 78         50Back    CUMB  11-00  GRBG   1:09.70
+BETTY ROBINSON 78         100Back   CUMB  11-00  GRBG   2:42.30
+BETTY ROBINSON 78         200Back   CUMB  10-00  CUMB   5:13.63
+BETTY ROBINSON 78         25Fly     CUMB  10-00  CUMB     30.85
+BETTY ROBINSON 78         100IM     CUMB  11-00  GRBG   2:41.22
+BETTY ROBINSON 78         25Free    CUMB  11-00  GRBG     24.69
+BETTY ROBINSON 78         50Free    CUMB  10-00  CUMB     56.67
+BETTY ROBINSON 78         1650Free  CUMB  02-01  MAIL  1:04:29.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SEAN GALLAGHER 29         50Fly     CUMB  11-00  GRBG     26.79
+SEAN GALLAGHER 29         100IM     CUMB  11-00  GRBG   1:02.09
+SEAN GALLAGHER 29         25Free    CUMB  11-00  GRBG     11.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTT BURLESON 44         25Back    CUMB  10-00  CUMB     20.46
+SCOTT BURLESON 44         50Brst    CUMB  10-00  CUMB     49.25
+SCOTT BURLESON 44         100Brst   CUMB  10-00  CUMB   1:46.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK PARRILL 44           25Back    CUMB  10-00  CUMB     17.06
+JACK PARRILL 44           25Fly     CUMB  10-00  CUMB     13.70
+JACK PARRILL 44           50Free    CUMB  10-00  CUMB     28.93
+JACK PARRILL 44           100Free   CUMB  10-00  CUMB   1:04.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB GARDNER 59            25Back    CUMB  12/00  GRBG     17.63
+BOB GARDNER 59            50Back    CUMB  11-00  GRBG     37.41
+BOB GARDNER 59            100Back   CUMB  11-00  GRBG   1:20.81
+BOB GARDNER 59            200Back   CUMB  12/00  GRBG   3:02.53
+BOB GARDNER 59            25Brst    CUMB  11-00  GRBG     18.83
+BOB GARDNER 59            50Brst    CUMB  12/00  GRBG     42.53
+BOB GARDNER 59            100IM     CUMB  11-00  GRBG   1:23.15
+BOB GARDNER 59            200IM     CUMB  10-00  CUMB   3:06.55
+BOB GARDNER 59            50Free    CUMB  10-00  CUMB     31.49
+BOB GARDNER 59            100Free   CUMB  12/00  GRBG   1:10.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WORKMAN 59           50Brst    CUMB  10-00  CUMB     48.71
+BILL WORKMAN 59           100Brst   CUMB  10-00  CUMB   1:49.54
+BILL WORKMAN 59           50Free    CUMB  10-00  CUMB     44.61
+BILL WORKMAN 59           100Free   CUMB  10-00  CUMB   1:40.03
+BILL WORKMAN 59           1650Free  CUMB  02-01  MAIL  35:15.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICHARD HUNKLER 65        25Back    CUMB  02-01  CMU      15.93
+RICHARD HUNKLER 65        50Back    CUMB  04-01  CLAR     36.42
+RICHARD HUNKLER 65        25Brst    CUMB  01-01  MEAD     17.56
+RICHARD HUNKLER 65        50Brst    CUMB  02-01  CMU      40.21
+RICHARD HUNKLER 65        25Fly     CUMB  02-01  CMU      13.56
+RICHARD HUNKLER 65        50Fly     CUMB  01-01  MEAD     32.73
+RICHARD HUNKLER 65        25Free    CUMB  04-01  CLAR     12.59
+RICHARD HUNKLER 65        50Free    CUMB  02-01  CMU      27.12
+RICHARD HUNKLER 65        100Free   CUMB  04-01  CLAR   1:02.44
+RICHARD HUNKLER 65        1650Free  CUMB  02-01  MAIL  26:08.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AL PUHALLA 67             25Back    CUMB  10-00  CUMB     21.53
+AL PUHALLA 67             50Back    CUMB  11-00  GRBG     46.67
+AL PUHALLA 67             100Back   CUMB  11-00  GRBG   1:41.33
+AL PUHALLA 67             200Back   CUMB  10-00  CUMB   3:35.87
+AL PUHALLA 67             25Free    CUMB  11-00  GRBG     15.78
+AL PUHALLA 67             50Free    CUMB  10-00  CUMB     35.05
+AL PUHALLA 67             100Free   CUMB  10-00  CUMB   1:23.12
+AL PUHALLA 67             200Free   CUMB  11-00  GRBG   3:09.07
+AL PUHALLA 67             500Free   CUMB  12/00  GRBG   8:49.23

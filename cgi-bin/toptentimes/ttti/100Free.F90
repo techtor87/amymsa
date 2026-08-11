@@ -1,0 +1,22 @@
+﻿
+ln1=Young
+fn1=Judy
+tname=JTWN
+date=2/5/2017
+pname=Franklin YMCA
+time=2:10.05
+=
+ln1=Charnes
+fn1=Phyl
+tname=HCY
+date=10/21/2018
+pname=Rose E. Schneider YMCA
+time=2:34.01
+=
+ln1=Menges
+fn1=Peg
+tname=SHY
+date=2/19/2017
+pname=Rose E. Schneider YMCA
+time=2:52.27
+=

@@ -1,0 +1,134 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEATHER STERNBY 21        50Brst    MDVL  10/16  INDY     37.57
+HEATHER STERNBY 21        50Free    MDVL  10/16  INDY     27.70
+HEATHER STERNBY 21        100Free   MDVL  10/16  INDY   1:02.39
+HEATHER STERNBY 21        500Free   MDVL  10/16  INDY   6:56.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANA RUTTENBERG 59        25Back    MDVL  04/17  SPIR     19.11
+DANA RUTTENBERG 59        50Back    MDVL  09/16  BFY      42.37
+DANA RUTTENBERG 59        100Back   MDVL  04/17  SPIR   1:32.57
+DANA RUTTENBERG 59        200Back   MDVL  04/17  SPIR   3:19.81
+DANA RUTTENBERG 59        25Brst    MDVL  03/17  OILC     25.39
+DANA RUTTENBERG 59        100IM     MDVL  09/16  BFY    1:35.81
+DANA RUTTENBERG 59        200IM     MDVL  02/17  FRAN   3:39.85
+DANA RUTTENBERG 59        25Free    MDVL  01/17  GROV     16.93
+DANA RUTTENBERG 59        50Free    MDVL  02/17  FRAN     39.77
+DANA RUTTENBERG 59        100Free   MDVL  10/16  INDY   1:26.46
+DANA RUTTENBERG 59        200Free   MDVL  01/17  GROV   3:18.43
+DANA RUTTENBERG 59        500Free   MDVL  04/17  SPIR   8:35.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANNA CATALANO 59        25Back    MDVL  02/17  CRAN     22.59
+DIANNA CATALANO 59        50Back    MDVL  01/17  GROV     49.77
+DIANNA CATALANO 59        100Back   MDVL  03/17  OILC   1:51.21
+DIANNA CATALANO 59        25Brst    MDVL  03/17  OILC     22.16
+DIANNA CATALANO 59        50Brst    MDVL  02/17  CRAN     48.10
+DIANNA CATALANO 59        100Brst   MDVL  02/17  CRAN   1:52.56
+DIANNA CATALANO 59        25Free    MDVL  01/17  GROV     18.41
+DIANNA CATALANO 59        50Free    MDVL  04/17  SPIR     41.95
+DIANNA CATALANO 59        100Free   MDVL  04/17  SPIR   1:39.17
+DIANNA CATALANO 59        200Free   MDVL  01/17  GROV   3:58.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY DUNFORD 55          25Back    MDVL  02/17  FRAN     29.07
+BECKY DUNFORD 55          50Back    MDVL  04/17  SPIR   1:01.66
+BECKY DUNFORD 55          100Back   MDVL  03/17  OILC   2:12.86
+BECKY DUNFORD 55          25Brst    MDVL  01/17  GROV     23.09
+BECKY DUNFORD 55          50Brst    MDVL  10/16  EDIN     53.30
+BECKY DUNFORD 55          100Brst   MDVL  12/16  SEWY   1:57.33
+BECKY DUNFORD 55          200Brst   MDVL  01/17  GROV   4:09.64
+BECKY DUNFORD 55          25Free    MDVL  01/17  GROV     21.36
+BECKY DUNFORD 55          50Free    MDVL  02/17  CRAN     49.91
+BECKY DUNFORD 55          100Free   MDVL  10/16  EDIN   1:59.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GRETCHEN MYERS 60         25Back    MDVL  04/17  SPIR     17.73
+GRETCHEN MYERS 60         50Back    MDVL  04/17  SPIR     36.91
+GRETCHEN MYERS 60         100Back   MDVL  04/17  SPIR   1:18.66
+GRETCHEN MYERS 60         200Back   MDVL  02/17  FRAN   3:07.11
+GRETCHEN MYERS 60         25Brst    MDVL  01/17  GROV     21.33
+GRETCHEN MYERS 60         50Brst    MDVL  02/17  CRAN     45.34
+GRETCHEN MYERS 60         100Brst   MDVL  02/17  FRAN   1:40.84
+GRETCHEN MYERS 60         25Fly     MDVL  04/17  SPIR     15.35
+GRETCHEN MYERS 60         50Fly     MDVL  01/17  DUQU     37.76
+GRETCHEN MYERS 60         100IM     MDVL  01/17  GROV   1:27.04
+GRETCHEN MYERS 60         25Free    MDVL  01/17  DUQU     14.17
+GRETCHEN MYERS 60         50Free    MDVL  02/17  CRAN     31.04
+GRETCHEN MYERS 60         100Free   MDVL  04/17  SPIR   1:09.51
+GRETCHEN MYERS 60         200Free   MDVL  01/17  DUQU   2:59.77
+GRETCHEN MYERS 60         500Free   MDVL  02/17  CRAN   7:41.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MORGAN LEUNG 19           25Brst    MDVL  01/17  GROV     15.71
+MORGAN LEUNG 19           50Brst    MDVL  02/17  FRAN     33.78
+MORGAN LEUNG 19           100Brst   MDVL  02/17  FRAN   1:15.63
+MORGAN LEUNG 19           200Brst   MDVL  04/17  SPIR   2:47.09
+MORGAN LEUNG 19           25Fly     MDVL  02/17  FRAN     12.84
+MORGAN LEUNG 19           25Free    MDVL  01/17  GROV     11.96
+MORGAN LEUNG 19           50Free    MDVL  04/17  SPIR     26.01
+MORGAN LEUNG 19           100Free   MDVL  02/17  FRAN     58.70
+MORGAN LEUNG 19           200Free   MDVL  04/17  SPIR   2:18.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK DAVIS 31             100Brst   MDVL  12/16  SEWY   1:34.01
+NICK DAVIS 31             25Fly     MDVL  02/17  FRAN     14.65
+NICK DAVIS 31             50Fly     MDVL  01/17  DUQU     32.50
+NICK DAVIS 31             100Fly    MDVL  01/17  DUQU   1:12.57
+NICK DAVIS 31             100IM     MDVL  01/17  DUQU   1:19.31
+NICK DAVIS 31             200IM     MDVL  12/16  SEWY   2:54.67
+NICK DAVIS 31             50Free    MDVL  10/16  EDIN     31.67
+NICK DAVIS 31             100Free   MDVL  02/17  CRAN   1:07.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER FERRY 49            50Back    MDVL  01/17  GROV     50.05
+ROGER FERRY 49            100Back   MDVL  09/16  BFY    1:57.09
+ROGER FERRY 49            50Brst    MDVL  10/16  EDIN     48.29
+ROGER FERRY 49            100Brst   MDVL  02/17  FRAN   1:44.10
+ROGER FERRY 49            200Brst   MDVL  01/17  GROV   3:46.71
+ROGER FERRY 49            50Fly     MDVL  09/16  BFY      53.28
+ROGER FERRY 49            100IM     MDVL  09/16  BFY    1:41.75
+ROGER FERRY 49            200IM     MDVL  02/17  FRAN   3:50.45
+ROGER FERRY 49            50Free    MDVL  10/16  INDY     40.72
+ROGER FERRY 49            100Free   MDVL  02/17  FRAN   1:31.43
+ROGER FERRY 49            200Free   MDVL  01/17  GROV   3:34.60
+ROGER FERRY 49            500Free   MDVL  02/17  FRAN   9:37.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL OYLER 51             25Back    MDVL  10/16  EDIN     14.56
+PAUL OYLER 51             100Back   MDVL  11/16  GRBG   1:03.10
+PAUL OYLER 51             25Brst    MDVL  03/17  OILC     17.02
+PAUL OYLER 51             25Fly     MDVL  12/16  SEWY     12.93
+PAUL OYLER 51             50Fly     MDVL  01/17  DUQU     26.92
+PAUL OYLER 51             100Fly    MDVL  04/17  SPIR     59.18
+PAUL OYLER 51             100IM     MDVL  01/17  GROV   1:02.08
+PAUL OYLER 51             200IM     MDVL  04/17  SPIR   2:15.40
+PAUL OYLER 51             400IM     MDVL  11/16  GRBG   5:14.98
+PAUL OYLER 51             50Free    MDVL  04/17  SPIR     24.72
+PAUL OYLER 51             100Free   MDVL  04/17  SPIR     54.59
+PAUL OYLER 51             200Free   MDVL  04/17  SPIR   2:01.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 64          50Back    MDVL  03/17  OILC     39.21
+BILL LAWRENCE 64          100Back   MDVL  03/17  OILC   1:28.12
+BILL LAWRENCE 64          25Brst    MDVL  03/17  OILC     17.26
+BILL LAWRENCE 64          50Brst    MDVL  02/17  FRAN     39.01
+BILL LAWRENCE 64          100Brst   MDVL  02/17  FRAN   1:30.35
+BILL LAWRENCE 64          25Fly     MDVL  10/16  EDIN     18.38
+BILL LAWRENCE 64          50Fly     MDVL  01/17  GROV     39.99
+BILL LAWRENCE 64          100IM     MDVL  03/17  OILC   1:22.63
+BILL LAWRENCE 64          25Free    MDVL  01/17  GROV     13.90
+BILL LAWRENCE 64          50Free    MDVL  02/17  FRAN     32.35
+BILL LAWRENCE 64          100Free   MDVL  02/17  FRAN   1:13.77
+BILL LAWRENCE 64          200Free   MDVL  01/17  GROV   3:01.49

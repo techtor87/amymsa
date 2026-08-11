@@ -1,0 +1,169 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BELLA MALONE 22           25Brst    HCY   02/20  AVY      18.62
+BELLA MALONE 22           100IM     HCY   02/20  AVY    1:20.21
+BELLA MALONE 22           25Free    HCY   02/20  AVY      13.23
+BELLA MALONE 22           50Free    HCY   11/19  GRBG     29.92
+BELLA MALONE 22           100Free   HCY   11/19  GRBG   1:11.08
+BELLA MALONE 22           1650Free  HCY   03/20  MAIL  37:42.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELSEY WILSON 29          25Back    HCY   01/20  DUQU     15.61
+KELSEY WILSON 29          25Fly     HCY   01/20  DUQU     14.56
+KELSEY WILSON 29          50Free    HCY   01/20  DUQU     29.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROBIN YEAGER 62           25Fly     HCY   01/20  DUQU     16.94
+ROBIN YEAGER 62           50Fly     HCY   10/19  CRAN     37.35
+ROBIN YEAGER 62           25Free    HCY   10/19  CRAN     14.84
+ROBIN YEAGER 62           50Free    HCY   01/20  DUQU     31.89
+ROBIN YEAGER 62           100Free   HCY   01/20  DUQU   1:11.06
+ROBIN YEAGER 62           1650Free  HCY   03/20  MAIL  27:25.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 91           25Back    HCY   11/19  GRBG     29.50
+PHYL CHARNES 91           50Back    HCY   10/19  CRAN   1:13.96
+PHYL CHARNES 91           100Back   HCY   10/19  CRAN   2:40.38
+PHYL CHARNES 91           200Back   HCY   11/19  GRBG   5:54.95
+PHYL CHARNES 91           25Fly     HCY   11/19  GRBG     53.52
+PHYL CHARNES 91           25Free    HCY   10/19  CRAN     30.88
+PHYL CHARNES 91           100Free   HCY   11/19  GRBG   2:39.18
+PHYL CHARNES 91           200Free   HCY   10/19  CRAN   5:34.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GABE WILSON 29            25Fly     HCY   01/20  DUQU     11.46
+GABE WILSON 29            50Fly     HCY   02/20  AVY      26.12
+GABE WILSON 29            100Fly    HCY   02/20  AVY      57.93
+GABE WILSON 29            25Free    HCY   02/20  AVY      11.01
+GABE WILSON 29            50Free    HCY   01/20  DUQU     23.28
+GABE WILSON 29            100Free   HCY   01/20  DUQU     50.69
+GABE WILSON 29            1650Free  HCY   03/20  MAIL  20:04.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREW BARTLETT 33        25Back    HCY   01/20  DUQU     13.79
+ANDREW BARTLETT 33        50Back    HCY   02/20  AVY      31.20
+ANDREW BARTLETT 33        25Brst    HCY   02/20  AVY      17.16
+ANDREW BARTLETT 33        50Brst    HCY   01/20  DUQU     37.23
+ANDREW BARTLETT 33        25Fly     HCY   01/20  DUQU     13.00
+ANDREW BARTLETT 33        100IM     HCY   02/20  AVY    1:10.12
+ANDREW BARTLETT 33        25Free    HCY   02/20  AVY      12.53
+ANDREW BARTLETT 33        50Free    HCY   01/20  DUQU     26.58
+ANDREW BARTLETT 33        1650Free  HCY   03/20  MAIL  33:15.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL PHILLIPS 33       25Back    HCY   01/20  DUQU     16.03
+MICHAEL PHILLIPS 33       25Brst    HCY   02/20  AVY      15.28
+MICHAEL PHILLIPS 33       50Brst    HCY   03/20  THEL     33.83
+MICHAEL PHILLIPS 33       100Brst   HCY   03/20  THEL   1:17.10
+MICHAEL PHILLIPS 33       200Brst   HCY   10/19  CRAN   2:56.04
+MICHAEL PHILLIPS 33       50Fly     HCY   10/19  CRAN     28.67
+MICHAEL PHILLIPS 33       100Fly    HCY   02/20  AVY    1:09.55
+MICHAEL PHILLIPS 33       100IM     HCY   02/20  AVY    1:09.53
+MICHAEL PHILLIPS 33       25Free    HCY   10/19  CRAN     12.46
+MICHAEL PHILLIPS 33       50Free    HCY   01/20  DUQU     26.86
+MICHAEL PHILLIPS 33       100Free   HCY   01/20  DUQU   1:01.35
+MICHAEL PHILLIPS 33       200Free   HCY   10/19  CRAN   2:20.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF OWENS 33             25Free    HCY   12/19  SEWY     14.29
+JEFF OWENS 33             50Free    HCY   01/20  DUQU     28.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN EDWARDS 51           50Brst    HCY   01/20  DUQU     38.00
+JOHN EDWARDS 51           25Fly     HCY   01/20  DUQU     13.95
+JOHN EDWARDS 51           50Free    HCY   01/20  DUQU     27.86
+JOHN EDWARDS 51           100Free   HCY   01/20  DUQU   1:00.78
+JOHN EDWARDS 51           1650Free  HCY   03/20  MAIL  25:20.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MERINAR 57           200IM     HCY   01/20  DUQU   3:06.45
+JACK MERINAR 57           50Free    HCY   01/20  DUQU     28.44
+JACK MERINAR 57           100Free   HCY   01/20  DUQU   1:08.92
+JACK MERINAR 57           1650Free  HCY   03/20  MAIL  26:30.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JONATHAN RIGGS 62         50Back    HCY   12/19  SEWY     32.62
+JONATHAN RIGGS 62         100Back   HCY   12/19  SEWY   1:13.66
+JONATHAN RIGGS 62         200Back   HCY   09/19  EDIN   2:46.03
+JONATHAN RIGGS 62         25Brst    HCY   02/20  AVY      19.09
+JONATHAN RIGGS 62         25Fly     HCY   09/19  EDIN     13.90
+JONATHAN RIGGS 62         50Fly     HCY   12/19  SEWY     30.54
+JONATHAN RIGGS 62         100IM     HCY   02/20  AVY    1:16.99
+JONATHAN RIGGS 62         25Free    HCY   02/20  AVY      13.05
+JONATHAN RIGGS 62         100Free   HCY   09/19  EDIN   1:04.64
+JONATHAN RIGGS 62         200Free   HCY   02/20  AVY    2:19.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID MUDRICK 64          25Back    HCY   01/20  DUQU     38.30
+DAVID MUDRICK 64          50Back    HCY   02/20  AVY    1:17.35
+DAVID MUDRICK 64          25Brst    HCY   10/19  CRAN     38.08
+DAVID MUDRICK 64          50Brst    HCY   09/19  EDIN   1:33.14
+DAVID MUDRICK 64          25Fly     HCY   09/19  EDIN     43.09
+DAVID MUDRICK 64          25Free    HCY   10/19  CRAN     23.63
+DAVID MUDRICK 64          100Free   HCY   09/19  EDIN   2:44.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 68          200Back   HCY   11/19  GRBG   3:42.91
+LEE GUSTAFSON 68          50Brst    HCY   09/19  EDIN     46.54
+LEE GUSTAFSON 68          100Brst   HCY   11/19  GRBG   1:42.49
+LEE GUSTAFSON 68          50Fly     HCY   02/20  AVY      34.90
+LEE GUSTAFSON 68          200Fly    HCY   01/20  DUQU   3:35.22
+LEE GUSTAFSON 68          100IM     HCY   10/19  CRAN   1:33.94
+LEE GUSTAFSON 68          200IM     HCY   01/20  DUQU   3:16.88
+LEE GUSTAFSON 68          25Free    HCY   02/20  AVY      14.29
+LEE GUSTAFSON 68          50Free    HCY   11/19  GRBG     29.67
+LEE GUSTAFSON 68          100Free   HCY   09/19  EDIN   1:12.97
+LEE GUSTAFSON 68          200Free   HCY   10/19  CRAN   2:35.71
+LEE GUSTAFSON 68          500Free   HCY   09/19  EDIN   7:33.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 65            25Back    HCY   01/20  DUQU     18.51
+GARY ABBATE 65            25Brst    HCY   10/19  CRAN     17.60
+GARY ABBATE 65            50Brst    HCY   11/19  GRBG     37.31
+GARY ABBATE 65            100Brst   HCY   11/19  GRBG   1:23.93
+GARY ABBATE 65            200Brst   HCY   10/19  CRAN   3:16.52
+GARY ABBATE 65            25Fly     HCY   01/20  DUQU     15.50
+GARY ABBATE 65            50Fly     HCY   02/20  AVY      34.66
+GARY ABBATE 65            100Fly    HCY   02/20  AVY    1:32.12
+GARY ABBATE 65            200Fly    HCY   01/20  DUQU   3:33.40
+GARY ABBATE 65            100IM     HCY   12/19  SEWY   1:19.40
+GARY ABBATE 65            200IM     HCY   09/19  EDIN   3:06.18
+GARY ABBATE 65            400IM     HCY   10/19  CRAN   6:56.12
+GARY ABBATE 65            25Free    HCY   12/19  SEWY     14.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED BORSUK 66              25Back    HCY   11/19  EDIN     18.09
+ED BORSUK 66              50Brst    HCY   09/19  EDIN     36.96
+ED BORSUK 66              200Brst   HCY   02/20  AVY    3:10.73
+ED BORSUK 66              25Fly     HCY   11/19  EDIN     14.41
+ED BORSUK 66              25Free    HCY   02/20  AVY      13.36
+ED BORSUK 66              50Free    HCY   09/19  EDIN     27.90
+ED BORSUK 66              100Free   HCY   09/19  EDIN   1:01.23
+ED BORSUK 66              200Free   HCY   02/20  AVY    2:10.19
+ED BORSUK 66              500Free   HCY   11/19  EDIN   5:55.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LYNN NYE 85               25Back    HCY   11/19  GRBG     42.72
+LYNN NYE 85               50Back    HCY   12/19  SEWY   1:41.14
+LYNN NYE 85               25Brst    HCY   12/19  SEWY   1:04.55
+LYNN NYE 85               50Brst    HCY   11/19  GRBG   2:26.61
+LYNN NYE 85               25Free    HCY   10/19  CRAN     32.84
+LYNN NYE 85               50Free    HCY   11/19  GRBG   1:18.36
+LYNN NYE 85               100Free   HCY   11/19  GRBG   3:10.32
+LYNN NYE 85               200Free   HCY   12/19  SEWY   6:50.12

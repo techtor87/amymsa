@@ -1,0 +1,163 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BREANNA KNICELY 28        25Brst    HCY   12/17  SEWY     19.34
+BREANNA KNICELY 28        50Fly     HCY   12/17  SEWY     37.34
+BREANNA KNICELY 28        100IM     HCY   12/17  SEWY   1:27.13
+BREANNA KNICELY 28        200Free   HCY   12/17  SEWY   2:50.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATIE FELTON 29           50Back    HCY   12/17  SEWY     43.01
+KATIE FELTON 29           50Fly     HCY   02/18  CRAN     36.38
+KATIE FELTON 29           100Fly    HCY   02/18  CRAN   1:34.81
+KATIE FELTON 29           200Fly    HCY   01/18  DUQU   3:49.94
+KATIE FELTON 29           100IM     HCY   02/18  CRAN   1:24.06
+KATIE FELTON 29           200IM     HCY   01/18  DUQU   3:24.52
+KATIE FELTON 29           50Free    HCY   01/18  DUQU     32.32
+KATIE FELTON 29           100Free   HCY   01/18  DUQU   1:15.99
+KATIE FELTON 29           200Free   HCY   02/18  CRAN   2:50.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STACY BERRY 58            25Back    HCY   01/18  DUQU     22.37
+STACY BERRY 58            50Back    HCY   12/17  SEWY     52.13
+STACY BERRY 58            25Brst    HCY   12/17  SEWY     21.21
+STACY BERRY 58            50Brst    HCY   11/17  GRBG     48.38
+STACY BERRY 58            25Fly     HCY   01/18  DUQU     19.56
+STACY BERRY 58            50Fly     HCY   12/17  SEWY     45.93
+STACY BERRY 58            25Free    HCY   12/17  SEWY     16.25
+STACY BERRY 58            50Free    HCY   11/17  GRBG     37.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 89           25Back    HCY   01/18  DUQU     27.59
+PHYL CHARNES 89           50Back    HCY   12/17  SEWY   1:02.93
+PHYL CHARNES 89           100Back   HCY   02/18  CRAN   2:23.83
+PHYL CHARNES 89           200Back   HCY   11/17  GRBG   5:29.13
+PHYL CHARNES 89           25Brst    HCY   12/17  SEWY     39.12
+PHYL CHARNES 89           25Free    HCY   12/17  SEWY     27.38
+PHYL CHARNES 89           50Free    HCY   11/17  GRBG   1:09.42
+PHYL CHARNES 89           100Free   HCY   11/17  GRBG   2:42.98
+PHYL CHARNES 89           200Free   HCY   02/18  CRAN   5:47.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL PHILLIPS 31       50Back    HCY   12/17  SEWY     35.34
+MICHAEL PHILLIPS 31       25Brst    HCY   04/18  SPIR     14.92
+MICHAEL PHILLIPS 31       50Brst    HCY   04/18  SPIR     32.94
+MICHAEL PHILLIPS 31       100Brst   HCY   04/18  SPIR   1:14.72
+MICHAEL PHILLIPS 31       200Brst   HCY   04/18  SPIR   2:50.62
+MICHAEL PHILLIPS 31       50Fly     HCY   04/18  SPIR     28.69
+MICHAEL PHILLIPS 31       100Fly    HCY   04/18  SPIR   1:08.70
+MICHAEL PHILLIPS 31       200Fly    HCY   04/18  SPIR   3:08.25
+MICHAEL PHILLIPS 31       100IM     HCY   12/17  SEWY   1:13.51
+MICHAEL PHILLIPS 31       50Free    HCY   11/17  GRBG     26.85
+MICHAEL PHILLIPS 31       100Free   HCY   01/18  DUQU   1:00.53
+MICHAEL PHILLIPS 31       200Free   HCY   12/17  SEWY   2:24.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF OWENS 31             25Back    HCY   11/17  GRBG     17.22
+JEFF OWENS 31             50Back    HCY   12/17  SEWY     38.89
+JEFF OWENS 31             50Brst    HCY   11/17  GRBG     41.64
+JEFF OWENS 31             25Free    HCY   12/17  SEWY     13.09
+JEFF OWENS 31             50Free    HCY   11/17  GRBG     30.72
+JEFF OWENS 31             100Free   HCY   11/17  GRBG   1:09.24
+JEFF OWENS 31             200Free   HCY   12/17  SEWY   2:29.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREW BARTLETT 31        25Back    HCY   01/18  DUQU     13.37
+ANDREW BARTLETT 31        50Back    HCY   02/18  CRAN     30.44
+ANDREW BARTLETT 31        100Back   HCY   04/18  SPIR   1:06.37
+ANDREW BARTLETT 31        200Back   HCY   04/18  SPIR   2:35.87
+ANDREW BARTLETT 31        25Brst    HCY   02/18  CRAN     17.12
+ANDREW BARTLETT 31        25Fly     HCY   01/18  DUQU     12.95
+ANDREW BARTLETT 31        100IM     HCY   04/18  SPIR   1:08.31
+ANDREW BARTLETT 31        25Free    HCY   04/18  SPIR     12.46
+ANDREW BARTLETT 31        50Free    HCY   04/18  SPIR     25.82
+ANDREW BARTLETT 31        1650Free  HCY   03/18  MAIL  22:18.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN EDWARDS 49           25Brst    HCY   02/18  CRAN     16.59
+JOHN EDWARDS 49           50Brst    HCY   11/17  GRBG     38.11
+JOHN EDWARDS 49           25Fly     HCY   01/18  DUQU     13.53
+JOHN EDWARDS 49           50Fly     HCY   02/18  CRAN     31.86
+JOHN EDWARDS 49           100IM     HCY   02/18  CRAN   1:11.57
+JOHN EDWARDS 49           25Free    HCY   02/18  CRAN     12.85
+JOHN EDWARDS 49           50Free    HCY   01/18  DUQU     28.25
+JOHN EDWARDS 49           100Free   HCY   11/17  GRBG   1:02.58
+JOHN EDWARDS 49           1650Free  HCY   03/18  MAIL  25:15.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MERINAR 55           25Fly     HCY   11/17  GRBG     14.51
+JACK MERINAR 55           50Fly     HCY   04/18  SPIR     30.84
+JACK MERINAR 55           100Fly    HCY   04/18  SPIR   1:12.28
+JACK MERINAR 55           200Fly    HCY   04/18  SPIR   3:01.83
+JACK MERINAR 55           200IM     HCY   04/18  SPIR   2:48.71
+JACK MERINAR 55           400IM     HCY   04/18  SPIR   6:16.26
+JACK MERINAR 55           50Free    HCY   04/18  SPIR     27.13
+JACK MERINAR 55           100Free   HCY   11/17  GRBG   1:05.15
+JACK MERINAR 55           200Free   HCY   04/18  SPIR   2:23.84
+JACK MERINAR 55           1650Free  HCY   03/18  MAIL  24:45.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 63            50Back    HCY   02/18  CRAN     41.25
+GARY ABBATE 63            100Back   HCY   12/17  SEWY   1:35.61
+GARY ABBATE 63            200Back   HCY   11/17  GRBG   3:39.50
+GARY ABBATE 63            25Brst    HCY   04/18  SPIR     16.72
+GARY ABBATE 63            50Brst    HCY   01/18  DUQU     36.38
+GARY ABBATE 63            100Brst   HCY   04/18  SPIR   1:20.34
+GARY ABBATE 63            200Brst   HCY   04/18  SPIR   3:08.16
+GARY ABBATE 63            50Fly     HCY   12/17  SEWY     40.34
+GARY ABBATE 63            100Fly    HCY   04/18  SPIR   1:29.77
+GARY ABBATE 63            200Fly    HCY   01/18  DUQU   3:26.15
+GARY ABBATE 63            100IM     HCY   12/17  SEWY   1:24.91
+GARY ABBATE 63            200IM     HCY   11/17  GRBG   3:05.33
+GARY ABBATE 63            400IM     HCY   02/18  CRAN   6:48.17
+GARY ABBATE 63            50Free    HCY   01/18  DUQU     33.14
+GARY ABBATE 63            100Free   HCY   11/17  GRBG   1:15.56
+GARY ABBATE 63            200Free   HCY   12/17  SEWY   2:57.84
+GARY ABBATE 63            500Free   HCY   11/17  GRBG   7:56.25
+GARY ABBATE 63            1650Free  HCY   03/18  MAIL  39:40.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JONATHAN RIGGS 60         25Back    HCY   01/18  DUQU     15.15
+JONATHAN RIGGS 60         50Back    HCY   04/18  SPIR     31.66
+JONATHAN RIGGS 60         100Back   HCY   04/18  SPIR   1:09.17
+JONATHAN RIGGS 60         200Back   HCY   04/18  SPIR   2:35.13
+JONATHAN RIGGS 60         25Fly     HCY   03/18  OILC     13.25
+JONATHAN RIGGS 60         50Fly     HCY   04/18  SPIR     30.64
+JONATHAN RIGGS 60         200IM     HCY   01/18  DUQU   2:39.64
+JONATHAN RIGGS 60         50Free    HCY   01/18  DUQU     27.97
+JONATHAN RIGGS 60         100Free   HCY   03/18  OILC   1:00.41
+JONATHAN RIGGS 60         500Free   HCY   03/18  OILC   6:10.55
+JONATHAN RIGGS 60         1650Free  HCY   03/18  MAIL  22:56.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 66          25Fly     HCY   04/18  SPIR     14.33
+LEE GUSTAFSON 66          50Fly     HCY   04/18  SPIR     33.34
+LEE GUSTAFSON 66          100Fly    HCY   04/18  SPIR   1:22.29
+LEE GUSTAFSON 66          200Fly    HCY   04/18  SPIR   3:14.98
+LEE GUSTAFSON 66          100IM     HCY   12/17  SEWY   1:26.63
+LEE GUSTAFSON 66          50Free    HCY   04/18  SPIR     29.76
+LEE GUSTAFSON 66          100Free   HCY   01/18  DUQU   1:09.84
+LEE GUSTAFSON 66          200Free   HCY   12/17  SEWY   2:30.52
+LEE GUSTAFSON 66          500Free   HCY   04/18  SPIR   7:02.47
+LEE GUSTAFSON 66          1650Free  HCY   03/18  MAIL  25:59.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LYNN NYE 83               25Back    HCY   01/18  DUQU     42.85
+LYNN NYE 83               50Back    HCY   02/18  CRAN   1:29.37
+LYNN NYE 83               25Brst    HCY   04/18  SPIR     52.91
+LYNN NYE 83               25Free    HCY   12/17  SEWY     31.34
+LYNN NYE 83               50Free    HCY   01/18  DUQU   1:11.75
+LYNN NYE 83               100Free   HCY   04/18  SPIR   2:44.39
+LYNN NYE 83               200Free   HCY   04/18  SPIR   6:15.10

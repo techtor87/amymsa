@@ -1,0 +1,78 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY BETH MCFARLAND 30    25Brst    GBGY  11/16  GRBG     16.60
+MARY BETH MCFARLAND 30    50Brst    GBGY  12/16  SEWY     37.76
+MARY BETH MCFARLAND 30    100Brst   GBGY  12/16  SEWY   1:20.34
+MARY BETH MCFARLAND 30    25Fly     GBGY  12/16  SEWY     15.25
+MARY BETH MCFARLAND 30    50Fly     GBGY  11/16  GRBG     37.06
+MARY BETH MCFARLAND 30    100IM     GBGY  11/16  GRBG   1:18.74
+MARY BETH MCFARLAND 30    25Free    GBGY  11/16  GRBG     14.50
+MARY BETH MCFARLAND 30    50Free    GBGY  12/16  SEWY     31.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SARAH JOYCE 32            25Back    GBGY  12/16  SEWY     15.59
+SARAH JOYCE 32            50Back    GBGY  11/16  GRBG     32.85
+SARAH JOYCE 32            100Back   GBGY  11/16  GRBG   1:11.93
+SARAH JOYCE 32            25Fly     GBGY  12/16  SEWY     14.86
+SARAH JOYCE 32            100IM     GBGY  11/16  GRBG   1:15.05
+SARAH JOYCE 32            200IM     GBGY  12/16  SEWY   2:39.26
+SARAH JOYCE 32            25Free    GBGY  11/16  GRBG     13.78
+SARAH JOYCE 32            100Free   GBGY  12/16  SEWY   1:06.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICHOLAS HANOVICE 28      25Brst    GBGY  01/17  DUQU     15.90
+NICHOLAS HANOVICE 28      50Brst    GBGY  02/17  FRAN     36.70
+NICHOLAS HANOVICE 28      25Fly     GBGY  02/17  FRAN     15.72
+NICHOLAS HANOVICE 28      50Fly     GBGY  01/17  DUQU     29.73
+NICHOLAS HANOVICE 28      100IM     GBGY  01/17  DUQU   1:12.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREW CROPCHO 30         50Brst    GBGY  02/17  CRAN     35.22
+ANDREW CROPCHO 30         100Brst   GBGY  12/16  SEWY   1:15.15
+ANDREW CROPCHO 30         200Brst   GBGY  01/17  DUQU   2:50.01
+ANDREW CROPCHO 30         25Fly     GBGY  12/16  SEWY     12.00
+ANDREW CROPCHO 30         50Fly     GBGY  11/16  GRBG     27.61
+ANDREW CROPCHO 30         25Free    GBGY  11/16  GRBG     11.56
+ANDREW CROPCHO 30         50Free    GBGY  12/16  SEWY     26.10
+ANDREW CROPCHO 30         100Free   GBGY  12/16  SEWY     57.98
+ANDREW CROPCHO 30         200Free   GBGY  11/16  GRBG   2:26.91
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+D. J. MILLER 36           25Back    GBGY  12/16  SEWY     17.93
+D. J. MILLER 36           25Brst    GBGY  11/16  GRBG     16.28
+D. J. MILLER 36           25Free    GBGY  01/17  DUQU     12.29
+D. J. MILLER 36           50Free    GBGY  12/16  SEWY     27.83
+D. J. MILLER 36           100Free   GBGY  12/16  SEWY   1:02.13
+D. J. MILLER 36           200Free   GBGY  01/17  DUQU   2:17.19
+D. J. MILLER 36           500Free   GBGY  12/16  SEWY   6:56.37
+D. J. MILLER 36           1650Free  GRBG  03/17  MAIL  23:05.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAY FORTUNA 42            25Brst    GBGY  11/16  GRBG     16.63
+RAY FORTUNA 42            25Free    GBGY  11/16  GRBG     12.67
+RAY FORTUNA 42            200Free   GBGY  11/16  GRBG   2:17.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAY GIBB 42               25Back    GBGY  12/16  SEWY     15.87
+JAY GIBB 42               50Back    GBGY  01/17  DUQU     35.61
+JAY GIBB 42               25Brst    GBGY  03/17  OILC     16.67
+JAY GIBB 42               50Brst    GBGY  02/17  FRAN     38.78
+JAY GIBB 42               25Free    GBGY  01/17  DUQU     12.47
+JAY GIBB 42               100Free   GBGY  02/17  FRAN   1:03.81
+JAY GIBB 42               200Free   GBGY  03/17  OILC   2:29.47
+JAY GIBB 42               500Free   GBGY  12/16  SEWY   7:21.13
+JAY GIBB 42               1650Free  GRBG  03/17  MAIL  25:50.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN KUZMKOWSKI 62        25Brst    GBGY  11/16  GRBG     18.69
+JOHN KUZMKOWSKI 62        50Fly     GBGY  11/16  GRBG     42.96
+JOHN KUZMKOWSKI 62        100IM     GBGY  11/16  GRBG   1:29.56
+JOHN KUZMKOWSKI 62        25Free    GBGY  11/16  GRBG     14.97

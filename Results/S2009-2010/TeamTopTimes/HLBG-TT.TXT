@@ -1,0 +1,88 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURA BURKE 29            100IM     HLBG  10/09  HLBG   1:29.78
+LAURA BURKE 29            25Free    HLBG  10/09  HLBG     14.19
+LAURA BURKE 29            200Free   HLBG  10/09  HLBG   2:51.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNIFER LONG 44          50Back    HLBG  10/09  HLBG     40.35
+JENNIFER LONG 44          100Back   HLBG  10/09  HLBG   1:30.82
+JENNIFER LONG 44          25Brst    HLBG  10/09  HLBG     18.01
+JENNIFER LONG 44          400IM     HLBG  10/09  HLBG   7:15.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTT HUMPHREYS 25        25Back    HLBG  10/10  AVY      13.59
+SCOTT HUMPHREYS 25        50Brst    HLBG  10/10  AVY      32.05
+SCOTT HUMPHREYS 25        25Fly     HLBG  10/10  AVY      11.49
+SCOTT HUMPHREYS 25        50Fly     HLBG  10/09  HLBG     25.55
+SCOTT HUMPHREYS 25        100IM     HLBG  10/09  HLBG     59.94
+SCOTT HUMPHREYS 25        25Free    HLBG  10/09  HLBG     10.40
+SCOTT HUMPHREYS 25        100Free   HLBG  10/10  AVY      53.34
+SCOTT HUMPHREYS 25        200Free   HLBG  10/09  HLBG   2:01.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SEAN BURKE 30             50Fly     HLBG  10/09  HLBG     28.60
+SEAN BURKE 30             100IM     HLBG  10/09  HLBG   1:05.96
+SEAN BURKE 30             200Free   HLBG  10/09  HLBG   2:15.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATRICK BANEY 36          50Fly     HLBG  10/09  HLBG     34.79
+PATRICK BANEY 36          100IM     HLBG  10/09  HLBG   1:24.44
+PATRICK BANEY 36          25Free    HLBG  10/09  HLBG     14.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK SHERLOCK 48          100Back   HLBG  10/09  HLBG   1:43.40
+MARK SHERLOCK 48          25Free    HLBG  10/09  HLBG     15.46
+MARK SHERLOCK 48          200Free   HLBG  10/09  HLBG   2:51.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LOREN HERSHBERGER 53      50Back    HLBG  02/10  CRAN     36.32
+LOREN HERSHBERGER 53      100Back   HLBG  02/10  CRAN   1:18.21
+LOREN HERSHBERGER 53      200Back   HLBG  11/09  GRBG   3:06.89
+LOREN HERSHBERGER 53      25Brst    HLBG  04/10  CLAR     14.59
+LOREN HERSHBERGER 53      50Brst    HLBG  09/09  BFY      32.31
+LOREN HERSHBERGER 53      100Brst   HLBG  09/09  BFY    1:11.43
+LOREN HERSHBERGER 53      200Brst   HLBG  02/10  CRAN   2:46.29
+LOREN HERSHBERGER 53      50Fly     HLBG  10/09  HLBG     32.20
+LOREN HERSHBERGER 53      100Fly    HLBG  10/09  HLBG   1:12.92
+LOREN HERSHBERGER 53      200Fly    HLBG  11/09  GRBG   2:58.07
+LOREN HERSHBERGER 53      100IM     HLBG  10/09  HLBG   1:11.23
+LOREN HERSHBERGER 53      200IM     HLBG  09/09  BFY    2:41.29
+LOREN HERSHBERGER 53      400IM     HLBG  10/09  HLBG   6:00.55
+LOREN HERSHBERGER 53      50Free    HLBG  11/09  GRBG     28.01
+LOREN HERSHBERGER 53      100Free   HLBG  09/09  BFY    1:01.86
+LOREN HERSHBERGER 53      200Free   HLBG  02/10  CRAN   2:34.42
+LOREN HERSHBERGER 53      500Free   HLBG  11/09  GRBG   7:28.17
+LOREN HERSHBERGER 53      1650Free  HLBG  03/10  MAIL  24:48.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM LONG 52               25Brst    HLBG  10/09  HLBG     18.66
+TIM LONG 52               25Free    HLBG  10/09  HLBG     13.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE GORMAN 51            25Back    HLBG  11/09  GRBG     16.08
+DAVE GORMAN 51            50Back    HLBG  04/10  CLAR     35.64
+DAVE GORMAN 51            100Back   HLBG  04/10  CLAR   1:16.22
+DAVE GORMAN 51            200Back   HLBG  11/09  GRBG   2:43.51
+DAVE GORMAN 51            50Fly     HLBG  04/10  CLAR     34.16
+DAVE GORMAN 51            100Fly    HLBG  10/09  HLBG   1:22.48
+DAVE GORMAN 51            50Free    HLBG  11/09  GRBG     28.68
+DAVE GORMAN 51            200Free   HLBG  04/10  CLAR   2:25.58
+DAVE GORMAN 51            500Free   HLBG  04/10  CLAR   6:21.46
+DAVE GORMAN 51            1650Free  HLBG  03/10  MAIL  22:28.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK HARTYE 61           50Fly     HLBG  10/09  HLBG     27.80
+FRANK HARTYE 61           100IM     HLBG  10/09  HLBG   1:09.68
+FRANK HARTYE 61           25Free    HLBG  10/09  HLBG     11.67
+FRANK HARTYE 61           200Free   HLBG  10/09  HLBG   2:12.42

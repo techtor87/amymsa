@@ -1,0 +1,73 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY DEPAUL 20           50Back    ESPY  04/05  CLAR     33.86
+KELLY DEPAUL 20           100Back   ESPY  04/05  CLAR   1:12.62
+KELLY DEPAUL 20           25Brst    ESPY  01/05  AVY      18.02
+KELLY DEPAUL 20           50Brst    ESPY  04/05  CLAR     38.55
+KELLY DEPAUL 20           200Brst   ESPY  03/05  CMU    3:02.62
+KELLY DEPAUL 20           25Free    ESPY  04/05  CLAR     12.91
+KELLY DEPAUL 20           50Free    ESPY  04/05  CLAR     28.50
+KELLY DEPAUL 20           100Free   ESPY  04/05  CLAR   1:02.58
+KELLY DEPAUL 20           200Free   ESPY  04/05  CLAR   2:23.72
+KELLY DEPAUL 20           1650Free  ESPY  03/05  MAIL  24:00.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURA BROCKENBROUGH 34    100Back   ESPY  01/05  AVY    1:13.87
+LAURA BROCKENBROUGH 34    100IM     ESPY  01/05  AVY    1:14.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLI MCINTYRE 35         50Back    ESPY  03/05  CMU      39.39
+KELLI MCINTYRE 35         25Brst    ESPY  03/05  CMU      20.34
+KELLI MCINTYRE 35         100IM     ESPY  03/05  CMU    1:28.34
+KELLI MCINTYRE 35         25Free    ESPY  01/05  AVY      15.19
+KELLI MCINTYRE 35         1650Free  ESPY  03/05  MAIL  32:21.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWN HAUPT 24            25Back    ESPY  04/05  CLAR     13.93
+SHAWN HAUPT 24            50Back    ESPY  03/05  CMU      28.98
+SHAWN HAUPT 24            100Back   ESPY  03/05  CMU    1:01.73
+SHAWN HAUPT 24            25Fly     ESPY  04/05  CLAR     12.57
+SHAWN HAUPT 24            50Fly     ESPY  01/05  AVY      27.78
+SHAWN HAUPT 24            100IM     ESPY  01/05  GCY    1:05.21
+SHAWN HAUPT 24            25Free    ESPY  03/05  CMU      11.75
+SHAWN HAUPT 24            100Free   ESPY  04/05  CLAR     57.95
+SHAWN HAUPT 24            200Free   ESPY  03/05  CMU    2:07.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BROCKENBROUGH 46     100Fly    ESPY  01/05  AVY    1:29.43
+JOHN BROCKENBROUGH 46     100IM     ESPY  01/05  AVY    1:17.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CRAIG BASS 48             25Brst    ESPY  04/05  CLAR     15.59
+CRAIG BASS 48             25Fly     ESPY  04/05  CLAR     13.16
+CRAIG BASS 48             50Fly     ESPY  01/05  GCY      30.00
+CRAIG BASS 48             100IM     ESPY  04/05  CLAR   1:11.96
+CRAIG BASS 48             25Free    ESPY  04/05  CLAR     12.00
+CRAIG BASS 48             50Free    ESPY  04/05  CLAR     28.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD GRACE 47             25Back    ESPY  02/05  UNIO     15.20
+BRAD GRACE 47             50Back    ESPY  03/05  CMU      31.84
+BRAD GRACE 47             100IM     ESPY  03/05  CMU    1:12.89
+BRAD GRACE 47             25Free    ESPY  01/05  AVY      11.17
+BRAD GRACE 47             50Free    ESPY  02/05  UNIO     25.98
+BRAD GRACE 47             100Free   ESPY  02/05  UNIO     58.51
+BRAD GRACE 47             200Free   ESPY  03/05  CMU    2:21.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY HILL 45             25Brst    ESPY  03/05  CMU      18.40
+RANDY HILL 45             200Brst   ESPY  03/05  CMU    3:29.90
+RANDY HILL 45             25Free    ESPY  03/05  CMU      15.40
+RANDY HILL 45             1650Free  ESPY  03/05  MAIL  33:37.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER BROCKENBROUGH 70    500Free   ESPY  09/04  SEWY   9:53.02

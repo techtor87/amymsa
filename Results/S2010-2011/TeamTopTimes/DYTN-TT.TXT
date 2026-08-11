@@ -1,0 +1,12 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN HARKLESS 61           25Brst    DYTN  04/11  CLAR     20.64
+DAN HARKLESS 61           100Brst   DYTN  04/11  CLAR   1:44.41
+DAN HARKLESS 61           200Brst   DYTN  04/11  CLAR   3:52.62
+DAN HARKLESS 61           100IM     DYTN  11/10  ERIE   1:38.12
+DAN HARKLESS 61           200Free   DYTN  04/11  CLAR   3:43.03
+DAN HARKLESS 61           500Free   DYTN  04/11  CLAR   8:53.79
+DAN HARKLESS 61           1000Free  DYTN  04/11  CLAR  19:10.05
+DAN HARKLESS 61           1650Free  DYTN  03/11  MAIL  32:40.98
+DAN HARKLESS 61           100MFree  DYTN  10/10  WARN   1:35.70 SCM

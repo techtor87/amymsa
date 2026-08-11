@@ -1,0 +1,59 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROL IDE 54              25Back    PHY   10/20  VIR1     18.90
+CAROL IDE 54              25Fly     PHY   10/20  VIR1     16.40
+CAROL IDE 54              50Free    PHY   10/20  VIR1     34.90
+CAROL IDE 54              100Free   PHY   10/20  VIR1   1:16.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARGARET FROYD 51         50Back    PHY   09/20  VIR1   1:16.00
+MARGARET FROYD 51         100Back   PHY   09/20  VIR1   2:50.00
+MARGARET FROYD 51         25Brst    PHY   09/20  VIR1     37.00
+MARGARET FROYD 51         25Free    PHY   09/20  VIR1     30.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSANNA SIKORA 65         50Back    PHY   11/21  VIR1     43.45
+ROSANNA SIKORA 65         100Back   PHY   09/20  VIR1   1:50.55
+ROSANNA SIKORA 65         200Back   PHY   10/20  VIR1   3:30.14
+ROSANNA SIKORA 65         50Brst    PHY   10/20  VIR1     51.14
+ROSANNA SIKORA 65         100Brst   PHY   12/20  VIR1   1:50.35
+ROSANNA SIKORA 65         200Brst   PHY   11/21  VIR1   3:45.73
+ROSANNA SIKORA 65         100Fly    PHY   11/21  VIR1   1:44.13
+ROSANNA SIKORA 65         200Fly    PHY   10/20  VIR1   3:40.42
+ROSANNA SIKORA 65         100IM     PHY   09/20  VIR1   1:40.05
+ROSANNA SIKORA 65         200IM     PHY   12/20  VIR1   3:17.23
+ROSANNA SIKORA 65         400IM     PHY   11/21  VIR1   7:40.10
+ROSANNA SIKORA 65         50Free    PHY   10/20  VIR1     39.20
+ROSANNA SIKORA 65         100Free   PHY   12/20  VIR1   1:22.20
+ROSANNA SIKORA 65         200Free   PHY   09/20  VIR1   2:56.25
+ROSANNA SIKORA 65         500Free   PHY   12/20  VIR1   7:28.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTHA DANIEL 67          25Back    PHY   10/20  VIR1     24.00
+MARTHA DANIEL 67          50Back    BFY   11/21  VIR1     50.34
+MARTHA DANIEL 67          25Fly     BFY   12/20  VIR1     19.66
+MARTHA DANIEL 67          100IM     BFY   11/21  VIR1   1:44.56
+MARTHA DANIEL 67          25Free    BFY   11/21  VIR1     16.12
+MARTHA DANIEL 67          50Free    BFY   12/20  VIR1     34.99
+MARTHA DANIEL 67          100Free   BFY   12/20  VIR1   1:20.66
+MARTHA DANIEL 67          200Free   BFY   11/21  VIR1   3:09.78
+MARTHA DANIEL 67          500Free   PHY   10/20  VIR1   8:27.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM FENSTERMACHER 57      50Back    PHY   09/20  VIR1     35.30
+JIM FENSTERMACHER 57      100Back   PHY   09/20  VIR1   1:22.97
+JIM FENSTERMACHER 57      50Brst    PHY   10/20  VIR1     43.50
+JIM FENSTERMACHER 57      100Brst   PHY   10/20  VIR1   1:34.50
+JIM FENSTERMACHER 57      200Brst   PHY   11/21  VIR1   3:07.18
+JIM FENSTERMACHER 57      50Fly     PHY   09/20  VIR1     40.54
+JIM FENSTERMACHER 57      100Fly    PHY   11/21  VIR1   1:20.87
+JIM FENSTERMACHER 57      200Fly    PHY   10/20  VIR1   3:37.50
+JIM FENSTERMACHER 57      100IM     PHY   11/21  VIR1   1:11.96
+JIM FENSTERMACHER 57      200IM     PHY   10/20  VIR1   3:18.50
+JIM FENSTERMACHER 57      400IM     PHY   09/20  VIR1   6:34.80
+JIM FENSTERMACHER 57      200Free   PHY   11/21  VIR1   2:16.28

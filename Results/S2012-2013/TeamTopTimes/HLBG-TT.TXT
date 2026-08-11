@@ -1,0 +1,43 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MEGAN CLAAR 27            50Free    HLBG  10/12  HLBG     28.61
+MEGAN CLAAR 27            100Free   HLBG  10/12  HLBG   1:04.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALEXIS HENRY 33           25Back    HLBG  10/12  HLBG     15.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK KOPRIVA 26          200IM     HLBG  10/12  HLBG   2:24.99
+FRANK KOPRIVA 26          50Free    HLBG  10/12  HLBG     24.41
+FRANK KOPRIVA 26          100Free   HLBG  10/12  HLBG     56.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE GORMAN 54            200Fly    HLBG  10/12  HLBG   3:14.91
+DAVE GORMAN 54            50Free    HLBG  10/12  HLBG     30.25
+DAVE GORMAN 54            100Free   HLBG  10/12  HLBG   1:03.31
+DAVE GORMAN 54            500Free   HLBG  10/12  HLBG   6:38.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LOREN HERSHBERGER 56      50Back    HLBG  11/12  CLFD     38.05
+LOREN HERSHBERGER 56      100Back   HLBG  11/12  CLFD   1:23.98
+LOREN HERSHBERGER 56      200Back   HLBG  02/13  CRAN   3:13.30
+LOREN HERSHBERGER 56      25Brst    HLBG  01/13  AVY      14.94
+LOREN HERSHBERGER 56      50Brst    HLBG  04/13  INDY     33.88
+LOREN HERSHBERGER 56      100Brst   HLBG  04/13  INDY   1:15.60
+LOREN HERSHBERGER 56      200Brst   HLBG  04/13  INDY   2:58.25
+LOREN HERSHBERGER 56      50Fly     HLBG  11/12  GRBG     35.16
+LOREN HERSHBERGER 56      100Fly    HLBG  11/12  GRBG   1:21.69
+LOREN HERSHBERGER 56      200Fly    HLBG  02/13  CRAN   3:26.77
+LOREN HERSHBERGER 56      100IM     HLBG  04/13  INDY   1:13.31
+LOREN HERSHBERGER 56      200IM     HLBG  04/13  INDY   2:51.16
+LOREN HERSHBERGER 56      400IM     HLBG  11/12  CLFD   6:37.76
+LOREN HERSHBERGER 56      25Free    HLBG  01/13  AVY      12.94
+LOREN HERSHBERGER 56      100Free   HLBG  10/12  HLBG   1:08.17
+LOREN HERSHBERGER 56      200Free   HLBG  11/12  GRBG   2:42.33
+LOREN HERSHBERGER 56      500Free   HLBG  02/13  CRAN   7:57.88
+LOREN HERSHBERGER 56      1650Free  HLBG  03/13  MAIL  25:06.81

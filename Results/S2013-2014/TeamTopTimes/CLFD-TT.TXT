@@ -1,0 +1,113 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HOPE WEBER 22             200Back   CLFD  11/13  CLFD   2:39.26
+HOPE WEBER 22             100Brst   CLFD  11/13  CLFD   1:29.58
+HOPE WEBER 22             25Fly     CLFD  11/13  CLFD     14.86
+HOPE WEBER 22             200IM     CLFD  11/13  CLFD   2:41.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNON WARRICK 37        50Back    CLFD  10/13  INDY   1:11.79
+SHANNON WARRICK 37        25Brst    CLFD  10/13  INDY     40.43
+SHANNON WARRICK 37        25Free    CLFD  10/13  INDY     29.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHELE HAMMERSLA-QUICK 4150Back    CLFD  12/13  SEWY     53.50
+MICHELE HAMMERSLA-QUICK 41100Back   CLFD  10/13  INDY   1:58.94
+MICHELE HAMMERSLA-QUICK 41200Back   CLFD  11/13  CLFD   4:23.78
+MICHELE HAMMERSLA-QUICK 4150Brst    CLFD  11/13  CLFD   1:01.29
+MICHELE HAMMERSLA-QUICK 41200Brst   CLFD  10/13  INDY   4:29.70
+MICHELE HAMMERSLA-QUICK 4150Fly     CLFD  12/13  SEWY     58.54
+MICHELE HAMMERSLA-QUICK 41100Fly    CLFD  10/13  INDY   2:15.13
+MICHELE HAMMERSLA-QUICK 41100IM     CLFD  12/13  SEWY   2:00.18
+MICHELE HAMMERSLA-QUICK 41200IM     CLFD  11/13  CLFD   4:18.67
+MICHELE HAMMERSLA-QUICK 41400IM     CLFD  10/13  INDY   9:19.83
+MICHELE HAMMERSLA-QUICK 41200Free   CLFD  12/13  SEWY   4:13.56
+MICHELE HAMMERSLA-QUICK 41500Free   CLFD  11/13  CLFD  11:19.54
+MICHELE HAMMERSLA-QUICK 411650Free  CLFD  03/14  MAIL  42:00.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMI COTTER 53           25Back    CLFD  04/14  INDY     25.59
+TAMMI COTTER 53           25Brst    CLFD  02/14  CRAN     48.61
+TAMMI COTTER 53           25Free    CLFD  04/14  INDY     21.92
+TAMMI COTTER 53           50Free    CLFD  11/13  CLFD     53.29
+TAMMI COTTER 53           100Free   CLFD  11/13  CLFD   2:07.18
+TAMMI COTTER 53           200Free   CLFD  04/14  INDY   4:34.09
+TAMMI COTTER 53           500Free   CLFD  11/13  CLFD  12:52.50
+TAMMI COTTER 53           1650Free  CLFD  03/14  MAIL  47:58.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DEB DEMURO 56             25Brst    CLFD  10/13  HLBG     20.73
+DEB DEMURO 56             50Brst    CLFD  11/13  CLFD     44.70
+DEB DEMURO 56             100Brst   CLFD  04/14  INDY   1:39.88
+DEB DEMURO 56             25Free    CLFD  04/14  INDY     17.14
+DEB DEMURO 56             50Free    CLFD  11/13  CLFD     38.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAT LOMBARDO 35           50Brst    CLFD  11/13  CLFD     48.29
+PAT LOMBARDO 35           25Fly     CLFD  11/13  CLFD     17.49
+PAT LOMBARDO 35           50Free    CLFD  11/13  CLFD     33.15
+PAT LOMBARDO 35           100Free   CLFD  11/13  CLFD   1:14.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM QUICK 42              50Back    CLFD  10/13  INDY     50.04
+JIM QUICK 42              100Back   CLFD  12/13  SEWY   2:00.92
+JIM QUICK 42              100Brst   CLFD  09/13  BFY    1:57.90
+JIM QUICK 42              200Brst   CLFD  10/13  INDY   4:06.66
+JIM QUICK 42              50Fly     CLFD  10/13  INDY     47.84
+JIM QUICK 42              100Fly    CLFD  12/13  SEWY   1:48.31
+JIM QUICK 42              100IM     CLFD  12/13  SEWY   1:46.40
+JIM QUICK 42              200IM     CLFD  09/13  BFY    3:54.95
+JIM QUICK 42              400IM     CLFD  10/13  INDY   8:27.36
+JIM QUICK 42              100Free   CLFD  09/13  BFY    1:29.42
+JIM QUICK 42              200Free   CLFD  12/13  SEWY   3:15.78
+JIM QUICK 42              500Free   CLFD  09/13  BFY    8:43.24
+JIM QUICK 42              1650Free  CLFD  03/14  MAIL  32:36.14
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 52          50Back    CLFD  10/13  HLBG     40.76
+MARK KUCHERER 52          100Back   CLFD  02/14  CRAN   1:24.90
+MARK KUCHERER 52          200Back   CLFD  01/14  GCY    3:01.17
+MARK KUCHERER 52          50Brst    CLFD  11/13  CLFD     48.17
+MARK KUCHERER 52          100Brst   CLFD  04/14  INDY   1:42.50
+MARK KUCHERER 52          200Brst   CLFD  02/14  CRAN   3:27.49
+MARK KUCHERER 52          50Fly     CLFD  10/13  HLBG     38.91
+MARK KUCHERER 52          100Fly    CLFD  10/13  INDY   1:41.58
+MARK KUCHERER 52          200Fly    CLFD  01/14  GCY    3:11.07
+MARK KUCHERER 52          100IM     CLFD  10/13  INDY   1:26.63
+MARK KUCHERER 52          200IM     CLFD  09/13  BFY    3:05.47
+MARK KUCHERER 52          400IM     CLFD  10/13  HLBG   6:14.00
+MARK KUCHERER 52          50Free    CLFD  04/14  INDY     33.21
+MARK KUCHERER 52          100Free   CLFD  04/14  INDY   1:15.51
+MARK KUCHERER 52          200Free   CLFD  10/13  HLBG   2:38.20
+MARK KUCHERER 52          500Free   CLFD  03/14  EDIN   6:51.28
+MARK KUCHERER 52          1000Free  CLFD  04/14  INDY  14:14.15
+MARK KUCHERER 52          1650Free  CLFD  03/14  MAIL  24:51.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM COTTER 51             25Back    CLFD  04/14  INDY     19.69
+TOM COTTER 51             25Brst    CLFD  04/14  INDY     21.42
+TOM COTTER 51             50Brst    CLFD  04/14  INDY     47.84
+TOM COTTER 51             25Free    CLFD  04/14  INDY     13.89
+TOM COTTER 51             50Free    CLFD  04/14  INDY     31.38
+TOM COTTER 51             100Free   CLFD  04/14  INDY   1:17.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK DEMURO 56            25Brst    CLFD  02/14  CRAN     14.92
+MARK DEMURO 56            50Brst    CLFD  04/14  INDY     33.41
+MARK DEMURO 56            100Brst   CLFD  04/14  INDY   1:16.77
+MARK DEMURO 56            25Fly     CLFD  04/14  INDY     13.75
+MARK DEMURO 56            50Fly     CLFD  02/14  CRAN     31.90
+MARK DEMURO 56            100IM     CLFD  04/14  INDY   1:11.54
+MARK DEMURO 56            25Free    CLFD  04/14  INDY     12.37
+MARK DEMURO 56            50Free    CLFD  11/13  CLFD     26.95
+MARK DEMURO 56            100Free   CLFD  11/13  GRBG   1:02.00

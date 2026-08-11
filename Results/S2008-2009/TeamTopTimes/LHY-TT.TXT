@@ -1,0 +1,78 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTINE SHEETS 32       50Back    LHY   04/09  CLAR     29.35
+CHRISTINE SHEETS 32       100Back   LHY   04/09  CLAR   1:03.75
+CHRISTINE SHEETS 32       100Brst   LHY   04/09  CLAR   1:10.22
+CHRISTINE SHEETS 32       200Brst   LHY   03/09  CAST   2:40.41
+CHRISTINE SHEETS 32       50Fly     LHY   03/09  CAST     29.86
+CHRISTINE SHEETS 32       100IM     LHY   04/09  CLAR   1:02.31
+CHRISTINE SHEETS 32       200IM     LHY   04/09  CLAR   2:14.85
+CHRISTINE SHEETS 32       400IM     LHY   04/09  CLAR   4:49.01
+CHRISTINE SHEETS 32       50Free    LHY   02/09  FRNK     26.72
+CHRISTINE SHEETS 32       100Free   LHY   04/09  CLAR     56.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KEISTER 35           25Back    LHY   02/09  HLBG     15.17
+MARK KEISTER 35           50Back    LHY   01/09  GROV     33.58
+MARK KEISTER 35           100Back   LHY   01/09  GROV   1:15.84
+MARK KEISTER 35           200Back   LHY   02/09  HLBG   2:42.26
+MARK KEISTER 35           25Fly     LHY   04/09  CLAR     14.03
+MARK KEISTER 35           50Fly     LHY   04/09  CLAR     33.96
+MARK KEISTER 35           200Fly    LHY   04/09  CLAR   3:25.41
+MARK KEISTER 35           100IM     LHY   01/09  GROV   1:20.05
+MARK KEISTER 35           200IM     LHY   02/09  HLBG   3:11.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE SHEETS 37            25Back    LHY   02/09  FRNK     12.85
+DAVE SHEETS 37            100Back   LHY   04/09  CLAR     53.45
+DAVE SHEETS 37            200Back   LHY   04/09  CLAR   1:55.24
+DAVE SHEETS 37            50Fly     LHY   03/09  CAST     26.23
+DAVE SHEETS 37            100IM     LHY   04/09  CLAR     54.93
+DAVE SHEETS 37            200IM     LHY   04/09  CLAR   2:02.63
+DAVE SHEETS 37            100Free   LHY   04/09  CLAR     49.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EDUARDO VALERIO 53        50Brst    LHY   10/08  UNIO     37.73
+EDUARDO VALERIO 53        100Brst   LHY   10/08  UNIO   1:25.03
+EDUARDO VALERIO 53        50Free    LHY   10/08  UNIO     34.18
+EDUARDO VALERIO 53        100Free   LHY   10/08  UNIO   1:16.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 57          25Back    LHY   04/09  CLAR     15.69
+STEVE MUTHLER 57          50Back    LHY   10/08  ERIE     32.14
+STEVE MUTHLER 57          100Back   LHY   10/08  ERIE   1:10.09
+STEVE MUTHLER 57          200Back   LHY   10/08  UNIO   2:32.92
+STEVE MUTHLER 57          50Brst    LHY   12/08  SEWY     35.38
+STEVE MUTHLER 57          100Brst   LHY   10/08  UNIO   1:25.62
+STEVE MUTHLER 57          200Brst   LHY   10/08  ERIE   3:06.11
+STEVE MUTHLER 57          50Fly     LHY   01/09  AVY      29.61
+STEVE MUTHLER 57          100Fly    LHY   01/09  AVY    1:12.60
+STEVE MUTHLER 57          200Fly    LHY   10/08  UNIO   3:03.10
+STEVE MUTHLER 57          100IM     LHY   04/09  CLAR   1:09.39
+STEVE MUTHLER 57          200IM     LHY   04/09  CLAR   2:30.64
+STEVE MUTHLER 57          400IM     LHY   01/09  AVY    5:36.24
+STEVE MUTHLER 57          25Free    LHY   01/09  AVY      12.17
+STEVE MUTHLER 57          50Free    LHY   12/08  SEWY     26.79
+STEVE MUTHLER 57          100Free   LHY   12/08  SEWY     58.95
+STEVE MUTHLER 57          200Free   LHY   01/09  GROV   2:17.99
+STEVE MUTHLER 57          500Free   LHY   12/08  SEWY   6:23.55
+STEVE MUTHLER 57          1650Free  LHY   03/09  MAIL  24:39.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 59          100Back   LHY   01/09  GROV   1:18.44
+MIKE CAMPBELL 59          200Brst   LHY   01/09  GROV   2:50.74
+MIKE CAMPBELL 59          25Fly     LHY   02/09  HLBG     13.28
+MIKE CAMPBELL 59          50Fly     LHY   10/08  ERIE     28.95
+MIKE CAMPBELL 59          100IM     LHY   04/09  CLAR   1:08.22
+MIKE CAMPBELL 59          200IM     LHY   04/09  CLAR   2:31.83
+MIKE CAMPBELL 59          25Free    LHY   04/09  CLAR     12.07
+MIKE CAMPBELL 59          50Free    LHY   04/09  CLAR     26.87
+MIKE CAMPBELL 59          100Free   LHY   04/09  CLAR     58.11
+MIKE CAMPBELL 59          200Free   LHY   04/09  CLAR   2:11.51
+MIKE CAMPBELL 59          500Free   LHY   02/09  HLBG   6:08.15

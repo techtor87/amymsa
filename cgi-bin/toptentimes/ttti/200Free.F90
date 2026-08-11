@@ -1,0 +1,22 @@
+﻿
+ln1=Young
+fn1=Judy
+tname=JTWN
+date=11/6/2016
+pname=Clearfield YMCA
+time=4:51.76
+=
+ln1=Charnes
+fn1=Phyl
+tname=HCY
+date=10/20/2019
+pname=Rose E. Schneider YMCA
+time=5:34.57
+=
+ln1=Menges
+fn1=Peg
+tname=SHY
+date=9/11/2016
+pname=Baierl Family YMCA
+time=6:22.32
+=

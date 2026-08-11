@@ -1,0 +1,84 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ZARGER 37            25Brst    CORY  04-01  CLAR     16.68
+JEAN ZARGER 37            50Brst    CORY  04-01  CLAR     36.68
+JEAN ZARGER 37            100Brst   CORY  10-00  JMST   1:28.41
+JEAN ZARGER 37            25Fly     CORY  04-01  CLAR     13.50
+JEAN ZARGER 37            50Fly     CORY  04-01  CLAR     30.34
+JEAN ZARGER 37            100Fly    CORY  04-01  CLAR   1:12.71
+JEAN ZARGER 37            100IM     CORY  04-01  CLAR   1:14.78
+JEAN ZARGER 37            25Free    CORY  04-01  CLAR     12.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM WINCHELL 31           100Brst   CORY  02-01  CMU    1:12.71
+TIM WINCHELL 31           100IM     CORY  11-00  ERIE   1:13.39
+TIM WINCHELL 31           50Free    CORY  02-01  CMU      24.90
+TIM WINCHELL 31           100Free   CORY  02-01  CMU      55.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE LUKACH 30            50Brst    CORY  04-01  CLAR     47.17
+MIKE LUKACH 30            100Brst   CORY  04-01  CLAR   1:42.12
+MIKE LUKACH 30            25Fly     CORY  02-01  CMU      18.25
+MIKE LUKACH 30            50Fly     UNKN  01-01  MEAD     26.22
+MIKE LUKACH 30            50Free    CORY  04-01  CLAR     39.22
+MIKE LUKACH 30            100Free   CORY  02-01  BRAD   1:39.35
+MIKE LUKACH 30            500Free   CORY  04-01  CLAR  10:50.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 30         25Back    CORY  04-01  CLAR     13.75
+LARRY LABOWSKI 30         50Back    CORY  04-01  CLAR     29.88
+LARRY LABOWSKI 30         100Back   CORY  04-01  CLAR   1:06.69
+LARRY LABOWSKI 30         200Back   CORY  04-01  CLAR   2:32.57
+LARRY LABOWSKI 30         50Fly     CORY  04-01  CLAR     28.98
+LARRY LABOWSKI 30         100IM     CORY  01-01  MEAD   1:05.91
+LARRY LABOWSKI 30         50Free    CORY  04-01  CLAR     25.77
+LARRY LABOWSKI 30         100Free   CORY  10-00  JMST   1:00.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANE MCINTYRE 31         25Back    CORY  04-01  CLAR     14.20
+SHANE MCINTYRE 31         50Free    CORY  04-01  CLAR     26.01
+SHANE MCINTYRE 31         100Free   CORY  04-01  CLAR     58.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH ZARGER 41            25Brst    CORY  04-01  CLAR     15.93
+RICH ZARGER 41            50Brst    CORY  04-01  CLAR     36.80
+RICH ZARGER 41            100Brst   CORY  04-01  CLAR   1:31.19
+RICH ZARGER 41            25Fly     CORY  04-01  CLAR     14.81
+RICH ZARGER 41            50Fly     CORY  04-01  CLAR     34.69
+RICH ZARGER 41            100IM     CORY  11-00  ERIE   1:35.56
+RICH ZARGER 41            25Free    CORY  04-01  CLAR     14.00
+RICH ZARGER 41            100Free   CORY  10-00  JMST   1:21.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE ZARGER 40            100Brst   CORY  10-00  JMST   1:19.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 54          25Brst    CORY  04-01  CLAR     15.45
+JACK MCINTYRE 54          50Brst    CORY  04-01  CLAR     36.03
+JACK MCINTYRE 54          100Brst   CORY  04-01  CLAR   1:26.44
+JACK MCINTYRE 54          25Fly     CORY  04-01  CLAR     15.03
+JACK MCINTYRE 54          50Fly     CORY  04-01  CLAR     37.45
+JACK MCINTYRE 54          100Fly    CORY  04-01  CLAR   1:26.57
+JACK MCINTYRE 54          100IM     CORY  04-01  CLAR   1:31.46
+JACK MCINTYRE 54          100Free   CORY  10-00  JMST   1:15.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN HARKLESS 51           25Back    CORY  02-01  BRAD     19.97
+DAN HARKLESS 51           50Brst    CORY  02-01  CMU      37.40
+DAN HARKLESS 51           100Brst   CORY  02-01  CMU    1:33.78
+DAN HARKLESS 51           100IM     CORY  04-01  CLAR   1:23.98
+DAN HARKLESS 51           50Free    CORY  04-01  CLAR     31.11
+DAN HARKLESS 51           100Free   CORY  04-01  CLAR   1:07.95
+DAN HARKLESS 51           200Free   CORY  04-01  CLAR   2:37.58
+DAN HARKLESS 51           500Free   CORY  04-01  CLAR   7:32.50
+DAN HARKLESS 51           1000Free  CORY  04-01  CLAR  16:06.25
+DAN HARKLESS 51           1650Free  CORY  02-01  MAIL  23:51.79

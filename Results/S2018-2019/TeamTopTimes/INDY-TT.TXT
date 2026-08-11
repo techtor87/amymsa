@@ -1,0 +1,30 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEVIN HODGKINSON 46       25Back    INDY  10/18  CRAN     25.24
+KEVIN HODGKINSON 46       50Back    INDY  11/18  GRBG     55.81
+KEVIN HODGKINSON 46       25Brst    INDY  11/18  GRBG     30.72
+KEVIN HODGKINSON 46       25Free    INDY  11/18  GRBG     18.62
+KEVIN HODGKINSON 46       50Free    INDY  10/18  CRAN     46.24
+KEVIN HODGKINSON 46       100Free   INDY  10/18  CRAN   1:46.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 51          50Back    INDY  04/19  SPIR     38.11
+GIAN PAGNUCCI 51          100Back   INDY  09/18  BFY    1:30.32
+GIAN PAGNUCCI 51          50Brst    INDY  04/19  SPIR     43.11
+GIAN PAGNUCCI 51          100Brst   INDY  04/19  SPIR   1:37.71
+GIAN PAGNUCCI 51          100IM     INDY  09/18  BFY    1:22.44
+GIAN PAGNUCCI 51          25Free    INDY  04/19  SPIR     14.03
+GIAN PAGNUCCI 51          50Free    INDY  04/19  SPIR     29.84
+GIAN PAGNUCCI 51          100Free   INDY  04/19  SPIR   1:06.31
+GIAN PAGNUCCI 51          200Free   INDY  04/19  SPIR   2:44.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTY KESSLER 61          25Back    INDY  10/18  CRAN     23.92
+MARTY KESSLER 61          50Back    INDY  11/18  GRBG     50.32
+MARTY KESSLER 61          25Brst    INDY  11/18  GRBG     19.72
+MARTY KESSLER 61          50Brst    INDY  10/18  CRAN     51.31
+MARTY KESSLER 61          25Free    INDY  11/18  GRBG     17.59
+MARTY KESSLER 61          50Free    INDY  10/18  CRAN     43.08

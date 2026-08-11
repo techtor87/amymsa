@@ -1,0 +1,5 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RUDY VAZMINA 49           50Fly     YGST  02-00  PITT     26.70
+RUDY VAZMINA 49           100Fly    YGST  02-00  PITT   1:01.12

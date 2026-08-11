@@ -1,0 +1,167 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LORI PUMFORD 33           50Free    JMST  10/09  ERIE     36.57
+LORI PUMFORD 33           100Free   JMST  10/09  ERIE   1:23.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY BATES 39            25Fly     JMST  10/09  ERIE     18.53
+KELLY BATES 39            50Fly     JMST  04/10  CLAR     42.42
+KELLY BATES 39            200Fly    JMST  01/10  GROV   3:41.45
+KELLY BATES 39            50Free    JMST  01/10  GROV     35.79
+KELLY BATES 39            100Free   JMST  01/10  GROV   1:20.15
+KELLY BATES 39            500Free   JMST  10/09  ERIE   8:02.49
+KELLY BATES 39            1000Free  JMST  04/10  CLAR  16:49.22
+KELLY BATES 39            1650Free  JMST  03/10  MAIL  28:46.41
+KELLY BATES 39            50MFly    JMST  10/09  WRRN     49.01 SCM
+KELLY BATES 39            100MFly   JMST  10/09  WRRN   1:52.32 SCM
+KELLY BATES 39            25MFree   JMST  10/09  WRRN     18.06 SCM
+KELLY BATES 39            200MFree  JMST  10/09  WRRN   3:35.20 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREA CARR 42            25Back    JMST  01/10  GROV     20.57
+ANDREA CARR 42            50Back    JMST  04/10  CLAR     44.30
+ANDREA CARR 42            100Back   JMST  04/10  CLAR   1:36.91
+ANDREA CARR 42            200Back   JMST  10/09  ERIE   3:22.05
+ANDREA CARR 42            50Brst    JMST  10/09  ERIE     48.27
+ANDREA CARR 42            100Brst   JMST  04/10  CLAR   1:44.58
+ANDREA CARR 42            100Free   JMST  10/09  ERIE   1:15.52
+ANDREA CARR 42            500Free   JMST  04/10  CLAR   7:44.86
+ANDREA CARR 42            1000Free  JMST  04/10  CLAR  16:01.24
+ANDREA CARR 42            50MBack   JMST  10/09  WRRN     52.44 SCM
+ANDREA CARR 42            100MBack  JMST  10/09  WRRN   1:47.70 SCM
+ANDREA CARR 42            25MBrst   JMST  10/09  WRRN     24.37 SCM
+ANDREA CARR 42            25MFree   JMST  10/09  WRRN     18.35 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 83             25Back    JMST  10/09  ERIE     26.03
+JUDY YOUNG 83             200Back   JMST  10/09  ERIE   4:35.69
+JUDY YOUNG 83             50Free    JMST  10/09  ERIE     51.57
+JUDY YOUNG 83             100Free   JMST  10/09  ERIE   1:54.71
+JUDY YOUNG 83             50MBack   JMST  10/09  WRRN   1:06.05 SCM
+JUDY YOUNG 83             100MBack  JMST  10/09  WRRN   2:22.46 SCM
+JUDY YOUNG 83             25MBrst   JMST  10/09  WRRN     39.50 SCM
+JUDY YOUNG 83             25MFree   JMST  10/09  WRRN     26.59 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RITA DIEHL 80             25Back    JMST  04/10  CLAR     40.77
+RITA DIEHL 80             50Back    JMST  04/10  CLAR   1:33.19
+RITA DIEHL 80             25Free    JMST  02/10  CRAN     27.52
+RITA DIEHL 80             50Free    JMST  04/10  CLAR   1:07.45
+RITA DIEHL 80             100Free   JMST  04/10  CLAR   2:37.99
+RITA DIEHL 80             50MBack   JMST  10/09  WRRN   1:47.11 SCM
+RITA DIEHL 80             25MBrst   JMST  10/09  WRRN     56.47 SCM
+RITA DIEHL 80             25MFree   JMST  10/09  WRRN     33.50 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRIS SNYDER 39           50MBack   JMST  10/09  WRRN     49.13 SCM
+CHRIS SNYDER 39           25MBrst   JMST  10/09  WRRN     19.13 SCM
+CHRIS SNYDER 39           200MBrst  JMST  10/09  WRRN   3:34.61 SCM
+CHRIS SNYDER 39           25MFree   JMST  10/09  WRRN     16.68 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MITCH SIMONS 40           50MBack   JMST  10/09  WRRN     41.42 SCM
+MITCH SIMONS 40           50MFly    JMST  10/09  WRRN     37.86 SCM
+MITCH SIMONS 40           100MIM    JMST  10/09  WRRN   1:26.25 SCM
+MITCH SIMONS 40           200MFree  JMST  10/09  WRRN   2:39.97 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ARTHUR MUNSON 56          50MBack   JMST  10/09  WRRN     38.00 SCM
+ARTHUR MUNSON 56          25MBrst   JMST  10/09  WRRN     17.18 SCM
+ARTHUR MUNSON 56          100MIM    JMST  10/09  WRRN   1:23.14 SCM
+ARTHUR MUNSON 56          25MFree   JMST  10/09  WRRN     13.28 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALAN SILLIKER 59          25Back    JMST  04/10  CLAR     19.64
+ALAN SILLIKER 59          100Back   JMST  04/10  CLAR   1:37.61
+ALAN SILLIKER 59          200Back   JMST  01/10  GROV   3:28.31
+ALAN SILLIKER 59          25Brst    JMST  04/10  CLAR     21.81
+ALAN SILLIKER 59          100Brst   JMST  01/10  GROV   1:40.20
+ALAN SILLIKER 59          50Fly     JMST  04/10  CLAR     38.75
+ALAN SILLIKER 59          100Fly    JMST  04/10  CLAR   1:34.97
+ALAN SILLIKER 59          200Fly    JMST  04/10  CLAR   3:45.26
+ALAN SILLIKER 59          200IM     JMST  04/10  CLAR   3:15.81
+ALAN SILLIKER 59          100Free   JMST  01/10  GROV   1:19.89
+ALAN SILLIKER 59          50MBack   JMST  10/09  WRRN     48.08 SCM
+ALAN SILLIKER 59          100MBack  JMST  10/09  WRRN   1:44.99 SCM
+ALAN SILLIKER 59          50MFly    JMST  10/09  WRRN     45.69 SCM
+ALAN SILLIKER 59          100MIM    JMST  10/09  WRRN   1:39.24 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK SIEGEL 57            200Back   JMST  10/09  ERIE   3:42.47
+RICK SIEGEL 57            50Brst    JMST  01/10  GROV     44.03
+RICK SIEGEL 57            100Brst   JMST  10/09  ERIE   1:40.10
+RICK SIEGEL 57            200Brst   JMST  04/10  CLAR   3:32.25
+RICK SIEGEL 57            200Fly    JMST  01/10  GROV   3:58.16
+RICK SIEGEL 57            100IM     JMST  04/10  CLAR   1:27.70
+RICK SIEGEL 57            200IM     JMST  10/09  ERIE   3:17.81
+RICK SIEGEL 57            50Free    JMST  01/10  GROV     31.74
+RICK SIEGEL 57            100Free   JMST  01/10  GROV   1:11.73
+RICK SIEGEL 57            200Free   JMST  04/10  CLAR   2:43.20
+RICK SIEGEL 57            500Free   JMST  04/10  CLAR   7:32.25
+RICK SIEGEL 57            1000Free  JMST  04/10  CLAR  15:43.94
+RICK SIEGEL 57            50MBack   JMST  10/09  WRRN     52.50 SCM
+RICK SIEGEL 57            100MBack  JMST  10/09  WRRN   1:56.48 SCM
+RICK SIEGEL 57            50MFly    JMST  10/09  WRRN     48.43 SCM
+RICK SIEGEL 57            100MIM    JMST  10/09  WRRN   1:39.10 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID YOUNG 57            25Back    JMST  10/09  ERIE     20.69
+DAVID YOUNG 57            200Back   JMST  10/09  ERIE   4:04.52
+DAVID YOUNG 57            50MBack   JMST  10/09  WRRN     42.78 SCM
+DAVID YOUNG 57            100MBack  JMST  10/09  WRRN   1:39.52 SCM
+DAVID YOUNG 57            100MIM    JMST  10/09  WRRN   1:45.27 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 61               25Back    JMST  10/09  ERIE     16.20
+TOM MANN 61               200Back   JMST  04/10  CLAR   3:12.79
+TOM MANN 61               25Brst    JMST  04/10  CLAR     16.49
+TOM MANN 61               50Brst    JMST  04/10  CLAR     37.60
+TOM MANN 61               200Brst   JMST  04/10  CLAR   3:21.52
+TOM MANN 61               25Fly     JMST  01/10  GROV     13.50
+TOM MANN 61               400IM     JMST  04/10  CLAR   6:48.70
+TOM MANN 61               500Free   JMST  10/09  ERIE   7:53.69
+TOM MANN 61               25MBrst   JMST  10/09  WRRN     17.40 SCM
+TOM MANN 61               200MBrst  JMST  10/09  WRRN   3:47.38 SCM
+TOM MANN 61               400MIM    JMST  10/09  WRRN   7:51.79 SCM
+TOM MANN 61               25MFree   JMST  10/09  WRRN     13.83 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL RADACK 72            25Back    JMST  04/10  CLAR     15.96
+BILL RADACK 72            50Back    JMST  04/10  CLAR     38.04
+BILL RADACK 72            25Brst    JMST  04/10  CLAR     19.31
+BILL RADACK 72            50Brst    JMST  04/10  CLAR     42.95
+BILL RADACK 72            25Fly     JMST  10/09  ERIE     15.89
+BILL RADACK 72            25Free    JMST  04/10  CLAR     14.82
+BILL RADACK 72            50Free    JMST  10/09  ERIE     31.67
+BILL RADACK 72            100Free   JMST  01/10  GROV   1:17.40
+BILL RADACK 72            50MBack   JMST  10/09  WRRN     44.11 SCM
+BILL RADACK 72            25MBrst   JMST  10/09  WRRN     21.75 SCM
+BILL RADACK 72            25MFree   JMST  10/09  WRRN     14.00 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GUS DIEHL 80              25Back    JMST  04/10  CLAR     21.43
+GUS DIEHL 80              100Back   JMST  04/10  CLAR   1:50.35
+GUS DIEHL 80              200Back   JMST  04/10  CLAR   4:02.79
+GUS DIEHL 80              100IM     JMST  02/10  CRAN   1:50.37
+GUS DIEHL 80              25Free    JMST  04/10  CLAR     15.02
+GUS DIEHL 80              50Free    JMST  04/10  CLAR     34.65
+GUS DIEHL 80              100Free   JMST  04/10  CLAR   1:24.73
+GUS DIEHL 80              200Free   JMST  04/10  CLAR   3:25.56
+GUS DIEHL 80              50MBack   JMST  10/09  WRRN     55.50 SCM
+GUS DIEHL 80              100MBack  JMST  10/09  WRRN   1:59.98 SCM
+GUS DIEHL 80              25MFree   JMST  10/09  WRRN     17.09 SCM
+GUS DIEHL 80              200MFree  JMST  10/09  WRRN   4:25.97 SCM

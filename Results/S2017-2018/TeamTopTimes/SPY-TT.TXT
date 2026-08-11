@@ -1,0 +1,74 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAYLA JOY 26              100Back   SPY   10/17  AVY    1:16.14
+KAYLA JOY 26              50Fly     SPY   10/17  AVY      34.39
+KAYLA JOY 26              100IM     SPY   10/17  AVY    1:16.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANNE MICHE LYONS 47       25Brst    SPY   10/17  AVY      20.52
+ANNE MICHE LYONS 47       50Brst    SPY   11/17  GRBG     45.28
+ANNE MICHE LYONS 47       100Brst   SPY   11/17  GRBG   1:36.98
+ANNE MICHE LYONS 47       200Brst   SPY   10/17  AVY    3:31.97
+ANNE MICHE LYONS 47       25Free    SPY   10/17  AVY      15.01
+ANNE MICHE LYONS 47       50Free    SPY   11/17  GRBG     33.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN SIMON 24              25Back    SPY   11/17  GRBG     11.19
+DAN SIMON 24              50Brst    SPY   11/17  GRBG     29.02
+DAN SIMON 24              25Fly     SPY   11/17  GRBG     11.37
+DAN SIMON 24              50Free    SPY   11/17  GRBG     22.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT BAURLE 24            50Brst    SPY   11/17  GRBG     28.34
+MATT BAURLE 24            100Brst   SPY   11/17  GRBG   1:01.54
+MATT BAURLE 24            25Fly     SPY   11/17  GRBG     12.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CORY FLEMING 25           25Back    SPY   11/17  GRBG     19.28
+CORY FLEMING 25           50Free    SPY   11/17  GRBG     38.81
+CORY FLEMING 25           100Free   SPY   11/17  GRBG   1:21.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK BARRON 31            25Back    SPY   01/18  DUQU     15.16
+MARK BARRON 31            50Back    SPY   10/17  CLFD     30.30
+MARK BARRON 31            100Back   SPY   10/17  CLFD   1:07.31
+MARK BARRON 31            25Brst    SPY   02/18  CRAN     14.04
+MARK BARRON 31            50Brst    SPY   11/17  EDIN     31.56
+MARK BARRON 31            100Brst   SPY   11/17  GRBG   1:51.87
+MARK BARRON 31            200Brst   SPY   10/17  CLFD   2:31.44
+MARK BARRON 31            25Fly     SPY   03/18  OILC     12.22
+MARK BARRON 31            50Fly     SPY   10/17  AVY      28.81
+MARK BARRON 31            100Fly    SPY   10/17  AVY    1:06.29
+MARK BARRON 31            100IM     SPY   04/18  SPIR   1:00.71
+MARK BARRON 31            200IM     SPY   04/18  SPIR   2:23.00
+MARK BARRON 31            400IM     SPY   10/17  CLFD   4:55.28
+MARK BARRON 31            25Free    SPY   04/18  SPIR     11.10
+MARK BARRON 31            50Free    SPY   11/17  EDIN     25.22
+MARK BARRON 31            100Free   SPY   11/17  EDIN     55.95
+MARK BARRON 31            200Free   SPY   04/18  SPIR   1:58.30
+MARK BARRON 31            500Free   SPY   04/18  SPIR   5:37.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWN HAUPT 37            25Back    SPY   11/17  GRBG     19.35
+SHAWN HAUPT 37            100Back   SPY   10/17  AVY    1:17.62
+SHAWN HAUPT 37            100IM     SPY   10/17  AVY    1:15.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHAD KAMMERER 54          50Brst    SPY   11/17  GRBG     36.79
+CHAD KAMMERER 54          25Fly     SPY   09/17  BFY      13.50
+CHAD KAMMERER 54          50Free    SPY   09/17  BFY      27.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL ACKERMAN 66          25Back    SPY   11/17  GRBG     19.06
+BILL ACKERMAN 66          25Free    SPY   10/17  AVY      12.27
+BILL ACKERMAN 66          50Free    SPY   09/17  BFY      29.07
+BILL ACKERMAN 66          100Free   SPY   09/17  BFY    1:09.56

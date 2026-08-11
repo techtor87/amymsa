@@ -1,0 +1,190 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HOLLY BAUER 40            25Brst    CRAN  12/15  SEWY     18.87
+HOLLY BAUER 40            50Brst    CRAN  01/16  DUQN     41.40
+HOLLY BAUER 40            25Fly     CRAN  01/16  DUQN     15.88
+HOLLY BAUER 40            100IM     CRAN  02/16  FRNK   1:20.62
+HOLLY BAUER 40            25Free    CRAN  02/16  FRNK     14.05
+HOLLY BAUER 40            50Free    CRAN  01/16  DUQN     32.39
+HOLLY BAUER 40            100Free   CRAN  01/16  DUQN   1:12.23
+HOLLY BAUER 40            200Free   CRAN  02/16  FRNK   2:39.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TRICIA BREEGER 45         50Fly     CRAN  02/16  CRAN     31.98
+TRICIA BREEGER 45         100Fly    CRAN  04/16  SPIR   1:06.55
+TRICIA BREEGER 45         200Fly    CRAN  04/16  SPIR   2:30.91
+TRICIA BREEGER 45         200IM     CRAN  04/16  SPIR   2:29.92
+TRICIA BREEGER 45         200Free   CRAN  04/16  SPIR   2:11.72
+TRICIA BREEGER 45         500Free   CRAN  04/16  SPIR   5:44.32
+TRICIA BREEGER 45         1650Free  CRAN  03/16  03/16 21:11.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LYNN MCDONOUGH 52         25Back    CRAN  01/16  DUQN     19.95
+LYNN MCDONOUGH 52         25Brst    CRAN  02/16  CRAN     19.08
+LYNN MCDONOUGH 52         50Brst    CRAN  04/16  SPIR     41.32
+LYNN MCDONOUGH 52         100Brst   CRAN  04/16  SPIR   1:29.59
+LYNN MCDONOUGH 52         200Brst   CRAN  04/16  SPIR   3:14.65
+LYNN MCDONOUGH 52         25Fly     CRAN  01/16  DUQN     16.20
+LYNN MCDONOUGH 52         50Fly     CRAN  02/16  CRAN     39.60
+LYNN MCDONOUGH 52         100IM     CRAN  02/16  CRAN   1:25.33
+LYNN MCDONOUGH 52         50Free    CRAN  04/16  SPIR     32.89
+LYNN MCDONOUGH 52         100Free   CRAN  01/16  DUQN   1:11.08
+LYNN MCDONOUGH 52         200Free   CRAN  04/16  SPIR   2:41.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY ANNE SAVAGE 55       25Back    CRAN  01/16  GROV     19.57
+MARY ANNE SAVAGE 55       50Back    CRAN  10/15  GRBG     42.43
+MARY ANNE SAVAGE 55       100Back   CRAN  10/15  INDY   1:32.25
+MARY ANNE SAVAGE 55       200Back   CRAN  03/16  FRNK   3:08.39
+MARY ANNE SAVAGE 55       25Brst    CRAN  02/16  FRNK     18.49
+MARY ANNE SAVAGE 55       50Brst    CRAN  01/16  DUQN     40.41
+MARY ANNE SAVAGE 55       100Brst   CRAN  01/16  DUQN   1:29.81
+MARY ANNE SAVAGE 55       200Brst   CRAN  04/16  SPIR   3:01.50
+MARY ANNE SAVAGE 55       25Fly     CRAN  03/16  FRNK     15.61
+MARY ANNE SAVAGE 55       50Fly     CRAN  02/16  FRNK     34.92
+MARY ANNE SAVAGE 55       100Fly    CRAN  04/16  SPIR   1:19.38
+MARY ANNE SAVAGE 55       100IM     CRAN  02/16  CRAN   1:20.60
+MARY ANNE SAVAGE 55       200IM     CRAN  04/16  SPIR   2:53.57
+MARY ANNE SAVAGE 55       25Free    CRAN  12/15  SEWY     14.40
+MARY ANNE SAVAGE 55       50Free    CRAN  04/16  SPIR     30.58
+MARY ANNE SAVAGE 55       100Free   CRAN  04/16  SPIR   1:08.56
+MARY ANNE SAVAGE 55       200Free   CRAN  04/16  SPIR   2:29.74
+MARY ANNE SAVAGE 55       500Free   CRAN  11/15  GRBG   6:54.11
+MARY ANNE SAVAGE 55       1650Free  CRAN  03/16  03/16 23:29.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANN LASCUOLA 58           25Back    CRAN  09/15  BFY      22.44
+ANN LASCUOLA 58           50Back    CRAN  02/16  FRNK     50.38
+ANN LASCUOLA 58           25Brst    CRAN  10/15  GRBG     19.96
+ANN LASCUOLA 58           50Brst    CRAN  04/16  SPIR     44.19
+ANN LASCUOLA 58           100Brst   CRAN  01/16  DUQN   1:38.38
+ANN LASCUOLA 58           200Brst   CRAN  10/15  INDY   3:38.71
+ANN LASCUOLA 58           25Fly     CRAN  04/16  SPIR     17.15
+ANN LASCUOLA 58           50Fly     CRAN  10/15  GRBG     43.99
+ANN LASCUOLA 58           100Fly    CRAN  02/16  CRAN   1:41.76
+ANN LASCUOLA 58           200Fly    CRAN  04/16  SPIR   3:43.32
+ANN LASCUOLA 58           100IM     CRAN  10/15  GRBG   1:36.28
+ANN LASCUOLA 58           400IM     CRAN  12/15  SEWY   7:26.60
+ANN LASCUOLA 58           25Free    CRAN  02/16  FRNK     15.53
+ANN LASCUOLA 58           50Free    CRAN  01/16  DUQN     34.96
+ANN LASCUOLA 58           100Free   CRAN  09/15  BFY    1:21.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARC WILLIAMS 22          25Brst    CRAN  02/16  CRAN     15.60
+MARC WILLIAMS 22          100Brst   CRAN  03/16  FRNK   1:14.27
+MARC WILLIAMS 22          200Brst   CRAN  04/16  SPIR   2:36.92
+MARC WILLIAMS 22          200IM     CRAN  03/16  FRNK   2:24.41
+MARC WILLIAMS 22          400IM     CRAN  04/16  SPIR   5:02.89
+MARC WILLIAMS 22          100Free   CRAN  03/16  FRNK     58.11
+MARC WILLIAMS 22          200Free   CRAN  04/16  SPIR   2:03.97
+MARC WILLIAMS 22          500Free   CRAN  03/16  FRNK   5:30.82
+MARC WILLIAMS 22          1650Free  CRAN  03/16  03/16 19:10.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RYAN SANDERS 35           25Brst    CRAN  02/16  CRAN     13.79
+RYAN SANDERS 35           50Brst    CRAN  04/16  SPIR     32.90
+RYAN SANDERS 35           100Brst   CRAN  04/16  SPIR   1:11.48
+RYAN SANDERS 35           25Fly     CRAN  03/16  FRNK     12.20
+RYAN SANDERS 35           50Fly     CRAN  02/16  CRAN     29.58
+RYAN SANDERS 35           100IM     CRAN  02/16  CRAN   1:05.94
+RYAN SANDERS 35           200IM     CRAN  04/16  SPIR   2:30.61
+RYAN SANDERS 35           25Free    CRAN  02/16  CRAN     11.02
+RYAN SANDERS 35           50Free    CRAN  03/16  FRNK     24.47
+RYAN SANDERS 35           1650Free  CRAN  03/16  03/16 22:56.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL SEMAN 48          25Fly     CRAN  01/16  DUQN     12.84
+MICHAEL SEMAN 48          50Fly     CRAN  12/15  SEWY     30.71
+MICHAEL SEMAN 48          25Free    CRAN  12/15  SEWY     11.38
+MICHAEL SEMAN 48          50Free    CRAN  01/16  GROV     24.57
+MICHAEL SEMAN 48          100Free   CRAN  01/16  GROV     58.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF LISTWAK 47           50Back    CRAN  02/16  CRAN     40.26
+JEFF LISTWAK 47           100IM     CRAN  02/16  CRAN   1:20.33
+JEFF LISTWAK 47           25Free    CRAN  02/16  CRAN     13.79
+JEFF LISTWAK 47           200Free   CRAN  02/16  CRAN   2:33.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY MCDONOUGH 51        25Back    CRAN  04/16  SPIR     18.96
+LARRY MCDONOUGH 51        50Back    CRAN  02/16  CRAN     43.73
+LARRY MCDONOUGH 51        25Brst    CRAN  02/16  CRAN     18.79
+LARRY MCDONOUGH 51        25Free    CRAN  02/16  CRAN     14.33
+LARRY MCDONOUGH 51        50Free    CRAN  04/16  SPIR     28.88
+LARRY MCDONOUGH 51        100Free   CRAN  04/16  SPIR   1:03.33
+LARRY MCDONOUGH 51        200Free   CRAN  04/16  SPIR   2:22.76
+LARRY MCDONOUGH 51        500Free   CRAN  04/16  SPIR   6:38.22
+LARRY MCDONOUGH 51        1000Free  CRAN  04/16  SPIR  14:33.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DALE WAGNER 59            25Back    CRAN  09/15  BFY      15.86
+DALE WAGNER 59            50Back    CRAN  10/15  GRBG     33.16
+DALE WAGNER 59            100Back   CRAN  10/15  GRBG   1:13.10
+DALE WAGNER 59            200Back   CRAN  11/15  GRBG   2:50.37
+DALE WAGNER 59            25Free    CRAN  10/15  GRBG     11.93
+DALE WAGNER 59            50Free    CRAN  11/15  GRBG     25.93
+DALE WAGNER 59            100Free   CRAN  11/15  GRBG     57.99
+DALE WAGNER 59            200Free   CRAN  10/15  GRBG   2:11.39
+DALE WAGNER 59            500Free   CRAN  11/15  GRBG   6:20.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY MATYKO 63            200Brst   CRAN  12/15  SEWY   3:02.92
+GARY MATYKO 63            50Fly     CRAN  12/15  SEWY     33.21
+GARY MATYKO 63            100IM     CRAN  12/15  SEWY   1:13.75
+GARY MATYKO 63            100Free   CRAN  01/16  DUQN   1:03.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE GAVIN 60             50Back    CRAN  12/15  SEWY     42.97
+MIKE GAVIN 60             100Back   CRAN  10/15  INDY   1:27.28
+MIKE GAVIN 60             200Back   CRAN  11/15  CLFD   3:08.04
+MIKE GAVIN 60             50Brst    CRAN  01/16  DUQN     35.63
+MIKE GAVIN 60             100Brst   CRAN  04/16  SPIR   1:17.67
+MIKE GAVIN 60             200Brst   CRAN  04/16  SPIR   2:52.61
+MIKE GAVIN 60             50Fly     CRAN  10/15  INDY     34.17
+MIKE GAVIN 60             100Fly    CRAN  04/16  SPIR   1:20.68
+MIKE GAVIN 60             200Fly    CRAN  09/15  BFY    3:07.09
+MIKE GAVIN 60             100IM     CRAN  10/15  INDY   1:19.05
+MIKE GAVIN 60             200IM     CRAN  01/16  DUQN   2:48.94
+MIKE GAVIN 60             400IM     CRAN  04/16  SPIR   6:08.26
+MIKE GAVIN 60             50Free    CRAN  09/15  BFY      29.61
+MIKE GAVIN 60             100Free   CRAN  09/15  BFY    1:07.51
+MIKE GAVIN 60             200Free   CRAN  12/15  SEWY   2:34.42
+MIKE GAVIN 60             500Free   CRAN  04/16  SPIR   6:34.84
+MIKE GAVIN 60             1000Free  CRAN  04/16  SPIR  13:49.04
+MIKE GAVIN 60             1650Free  CRAN  03/16  03/16 23:26.92
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE LOVE 61             25Back    CRAN  11/15  GRBG     15.82
+STEVE LOVE 61             50Back    CRAN  12/15  SEWY     33.62
+STEVE LOVE 61             100Back   CRAN  10/15  INDY   1:12.14
+STEVE LOVE 61             200Back   CRAN  11/15  GRBG   2:32.71
+STEVE LOVE 61             25Brst    CRAN  02/16  CRAN     18.87
+STEVE LOVE 61             50Brst    CRAN  11/15  CLFD     38.69
+STEVE LOVE 61             100Brst   CRAN  11/15  CLFD   1:22.48
+STEVE LOVE 61             200Brst   CRAN  12/15  SEWY   2:57.73
+STEVE LOVE 61             25Fly     CRAN  04/16  SPIR     13.77
+STEVE LOVE 61             50Fly     CRAN  12/15  SEWY     31.26
+STEVE LOVE 61             100Fly    CRAN  10/15  INDY   1:16.59
+STEVE LOVE 61             200Fly    CRAN  09/15  BFY    3:06.28
+STEVE LOVE 61             100IM     CRAN  04/16  SPIR   1:12.06
+STEVE LOVE 61             200IM     CRAN  09/15  BFY    2:42.35
+STEVE LOVE 61             400IM     CRAN  12/15  SEWY   5:48.50
+STEVE LOVE 61             25Free    CRAN  02/16  CRAN     13.44
+STEVE LOVE 61             50Free    CRAN  11/15  CLFD     28.23
+STEVE LOVE 61             100Free   CRAN  11/15  GRBG   1:00.44
+STEVE LOVE 61             200Free   CRAN  04/16  SPIR   2:19.36
+STEVE LOVE 61             500Free   CRAN  04/16  SPIR   6:22.31

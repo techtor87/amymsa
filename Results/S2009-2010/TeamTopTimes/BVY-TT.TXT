@@ -1,0 +1,105 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ASHLEY SENOCK 21          25Back    BVY   03/10  CORN     21.59
+ASHLEY SENOCK 21          50Brst    BVY   03/10  CORN     47.44
+ASHLEY SENOCK 21          50Free    BVY   11/09  GRBG     42.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERICA SCHWEIGER 28        50Brst    BVY   10/10  AVY      47.51
+ERICA SCHWEIGER 28        25Fly     BVY   01/10  GROV     16.37
+ERICA SCHWEIGER 28        50Fly     BVY   02/10  CRAN     36.80
+ERICA SCHWEIGER 28        100Fly    BVY   02/10  CRAN   1:29.39
+ERICA SCHWEIGER 28        100IM     BVY   04/10  CLAR   1:23.83
+ERICA SCHWEIGER 28        25Free    BVY   02/10  CRAN     14.03
+ERICA SCHWEIGER 28        50Free    BVY   10/10  AVY      31.17
+ERICA SCHWEIGER 28        100Free   BVY   04/10  CLAR   1:11.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 26          25Back    BVY   10/09  ERIE     17.57
+JULIE RONCONE 26          50Back    BVY   12/09  SEWY     38.16
+JULIE RONCONE 26          100Back   BVY   02/10  FRKN   1:21.98
+JULIE RONCONE 26          200Back   BVY   01/10  GROV   2:51.10
+JULIE RONCONE 26          25Brst    BVY   02/10  CRAN     17.18
+JULIE RONCONE 26          50Brst    BVY   03/10  CORN     37.23
+JULIE RONCONE 26          100Brst   BVY   04/10  CLAR   1:20.63
+JULIE RONCONE 26          200Brst   BVY   02/10  CRAN   3:01.04
+JULIE RONCONE 26          25Fly     BVY   01/10  GROV     17.04
+JULIE RONCONE 26          50Fly     BVY   02/10  CRAN     39.57
+JULIE RONCONE 26          100Fly    BVY   02/10  FRKN   1:32.40
+JULIE RONCONE 26          200Fly    BVY   10/10  AVY    3:22.57
+JULIE RONCONE 26          100IM     BVY   04/10  CLAR   1:16.60
+JULIE RONCONE 26          200IM     BVY   09/09  BFY    2:53.52
+JULIE RONCONE 26          400IM     BVY   02/10  CRAN   5:56.61
+JULIE RONCONE 26          25Free    BVY   12/09  SEWY     14.30
+JULIE RONCONE 26          50Free    BVY   09/09  BFY      30.88
+JULIE RONCONE 26          100Free   BVY   04/10  CLAR   1:06.16
+JULIE RONCONE 26          200Free   BVY   02/10  FRKN   2:21.92
+JULIE RONCONE 26          500Free   BVY   04/10  CLAR   6:11.32
+JULIE RONCONE 26          1000Free  BVY   04/10  CLAR  12:34.73
+JULIE RONCONE 26          1650Free  BFY   03/10  MAIL  20:45.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICHOLE CAIN 28           25Back    BVY   03/10  CORN     18.00
+NICHOLE CAIN 28           50Brst    BVY   03/10  CORN     48.09
+NICHOLE CAIN 28           50Free    BVY   03/10  CORN     35.81
+NICHOLE CAIN 28           100Free   BVY   09/09  BFY    1:26.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY KERR 26               25Back    BVY   03/10  CORN     19.13
+AMY KERR 26               200Back   BVY   03/10  CORN   3:24.12
+AMY KERR 26               50Brst    BVY   03/10  CORN     48.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GWEN NULPH 41             50Brst    BVY   09/09  BFY      44.02
+GWEN NULPH 41             100Brst   BVY   09/09  BFY    1:43.09
+GWEN NULPH 41             100Free   BVY   09/09  BFY    1:22.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRYAN GRAY 18             25Brst    BVY   04/10  CLAR     22.12
+BRYAN GRAY 18             25Fly     BVY   03/10  CORN     12.69
+BRYAN GRAY 18             50Fly     BVY   04/10  CLAR     28.99
+BRYAN GRAY 18             100Fly    BVY   02/10  CRAN   1:06.84
+BRYAN GRAY 18             200Fly    BVY   03/10  CORN   3:02.99
+BRYAN GRAY 18             100IM     BVY   04/10  CLAR   1:16.92
+BRYAN GRAY 18             25Free    BVY   02/10  CRAN     12.65
+BRYAN GRAY 18             50Free    BVY   03/10  CORN     28.14
+BRYAN GRAY 18             200Free   BVY   04/10  CLAR   2:32.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEFF ROBERTS 22           25Back    BVY   09/09  BFY      19.89
+JEFF ROBERTS 22           50Brst    BVY   09/09  BFY      48.95
+JEFF ROBERTS 22           50Free    BVY   09/09  BFY      32.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 44          25Brst    BVY   04/10  CLAR     15.02
+PHIL THOMPSON 44          100Brst   BVY   04/10  CLAR   1:13.99
+PHIL THOMPSON 44          25Fly     BVY   04/10  CLAR     13.01
+PHIL THOMPSON 44          100IM     BVY   04/10  CLAR   1:06.32
+PHIL THOMPSON 44          200IM     BVY   03/10  CORN   2:22.16
+PHIL THOMPSON 44          25Free    BVY   02/10  CRAN     12.81
+PHIL THOMPSON 44          100Free   BVY   04/10  CLAR     56.72
+PHIL THOMPSON 44          200Free   BVY   04/10  CLAR   2:03.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 45            25Back    BVY   03/10  CORN     16.80
+MARK MURTHA 45            200Back   BVY   01/10  GROV   3:38.58
+MARK MURTHA 45            25Brst    BVY   12/09  SEWY     18.16
+MARK MURTHA 45            50Brst    BVY   03/10  CORN     41.77
+MARK MURTHA 45            200Brst   BVY   04/10  CLAR   3:17.13
+MARK MURTHA 45            100IM     BVY   02/10  FRKN   1:21.99
+MARK MURTHA 45            25Free    BVY   04/10  CLAR     12.93
+MARK MURTHA 45            50Free    BVY   03/10  CORN     29.02
+MARK MURTHA 45            100Free   BVY   04/10  CLAR   1:05.86
+MARK MURTHA 45            200Free   BVY   12/09  SEWY   2:28.44
+MARK MURTHA 45            500Free   BVY   04/10  CLAR   6:55.57
+MARK MURTHA 45            1000Free  BVY   04/10  CLAR  14:40.69

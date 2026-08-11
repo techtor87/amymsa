@@ -1,0 +1,153 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELENA POLLOCK 27          50Brst    INDY  11/11  GRBG     39.91
+ELENA POLLOCK 27          100Brst   INDY  11/11  GRBG   1:27.66
+ELENA POLLOCK 27          100Free   INDY  11/11  GRBG   1:07.60
+ELENA POLLOCK 27          500Free   INDY  11/11  GRBG   6:57.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERIN BAUER 34             25Back    INDY  04/12  CLAR     18.18
+ERIN BAUER 34             100Back   INDY  04/12  CLAR   1:25.75
+ERIN BAUER 34             25Brst    INDY  02/12  CRAN     18.81
+ERIN BAUER 34             50Brst    INDY  04/12  CLAR     41.00
+ERIN BAUER 34             100IM     INDY  02/12  CRAN   1:19.70
+ERIN BAUER 34             25Free    INDY  04/12  CLAR     14.67
+ERIN BAUER 34             50Free    INDY  04/12  CLAR     31.64
+ERIN BAUER 34             100Free   INDY  01/12  GROV   1:11.74
+ERIN BAUER 34             200Free   INDY  02/12  CLFD   2:43.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DIANA BEERE 36            25Back    INDY  04/12  CLAR     18.84
+DIANA BEERE 36            50Back    INDY  12/11  SEWY     43.15
+DIANA BEERE 36            25Fly     INDY  04/12  CLAR     20.20
+DIANA BEERE 36            25Free    INDY  04/12  CLAR     15.02
+DIANA BEERE 36            50Free    INDY  04/12  CLAR     36.74
+DIANA BEERE 36            100Free   INDY  11/11  GRBG   1:29.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CATHERINE KING 37         50Back    INDY  12/11  SEWY     56.61
+CATHERINE KING 37         25Brst    INDY  12/11  SEWY     24.80
+CATHERINE KING 37         25Free    INDY  12/11  SEWY     20.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANN THOMPSON 43         25Back    INDY  11/11  ERIE     26.44
+JOANN THOMPSON 43         50Free    INDY  11/11  ERIE     54.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SYLVIA NORONHA 43         25Back    INDY  01/12  GROV     23.40
+SYLVIA NORONHA 43         50Back    INDY  02/12  CLFD     59.50
+SYLVIA NORONHA 43         25Brst    INDY  12/11  SEWY     21.46
+SYLVIA NORONHA 43         50Brst    INDY  01/12  AVY      51.71
+SYLVIA NORONHA 43         100Brst   INDY  01/12  AVY    1:58.17
+SYLVIA NORONHA 43         200Brst   INDY  12/11  SEWY   4:27.34
+SYLVIA NORONHA 43         25Free    INDY  04/12  CLAR     20.37
+SYLVIA NORONHA 43         50Free    INDY  04/12  CLAR     50.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY KIMMEL 47            50Back    INDY  02/12  CRAN     47.64
+MARY KIMMEL 47            25Brst    INDY  02/12  CLFD     25.66
+MARY KIMMEL 47            50Brst    INDY  01/12  GROV     55.94
+MARY KIMMEL 47            100Brst   INDY  01/12  GROV   2:00.17
+MARY KIMMEL 47            25Free    INDY  02/12  CRAN     18.03
+MARY KIMMEL 47            50Free    INDY  01/12  GROV     44.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MOIRE BRIDGES 54          50Back    INDY  12/11  SEWY     50.53
+MOIRE BRIDGES 54          25Free    INDY  12/11  SEWY     19.95
+MOIRE BRIDGES 54          200Free   INDY  12/11  SEWY   4:23.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID KING 32             25Back    INDY  11/11  ERIE     14.41
+DAVID KING 32             50Back    INDY  02/12  CRAN     30.79
+DAVID KING 32             100Back   INDY  02/12  CLFD   1:17.21
+DAVID KING 32             200Back   INDY  01/12  GROV   2:49.46
+DAVID KING 32             25Brst    INDY  02/12  CRAN     15.30
+DAVID KING 32             50Brst    INDY  11/11  ERIE     35.30
+DAVID KING 32             100Brst   INDY  01/12  GROV   1:17.58
+DAVID KING 32             200Brst   INDY  12/11  SEWY   2:56.23
+DAVID KING 32             25Fly     INDY  01/12  AVY      12.59
+DAVID KING 32             50Fly     INDY  12/11  SEWY     30.20
+DAVID KING 32             100Fly    INDY  02/12  CLFD   1:16.70
+DAVID KING 32             200Fly    INDY  01/12  AVY    3:25.17
+DAVID KING 32             100IM     INDY  12/11  SEWY   1:26.62
+DAVID KING 32             200IM     INDY  01/12  GROV   2:45.80
+DAVID KING 32             400IM     INDY  02/12  CRAN   5:57.67
+DAVID KING 32             25Free    INDY  02/12  CRAN     13.07
+DAVID KING 32             50Free    INDY  11/11  ERIE     29.12
+DAVID KING 32             100Free   INDY  01/12  GROV   1:06.63
+DAVID KING 32             200Free   INDY  02/12  CLFD   2:36.21
+DAVID KING 32             500Free   INDY  01/12  AVY    7:17.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 44          25Back    INDY  11/11  GRBG     16.68
+GIAN PAGNUCCI 44          25Fly     INDY  03/12  DUQN     13.57
+GIAN PAGNUCCI 44          50Fly     INDY  02/12  CRAN     31.34
+GIAN PAGNUCCI 44          100IM     INDY  04/12  CLAR   1:14.88
+GIAN PAGNUCCI 44          200IM     INDY  03/12  DUQN   2:51.98
+GIAN PAGNUCCI 44          25Free    INDY  02/12  CLFD     13.30
+GIAN PAGNUCCI 44          50Free    INDY  04/12  CLAR     28.48
+GIAN PAGNUCCI 44          100Free   INDY  04/12  CLAR   1:02.49
+GIAN PAGNUCCI 44          200Free   INDY  04/12  CLAR   2:25.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FREDRICK ADKINS 43        50Brst    INDY  11/11  GRBG     36.82
+FREDRICK ADKINS 43        100Brst   INDY  11/11  GRBG   1:21.62
+FREDRICK ADKINS 43        50Free    INDY  11/11  GRBG     29.83
+FREDRICK ADKINS 43        100Free   INDY  11/11  GRBG   1:06.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK ADKINS 43            25Back    INDY  04/12  CLAR     17.73
+RICK ADKINS 43            25Brst    INDY  02/12  CRAN     16.04
+RICK ADKINS 43            50Brst    INDY  04/12  CLAR     36.90
+RICK ADKINS 43            100Brst   INDY  01/12  GROV   1:22.12
+RICK ADKINS 43            200Brst   INDY  02/12  CRAN   3:02.65
+RICK ADKINS 43            25Fly     INDY  04/12  CLAR     13.92
+RICK ADKINS 43            100IM     INDY  02/12  CLFD   1:14.01
+RICK ADKINS 43            50Free    INDY  04/12  CLAR     30.15
+RICK ADKINS 43            100Free   INDY  04/12  CLAR   1:04.87
+RICK ADKINS 43            200Free   INDY  02/12  CLFD   2:30.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+IMRAN BAJWA 49            25Back    INDY  11/11  GRBG     22.60
+IMRAN BAJWA 49            50Brst    INDY  11/11  GRBG   1:05.05
+IMRAN BAJWA 49            50Free    INDY  11/11  GRBG     40.87
+IMRAN BAJWA 49            100Free   INDY  11/11  GRBG   1:39.93
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DON GIBBON 47             25Back    INDY  01/12  GROV     17.70
+DON GIBBON 47             50Back    INDY  12/11  SEWY     40.11
+DON GIBBON 47             100Back   INDY  02/12  CLFD   1:31.99
+DON GIBBON 47             25Brst    INDY  02/12  CLFD     17.43
+DON GIBBON 47             25Free    INDY  02/12  CLFD     12.39
+DON GIBBON 47             50Free    INDY  01/12  GROV     28.22
+DON GIBBON 47             100Free   INDY  01/12  GROV   1:08.43
+DON GIBBON 47             200Free   INDY  02/12  CLFD   2:25.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MUSTAG SYED 46            25Free    INDY  02/12  CLFD     21.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAYMOND REINBOLD 59       25Back    INDY  11/11  ERIE     15.42
+RAYMOND REINBOLD 59       50Back    INDY  04/12  CLAR     32.57
+RAYMOND REINBOLD 59       100Back   INDY  04/12  CLAR   1:11.54
+RAYMOND REINBOLD 59       200Back   INDY  04/12  CLAR   2:47.82
+RAYMOND REINBOLD 59       100IM     INDY  02/12  CLFD   1:26.18
+RAYMOND REINBOLD 59       25Free    INDY  04/12  CLAR     13.15
+RAYMOND REINBOLD 59       50Free    INDY  03/12  DUQN     28.24
+RAYMOND REINBOLD 59       100Free   INDY  03/12  DUQN   1:05.38

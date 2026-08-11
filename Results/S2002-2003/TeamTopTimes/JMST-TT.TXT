@@ -1,0 +1,256 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURA PLYLER 24           25Back    JMST  12/02  GCAC     19.99
+LAURA PLYLER 24           25Brst    JMST  11/02  ERIE     24.32
+LAURA PLYLER 24           25Free    JMST  11/02  ERIE     18.63
+LAURA PLYLER 24           50Free    JMST  12/02  GCAC     36.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIELLE ANDELORA 28      25Back    JMST  12/02  GCAC     15.73
+DANIELLE ANDELORA 28      50Back    JMST  11/02  ERIE     34.31
+DANIELLE ANDELORA 28      100Back   JMST  11/02  ERIE   1:15.09
+DANIELLE ANDELORA 28      200Back   JMST  12/02  GCAC   2:39.46
+DANIELLE ANDELORA 28      25Fly     JMST  02/03  JMST     14.06
+DANIELLE ANDELORA 28      50Fly     JMST  11/02  ERIE     35.37
+DANIELLE ANDELORA 28      100IM     JMST  01/03  MEAD   1:16.40
+DANIELLE ANDELORA 28      200IM     JMST  12/02  GCAC   2:48.28
+DANIELLE ANDELORA 28      1650Free  JMST  03/03  MAIL  24:18.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LIZ CALIMERI 26           25Back    JMST  02/03  JMST     15.66
+LIZ CALIMERI 26           50Back    JMST  11/02  ERIE     34.00
+LIZ CALIMERI 26           25Fly     JMST  02/03  JMST     14.12
+LIZ CALIMERI 26           50Fly     JMST  11/02  ERIE     31.56
+LIZ CALIMERI 26           100IM     JMST  11/02  ERIE   1:10.74
+LIZ CALIMERI 26           25Free    JMST  11/02  ERIE     12.36
+LIZ CALIMERI 26           50Free    JMST  02/03  JMST     26.53
+LIZ CALIMERI 26           100Free   JMST  02/03  JMST     59.22
+LIZ CALIMERI 26           1650Free  JMST  03/03  MAIL  23:38.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERIKA BECKSTROM 29        50Back    JMST  01/03  MEAD     38.75
+ERIKA BECKSTROM 29        25Fly     JMST  02/03  JMST     15.34
+ERIKA BECKSTROM 29        100IM     JMST  01/03  MEAD   1:17.22
+ERIKA BECKSTROM 29        25Free    JMST  01/03  MEAD     13.56
+ERIKA BECKSTROM 29        50Free    JMST  02/03  JMST     30.15
+ERIKA BECKSTROM 29        100Free   JMST  02/03  JMST   1:07.77
+ERIKA BECKSTROM 29        1650Free  JMST  03/03  MAIL  24:22.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY MARSH 31             25Back    JMST  02/03  JMST     17.60
+JUDY MARSH 31             50Back    JMST  01/03  MEAD     37.29
+JUDY MARSH 31             100Back   JMST  01/03  AVY    1:18.81
+JUDY MARSH 31             200Back   JMST  02/03  JMST   2:53.24
+JUDY MARSH 31             50Brst    JMST  02/03  JMST     40.88
+JUDY MARSH 31             100Brst   JMST  10/02  BUTL   1:31.66
+JUDY MARSH 31             25Fly     JMST  02/03  JMST     16.47
+JUDY MARSH 31             100IM     JMST  11/02  ERIE   1:20.32
+JUDY MARSH 31             25Free    JMST  01/03  AVY      14.45
+JUDY MARSH 31             50Free    JMST  10/02  BUTL     33.63
+JUDY MARSH 31             200Free   JMST  11/02  ERIE   2:43.15
+JUDY MARSH 31             1650Free  JMST  03/03  MAIL  25:30.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM BECKSTROM 32          25Brst    JMST  01/03  MEAD     18.56
+KIM BECKSTROM 32          50Brst    JMST  02/03  JMST     40.39
+KIM BECKSTROM 32          100Brst   JMST  02/03  JMST   1:28.26
+KIM BECKSTROM 32          25Free    JMST  01/03  MEAD     14.16
+KIM BECKSTROM 32          50Free    JMST  02/03  JMST     32.13
+KIM BECKSTROM 32          100Free   JMST  02/03  JMST   1:13.91
+KIM BECKSTROM 32          1650Free  JMST  03/03  MAIL  31:57.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MONICA DANIELS 31         1650Free  JMST  03/03  MAIL  37:42.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREA CARR 35            25Back    JMST  02/03  JMST     18.90
+ANDREA CARR 35            25Brst    JMST  01/03  MEAD     20.90
+ANDREA CARR 35            50Brst    JMST  02/03  JMST     48.87
+ANDREA CARR 35            100IM     JMST  01/03  MEAD   1:32.66
+ANDREA CARR 35            25Free    JMST  01/03  MEAD     15.62
+ANDREA CARR 35            50Free    JMST  04/03  CLAR     35.79
+ANDREA CARR 35            100Free   JMST  04/03  CLAR   1:19.90
+ANDREA CARR 35            200Free   JMST  04/03  CLAR   2:57.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARIBETH HODNETT 36       100Brst   JMST  02/03  JMST   1:38.98
+MARIBETH HODNETT 36       200IM     JMST  02/03  JMST   3:22.64
+MARIBETH HODNETT 36       50Free    JMST  02/03  JMST     34.50
+MARIBETH HODNETT 36       100Free   JMST  02/03  JMST   1:16.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTHA YOUNG 48           25Back    JMST  12/02  GCAC     26.17
+MARTHA YOUNG 48           50Back    JMST  11/02  ERIE     54.87
+MARTHA YOUNG 48           100Back   JMST  01/03  MEAD   1:58.35
+MARTHA YOUNG 48           200Back   JMST  10/02  BUTL   4:06.33
+MARTHA YOUNG 48           25Brst    JMST  04/03  CLAR     28.60
+MARTHA YOUNG 48           50Brst    JMST  12/02  GCAC     57.38
+MARTHA YOUNG 48           100Brst   JMST  10/02  BUTL   2:02.89
+MARTHA YOUNG 48           200Brst   JMST  11/02  ERIE   4:09.49
+MARTHA YOUNG 48           50Fly     JMST  04/03  CLAR     56.81
+MARTHA YOUNG 48           100Fly    JMST  01/03  MEAD   2:08.04
+MARTHA YOUNG 48           200Fly    JMST  12/02  GCAC   4:34.06
+MARTHA YOUNG 48           100IM     JMST  01/03  MEAD   1:47.76
+MARTHA YOUNG 48           200IM     JMST  10/02  BUTL   3:58.12
+MARTHA YOUNG 48           400IM     JMST  11/02  ERIE   8:24.67
+MARTHA YOUNG 48           25Free    JMST  04/03  CLAR     19.46
+MARTHA YOUNG 48           50Free    JMST  02/03  JMST     43.97
+MARTHA YOUNG 48           100Free   JMST  02/03  JMST   1:33.74
+MARTHA YOUNG 48           200Free   JMST  04/03  CLAR   3:26.11
+MARTHA YOUNG 48           500Free   JMST  04/03  CLAR   8:59.95
+MARTHA YOUNG 48           1650Free  JMST  03/03  MAIL  31:20.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY YOUNG 76             25Back    JMST  10/02  BUTL     23.50
+JUDY YOUNG 76             50Back    JMST  11/02  ERIE     52.46
+JUDY YOUNG 76             100Back   JMST  11/02  ERIE   1:55.87
+JUDY YOUNG 76             200Back   JMST  10/02  BUTL   4:13.29
+JUDY YOUNG 76             25Free    JMST  11/02  ERIE     20.51
+JUDY YOUNG 76             50Free    JMST  02/03  JMST     45.20
+JUDY YOUNG 76             100Free   JMST  02/03  JMST   1:42.04
+JUDY YOUNG 76             200Free   JMST  11/02  ERIE   3:54.95
+JUDY YOUNG 76             500Free   JMST  02/03  JMST  10:25.11
+JUDY YOUNG 76             1650Free  JMST  03/03  MAIL  34:25.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN CALIGIURI 24         25Back    JMST  10/02  BUTL     15.02
+JOHN CALIGIURI 24         50Fly     JMST  11/02  ERIE     30.30
+JOHN CALIGIURI 24         100IM     JMST  11/02  ERIE   1:11.43
+JOHN CALIGIURI 24         200IM     JMST  10/02  BUTL   2:39.65
+JOHN CALIGIURI 24         25Free    JMST  11/02  ERIE     11.55
+JOHN CALIGIURI 24         50Free    JMST  10/02  BUTL     25.13
+JOHN CALIGIURI 24         100Free   JMST  10/02  BUTL     58.47
+JOHN CALIGIURI 24         200Free   JMST  11/02  ERIE   2:12.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB WALBURG 29            25Back    JMST  02/03  JMST     14.94
+BOB WALBURG 29            25Fly     JMST  02/03  JMST     12.12
+BOB WALBURG 29            50Free    JMST  02/03  JMST     26.49
+BOB WALBURG 29            100Free   JMST  02/03  JMST   1:00.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MITCH SIMONS 33           25Fly     JMST  02/03  JMST     13.94
+MITCH SIMONS 33           50Fly     JMST  11/02  ERIE     32.01
+MITCH SIMONS 33           100Fly    JMST  11/02  ERIE   1:16.64
+MITCH SIMONS 33           25Free    JMST  11/02  ERIE     13.22
+MITCH SIMONS 33           50Free    JMST  02/03  JMST     28.22
+MITCH SIMONS 33           100Free   JMST  12/02  GCAC   1:00.79
+MITCH SIMONS 33           200Free   JMST  11/02  ERIE   2:19.70
+MITCH SIMONS 33           500Free   JMST  12/02  GCAC   6:11.10
+MITCH SIMONS 33           1650Free  JMST  03/03  MAIL  21:57.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTT MEKUS 31            25Back    JMST  10/02  BUTL     18.84
+SCOTT MEKUS 31            50Back    JMST  01/03  MEAD     44.86
+SCOTT MEKUS 31            25Fly     JMST  10/02  BUTL     15.84
+SCOTT MEKUS 31            50Fly     JMST  11/02  ERIE     35.96
+SCOTT MEKUS 31            100IM     JMST  11/02  ERIE   1:22.88
+SCOTT MEKUS 31            200IM     JMST  02/03  JMST   3:12.33
+SCOTT MEKUS 31            25Free    JMST  11/02  ERIE     13.08
+SCOTT MEKUS 31            50Free    JMST  10/02  BUTL     29.17
+SCOTT MEKUS 31            100Free   JMST  02/03  JMST   1:06.55
+SCOTT MEKUS 31            200Free   JMST  11/02  ERIE   2:36.85
+SCOTT MEKUS 31            1650Free  JMST  03/03  MAIL  29:45.77
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRIS JOHNSON 35          25Brst    JMST  01/03  MEAD     13.80
+CHRIS JOHNSON 35          50Brst    JMST  12/02  GCAC     30.77
+CHRIS JOHNSON 35          100Brst   JMST  02/03  JMST   1:07.77
+CHRIS JOHNSON 35          200Brst   JMST  01/03  MEAD   2:30.09
+CHRIS JOHNSON 35          25Fly     JMST  02/03  JMST     13.84
+CHRIS JOHNSON 35          50Fly     JMST  01/03  MEAD     31.16
+CHRIS JOHNSON 35          100Fly    JMST  11/02  ERIE   1:12.35
+CHRIS JOHNSON 35          100IM     JMST  11/02  ERIE   1:06.33
+CHRIS JOHNSON 35          200IM     JMST  10/02  BUTL   2:29.02
+CHRIS JOHNSON 35          100Free   JMST  10/02  BUTL   1:03.16
+CHRIS JOHNSON 35          200Free   JMST  11/02  ERIE   2:17.20
+CHRIS JOHNSON 35          500Free   JMST  12/02  GCAC   6:24.55
+CHRIS JOHNSON 35          1650Free  JMST  03/03  MAIL  23:15.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY SHERRICK 39         25Back    JMST  02/03  JMST     17.09
+RANDY SHERRICK 39         50Back    JMST  01/03  MEAD     38.87
+RANDY SHERRICK 39         25Brst    JMST  11/02  ERIE     15.47
+RANDY SHERRICK 39         50Brst    JMST  02/03  JMST     34.91
+RANDY SHERRICK 39         100Brst   JMST  10/02  BUTL   1:20.64
+RANDY SHERRICK 39         25Fly     JMST  02/03  JMST     13.00
+RANDY SHERRICK 39         50Fly     JMST  11/02  ERIE     35.45
+RANDY SHERRICK 39         100IM     JMST  01/03  MEAD   1:16.53
+RANDY SHERRICK 39         25Free    JMST  11/02  ERIE     12.34
+RANDY SHERRICK 39         50Free    JMST  02/03  JMST     27.73
+RANDY SHERRICK 39         100Free   JMST  10/02  BUTL   1:06.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROB LIND 39               25Back    JMST  02/03  JMST     16.47
+ROB LIND 39               50Back    JMST  11/02  ERIE     34.70
+ROB LIND 39               100Back   JMST  11/02  ERIE   1:18.50
+ROB LIND 39               200Back   JMST  02/03  JMST   2:50.88
+ROB LIND 39               25Brst    JMST  11/02  ERIE     17.14
+ROB LIND 39               25Fly     JMST  02/03  JMST     15.33
+ROB LIND 39               100IM     JMST  11/02  ERIE   1:18.56
+ROB LIND 39               200IM     JMST  02/03  JMST   2:55.58
+ROB LIND 39               1650Free  JMST  03/03  MAIL  26:52.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID YOUNG 50            25Back    JMST  12/02  GCAC     17.16
+DAVID YOUNG 50            50Back    JMST  04/03  CLAR     36.02
+DAVID YOUNG 50            100Back   JMST  04/03  CLAR   1:19.76
+DAVID YOUNG 50            200Back   JMST  02/03  JMST   2:54.37
+DAVID YOUNG 50            25Brst    JMST  04/03  CLAR     19.14
+DAVID YOUNG 50            50Brst    JMST  12/02  GCAC     45.50
+DAVID YOUNG 50            100Brst   JMST  10/02  BUTL   1:46.44
+DAVID YOUNG 50            200Brst   JMST  11/02  ERIE   3:43.53
+DAVID YOUNG 50            50Fly     JMST  11/02  ERIE     44.72
+DAVID YOUNG 50            100Fly    JMST  01/03  MEAD   1:44.68
+DAVID YOUNG 50            200Fly    JMST  12/02  GCAC   3:48.86
+DAVID YOUNG 50            100IM     JMST  04/03  CLAR   1:23.57
+DAVID YOUNG 50            200IM     JMST  10/02  BUTL   3:17.89
+DAVID YOUNG 50            400IM     JMST  04/03  CLAR   6:41.79
+DAVID YOUNG 50            25Free    JMST  04/03  CLAR     13.73
+DAVID YOUNG 50            50Free    JMST  12/02  GCAC     32.77
+DAVID YOUNG 50            100Free   JMST  10/02  BUTL   1:13.66
+DAVID YOUNG 50            200Free   JMST  01/03  MEAD   2:50.64
+DAVID YOUNG 50            500Free   JMST  04/03  CLAR   7:14.67
+DAVID YOUNG 50            1650Free  JMST  03/03  MAIL  26:25.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 54               25Back    JMST  10/02  BUTL     16.65
+TOM MANN 54               50Back    JMST  11/02  ERIE     34.17
+TOM MANN 54               25Brst    JMST  01/03  MEAD     15.07
+TOM MANN 54               50Brst    JMST  12/02  GCAC     34.31
+TOM MANN 54               100Brst   JMST  12/02  GCAC   1:20.78
+TOM MANN 54               25Fly     JMST  04/03  CLAR     13.06
+TOM MANN 54               50Fly     JMST  01/03  MEAD     30.01
+TOM MANN 54               100IM     JMST  11/02  ERIE   1:12.75
+TOM MANN 54               500Free   JMST  12/02  GCAC   6:58.22
+TOM MANN 54               1000Free  JMST  04/03  CLAR  15:09.08
+TOM MANN 54               1650Free  JMST  03/03  MAIL  25:20.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL RADACK 65            25Back    JMST  02/03  JMST     16.10
+BILL RADACK 65            200Back   JMST  10/02  BUTL   3:10.85
+BILL RADACK 65            100Brst   JMST  10/02  BUTL   1:32.39
+BILL RADACK 65            25Fly     JMST  10/02  BUTL     15.36
+BILL RADACK 65            50Free    JMST  02/03  JMST     28.96
+BILL RADACK 65            100Free   JMST  10/02  BUTL   1:10.48

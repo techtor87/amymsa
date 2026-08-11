@@ -1,0 +1,81 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANITA MURPHY 39           25Back    NEWC  01/08  GROV     24.04
+ANITA MURPHY 39           50Brst    NEWC  03/08  CAST     59.16
+ANITA MURPHY 39           50Free    NEWC  03/08  CAST     44.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM MURPHY 38             25Fly     NEWC  03/08  CAST     13.38
+KIM MURPHY 38             200Fly    NEWC  03/08  CAST   3:12.21
+KIM MURPHY 38             50Free    NEWC  03/08  CAST     29.31
+KIM MURPHY 38             100Free   NEWC  03/08  CAST   1:03.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY JAVENS 35             50Free    NEWC  03/08  CAST     34.10
+AMY JAVENS 35             100Free   NEWC  03/08  CAST   1:20.85
+AMY JAVENS 35             500Free   NEWC  03/08  CAST   8:15.86
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BETHANY BUCKNER 35        25Back    NEWC  03/08  CAST     23.31
+BETHANY BUCKNER 35        50Brst    NEWC  03/08  CAST   1:02.37
+BETHANY BUCKNER 35        50Free    NEWC  03/08  CAST     39.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY JAMES 45             25Back    NEWC  03/08  CAST     19.43
+MARY JAMES 45             50Free    NEWC  03/08  CAST     34.69
+MARY JAMES 45             100Free   NEWC  03/08  CAST   1:23.25
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTIAN KCOMT 34        50Free    NEWC  03/08  CAST     24.64
+CHRISTIAN KCOMT 34        100Free   NEWC  03/08  CAST     54.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE GARROW 48          50Back    NEWC  12/07  BARL     54.02
+GEORGE GARROW 48          25Brst    NEWC  02/08  HLBG     13.57
+GEORGE GARROW 48          50Brst    NEWC  03/08  CAST     41.77
+GEORGE GARROW 48          25Fly     NEWC  01/08  GROV     14.69
+GEORGE GARROW 48          50Fly     NEWC  10/07  JMST     34.19
+GEORGE GARROW 48          100IM     NEWC  10/07  UNIO   1:30.11
+GEORGE GARROW 48          25Free    NEWC  02/08  HLBG     13.47
+GEORGE GARROW 48          50Free    NEWC  01/08  GROV     30.35
+GEORGE GARROW 48          100Free   NEWC  01/08  AVY    1:10.42
+GEORGE GARROW 48          200Free   NEWC  10/07  UNIO   2:41.78
+GEORGE GARROW 48          500Free   NEWC  03/08  CAST   7:22.38
+GEORGE GARROW 48          1650Free  NEWC  03/08  MAIL  25:08.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BUCKNER 46           50Brst    NEWC  03/08  CAST     37.81
+JOHN BUCKNER 46           100Brst   NEWC  03/08  CAST   1:25.94
+JOHN BUCKNER 46           50Free    NEWC  03/08  CAST     31.79
+JOHN BUCKNER 46           100Free   NEWC  03/08  CAST   1:09.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN SESTAK 50            25Back    NEWC  03/08  CAST     25.66
+JOHN SESTAK 50            50Brst    NEWC  03/08  CAST     57.73
+JOHN SESTAK 50            50Free    NEWC  03/08  CAST     45.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG PYLE 54              200IM     NEWC  03/08  CAST   2:38.22
+DOUG PYLE 54              100Free   NEWC  03/08  CAST   1:03.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 54               50Back    NEWC  02/08  FRNK     55.98
+ED MOVIC 54               50Brst    NEWC  03/08  CAST     44.65
+ED MOVIC 54               25Fly     NEWC  03/08  CAST     22.59
+ED MOVIC 54               100IM     NEWC  02/08  FRNK   1:42.91
+ED MOVIC 54               25Free    NEWC  02/08  FRNK     18.98
+ED MOVIC 54               50Free    NEWC  01/08  AVY      37.59
+ED MOVIC 54               100Free   NEWC  03/08  CAST   1:21.10
+ED MOVIC 54               200Free   NEWC  02/08  FRNK   2:59.13
+ED MOVIC 54               500Free   NEWC  03/08  CAST   8:25.52

@@ -1,0 +1,148 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HANNA RUBIN 19            50Brst    JMST  10/12  EDIN     39.62
+HANNA RUBIN 19            25Fly     JMST  10/12  EDIN     13.46
+HANNA RUBIN 19            50Free    JMST  10/12  EDIN     28.74
+HANNA RUBIN 19            100Free   JMST  10/12  EDIN   1:02.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLY BATES 42            25Fly     JMST  02/13  CRAN     18.26
+KELLY BATES 42            50Fly     JMST  01/13  GROV     41.81
+KELLY BATES 42            100Fly    JMST  01/13  GROV   1:36.62
+KELLY BATES 42            200Fly    JMST  02/13  CRAN   3:37.84
+KELLY BATES 42            25Free    JMST  04/13  INDY     15.62
+KELLY BATES 42            50Free    JMST  10/12  HLBG     35.40
+KELLY BATES 42            100Free   JMST  04/13  INDY   1:17.86
+KELLY BATES 42            200Free   JMST  04/13  INDY   2:51.56
+KELLY BATES 42            500Free   JMST  04/13  INDY   7:40.53
+KELLY BATES 42            1000Free  JMST  04/13  INDY  15:46.67
+KELLY BATES 42            1650Free  JMST  03/13  MAIL  27:34.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANDREA MOSHER 45          50Back    JMST  01/13  GROV     45.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN WILLIAMS 52         25Brst    JMST  09/12  BFY      19.78
+KAREN WILLIAMS 52         50Brst    JMST  04/13  INDY     44.77
+KAREN WILLIAMS 52         25Fly     JMST  12/12  SEWY     17.33
+KAREN WILLIAMS 52         50Fly     JMST  11/12  CLFD     42.73
+KAREN WILLIAMS 52         100IM     JMST  11/12  CLFD   1:31.43
+KAREN WILLIAMS 52         25Free    JMST  04/13  INDY     14.74
+KAREN WILLIAMS 52         50Free    JMST  04/13  INDY     32.90
+KAREN WILLIAMS 52         100Free   JMST  10/12  EDIN   1:15.45
+KAREN WILLIAMS 52         200Free   JMST  04/13  INDY   2:53.35
+KAREN WILLIAMS 52         500Free   JMST  10/12  EDIN   8:44.96
+KAREN WILLIAMS 52         1650Free  JMST  03/13  MAIL  28:12.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARA RUBIN 54             25Back    JMST  12/12  SEWY     19.00
+MARA RUBIN 54             50Back    JMST  11/12  CLFD     43.76
+MARA RUBIN 54             100Back   JMST  11/12  CLFD   1:39.48
+MARA RUBIN 54             200Back   JMST  12/12  SEWY   3:40.96
+MARA RUBIN 54             25Brst    JMST  11/12  CLFD     23.60
+MARA RUBIN 54             25Fly     JMST  12/12  SEWY     20.89
+MARA RUBIN 54             25Free    JMST  09/12  BFY      16.38
+MARA RUBIN 54             100Free   JMST  10/12  EDIN   1:22.97
+MARA RUBIN 54             200Free   JMST  11/12  CLFD   3:16.64
+MARA RUBIN 54             1650Free  JMST  03/13  MAIL  31:31.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RITA DIEHL 83             50Back    JMST  11/12  CLFD   1:42.69
+RITA DIEHL 83             25Brst    JMST  11/12  CLFD     50.26
+RITA DIEHL 83             25Free    JMST  11/12  CLFD     35.98
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTT GREGORY 47          25Brst    JMST  01/13  GROV     16.50
+SCOTT GREGORY 47          50Fly     JMST  01/13  AVY      30.48
+SCOTT GREGORY 47          100IM     JMST  01/13  GROV   1:11.59
+SCOTT GREGORY 47          200IM     JMST  02/13  FRNK   2:43.26
+SCOTT GREGORY 47          25Free    JMST  01/13  GROV     13.02
+SCOTT GREGORY 47          50Free    JMST  02/13  FRNK     28.61
+SCOTT GREGORY 47          100Free   JMST  02/13  FRNK   1:02.31
+SCOTT GREGORY 47          200Free   JMST  01/13  AVY    2:10.96
+SCOTT GREGORY 47          500Free   JMST  02/13  FRNK   6:04.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ARTHUR MUNSON 59          25Brst    JMST  01/13  GROV     14.57
+ARTHUR MUNSON 59          100Brst   JMST  02/13  FRNK   1:18.90
+ARTHUR MUNSON 59          100IM     JMST  01/13  GROV   1:14.25
+ARTHUR MUNSON 59          200IM     JMST  02/13  FRNK   2:52.98
+ARTHUR MUNSON 59          25Free    JMST  01/13  GROV     12.25
+ARTHUR MUNSON 59          1650Free  JMST  03/13  MAIL  25:57.36
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALAN SILLIKER 62          50Back    JMST  11/12  CLFD     42.54
+ALAN SILLIKER 62          100Back   JMST  11/12  CLFD   1:34.88
+ALAN SILLIKER 62          50Fly     JMST  04/13  INDY     40.82
+ALAN SILLIKER 62          100IM     JMST  04/13  INDY   1:28.56
+ALAN SILLIKER 62          500Free   JMST  04/13  INDY   7:55.30
+ALAN SILLIKER 62          1650Free  JMST  03/13  MAIL  31:45.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID YOUNG 60            25Back    JMST  10/12  EDIN     16.81
+DAVID YOUNG 60            50Back    JMST  04/13  INDY     37.64
+DAVID YOUNG 60            100Back   JMST  04/13  INDY   1:23.66
+DAVID YOUNG 60            200Back   JMST  04/13  INDY   3:10.25
+DAVID YOUNG 60            200IM     JMST  10/12  EDIN   3:29.21
+DAVID YOUNG 60            400IM     JMST  04/13  INDY   7:23.37
+DAVID YOUNG 60            25Free    JMST  04/13  INDY     14.51
+DAVID YOUNG 60            100Free   JMST  10/12  EDIN   1:18.42
+DAVID YOUNG 60            500Free   JMST  04/13  INDY   8:17.34
+DAVID YOUNG 60            1650Free  JMST  03/13  MAIL  35:04.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK SIEGEL 60            100Back   JMST  11/12  GRBG   1:53.65
+RICK SIEGEL 60            200Back   JMST  10/12  EDIN   4:01.12
+RICK SIEGEL 60            25Brst    JMST  04/13  INDY     20.01
+RICK SIEGEL 60            50Brst    JMST  10/12  HLBG     46.11
+RICK SIEGEL 60            100Brst   JMST  10/12  EDIN   1:42.63
+RICK SIEGEL 60            200Brst   JMST  04/13  INDY   3:44.31
+RICK SIEGEL 60            50Fly     JMST  11/12  GRBG     42.81
+RICK SIEGEL 60            200Fly    JMST  10/12  HLBG   4:31.29
+RICK SIEGEL 60            100IM     JMST  04/13  INDY   1:32.71
+RICK SIEGEL 60            200IM     JMST  10/12  EDIN   3:35.93
+RICK SIEGEL 60            50Free    JMST  10/12  HLBG     33.09
+RICK SIEGEL 60            100Free   JMST  10/12  HLBG   1:18.68
+RICK SIEGEL 60            200Free   JMST  04/13  INDY   2:59.98
+RICK SIEGEL 60            500Free   JMST  04/13  INDY   7:59.74
+RICK SIEGEL 60            1000Free  JMST  04/13  INDY  17:06.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM MANN 64               25Back    JMST  02/13  FRNK     17.22
+TOM MANN 64               25Brst    JMST  01/13  GROV     18.89
+TOM MANN 64               50Brst    JMST  02/13  FRNK     42.91
+TOM MANN 64               200Brst   JMST  01/13  GROV   3:48.57
+TOM MANN 64               25Fly     JMST  02/13  FRNK     15.99
+TOM MANN 64               25Free    JMST  01/13  GROV     14.16
+TOM MANN 64               500Free   JMST  02/13  FRNK   8:41.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL RADACK 75            25Back    JMST  10/12  EDIN     17.33
+BILL RADACK 75            50Back    JMST  01/13  GROV     38.52
+BILL RADACK 75            100Back   JMST  04/13  INDY   1:32.32
+BILL RADACK 75            200Back   JMST  12/12  SEWY   3:39.22
+BILL RADACK 75            25Brst    JMST  01/13  GROV     18.93
+BILL RADACK 75            50Brst    JMST  10/12  EDIN     44.53
+BILL RADACK 75            25Fly     JMST  12/12  SEWY     17.00
+BILL RADACK 75            25Free    JMST  04/13  INDY     14.41
+BILL RADACK 75            50Free    JMST  10/12  EDIN     31.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GUS DIEHL 83              50Back    JMST  11/12  CLFD     53.35
+GUS DIEHL 83              100Back   JMST  11/12  CLFD   1:54.44
+GUS DIEHL 83              25Free    JMST  11/12  CLFD     16.62
+GUS DIEHL 83              200Free   JMST  11/12  CLFD   3:50.34

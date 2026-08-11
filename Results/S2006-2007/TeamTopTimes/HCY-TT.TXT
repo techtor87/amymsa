@@ -1,0 +1,42 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHYL CHARNES 78           25Back    HCY   10/06  UNIO     23.59
+PHYL CHARNES 78           50Back    HCY   01/07  AVY      54.17
+PHYL CHARNES 78           100Back   HCY   01/07  AVY    2:01.69
+PHYL CHARNES 78           200Back   HCY   10/06  UNIO   4:52.01
+PHYL CHARNES 78           25Brst    HCY   01/07  AVY      29.94
+PHYL CHARNES 78           50Brst    HCY   10/06  UNIO   1:09.71
+PHYL CHARNES 78           50Free    HCY   10/06  UNIO     57.09
+PHYL CHARNES 78           200Free   HCY   01/07  AVY    5:07.87
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MERINOR 44           50Fly     HCY   01/07  AVY      29.53
+JACK MERINOR 44           100Fly    HCY   01/07  AVY    1:07.15
+JACK MERINOR 44           400IM     HCY   01/07  AVY    6:05.02
+JACK MERINOR 44           200Free   HCY   01/07  AVY    2:17.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY ABBATE 52            25Brst    HCY   01/07  AVY      15.18
+GARY ABBATE 52            50Brst    HCY   10/06  UNIO     36.51
+GARY ABBATE 52            200Brst   HCY   01/07  AVY    2:56.32
+GARY ABBATE 52            25Fly     HCY   10/06  UNIO     15.18
+GARY ABBATE 52            100IM     HCY   11/06  GRBG   1:15.41
+GARY ABBATE 52            400IM     HCY   01/07  AVY    6:12.25
+GARY ABBATE 52            200Free   HCY   01/07  AVY    2:37.63
+GARY ABBATE 52            500Free   HCY   10/06  UNIO   7:18.71
+GARY ABBATE 52            1650Free  HCY   03/07  MAIL  25:45.21
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LEE GUSTAFSON 55          25Fly     HCY   10/06  UNIO     13.53
+LEE GUSTAFSON 55          50Fly     HCY   11/06  GRBG     29.78
+LEE GUSTAFSON 55          100Fly    HCY   01/07  AVY    1:10.35
+LEE GUSTAFSON 55          100IM     HCY   11/06  GRBG   1:16.21
+LEE GUSTAFSON 55          50Free    HCY   10/06  UNIO     28.03
+LEE GUSTAFSON 55          100Free   HCY   10/06  UNIO   1:04.15
+LEE GUSTAFSON 55          200Free   HCY   01/07  AVY    2:15.51
+LEE GUSTAFSON 55          500Free   HCY   10/06  UNIO   6:33.33
+LEE GUSTAFSON 55          1650Free  HCY   03/07  MAIL  23:49.06

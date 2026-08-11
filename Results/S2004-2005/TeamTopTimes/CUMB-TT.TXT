@@ -1,0 +1,23 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAMIE MILLER 24           25Back    CUMB  02/05  UNIO     17.16
+JAMIE MILLER 24           50Brst    CUMB  10/04  CUMB     35.48
+JAMIE MILLER 24           100Brst   CUMB  10/04  CUMB   1:18.98
+JAMIE MILLER 24           25Fly     CUMB  10/04  CUMB     13.55
+JAMIE MILLER 24           200Fly    CUMB  02/05  UNIO   2:45.71
+JAMIE MILLER 24           200IM     CUMB  02/05  UNIO   2:36.65
+JAMIE MILLER 24           100Free   CUMB  10/04  CUMB   1:03.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS HERMAN 19            25Back    CUMB  10/04  CUMB     13.80
+ROSS HERMAN 19            50Free    CUMB  10/04  CUMB     24.59
+ROSS HERMAN 19            100Free   CUMB  10/04  CUMB     55.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK PARRILL 48           25Fly     CUMB  10/04  CUMB     13.96
+JACK PARRILL 48           50Free    CUMB  10/04  CUMB     28.31
+JACK PARRILL 48           100Free   CUMB  10/04  CUMB   1:02.51
+JACK PARRILL 48           500Free   CUMB  10/04  CUMB   6:46.45

@@ -1,0 +1,47 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 35          25Back    BCY   04/18  SPIR     19.50
+JULIE RONCONE 35          50Brst    BCY   04/18  SPIR     39.29
+JULIE RONCONE 35          100Brst   BCY   04/18  SPIR   1:24.67
+JULIE RONCONE 35          200Brst   BCY   12/17  SEWY   3:17.96
+JULIE RONCONE 35          100IM     BCY   12/17  SEWY   1:25.23
+JULIE RONCONE 35          200IM     BCY   04/18  SPIR   2:55.76
+JULIE RONCONE 35          50Free    BCY   04/18  SPIR     33.88
+JULIE RONCONE 35          100Free   BCY   04/18  SPIR   1:09.88
+JULIE RONCONE 35          1000Free  BCY   04/18  SPIR  12:58.23
+JULIE RONCONE 35          1650Free  BCY   03/18  MAIL  21:43.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAM COPPELLI 28           25Back    BCY   09/17  BFY      12.38
+CAM COPPELLI 28           200Back   BCY   09/17  BFY    2:08.50
+CAM COPPELLI 28           25Fly     BCY   09/17  BFY      12.45
+CAM COPPELLI 28           200IM     BCY   09/17  BFY    2:15.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE PETERS 39            50Brst    BCY   11/17  EDIN     34.20
+DAVE PETERS 39            200Brst   BCY   12/17  SEWY   2:45.79
+DAVE PETERS 39            100IM     BCY   12/17  SEWY   1:10.28
+DAVE PETERS 39            25Free    BCY   12/17  SEWY     12.25
+DAVE PETERS 39            50Free    BCY   11/17  EDIN     26.97
+DAVE PETERS 39            100Free   BCY   11/17  EDIN     59.81
+DAVE PETERS 39            200Free   BCY   12/17  SEWY   2:11.96
+DAVE PETERS 39            500Free   BCY   11/17  EDIN   6:08.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 53            25Back    BCY   04/18  SPIR     19.15
+MARK MURTHA 53            50Brst    BCY   04/18  SPIR     42.82
+MARK MURTHA 53            25Free    BCY   12/17  SEWY     13.93
+MARK MURTHA 53            50Free    BCY   04/18  SPIR     31.07
+MARK MURTHA 53            100Free   BCY   04/18  SPIR   1:12.09
+MARK MURTHA 53            1650Free  BCY   03/18  MAIL  28:32.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 52          100Brst   BCY   09/17  BFY    1:18.81
+PHIL THOMPSON 52          200Brst   BCY   12/17  SEWY   2:57.37
+PHIL THOMPSON 52          100Free   BCY   09/17  BFY    1:01.31
+PHIL THOMPSON 52          200Free   BCY   12/17  SEWY   2:14.33

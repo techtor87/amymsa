@@ -1,0 +1,47 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BART GARLICK 38           200Back   LHY   01-00  LGVY   2:59.41
+BART GARLICK 38           25Brst    LHY   02-00  PITT     15.61
+BART GARLICK 38           50Brst    LHY   03-00  HLBG     33.61
+BART GARLICK 38           25Fly     LHY   01-00  MDVL     12.93
+BART GARLICK 38           50Fly     LHY   02-00  PITT     30.19
+BART GARLICK 38           200IM     LHY   01-00  LGVY   2:45.47
+BART GARLICK 38           25Free    LHY   02-00  PITT     12.08
+BART GARLICK 38           50Free    LHY   01-00  MDVL     26.35
+BART GARLICK 38           100Free   LHY   01-00  LGVY   1:02.63
+BART GARLICK 38           500Free   LHY   01-00  LGVY   7:32.13
+BART GARLICK 38           1650Free  LHY   02-00  MAIL  29:02.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 48          25Back    LHY   04-00  CLAR     14.00
+STEVE MUTHLER 48          50Back    LHY   02-00  BDFD     33.12
+STEVE MUTHLER 48          100Back   LHY   04-00  CLAR   1:05.49
+STEVE MUTHLER 48          200Back   LHY   04-00  CLAR   2:26.30
+STEVE MUTHLER 48          50Brst    LHY   01-00  LGVY     33.19
+STEVE MUTHLER 48          100Brst   LHY   01-00  MDVL   1:16.92
+STEVE MUTHLER 48          200Brst   LHY   02-00  PITT   2:50.04
+STEVE MUTHLER 48          50Fly     LHY   04-00  CLAR     27.51
+STEVE MUTHLER 48          100Fly    LHY   12-99  SRU    1:15.82
+STEVE MUTHLER 48          200Fly    LHY   01-00  LGVY   3:09.69
+STEVE MUTHLER 48          100IM     LHY   04-00  CLAR   1:03.78
+STEVE MUTHLER 48          200IM     LHY   01-00  MDVL   2:28.46
+STEVE MUTHLER 48          400IM     LHY   02-00  PITT   5:45.40
+STEVE MUTHLER 48          25Free    LHY   04-00  CLAR     11.36
+STEVE MUTHLER 48          50Free    LHY   01-00  LGVY     25.84
+STEVE MUTHLER 48          100Free   LHY   01-00  MDVL     57.55
+STEVE MUTHLER 48          200Free   LHY   02-00  BDFD   2:08.99
+STEVE MUTHLER 48          500Free   LHY   01-00  LGVY   6:30.90
+STEVE MUTHLER 48          1650Free  LHY   02-00  MAIL  24:11.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+OLIVER GOODMAN 70         25Brst    LHY   04-00  CLAR     19.16
+OLIVER GOODMAN 70         50Brst    LHY   03-00  HLBG     48.37
+OLIVER GOODMAN 70         25Free    LHY   02-00  PITT     17.20
+OLIVER GOODMAN 70         50Free    LHY   04-00  CLAR     40.01
+OLIVER GOODMAN 70         100Free   LHY   04-00  CLAR   1:36.08
+OLIVER GOODMAN 70         200Free   LHY   04-00  CLAR   3:48.34
+OLIVER GOODMAN 70         500Free   LHY   04-00  CLAR   9:59.42
+OLIVER GOODMAN 70         1650Free  LHY   02-00  MAIL  35:11.00

@@ -1,0 +1,74 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNAN WINKLEBLECH 31    50Back    MCKP  02/06  HLBG     47.00
+SHANNAN WINKLEBLECH 31    100Back   MCKP  10/05  GROV   1:37.56
+SHANNAN WINKLEBLECH 31    200Back   MCKP  03/06  ALDE   3:24.08
+SHANNAN WINKLEBLECH 31    50Brst    MCKP  01/06  GROV     59.03
+SHANNAN WINKLEBLECH 31    100Brst   MCKP  11/05  GRBG   1:59.97
+SHANNAN WINKLEBLECH 31    200Brst   MCKP  12/05  MDVL   4:14.13
+SHANNAN WINKLEBLECH 31    50Fly     MCKP  12/05  MDVL     46.61
+SHANNAN WINKLEBLECH 31    100Fly    MCKP  04/06  CLAR   1:48.60
+SHANNAN WINKLEBLECH 31    200Fly    MCKP  03/06  ALDE   3:48.45
+SHANNAN WINKLEBLECH 31    100IM     MCKP  10/05  GROV   1:43.46
+SHANNAN WINKLEBLECH 31    200IM     MCKP  03/06  ALDE   3:39.47
+SHANNAN WINKLEBLECH 31    400IM     MCKP  04/06  CLAR   7:18.32
+SHANNAN WINKLEBLECH 31    50Free    MCKP  01/06  GROV     39.61
+SHANNAN WINKLEBLECH 31    100Free   MCKP  09/05  UNIO   1:35.91
+SHANNAN WINKLEBLECH 31    200Free   MCKP  04/06  CLAR   3:00.60
+SHANNAN WINKLEBLECH 31    500Free   MCKP  03/06  ALDE   7:49.18
+SHANNAN WINKLEBLECH 31    1000Free  MCKP  04/06  CLAR  16:21.74
+SHANNAN WINKLEBLECH 31    1650Free  MCKP  03/06  MAIL  29:39.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHERI CAMPBELL 38         25Brst    MCKP  04/06  CLAR     20.84
+SHERI CAMPBELL 38         50Brst    MCKP  03/06  ALDE     49.61
+SHERI CAMPBELL 38         100Brst   MCKP  04/06  CLAR   1:48.70
+SHERI CAMPBELL 38         200Brst   MCKP  04/06  CLAR   4:02.58
+SHERI CAMPBELL 38         25Free    MCKP  04/06  CLAR     16.56
+SHERI CAMPBELL 38         50Free    MCKP  11/05  GRBG     37.43
+SHERI CAMPBELL 38         100Free   MCKP  04/06  CLAR   1:25.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIANNE SCARANO 43       25Back    MCKP  09/05  UNIO     23.65
+JULIANNE SCARANO 43       50Free    MCKP  09/05  UNIO     48.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WENDY MAZZINI 50          50Back    MCKP  02/06  HLBG     41.16
+WENDY MAZZINI 50          100Back   MCKP  02/06  HLBG   1:27.11
+WENDY MAZZINI 50          200Back   MCKP  01/06  GROV   3:09.37
+WENDY MAZZINI 50          50Brst    MCKP  11/05  GRBG     45.36
+WENDY MAZZINI 50          100Brst   MCKP  01/06  GROV   1:41.66
+WENDY MAZZINI 50          200Brst   MCKP  02/06  HLBG   3:31.52
+WENDY MAZZINI 50          25Fly     MCKP  04/06  CLAR     16.85
+WENDY MAZZINI 50          50Fly     MCKP  02/06  SEWY     36.86
+WENDY MAZZINI 50          100Fly    MCKP  02/06  SEWY   1:27.98
+WENDY MAZZINI 50          200Fly    MCKP  04/06  CLAR   3:16.74
+WENDY MAZZINI 50          100IM     MCKP  02/06  SEWY   1:25.12
+WENDY MAZZINI 50          200IM     MCKP  03/06  ALDE   3:05.67
+WENDY MAZZINI 50          400IM     MCKP  02/06  HLBG   6:32.87
+WENDY MAZZINI 50          50Free    MCKP  04/06  CLAR     33.28
+WENDY MAZZINI 50          100Free   MCKP  04/06  CLAR   1:14.83
+WENDY MAZZINI 50          200Free   MCKP  02/06  SEWY   2:44.11
+WENDY MAZZINI 50          500Free   MCKP  03/06  ALDE   7:16.98
+WENDY MAZZINI 50          1650Free  MCKP  03/06  MAIL  25:26.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HKUN TUN 31               25Back    MCKP  01/06  AVY      15.31
+HKUN TUN 31               50Back    MCKP  12/05  MDVL     33.71
+HKUN TUN 31               100Back   MCKP  02/06  SEWY   1:12.98
+HKUN TUN 31               25Brst    MCKP  04/06  CLAR     14.88
+HKUN TUN 31               50Brst    MCKP  04/06  CLAR     33.97
+HKUN TUN 31               100Brst   MCKP  03/06  ALDE   1:13.68
+HKUN TUN 31               200Brst   MCKP  04/06  CLAR   2:42.98
+HKUN TUN 31               25Fly     MCKP  03/06  ALDE     13.75
+HKUN TUN 31               50Fly     MCKP  12/05  MDVL     32.22
+HKUN TUN 31               100Fly    MCKP  04/06  CLAR   1:22.57
+HKUN TUN 31               100IM     MCKP  10/05  JMST   1:09.53
+HKUN TUN 31               200IM     MCKP  11/05  GRBG   2:57.71
+HKUN TUN 31               25Free    MCKP  04/06  CLAR     12.40
+HKUN TUN 31               500Free   MCKP  11/05  GRBG   7:49.45

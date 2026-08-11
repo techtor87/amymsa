@@ -1,0 +1,22 @@
+﻿
+ln1=Young
+fn1=Judy
+tname=JTWN
+date=11/6/2016
+pname=Clearfield YMCA
+time=2:22.43
+=
+ln1=Charnes
+fn1=Phyl
+tname=HCY
+date=11/18/2018
+pname=Greensburg YMCA
+time=2:29.90
+=
+ln1=Menges
+fn1=Peg
+tname=SHY
+date=9/11/2016
+pname=Baierl Family YMCA
+time=2:42.12
+=

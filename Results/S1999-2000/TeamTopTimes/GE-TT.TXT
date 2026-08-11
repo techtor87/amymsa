@@ -1,0 +1,74 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY WYSOCKI 23          25Brst    GE    10-99  JMST     26.09
+BECKY WYSOCKI 23          50Brst    ERIE  11-99  ERIE     59.68
+BECKY WYSOCKI 23          100Brst   ERIE  11-99  ERIE   2:04.88
+BECKY WYSOCKI 23          200Brst   GE    10-99  JMST   4:35.25
+BECKY WYSOCKI 23          25Free    GE    10-99  JMST     21.15
+BECKY WYSOCKI 23          100Free   ERIE  11-99  ERIE   1:40.21
+BECKY WYSOCKI 23          500Free   ERIE  11-99  ERIE   9:47.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+REBECCA WYSECKI 23        100Brst   GE    01-00  MDVL   2:00.27
+REBECCA WYSECKI 23        100Free   GE    01-00  MDVL   1:38.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAT WELCH 20              50Back    GE    02-00  PITT     44.19
+CAT WELCH 20              100Back   GE    02-00  PITT   1:36.50
+CAT WELCH 20              25Free    GE    02-00  PITT     16.27
+CAT WELCH 20              200Free   GE    02-00  PITT   2:53.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RENEE SIMON 36            100Back   ERIE  12-99  SRU    1:36.72
+RENEE SIMON 36            25Brst    GE    10-99  JMST     20.00
+RENEE SIMON 36            100Brst   ERIE  11-99  ERIE   1:38.18
+RENEE SIMON 36            25Fly     ERIE  11-99  ERIE     18.33
+RENEE SIMON 36            50Fly     ERIE  12-99  SRU      43.28
+RENEE SIMON 36            100IM     ERIE  12-99  SRU    1:32.54
+RENEE SIMON 36            200IM     ERIE  11-99  ERIE   3:24.68
+RENEE SIMON 36            25Free    ERIE  12-99  SRU      15.44
+RENEE SIMON 36            200Free   GE    10-99  JMST   3:01.99
+RENEE SIMON 36            500Free   ERIE  11-99  ERIE   8:03.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GRACE BOJARSKI 39         25Back    ERIE  11-99  ERIE     17.56
+GRACE BOJARSKI 39         100Back   ERIE  12-99  SRU    1:21.23
+GRACE BOJARSKI 39         200Back   ERIE  11-99  ERIE   2:56.74
+GRACE BOJARSKI 39         50Fly     ERIE  12-99  SRU      37.56
+GRACE BOJARSKI 39         100IM     ERIE  12-99  SRU    1:22.12
+GRACE BOJARSKI 39         25Free    ERIE  12-99  SRU      14.08
+GRACE BOJARSKI 39         50Free    GE    01-00  MDVL     31.41
+GRACE BOJARSKI 39         100Free   ERIE  11-99  ERIE   1:09.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE KERN 22              50Brst    ERIE  11-99  ERIE     31.47
+MIKE KERN 22              100Brst   ERIE  11-99  ERIE   1:12.87
+MIKE KERN 22              25Fly     ERIE  11-99  ERIE     13.65
+MIKE KERN 22              200IM     ERIE  11-99  ERIE   3:08.30
+MIKE KERN 22              100Free   GE    09-99  SEWY   1:05.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WAYNE PARMENTER 36        25Fly     GE    01-00  MDVL     11.50
+WAYNE PARMENTER 36        50Fly     ERIE  12-99  SRU      27.11
+WAYNE PARMENTER 36        25Free    ERIE  12-99  SRU      10.96
+WAYNE PARMENTER 36        50Free    GE    01-00  MDVL     23.84
+WAYNE PARMENTER 36        100Free   GE    01-00  MDVL     53.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL HOGENMILLER 75       25Brst    GE    10-99  JMST     22.03
+BILL HOGENMILLER 75       50Brst    ERIE  11-99  ERIE     52.45
+BILL HOGENMILLER 75       100Brst   ERIE  11-99  ERIE   2:02.03
+BILL HOGENMILLER 75       200Brst   GE    10-99  JMST   4:26.90
+BILL HOGENMILLER 75       25Fly     GE    01-00  MDVL     25.68
+BILL HOGENMILLER 75       25Free    GE    10-99  JMST     16.95
+BILL HOGENMILLER 75       50Free    GE    01-00  MDVL     38.15
+BILL HOGENMILLER 75       100Free   ERIE  11-99  ERIE   1:32.19
+BILL HOGENMILLER 75       200Free   GE    10-99  JMST   3:39.34

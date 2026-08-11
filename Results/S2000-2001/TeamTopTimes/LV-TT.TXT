@@ -1,0 +1,7 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MAUREEN GAUL 41           50Back    LV    11-00  GRBG     43.11
+MAUREEN GAUL 41           50Fly     LV    11-00  GRBG     40.92
+MAUREEN GAUL 41           100IM     LV    11-00  GRBG   1:29.28
+MAUREEN GAUL 41           200Free   LV    11-00  GRBG   2:51.59

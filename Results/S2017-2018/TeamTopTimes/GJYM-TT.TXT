@@ -1,0 +1,12 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRIS MALEC 34            25Brst    GJYM  02/18  CRAN     13.95
+CHRIS MALEC 34            50Brst    GJYM  01/18  DUQU     30.70
+CHRIS MALEC 34            100Brst   GJYM  01/18  DUQU   1:08.14
+CHRIS MALEC 34            25Fly     GJYM  01/18  GROV     11.27
+CHRIS MALEC 34            50Fly     GJYM  02/18  CRAN     26.60
+CHRIS MALEC 34            100Fly    GJYM  02/18  CRAN   1:00.37
+CHRIS MALEC 34            25Free    GJYM  02/18  CRAN     11.55
+CHRIS MALEC 34            50Free    GJYM  01/18  DUQU     24.47
+CHRIS MALEC 34            500Free   GJYM  11/17  GRBG   5:57.93

@@ -1,0 +1,21 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 36          100Back   BCY   01/19  GROV   1:30.62
+JULIE RONCONE 36          50Brst    BCY   02/19  AVY      38.51
+JULIE RONCONE 36          100Brst   BCY   02/19  AVY    1:33.66
+JULIE RONCONE 36          100IM     BCY   01/19  GROV   1:24.52
+JULIE RONCONE 36          25Free    BCY   01/19  GROV     16.31
+JULIE RONCONE 36          100Free   BCY   02/19  AVY    1:15.88
+JULIE RONCONE 36          1650Free  BCY   03/19  MAIL  21:45.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 54            25Back    BCY   02/19  AVY      19.69
+MARK MURTHA 54            50Back    BCY   01/19  GROV     44.87
+MARK MURTHA 54            25Brst    BCY   04/19  SPIR     19.74
+MARK MURTHA 54            25Free    BCY   04/19  SPIR     13.87
+MARK MURTHA 54            50Free    BCY   02/19  AVY      31.28
+MARK MURTHA 54            100Free   BCY   02/19  AVY    1:12.85
+MARK MURTHA 54            200Free   BCY   04/19  SPIR   2:43.94
+MARK MURTHA 54            1650Free  BCY   03/19  MAIL  24:08.17

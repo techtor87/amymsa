@@ -1,0 +1,100 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAWN BRENNAN 39           50Back    AVY   02/20  AVY      40.31
+DAWN BRENNAN 39           25Brst    AVY   02/20  AVY      21.81
+DAWN BRENNAN 39           100IM     AVY   02/20  AVY    1:27.46
+DAWN BRENNAN 39           25Free    AVY   02/20  AVY      15.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICOLE KNAPEK 41          25Back    AVY   01/20  DUQU     22.13
+NICOLE KNAPEK 41          50Back    AVY   02/20  AVY      50.09
+NICOLE KNAPEK 41          25Brst    AVY   02/20  AVY      21.38
+NICOLE KNAPEK 41          50Brst    AVY   01/20  DUQU     48.18
+NICOLE KNAPEK 41          25Free    AVY   02/20  AVY      17.20
+NICOLE KNAPEK 41          50Free    AVY   01/20  GROV     39.16
+NICOLE KNAPEK 41          100Free   AVY   01/20  GROV   1:28.85
+NICOLE KNAPEK 41          500Free   AVY   01/20  DUQU   8:50.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA RADIO 41             25Back    AVY   01/20  DUQU     17.34
+LISA RADIO 41             50Back    AVY   02/20  FRNK     38.94
+LISA RADIO 41             100Back   AVY   12/19  SEWY   1:25.98
+LISA RADIO 41             200Back   AVY   01/20  GROV   3:13.98
+LISA RADIO 41             25Brst    AVY   02/20  AVY      18.17
+LISA RADIO 41             50Brst    AVY   11/19  EDIN     41.94
+LISA RADIO 41             100Brst   AVY   11/19  EDIN   1:34.24
+LISA RADIO 41             200Brst   AVY   02/20  FRNK   3:11.52
+LISA RADIO 41             25Fly     AVY   01/20  DUQU     15.07
+LISA RADIO 41             50Fly     AVY   12/19  SEWY     37.85
+LISA RADIO 41             100Fly    AVY   02/20  FRNK   1:25.64
+LISA RADIO 41             200Fly    AVY   01/20  DUQU   3:25.45
+LISA RADIO 41             100IM     AVY   12/19  SEWY   1:20.36
+LISA RADIO 41             200IM     AVY   11/19  EDIN   2:59.04
+LISA RADIO 41             400IM     AVY   02/20  AVY    6:18.79
+LISA RADIO 41             25Free    AVY   02/20  AVY      14.38
+LISA RADIO 41             50Free    AVY   01/20  DUQU     30.74
+LISA RADIO 41             100Free   AVY   01/20  GROV   1:07.87
+LISA RADIO 41             200Free   AVY   12/19  SEWY   2:33.25
+LISA RADIO 41             500Free   AVY   01/20  GROV   6:58.84
+LISA RADIO 41             1650Free  AVY   03/20  MAIL  24:09.91
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROL BRONKAJ 55          25Back    AVY   11/19  GRBG     21.83
+CAROL BRONKAJ 55          50Back    AVY   10/19  CRAN     49.12
+CAROL BRONKAJ 55          25Brst    AVY   10/19  CRAN     21.61
+CAROL BRONKAJ 55          50Brst    AVY   11/19  GRBG     52.62
+CAROL BRONKAJ 55          25Fly     AVY   11/19  GRBG     21.24
+CAROL BRONKAJ 55          25Free    AVY   10/19  CRAN     17.39
+CAROL BRONKAJ 55          50Free    AVY   11/19  GRBG     39.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERIC BAYNE 28             25Back    AVY   01/20  GROV     15.91
+ERIC BAYNE 28             100Brst   AVY   11/19  GRBG   1:03.51
+ERIC BAYNE 28             25Fly     AVY   01/20  GROV     14.23
+ERIC BAYNE 28             50Free    AVY   11/19  GRBG     27.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM LOCKHART 35           25Back    AVY   01/20  GROV     19.21
+TIM LOCKHART 35           50Back    AVY   12/19  SEWY     43.81
+TIM LOCKHART 35           25Free    AVY   02/20  AVY      14.91
+TIM LOCKHART 35           50Free    AVY   01/20  DUQU     34.53
+TIM LOCKHART 35           100Free   AVY   01/20  DUQU   1:17.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NICK RADIO 41             50Brst    AVY   11/19  GRBG     39.32
+NICK RADIO 41             50Fly     AVY   12/19  SEWY     32.92
+NICK RADIO 41             100IM     AVY   02/20  AVY    1:13.10
+NICK RADIO 41             400IM     AVY   02/20  AVY    6:25.83
+NICK RADIO 41             25Free    AVY   02/20  AVY      12.54
+NICK RADIO 41             200Free   AVY   02/20  AVY    2:23.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS HASSLER 48           25Back    AVY   01/20  GROV     15.78
+ROSS HASSLER 48           50Back    AVY   12/19  SEWY     36.10
+ROSS HASSLER 48           100Back   AVY   02/20  AVY    1:20.87
+ROSS HASSLER 48           200Back   AVY   11/19  GRBG   3:08.99
+ROSS HASSLER 48           25Brst    AVY   02/20  FRNK     15.75
+ROSS HASSLER 48           50Brst    AVY   01/20  GROV     34.48
+ROSS HASSLER 48           100Brst   AVY   11/19  GRBG   1:20.73
+ROSS HASSLER 48           200Brst   AVY   02/20  FRNK   3:04.85
+ROSS HASSLER 48           25Fly     AVY   01/20  DUQU     13.13
+ROSS HASSLER 48           50Fly     AVY   12/19  SEWY     30.57
+ROSS HASSLER 48           100Fly    AVY   02/20  AVY    1:13.54
+ROSS HASSLER 48           200Fly    AVY   01/20  DUQU   3:15.04
+ROSS HASSLER 48           100IM     AVY   02/20  AVY    1:11.87
+ROSS HASSLER 48           200IM     AVY   11/19  EDIN   2:48.87
+ROSS HASSLER 48           400IM     AVY   02/20  AVY    6:20.05
+ROSS HASSLER 48           25Free    AVY   12/19  SEWY     12.35
+ROSS HASSLER 48           50Free    AVY   01/20  GROV     27.44
+ROSS HASSLER 48           100Free   AVY   11/19  GRBG   1:02.77
+ROSS HASSLER 48           200Free   AVY   02/20  FRNK   2:32.32
+ROSS HASSLER 48           500Free   AVY   01/20  GROV   7:33.72
+ROSS HASSLER 48           1650Free  AVY   03/20  MAIL  26:56.16

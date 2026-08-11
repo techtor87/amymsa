@@ -1,0 +1,115 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURIE SHOEMAKER 25       25Brst    ESPY  04-00  CLAR     17.16
+LAURIE SHOEMAKER 25       50Brst    ESPY  04-00  CLAR     39.79
+LAURIE SHOEMAKER 25       100Brst   ESPY  04-00  CLAR   1:28.56
+LAURIE SHOEMAKER 25       200Brst   ESPY  04-00  CLAR   3:11.05
+LAURIE SHOEMAKER 25       50Fly     ESPY  12-99  SRU      37.55
+LAURIE SHOEMAKER 25       100Fly    ESPY  04-00  CLAR   1:29.52
+LAURIE SHOEMAKER 25       100IM     ESPY  02-00  PITT   1:25.54
+LAURIE SHOEMAKER 25       25Free    ESPY  12-99  SRU      14.45
+LAURIE SHOEMAKER 25       50Free    ESPY  11-99  GRBG     34.24
+LAURIE SHOEMAKER 25       100Free   ESPY  11-99  GRBG   1:16.81
+LAURIE SHOEMAKER 25       200Free   ESPY  04-00  CLAR   2:52.55
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURA BROCKENBROUGH 29    25Back    ESPY  04-00  CLAR     15.70
+LAURA BROCKENBROUGH 29    50Back    ESPY  02-00  PITT     31.09
+LAURA BROCKENBROUGH 29    100Back   ESPY  02-00  PITT   1:07.59
+LAURA BROCKENBROUGH 29    200Back   ESPY  09-99  SEWY   2:29.56
+LAURA BROCKENBROUGH 29    100IM     ESPY  02-00  PITT   1:08.89
+LAURA BROCKENBROUGH 29    200IM     ESPY  09-99  SEWY   2:32.89
+LAURA BROCKENBROUGH 29    400IM     ESPY  02-00  PITT   5:25.41
+LAURA BROCKENBROUGH 29    100Free   ESPY  09-99  SEWY   1:00.39
+LAURA BROCKENBROUGH 29    500Free   ESPY  09-99  SEWY   6:05.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLI MCINTYRE 30         25Back    ESPY  04-00  CLAR     17.22
+KELLI MCINTYRE 30         50Back    ESPY  04-00  CLAR     36.24
+KELLI MCINTYRE 30         25Brst    ESPY  02-00  PITT     19.15
+KELLI MCINTYRE 30         50Brst    ESPY  09-99  SEWY     44.47
+KELLI MCINTYRE 30         100Brst   ESPY  11-99  GRBG   1:43.62
+KELLI MCINTYRE 30         25Fly     ESPY  09-99  SEWY     15.09
+KELLI MCINTYRE 30         50Fly     ESPY  04-00  CLAR     35.21
+KELLI MCINTYRE 30         25Free    ESPY  04-00  CLAR     13.66
+KELLI MCINTYRE 30         50Free    ESPY  04-00  CLAR     30.90
+KELLI MCINTYRE 30         100Free   ESPY  04-00  CLAR   1:12.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAM NENNO 42              25Back    ESPY  11-99  GRBG     20.39
+PAM NENNO 42              50Free    ESPY  11-99  GRBG     34.20
+PAM NENNO 42              100Free   ESPY  11-99  GRBG   1:17.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KEVIN MACINA 26           25Brst    ESPY  02-00  PITT     18.09
+KEVIN MACINA 26           50Brst    ESPY  01-00  LGVY     40.19
+KEVIN MACINA 26           200Brst   ESPY  04-00  CLAR   3:17.22
+KEVIN MACINA 26           100IM     ESPY  02-00  PITT   1:20.50
+KEVIN MACINA 26           25Free    ESPY  02-00  PITT     12.59
+KEVIN MACINA 26           50Free    ESPY  01-00  LGVY     28.13
+KEVIN MACINA 26           100Free   ESPY  03-00  HLBG   1:01.64
+KEVIN MACINA 26           200Free   ESPY  02-00  PITT   2:20.37
+KEVIN MACINA 26           500Free   ESPY  01-00  LGVY   6:41.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOSH DENNE 30             25Back    ESPY  09-99  SEWY     20.44
+JOSH DENNE 30             50Back    ESPY  02-00  PITT     47.61
+JOSH DENNE 30             25Brst    ESPY  02-00  PITT     19.73
+JOSH DENNE 30             50Brst    ESPY  11-99  GRBG     43.74
+JOSH DENNE 30             100Brst   ESPY  04-00  CLAR   1:39.77
+JOSH DENNE 30             25Fly     ESPY  09-99  SEWY     18.51
+JOSH DENNE 30             25Free    ESPY  02-00  PITT     14.91
+JOSH DENNE 30             50Free    ESPY  09-99  SEWY     34.17
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MEL BOHNICE 42            50Free    ESPY  11-99  GRBG     32.33
+MEL BOHNICE 42            100Free   ESPY  11-99  GRBG   1:17.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM NENNO 42              25Back    ESPY  11-99  GRBG     20.92
+TOM NENNO 42              50Free    ESPY  11-99  GRBG     35.85
+TOM NENNO 42              100Free   ESPY  11-99  GRBG   1:29.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BROCKENBROUGH 41     200Brst   ESPY  12-99  SRU    2:57.35
+JOHN BROCKENBROUGH 41     100Fly    ESPY  02-00  PITT   1:23.25
+JOHN BROCKENBROUGH 41     200Fly    ESPY  09-99  SEWY   3:07.19
+JOHN BROCKENBROUGH 41     200IM     ESPY  09-99  SEWY   2:44.02
+JOHN BROCKENBROUGH 41     400IM     ESPY  12-99  SRU    5:40.04
+JOHN BROCKENBROUGH 41     100Free   ESPY  09-99  SEWY   1:01.82
+JOHN BROCKENBROUGH 41     200Free   ESPY  02-00  PITT   2:10.09
+JOHN BROCKENBROUGH 41     500Free   ESPY  09-99  SEWY   5:53.70
+JOHN BROCKENBROUGH 41     1000Free  ESPY  04-00  CLAR  12:16.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRIS LAUGHREY 49         100Brst   ESPY  04-00  CLAR   1:29.01
+CHRIS LAUGHREY 49         25Fly     ESPY  01-00  LGVY     15.41
+CHRIS LAUGHREY 49         50Fly     ESPY  04-00  CLAR     33.66
+CHRIS LAUGHREY 49         100IM     ESPY  04-00  CLAR   1:22.79
+CHRIS LAUGHREY 49         200IM     ESPY  01-00  LGVY   3:12.59
+CHRIS LAUGHREY 49         50Free    ESPY  04-00  CLAR     30.43
+CHRIS LAUGHREY 49         100Free   ESPY  04-00  CLAR   1:07.22
+CHRIS LAUGHREY 49         1000Free  ESPY  04-00  CLAR  16:26.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER BROCKENBROUGH 65    25Brst    ESPY  12-99  SRU      23.05
+ROGER BROCKENBROUGH 65    50Brst    ESPY  09-99  SEWY     48.45
+ROGER BROCKENBROUGH 65    100Brst   ESPY  09-99  SEWY   1:50.03
+ROGER BROCKENBROUGH 65    200Brst   ESPY  12-99  SRU    3:56.00
+ROGER BROCKENBROUGH 65    25Free    ESPY  12-99  SRU      16.92
+ROGER BROCKENBROUGH 65    50Free    ESPY  04-00  CLAR     39.79
+ROGER BROCKENBROUGH 65    100Free   ESPY  04-00  CLAR   1:30.29
+ROGER BROCKENBROUGH 65    200Free   ESPY  12-99  SRU    3:23.58
+ROGER BROCKENBROUGH 65    500Free   ESPY  09-99  SEWY   9:42.59
+ROGER BROCKENBROUGH 65    1000Free  ESPY  04-00  CLAR  20:13.54

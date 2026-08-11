@@ -1,0 +1,30 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HALEY POLLICK 18          25Back    CCYM  01/12  GROV     19.28
+HALEY POLLICK 18          50Brst    CCYM  01/12  GROV     41.11
+HALEY POLLICK 18          25Fly     CCYM  01/12  GROV     17.48
+HALEY POLLICK 18          50Free    CCYM  01/12  GROV     32.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMILY SCORDATO 20         25Back    CCYM  01/12  GROV     16.56
+EMILY SCORDATO 20         25Fly     CCYM  01/12  GROV     14.50
+EMILY SCORDATO 20         50Fly     CCYM  02/12  CLFD     33.15
+EMILY SCORDATO 20         100IM     CCYM  02/12  CLFD   1:15.03
+EMILY SCORDATO 20         25Free    CCYM  02/12  CLFD     13.65
+EMILY SCORDATO 20         50Free    CCYM  01/12  GROV     30.06
+EMILY SCORDATO 20         100Free   CCYM  01/12  GROV   1:07.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY POLLICK 50          25Back    CCYM  01/12  GROV     17.49
+RANDY POLLICK 50          50Back    CCYM  02/12  CLFD     37.83
+RANDY POLLICK 50          25Brst    CCYM  04/12  CLAR     14.70
+RANDY POLLICK 50          25Fly     CCYM  01/12  GROV     15.23
+RANDY POLLICK 50          100IM     CCYM  04/12  CLAR   1:15.33
+RANDY POLLICK 50          25Free    CCYM  02/12  CLFD     12.07
+RANDY POLLICK 50          50Free    CCYM  04/12  CLAR     26.52
+RANDY POLLICK 50          100Free   CCYM  04/12  CLAR   1:01.77
+RANDY POLLICK 50          200Free   CCYM  10/11  HLBG   2:29.08
+RANDY POLLICK 50          1650Free  CCYM  03/12  MAIL  25:25.18

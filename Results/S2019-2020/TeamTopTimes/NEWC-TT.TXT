@@ -1,0 +1,134 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRITTANY ZASTAWNIAK 25    25Back    NEWC  09/19  EDIN     19.02
+BRITTANY ZASTAWNIAK 25    50Back    NEWC  02/20  FRNK     39.41
+BRITTANY ZASTAWNIAK 25    25Brst    NEWC  10/19  CRAN     21.78
+BRITTANY ZASTAWNIAK 25    50Brst    NEWC  03/20  THEL     49.09
+BRITTANY ZASTAWNIAK 25    25Fly     NEWC  03/20  THEL     16.54
+BRITTANY ZASTAWNIAK 25    50Fly     NEWC  02/20  AVY      39.14
+BRITTANY ZASTAWNIAK 25    100IM     NEWC  02/20  AVY    1:26.99
+BRITTANY ZASTAWNIAK 25    25Free    NEWC  02/20  FRNK     15.62
+BRITTANY ZASTAWNIAK 25    50Free    NEWC  03/20  THEL     35.38
+BRITTANY ZASTAWNIAK 25    100Free   NEWC  03/20  THEL   1:18.88
+BRITTANY ZASTAWNIAK 25    1650Free  NEWC  03/20  MAIL  28:30.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECCA GELLNER 41          25Back    NEWC  01/20  GROV     17.78
+BECCA GELLNER 41          50Back    NEWC  12/19  SEWY     37.59
+BECCA GELLNER 41          100Back   NEWC  12/19  SEWY   1:22.30
+BECCA GELLNER 41          200Back   NEWC  11/19  EDIN   3:03.73
+BECCA GELLNER 41          25Brst    NEWC  02/20  FRNK     19.01
+BECCA GELLNER 41          50Brst    NEWC  01/20  DUQU     43.19
+BECCA GELLNER 41          100Brst   NEWC  01/20  GROV   1:31.71
+BECCA GELLNER 41          200Brst   NEWC  12/19  SEWY   3:27.18
+BECCA GELLNER 41          50Fly     NEWC  10/19  CRAN     42.47
+BECCA GELLNER 41          100Fly    NEWC  12/19  SEWY   1:37.25
+BECCA GELLNER 41          200Fly    NEWC  11/19  EDIN   3:36.41
+BECCA GELLNER 41          100IM     NEWC  02/20  FRNK   1:23.42
+BECCA GELLNER 41          200IM     NEWC  01/20  GROV   2:57.64
+BECCA GELLNER 41          400IM     NEWC  02/20  FRNK   6:22.73
+BECCA GELLNER 41          25Free    NEWC  02/20  FRNK     14.54
+BECCA GELLNER 41          50Free    NEWC  01/20  DUQU     31.33
+BECCA GELLNER 41          100Free   NEWC  01/20  GROV   1:07.20
+BECCA GELLNER 41          200Free   NEWC  10/19  CRAN   2:33.68
+BECCA GELLNER 41          500Free   NEWC  01/20  DUQU   6:43.80
+BECCA GELLNER 41          1650Free  NEWC  03/20  MAIL  23:14.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MONIQUE WESTREICH 46      25Brst    NEWC  02/20  AVY      21.88
+MONIQUE WESTREICH 46      50Brst    NEWC  03/20  THEL     46.87
+MONIQUE WESTREICH 46      100Brst   NEWC  03/20  THEL   1:44.22
+MONIQUE WESTREICH 46      200Brst   NEWC  02/20  AVY    3:46.73
+MONIQUE WESTREICH 46      25Free    NEWC  02/20  AVY      17.67
+MONIQUE WESTREICH 46      50Free    NEWC  03/20  THEL     39.01
+MONIQUE WESTREICH 46      100Free   NEWC  09/19  EDIN   1:30.81
+MONIQUE WESTREICH 46      200Free   NEWC  02/20  AVY    3:17.61
+MONIQUE WESTREICH 46      500Free   NEWC  03/20  THEL   8:59.27
+MONIQUE WESTREICH 46      1650Free  NEWC  03/20  MAIL  31:08.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JODY STYER 52             25Back    NEWC  01/20  DUQU     20.72
+JODY STYER 52             50Back    NEWC  12/19  SEWY     50.96
+JODY STYER 52             100Back   NEWC  10/19  CRAN   2:00.65
+JODY STYER 52             200Back   NEWC  11/19  EDIN   4:47.69
+JODY STYER 52             50Brst    NEWC  09/19  EDIN     53.63
+JODY STYER 52             100Brst   NEWC  11/19  EDIN   2:32.04
+JODY STYER 52             200Brst   NEWC  02/20  AVY    4:23.41
+JODY STYER 52             25Fly     NEWC  09/19  EDIN     20.78
+JODY STYER 52             50Fly     NEWC  12/19  SEWY     54.74
+JODY STYER 52             100Fly    NEWC  10/19  CRAN   2:13.22
+JODY STYER 52             200Fly    NEWC  11/19  GRBG   5:02.59
+JODY STYER 52             100IM     NEWC  02/20  AVY    1:44.61
+JODY STYER 52             200IM     NEWC  01/20  GROV   4:09.83
+JODY STYER 52             400IM     NEWC  12/19  SEWY   9:09.97
+JODY STYER 52             25Free    NEWC  12/19  SEWY     15.89
+JODY STYER 52             50Free    NEWC  03/20  THEL     34.83
+JODY STYER 52             100Free   NEWC  01/20  GROV   1:29.57
+JODY STYER 52             200Free   NEWC  10/19  CRAN   3:31.09
+JODY STYER 52             500Free   NEWC  01/20  GROV   9:45.51
+JODY STYER 52             1650Free  NEWC  03/20  MAIL  39:07.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PATTY COLOMBO 57          50Back    NEWC  02/20  FRNK     51.20
+PATTY COLOMBO 57          100Back   NEWC  12/19  SEWY   1:55.05
+PATTY COLOMBO 57          200Back   NEWC  01/20  DUQU   3:54.42
+PATTY COLOMBO 57          25Brst    NEWC  10/19  OILC     26.40
+PATTY COLOMBO 57          50Brst    NEWC  01/20  GROV     56.16
+PATTY COLOMBO 57          100Brst   NEWC  03/20  THEL   1:58.50
+PATTY COLOMBO 57          200Brst   NEWC  02/20  FRNK   4:30.50
+PATTY COLOMBO 57          50Fly     NEWC  02/20  AVY      58.50
+PATTY COLOMBO 57          100Fly    NEWC  02/20  FRNK   2:08.34
+PATTY COLOMBO 57          200Fly    NEWC  03/20  THEL   4:13.45
+PATTY COLOMBO 57          100IM     NEWC  02/20  AVY    1:53.21
+PATTY COLOMBO 57          200IM     NEWC  03/20  THEL   3:51.03
+PATTY COLOMBO 57          400IM     NEWC  02/20  FRNK   8:18.27
+PATTY COLOMBO 57          50Free    NEWC  03/20  THEL     39.06
+PATTY COLOMBO 57          100Free   NEWC  01/20  DUQU   1:33.52
+PATTY COLOMBO 57          200Free   NEWC  02/20  AVY    3:17.65
+PATTY COLOMBO 57          500Free   NEWC  01/20  DUQU   8:55.09
+PATTY COLOMBO 57          1650Free  NEWC  03/20  MAIL  28:43.01
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AARON SUTTON 28           50Back    NEWC  02/20  FRNK     36.33
+AARON SUTTON 28           25Fly     NEWC  03/20  THEL     13.08
+AARON SUTTON 28           50Fly     NEWC  02/20  AVY      29.71
+AARON SUTTON 28           100IM     NEWC  02/20  AVY    1:12.54
+AARON SUTTON 28           200IM     NEWC  03/20  THEL   2:43.38
+AARON SUTTON 28           25Free    NEWC  02/20  AVY      12.86
+AARON SUTTON 28           50Free    NEWC  03/20  THEL     27.14
+AARON SUTTON 28           200Free   NEWC  02/20  AVY    2:22.37
+AARON SUTTON 28           500Free   NEWC  03/20  THEL   6:44.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE GARROW 60          50Back    NEWC  12/19  SEWY     50.53
+GEORGE GARROW 60          100Back   NEWC  12/19  SEWY   1:50.18
+GEORGE GARROW 60          25Brst    NEWC  02/20  FRNK     18.74
+GEORGE GARROW 60          25Free    NEWC  12/19  SEWY     15.60
+GEORGE GARROW 60          200Free   NEWC  02/20  FRNK   3:17.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ED MOVIC 66               50Back    NEWC  10/19  CRAN     57.38
+ED MOVIC 66               100Back   NEWC  10/19  OILC   2:06.28
+ED MOVIC 66               200Back   NEWC  01/20  GROV   4:26.67
+ED MOVIC 66               50Brst    NEWC  09/19  EDIN     47.16
+ED MOVIC 66               100Brst   NEWC  11/19  GRBG   1:46.75
+ED MOVIC 66               200Brst   NEWC  02/20  AVY    3:56.42
+ED MOVIC 66               50Fly     NEWC  12/19  SEWY   1:18.01
+ED MOVIC 66               100Fly    NEWC  12/19  SEWY   3:01.56
+ED MOVIC 66               200Fly    NEWC  09/19  EDIN   7:05.43
+ED MOVIC 66               100IM     NEWC  12/19  SEWY   2:01.86
+ED MOVIC 66               200IM     NEWC  11/19  GRBG   4:34.44
+ED MOVIC 66               400IM     NEWC  10/19  OILC   9:33.54
+ED MOVIC 66               50Free    NEWC  09/19  EDIN     43.34
+ED MOVIC 66               100Free   NEWC  11/19  EDIN   1:35.46
+ED MOVIC 66               200Free   NEWC  02/20  FRNK   3:22.27
+ED MOVIC 66               500Free   NEWC  01/20  GROV   9:04.83
+ED MOVIC 66               1650Free  NEWC  03/20  MAIL  33:04.00

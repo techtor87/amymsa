@@ -1,0 +1,77 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ZARGER 40            50Back    CORY  10/03  JMST     42.19
+JEAN ZARGER 40            50Brst    CORY  04/04  CLAR     37.02
+JEAN ZARGER 40            25Fly     CORY  04/04  CLAR     13.21
+JEAN ZARGER 40            100IM     CORY  04/04  CLAR   1:13.56
+JEAN ZARGER 40            100Free   CORY  11/03  ERIE   1:08.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL BAKER 25             50Back    CORY  12/03  MEAD     29.68
+PAUL BAKER 25             100Back   CORY  12/03  MEAD   1:04.38
+PAUL BAKER 25             50Fly     CORY  12/03  MEAD     26.78
+PAUL BAKER 25             25Free    CORY  12/03  MEAD     11.92
+PAUL BAKER 25             100Free   CORY  11/03  ERIE   1:03.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 33         25Back    CORY  04/04  CLAR     14.65
+LARRY LABOWSKI 33         50Back    CORY  12/03  MEAD     30.93
+LARRY LABOWSKI 33         100Back   CORY  10/03  JMST   1:15.13
+LARRY LABOWSKI 33         200Back   CORY  04/04  CLAR   2:28.51
+LARRY LABOWSKI 33         50Brst    CORY  01/04  GROV     35.38
+LARRY LABOWSKI 33         100Brst   CORY  11/03  ERIE   1:24.76
+LARRY LABOWSKI 33         200Brst   CORY  10/03  JMST   3:06.68
+LARRY LABOWSKI 33         50Fly     CORY  10/03  JMST     29.63
+LARRY LABOWSKI 33         100Fly    CORY  12/03  MEAD   1:12.14
+LARRY LABOWSKI 33         200Fly    CORY  04/04  CLAR   2:47.54
+LARRY LABOWSKI 33         100IM     CORY  04/04  CLAR   1:07.14
+LARRY LABOWSKI 33         200IM     CORY  01/04  GROV   2:33.35
+LARRY LABOWSKI 33         400IM     CORY  12/03  MEAD   5:42.58
+LARRY LABOWSKI 33         50Free    CORY  11/03  ERIE     26.84
+LARRY LABOWSKI 33         100Free   CORY  11/03  ERIE   1:03.35
+LARRY LABOWSKI 33         200Free   CORY  12/03  MEAD   2:28.17
+LARRY LABOWSKI 33         500Free   CORY  01/04  GROV   6:52.97
+LARRY LABOWSKI 33         1650Free  CORY  03/04  MAIL  26:54.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE LUKACH 34            25Brst    CORY  10/03  JMST     22.69
+MIKE LUKACH 34            50Brst    CORY  11/03  ERIE     47.25
+MIKE LUKACH 34            100Brst   CORY  11/03  ERIE   1:51.24
+MIKE LUKACH 34            50Fly     CORY  04/04  CLAR     41.00
+MIKE LUKACH 34            100Fly    CORY  12/03  MEAD   1:42.95
+MIKE LUKACH 34            25Free    CORY  12/03  MEAD     15.03
+MIKE LUKACH 34            50Free    CORY  11/03  ERIE     38.35
+MIKE LUKACH 34            100Free   CORY  11/03  ERIE   1:39.87
+MIKE LUKACH 34            200Free   CORY  02/04  ALGC   3:13.15
+MIKE LUKACH 34            500Free   CORY  04/04  CLAR   8:56.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANE MCINTYRE 34         25Back    CORY  04/04  CLAR     15.28
+SHANE MCINTYRE 34         100IM     CORY  12/03  MEAD   1:15.00
+SHANE MCINTYRE 34         50Free    CORY  04/04  CLAR     27.87
+SHANE MCINTYRE 34         100Free   CORY  04/04  CLAR   1:00.95
+SHANE MCINTYRE 34         1650Free  CORY  03/04  MAIL  25:44.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH ZARGER 44            50Brst    CORY  04/04  CLAR     35.75
+RICH ZARGER 44            100Brst   CORY  04/04  CLAR   1:25.96
+RICH ZARGER 44            25Fly     CORY  04/04  CLAR     13.67
+RICH ZARGER 44            100IM     CORY  12/03  MEAD   1:27.69
+RICH ZARGER 44            100Free   CORY  04/04  CLAR   1:16.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE ZARGER 43            100Brst   CORY  11/03  ERIE   1:19.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 57          50Brst    CORY  04/04  CLAR     37.39
+JACK MCINTYRE 57          100Brst   CORY  04/04  CLAR   1:25.33
+JACK MCINTYRE 57          25Fly     CORY  04/04  CLAR     15.67
+JACK MCINTYRE 57          100IM     CORY  12/03  MEAD   1:23.53

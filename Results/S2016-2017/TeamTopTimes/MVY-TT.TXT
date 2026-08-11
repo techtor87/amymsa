@@ -1,0 +1,110 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELIZABETH SPROWLS 22      50Back    MVY   11/16  GRBG     33.60
+ELIZABETH SPROWLS 22      100Back   MVY   11/16  GRBG   1:13.93
+ELIZABETH SPROWLS 22      200Brst   MVY   11/16  GRBG   3:07.92
+ELIZABETH SPROWLS 22      1650Free  MVY   03/17  MAIL  25:19.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERIKA DEAN 26             50Back    MVY   09/16  BFY      40.19
+ERIKA DEAN 26             100Back   MVY   03/17  OILC   1:21.87
+ERIKA DEAN 26             200Back   MVY   12/16  SEWY   2:59.31
+ERIKA DEAN 26             25Brst    MVY   11/16  GRBG     21.26
+ERIKA DEAN 26             50Brst    MVY   02/17  FRAN     43.50
+ERIKA DEAN 26             100Brst   MVY   02/17  CRAN   1:32.20
+ERIKA DEAN 26             200Brst   MVY   03/17  OILC   3:14.15
+ERIKA DEAN 26             50Fly     MVY   03/17  OILC     40.05
+ERIKA DEAN 26             100Fly    MVY   03/17  OILC   1:34.22
+ERIKA DEAN 26             200Fly    MVY   12/16  SEWY   3:40.98
+ERIKA DEAN 26             100IM     MVY   11/16  GRBG   1:25.75
+ERIKA DEAN 26             200IM     MVY   12/16  SEWY   3:09.82
+ERIKA DEAN 26             400IM     MVY   11/16  GRBG   6:39.01
+ERIKA DEAN 26             50Free    MVY   02/17  FRAN     34.50
+ERIKA DEAN 26             100Free   MVY   02/17  FRAN   1:12.32
+ERIKA DEAN 26             200Free   MVY   09/16  BFY    2:52.81
+ERIKA DEAN 26             500Free   MVY   02/17  CRAN   7:30.56
+ERIKA DEAN 26             1650Free  MVY   03/17  MAIL  27:21.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMANDA MCMINN 38          25Fly     MVY   10/16  INDY     15.53
+AMANDA MCMINN 38          50Free    MVY   10/16  INDY     31.62
+AMANDA MCMINN 38          100Free   MVY   10/16  INDY   1:13.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARCY SARBER 44           25Brst    MVY   01/17  DUQU     21.20
+MARCY SARBER 44           50Brst    MVY   02/17  FRAN     45.99
+MARCY SARBER 44           100Brst   MVY   02/17  FRAN   1:40.78
+MARCY SARBER 44           200Brst   MVY   04/17  SPIR   3:31.23
+MARCY SARBER 44           25Fly     MVY   10/16  EDIN     22.23
+MARCY SARBER 44           100IM     MVY   04/17  SPIR   1:44.54
+MARCY SARBER 44           25Free    MVY   01/17  DUQU     17.47
+MARCY SARBER 44           50Free    MVY   02/17  FRAN     39.95
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELSIE REEBY 76            25Back    MVY   10/16  EDIN     40.66
+ELSIE REEBY 76            50Back    MVY   03/17  OILC   1:27.15
+ELSIE REEBY 76            25Brst    MVY   09/16  BFY      35.97
+ELSIE REEBY 76            50Brst    MVY   10/16  EDIN   1:00.23
+ELSIE REEBY 76            25Fly     MVY   10/16  EDIN     38.46
+ELSIE REEBY 76            100IM     MVY   09/16  BFY    2:42.50
+ELSIE REEBY 76            25Free    MVY   09/16  BFY      28.53
+ELSIE REEBY 76            50Free    MVY   02/17  CRAN     59.86
+ELSIE REEBY 76            100Free   MVY   02/17  CRAN   2:10.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY PORTER 38            100Brst   MVY   04/17  SPIR   1:25.79
+GARY PORTER 38            200Brst   MVY   04/17  SPIR   3:19.00
+GARY PORTER 38            50Fly     MVY   01/17  GROV     38.74
+GARY PORTER 38            200IM     MVY   04/17  SPIR   3:04.23
+GARY PORTER 38            25Free    MVY   01/17  GROV     14.17
+GARY PORTER 38            50Free    MVY   02/17  CRAN     33.03
+GARY PORTER 38            100Free   MVY   04/17  SPIR   1:10.69
+GARY PORTER 38            200Free   MVY   04/17  SPIR   2:32.60
+GARY PORTER 38            500Free   MVY   04/17  SPIR   7:02.25
+GARY PORTER 38            1000Free  MVY   04/17  SPIR  14:25.88
+GARY PORTER 38            1650Free  MVY   03/17  MAIL  25:50.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK WESLAGER 60          25Back    MVY   12/16  SEWY     18.70
+RICK WESLAGER 60          50Back    MVY   04/17  SPIR     41.40
+RICK WESLAGER 60          25Brst    MVY   04/17  SPIR     22.87
+RICK WESLAGER 60          50Brst    MVY   12/16  SEWY     53.30
+RICK WESLAGER 60          25Fly     MVY   12/16  SEWY     17.12
+RICK WESLAGER 60          50Fly     MVY   04/17  SPIR     45.88
+RICK WESLAGER 60          25Free    MVY   01/17  DUQU     14.72
+RICK WESLAGER 60          50Free    MVY   12/16  SEWY     32.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WALT BIANCHI 60           25Back    MVY   12/16  SEWY     21.41
+WALT BIANCHI 60           100Back   MVY   09/16  BFY    2:07.94
+WALT BIANCHI 60           25Brst    MVY   11/16  GRBG     22.31
+WALT BIANCHI 60           100Brst   MVY   02/17  FRAN   2:07.06
+WALT BIANCHI 60           25Fly     MVY   12/16  SEWY     19.81
+WALT BIANCHI 60           100IM     MVY   09/16  BFY    1:30.91
+WALT BIANCHI 60           25Free    MVY   09/16  BFY      14.94
+WALT BIANCHI 60           50Free    MVY   02/17  FRAN     34.71
+WALT BIANCHI 60           100Free   MVY   10/16  EDIN   1:20.03
+WALT BIANCHI 60           200Free   MVY   11/16  GRBG   2:42.87
+WALT BIANCHI 60           500Free   MVY   10/16  EDIN   9:49.36
+WALT BIANCHI 60           1650Free  MVY   03/17  MAIL  37:19.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EDWARD BISHOP 76          50Back    MVY   01/17  DUQU     46.11
+EDWARD BISHOP 76          25Brst    MVY   01/17  DUQU     19.85
+EDWARD BISHOP 76          50Brst    MVY   10/16  INDY     46.37
+EDWARD BISHOP 76          100Brst   MVY   04/17  SPIR   1:42.97
+EDWARD BISHOP 76          200Brst   MVY   09/16  BFY    3:43.37
+EDWARD BISHOP 76          25Fly     MVY   10/16  EDIN     19.52
+EDWARD BISHOP 76          100IM     MVY   11/16  GRBG   1:38.12
+EDWARD BISHOP 76          25Free    MVY   09/16  BFY      15.31
+EDWARD BISHOP 76          50Free    MVY   10/16  EDIN     34.48
+EDWARD BISHOP 76          100Free   MVY   04/17  SPIR   1:20.04

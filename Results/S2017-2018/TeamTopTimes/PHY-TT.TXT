@@ -1,0 +1,173 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARGARET FROYD 48         25Back    PHY   11/17  EDIN     22.36
+MARGARET FROYD 48         50Back    PHY   01/18  FRNK     50.20
+MARGARET FROYD 48         100Back   PHY   10/17  AVY    1:54.77
+MARGARET FROYD 48         200Back   PHY   11/17  GRBG   4:05.88
+MARGARET FROYD 48         25Brst    PHY   10/17  AVY      25.20
+MARGARET FROYD 48         50Brst    PHY   03/18  OILC     56.94
+MARGARET FROYD 48         100Brst   PHY   09/17  BFY    2:06.13
+MARGARET FROYD 48         200Brst   PHY   12/17  SEWY   4:32.57
+MARGARET FROYD 48         25Fly     PHY   01/18  GROV     23.01
+MARGARET FROYD 48         50Fly     PHY   10/17  CLFD     52.99
+MARGARET FROYD 48         100Fly    PHY   02/18  CRAN   2:05.07
+MARGARET FROYD 48         200Fly    PHY   03/18  OILC   5:42.85
+MARGARET FROYD 48         100IM     PHY   02/18  CRAN   1:51.05
+MARGARET FROYD 48         200IM     PHY   04/18  SPIR   4:09.10
+MARGARET FROYD 48         400IM     PHY   01/18  FRNK   9:34.83
+MARGARET FROYD 48         25Free    PHY   10/17  CLFD     18.83
+MARGARET FROYD 48         50Free    PHY   11/17  EDIN     45.15
+MARGARET FROYD 48         100Free   PHY   01/18  DUQU   1:44.43
+MARGARET FROYD 48         200Free   PHY   02/18  CRAN   3:51.68
+MARGARET FROYD 48         500Free   PHY   01/18  GROV  10:52.51
+MARGARET FROYD 48         1650Free  PHY   03/18  MAIL  59:40.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE VANNEMAN 48         50Back    PHY   02/18  CRAN     45.88
+JULIE VANNEMAN 48         25Brst    PHY   02/18  CRAN     18.63
+JULIE VANNEMAN 48         50Brst    PHY   04/18  SPIR     39.47
+JULIE VANNEMAN 48         100Brst   PHY   04/18  SPIR   1:25.76
+JULIE VANNEMAN 48         200Brst   PHY   04/18  SPIR   3:06.87
+JULIE VANNEMAN 48         25Free    PHY   04/18  SPIR     15.30
+JULIE VANNEMAN 48         100Free   PHY   04/18  SPIR   1:15.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JENNIFER PETYK 46         25Back    PHY   11/17  GRBG     16.06
+JENNIFER PETYK 46         100Brst   PHY   01/18  DUQU   1:25.55
+JENNIFER PETYK 46         25Fly     PHY   11/17  GRBG     14.94
+JENNIFER PETYK 46         200IM     PHY   01/18  DUQU   2:43.67
+JENNIFER PETYK 46         50Free    PHY   11/17  GRBG     27.93
+JENNIFER PETYK 46         100Free   PHY   11/17  GRBG   1:00.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROL IDE 51              25Back    PHY   01/18  GROV     19.48
+CAROL IDE 51              50Back    PHY   10/17  CLFD     41.85
+CAROL IDE 51              100Back   PHY   10/17  CLFD   1:29.36
+CAROL IDE 51              25Brst    PHY   12/17  SEWY     19.07
+CAROL IDE 51              50Brst    PHY   03/18  OILC     43.51
+CAROL IDE 51              25Fly     PHY   09/17  BFY      16.12
+CAROL IDE 51              50Fly     PHY   10/17  AVY      36.92
+CAROL IDE 51              100IM     PHY   12/17  SEWY   1:20.53
+CAROL IDE 51              25Free    PHY   10/17  AVY      13.72
+CAROL IDE 51              50Free    PHY   04/18  SPIR     30.18
+CAROL IDE 51              100Free   PHY   04/18  SPIR   1:08.00
+CAROL IDE 51              200Free   PHY   01/18  FRNK   2:29.81
+CAROL IDE 51              500Free   PHY   04/18  SPIR   6:45.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRENDA FREEMAN 52         200Brst   PHY   12/17  SEWY   3:39.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSANNA SIKORA 62         100Back   PHY   12/17  SEWY   1:40.71
+ROSANNA SIKORA 62         200Back   PHY   09/17  BFY    3:31.03
+ROSANNA SIKORA 62         50Brst    PHY   11/17  GRBG     48.87
+ROSANNA SIKORA 62         100Brst   PHY   11/17  GRBG   1:48.92
+ROSANNA SIKORA 62         100Fly    PHY   12/17  SEWY   1:43.64
+ROSANNA SIKORA 62         200Fly    PHY   11/17  GRBG   3:42.78
+ROSANNA SIKORA 62         100IM     PHY   12/17  SEWY   1:33.40
+ROSANNA SIKORA 62         200IM     PHY   09/17  BFY    3:20.75
+ROSANNA SIKORA 62         50Free    PHY   11/17  GRBG     38.03
+ROSANNA SIKORA 62         100Free   PHY   09/17  BFY    1:21.19
+ROSANNA SIKORA 62         200Free   PHY   12/17  SEWY   2:52.66
+ROSANNA SIKORA 62         500Free   PHY   09/17  BFY    7:28.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN KAIGHIN 65          100Brst   PHY   11/17  GRBG   1:51.68
+KAREN KAIGHIN 65          50Free    PHY   11/17  GRBG     39.52
+KAREN KAIGHIN 65          100Free   PHY   11/17  GRBG   1:24.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOTTY STEENSON 76         25Back    PHY   01/18  GROV     23.35
+DOTTY STEENSON 76         50Back    PHY   10/17  AVY      51.51
+DOTTY STEENSON 76         100Back   PHY   04/18  SPIR   1:55.87
+DOTTY STEENSON 76         200Back   PHY   04/18  SPIR   4:04.90
+DOTTY STEENSON 76         50Brst    PHY   03/18  OILC     59.65
+DOTTY STEENSON 76         100Brst   PHY   03/18  OILC   2:16.22
+DOTTY STEENSON 76         25Fly     PHY   03/18  OILC     25.92
+DOTTY STEENSON 76         25Free    PHY   10/17  AVY      19.46
+DOTTY STEENSON 76         50Free    PHY   04/18  SPIR     43.81
+DOTTY STEENSON 76         100Free   PHY   04/18  SPIR   1:39.04
+DOTTY STEENSON 76         200Free   PHY   04/18  SPIR   3:40.15
+DOTTY STEENSON 76         500Free   PHY   11/17  EDIN   9:49.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY SPAHR 77             25Back    PHY   01/18  DUQU     30.76
+JUDY SPAHR 77             50Back    PHY   10/17  AVY    1:16.16
+JUDY SPAHR 77             100Back   PHY   12/17  SEWY   2:51.81
+JUDY SPAHR 77             25Brst    PHY   10/17  AVY      27.46
+JUDY SPAHR 77             50Brst    PHY   01/18  DUQU   1:06.25
+JUDY SPAHR 77             200Brst   PHY   10/17  AVY    5:42.69
+JUDY SPAHR 77             25Free    PHY   10/17  AVY      26.26
+JUDY SPAHR 77             50Free    PHY   01/18  DUQU     59.54
+JUDY SPAHR 77             100Free   PHY   01/18  DUQU   2:11.90
+JUDY SPAHR 77             200Free   PHY   12/17  SEWY   4:50.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM FENSTERMACHER 54      50Back    PHY   10/17  CLFD     29.35
+JIM FENSTERMACHER 54      50Fly     PHY   10/17  CLFD     28.75
+JIM FENSTERMACHER 54      200Free   PHY   10/17  CLFD   2:28.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRED MUNSON 59            100IM     PHY   02/18  CRAN   1:18.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RON MOROSKY 60            100Back   PHY   02/18  CRAN   1:12.45
+RON MOROSKY 60            200Brst   PHY   02/18  CRAN   2:58.35
+RON MOROSKY 60            50Fly     PHY   02/18  CRAN     29.41
+RON MOROSKY 60            100IM     PHY   10/17  AVY    1:07.89
+RON MOROSKY 60            25Free    PHY   02/18  CRAN     12.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EVAN NAUMOV 60            25Brst    PHY   01/18  FRNK     16.69
+EVAN NAUMOV 60            50Brst    PHY   04/18  SPIR     37.71
+EVAN NAUMOV 60            100Brst   PHY   11/17  GRBG   1:24.79
+EVAN NAUMOV 60            200Brst   PHY   10/17  CLFD   3:17.10
+EVAN NAUMOV 60            25Free    PHY   04/18  SPIR     14.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BOB JENNER 62             25Back    PHY   01/18  DUQU     16.23
+BOB JENNER 62             25Brst    PHY   02/18  CRAN     14.61
+BOB JENNER 62             50Brst    PHY   01/18  DUQU     33.35
+BOB JENNER 62             25Fly     PHY   01/18  DUQU     14.18
+BOB JENNER 62             50Fly     PHY   02/18  CRAN     31.53
+BOB JENNER 62             25Free    PHY   02/18  CRAN     12.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARRY SHIELDS 65          25Back    PHY   11/17  GRBG     19.66
+BARRY SHIELDS 65          100Back   PHY   02/18  CRAN   1:28.61
+BARRY SHIELDS 65          100Fly    PHY   02/18  CRAN   1:42.34
+BARRY SHIELDS 65          50Free    PHY   01/18  DUQU     31.92
+BARRY SHIELDS 65          100Free   PHY   09/17  BFY    1:10.81
+BARRY SHIELDS 65          200Free   PHY   02/18  CRAN   2:40.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GREG BELL 69              25Back    PHY   11/17  GRBG     19.13
+GREG BELL 69              50Brst    PHY   11/17  GRBG     45.54
+GREG BELL 69              1650Free  PHY   03/18  MAIL  27:44.20
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALLEN RAY 70              25Back    PHY   01/18  GROV     27.79
+ALLEN RAY 70              50Back    PHY   10/17  AVY    1:15.96
+ALLEN RAY 70              25Brst    PHY   12/17  SEWY     27.62
+ALLEN RAY 70              50Brst    PHY   11/17  EDIN   1:07.80
+ALLEN RAY 70              25Fly     PHY   09/17  BFY      30.62
+ALLEN RAY 70              50Fly     PHY   12/17  SEWY   1:14.80
+ALLEN RAY 70              25Free    PHY   02/18  CRAN     17.95
+ALLEN RAY 70              50Free    PHY   11/17  EDIN     42.03

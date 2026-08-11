@@ -1,0 +1,260 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAROL IDE 53              25Back    PHY   09/19  EDIN     20.03
+CAROL IDE 53              50Back    PHY   10/19  OILC     43.82
+CAROL IDE 53              25Brst    PHY   10/19  OILC     19.56
+CAROL IDE 53              50Brst    PHY   11/19  EDIN     44.40
+CAROL IDE 53              25Fly     PHY   01/20  DUQU     16.40
+CAROL IDE 53              100IM     PHY   02/20  AVY    1:21.09
+CAROL IDE 53              400IM     PHY   02/20  AVY    6:36.67
+CAROL IDE 53              25Free    PHY   10/19  CRAN     14.47
+CAROL IDE 53              50Free    PHY   09/19  EDIN     30.77
+CAROL IDE 53              100Free   PHY   01/20  DUQU   1:08.59
+CAROL IDE 53              200Free   PHY   02/20  AVY    2:33.27
+CAROL IDE 53              500Free   PHY   01/20  DUQU   6:50.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE VANNEMAN 50         25Brst    PHY   10/19  CRAN     19.07
+JULIE VANNEMAN 50         50Brst    PHY   11/19  GRBG     43.46
+JULIE VANNEMAN 50         100Brst   PHY   11/19  GRBG   1:30.43
+JULIE VANNEMAN 50         200Brst   PHY   12/19  SEWY   3:08.64
+JULIE VANNEMAN 50         100IM     PHY   12/19  SEWY   1:28.64
+JULIE VANNEMAN 50         50Free    PHY   11/19  GRBG     35.68
+JULIE VANNEMAN 50         100Free   PHY   11/19  GRBG   1:18.47
+JULIE VANNEMAN 50         200Free   PHY   12/19  SEWY   2:49.28
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSANNA SIKORA 64         50Back    PHY   12/19  SEWY     50.35
+ROSANNA SIKORA 64         100Back   PHY   10/19  CRAN   1:44.40
+ROSANNA SIKORA 64         200Back   PHY   01/20  DUQU   3:38.86
+ROSANNA SIKORA 64         50Brst    PHY   01/20  DUQU     49.27
+ROSANNA SIKORA 64         100Brst   PHY   11/19  GRBG   1:47.69
+ROSANNA SIKORA 64         200Brst   PHY   12/19  SEWY   3:47.67
+ROSANNA SIKORA 64         50Fly     PHY   02/20  AVY      44.06
+ROSANNA SIKORA 64         100Fly    PHY   10/19  CRAN   1:44.94
+ROSANNA SIKORA 64         200Fly    PHY   01/20  DUQU   3:41.63
+ROSANNA SIKORA 64         100IM     PHY   10/19  CRAN   1:36.00
+ROSANNA SIKORA 64         200IM     PHY   11/19  GRBG   3:26.22
+ROSANNA SIKORA 64         400IM     PHY   02/20  AVY    7:09.64
+ROSANNA SIKORA 64         50Free    PHY   01/20  DUQU     37.93
+ROSANNA SIKORA 64         100Free   PHY   11/19  GRBG   1:23.70
+ROSANNA SIKORA 64         200Free   PHY   10/19  CRAN   2:53.81
+ROSANNA SIKORA 64         500Free   PHY   11/19  GRBG   7:31.94
+ROSANNA SIKORA 64         1650Free  PHY   03/20  MAIL  23:10.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NORA ANDRUS 64            50Back    PHY   02/20  AVY    1:07.51
+NORA ANDRUS 64            100Back   PHY   12/19  SEWY   2:16.64
+NORA ANDRUS 64            200Back   PHY   01/20  DUQU   5:21.76
+NORA ANDRUS 64            25Brst    PHY   10/19  OILC     39.17
+NORA ANDRUS 64            50Brst    PHY   11/19  EDIN   1:19.67
+NORA ANDRUS 64            100Brst   PHY   11/19  EDIN   2:52.36
+NORA ANDRUS 64            100IM     PHY   12/19  SEWY   2:29.51
+NORA ANDRUS 64            200IM     PHY   11/19  EDIN   5:19.51
+NORA ANDRUS 64            50Free    PHY   01/20  GROV     58.74
+NORA ANDRUS 64            100Free   PHY   01/20  DUQU   2:08.97
+NORA ANDRUS 64            200Free   PHY   12/19  SEWY   4:43.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTHA DANIEL 66          25Back    PHY   01/20  DUQU     22.71
+MARTHA DANIEL 66          50Back    PHY   10/19  CRAN     48.25
+MARTHA DANIEL 66          25Brst    PHY   12/19  SEWY     23.88
+MARTHA DANIEL 66          25Free    PHY   10/19  CRAN     15.49
+MARTHA DANIEL 66          50Free    PHY   01/20  DUQU     35.43
+MARTHA DANIEL 66          100Free   PHY   01/20  DUQU   1:21.96
+MARTHA DANIEL 66          200Free   PHY   10/19  CRAN   2:59.78
+MARTHA DANIEL 66          500Free   PHY   01/20  DUQU   8:30.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KAREN KAIGHIN 67          25Back    PHY   11/19  GRBG     24.43
+KAREN KAIGHIN 67          100Back   PHY   10/19  CRAN   1:43.03
+KAREN KAIGHIN 67          50Brst    PHY   03/20  THEL     52.79
+KAREN KAIGHIN 67          100Brst   PHY   11/19  GRBG   1:56.27
+KAREN KAIGHIN 67          50Fly     PHY   12/19  SEWY     50.53
+KAREN KAIGHIN 67          100IM     PHY   12/19  SEWY   1:48.94
+KAREN KAIGHIN 67          50Free    PHY   03/20  THEL     38.67
+KAREN KAIGHIN 67          100Free   PHY   03/20  THEL   1:27.17
+KAREN KAIGHIN 67          200Free   PHY   10/19  CRAN   3:06.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOTTY STEENSON 78         50Back    PHY   02/20  FRNK     55.31
+DOTTY STEENSON 78         100Back   PHY   02/20  FRNK   2:03.48
+DOTTY STEENSON 78         25Brst    PHY   12/19  SEWY     28.00
+DOTTY STEENSON 78         50Brst    PHY   01/20  GROV   1:02.99
+DOTTY STEENSON 78         100IM     PHY   12/19  SEWY   2:09.62
+DOTTY STEENSON 78         25Free    PHY   10/19  OILC     20.69
+DOTTY STEENSON 78         50Free    PHY   01/20  GROV     46.70
+DOTTY STEENSON 78         100Free   PHY   01/20  GROV   1:46.26
+DOTTY STEENSON 78         200Free   PHY   10/19  OILC   3:53.50
+DOTTY STEENSON 78         500Free   PHY   01/20  GROV  10:12.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 88            25Back    PHY   11/19  EDIN     35.81
+ALICE SLUSS 88            50Back    PHY   10/19  OILC   1:17.00
+ALICE SLUSS 88            25Free    PHY   02/20  FRNK     25.19
+ALICE SLUSS 88            50Free    PHY   11/19  EDIN   1:36.52
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AUCKIE FENSTERMACHER 22   25Back    PHY   11/19  EDIN     12.08
+AUCKIE FENSTERMACHER 22   25Brst    PHY   10/19  OILC     12.82
+AUCKIE FENSTERMACHER 22   50Brst    PHY   09/19  EDIN     28.88
+AUCKIE FENSTERMACHER 22   100Brst   PHY   11/19  GRBG   1:03.52
+AUCKIE FENSTERMACHER 22   200Brst   PHY   10/19  OILC   2:18.54
+AUCKIE FENSTERMACHER 22   25Fly     PHY   09/19  EDIN     10.96
+AUCKIE FENSTERMACHER 22   100Fly    PHY   10/19  OILC     53.56
+AUCKIE FENSTERMACHER 22   200IM     PHY   11/19  EDIN   2:02.54
+AUCKIE FENSTERMACHER 22   25Free    PHY   10/19  OILC     10.31
+AUCKIE FENSTERMACHER 22   50Free    PHY   09/19  EDIN     22.00
+AUCKIE FENSTERMACHER 22   100Free   PHY   09/19  EDIN     49.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANE SECHRIST 44         25Back    PHY   01/20  DUQU     14.13
+SHANE SECHRIST 44         50Back    PHY   02/20  AVY      30.35
+SHANE SECHRIST 44         100Back   PHY   02/20  FRNK   1:07.33
+SHANE SECHRIST 44         200Back   PHY   03/20  THEL   2:29.96
+SHANE SECHRIST 44         50Brst    PHY   01/20  DUQU     36.61
+SHANE SECHRIST 44         100Brst   PHY   03/20  THEL   1:23.03
+SHANE SECHRIST 44         25Fly     PHY   01/20  GROV     12.64
+SHANE SECHRIST 44         50Fly     PHY   02/20  AVY      29.10
+SHANE SECHRIST 44         100IM     PHY   12/19  SEWY   1:08.50
+SHANE SECHRIST 44         200IM     PHY   03/20  THEL   2:36.00
+SHANE SECHRIST 44         400IM     PHY   02/20  AVY    5:44.22
+SHANE SECHRIST 44         25Free    PHY   02/20  FRNK     11.98
+SHANE SECHRIST 44         50Free    PHY   01/20  DUQU     25.90
+SHANE SECHRIST 44         100Free   PHY   03/20  THEL     57.46
+SHANE SECHRIST 44         200Free   PHY   02/20  FRNK   2:11.59
+SHANE SECHRIST 44         500Free   PHY   01/20  DUQU   6:04.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN LANDRETH 49          25Back    PHY   09/19  EDIN     12.92
+JOHN LANDRETH 49          50Back    PHY   12/19  SEWY     26.85
+JOHN LANDRETH 49          100Back   PHY   12/19  SEWY     58.30
+JOHN LANDRETH 49          200Back   PHY   01/20  DUQU   2:18.06
+JOHN LANDRETH 49          25Brst    PHY   10/19  OILC     13.30
+JOHN LANDRETH 49          50Brst    PHY   11/19  EDIN     30.14
+JOHN LANDRETH 49          100Brst   PHY   11/19  GRBG   1:05.16
+JOHN LANDRETH 49          200Brst   PHY   10/19  CRAN   2:28.41
+JOHN LANDRETH 49          25Fly     PHY   03/20  THEL     12.45
+JOHN LANDRETH 49          50Fly     PHY   10/19  CRAN     25.06
+JOHN LANDRETH 49          100Fly    PHY   10/19  OILC     55.64
+JOHN LANDRETH 49          200Fly    PHY   09/19  EDIN   2:12.77
+JOHN LANDRETH 49          100IM     PHY   12/19  SEWY     55.83
+JOHN LANDRETH 49          200IM     PHY   11/19  GRBG   2:08.22
+JOHN LANDRETH 49          400IM     PHY   10/19  OILC   4:39.74
+JOHN LANDRETH 49          50Free    PHY   11/19  EDIN     23.71
+JOHN LANDRETH 49          100Free   PHY   01/20  DUQU     51.22
+JOHN LANDRETH 49          200Free   PHY   12/19  SEWY   1:54.23
+JOHN LANDRETH 49          500Free   PHY   11/19  GRBG   6:12.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 52             25Back    PHY   11/19  EDIN     17.03
+BRAD SLUSS 52             50Back    PHY   12/19  SEWY     36.33
+BRAD SLUSS 52             25Brst    PHY   10/19  OILC     17.26
+BRAD SLUSS 52             50Brst    PHY   03/20  THEL     38.52
+BRAD SLUSS 52             25Fly     PHY   11/19  EDIN     14.94
+BRAD SLUSS 52             50Fly     PHY   10/19  OILC     31.43
+BRAD SLUSS 52             100IM     PHY   02/20  AVY    1:14.62
+BRAD SLUSS 52             25Free    PHY   10/19  OILC     13.71
+BRAD SLUSS 52             50Free    PHY   03/20  THEL     28.53
+BRAD SLUSS 52             100Free   PHY   03/20  THEL   1:08.08
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM FENSTERMACHER 56      25Back    PHY   01/20  DUQU     14.55
+JIM FENSTERMACHER 56      50Back    PHY   10/19  OILC     30.86
+JIM FENSTERMACHER 56      100Back   PHY   12/19  SEWY   1:15.73
+JIM FENSTERMACHER 56      200Back   PHY   01/20  GROV   2:28.92
+JIM FENSTERMACHER 56      25Brst    PHY   02/20  FRNK     14.83
+JIM FENSTERMACHER 56      50Brst    PHY   11/19  GRBG     33.88
+JIM FENSTERMACHER 56      100Brst   PHY   01/20  DUQU   1:15.06
+JIM FENSTERMACHER 56      200Brst   PHY   12/19  SEWY   2:44.70
+JIM FENSTERMACHER 56      25Fly     PHY   01/20  GROV     12.42
+JIM FENSTERMACHER 56      50Fly     PHY   10/19  OILC     29.03
+JIM FENSTERMACHER 56      100Fly    PHY   12/19  SEWY   1:10.70
+JIM FENSTERMACHER 56      200Fly    PHY   11/19  GRBG   2:48.12
+JIM FENSTERMACHER 56      100IM     PHY   02/20  FRNK   1:06.35
+JIM FENSTERMACHER 56      200IM     PHY   01/20  DUQU   2:27.43
+JIM FENSTERMACHER 56      400IM     PHY   10/19  OILC   5:32.67
+JIM FENSTERMACHER 56      25Free    PHY   02/20  FRNK     12.06
+JIM FENSTERMACHER 56      50Free    PHY   03/20  THEL     26.86
+JIM FENSTERMACHER 56      100Free   PHY   01/20  GROV     57.67
+JIM FENSTERMACHER 56      200Free   PHY   02/20  FRNK   2:12.95
+JIM FENSTERMACHER 56      500Free   PHY   09/19  EDIN   6:21.69
+JIM FENSTERMACHER 56      1650Free  PHY   03/20  MAIL  25:50.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EVAN NAUMOV 62            25Brst    PHY   02/20  FRNK     18.08
+EVAN NAUMOV 62            50Brst    PHY   03/20  THEL     40.26
+EVAN NAUMOV 62            100Brst   PHY   01/20  DUQU   1:32.09
+EVAN NAUMOV 62            200Brst   PHY   02/20  AVY    3:21.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAY SLUSS 64              25Fly     PHY   03/20  THEL     16.51
+JAY SLUSS 64              50Free    PHY   03/20  THEL     32.84
+JAY SLUSS 64              100Free   PHY   03/20  THEL   1:14.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HARRY KUNZE 61            50Back    PHY   02/20  AVY      37.02
+HARRY KUNZE 61            100Back   PHY   12/19  SEWY   1:23.06
+HARRY KUNZE 61            25Brst    PHY   12/19  SEWY     17.88
+HARRY KUNZE 61            50Brst    PHY   01/20  GROV     38.79
+HARRY KUNZE 61            25Fly     PHY   01/20  GROV     14.76
+HARRY KUNZE 61            50Fly     PHY   10/19  CRAN     34.70
+HARRY KUNZE 61            100IM     PHY   10/19  CRAN   1:20.30
+HARRY KUNZE 61            400IM     PHY   02/20  AVY    7:20.68
+HARRY KUNZE 61            25Free    PHY   10/19  CRAN     12.51
+HARRY KUNZE 61            50Free    PHY   01/20  GROV     29.36
+HARRY KUNZE 61            100Free   PHY   01/20  GROV   1:09.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARRY SHIELDS 67          25Back    PHY   11/19  GRBG     19.58
+BARRY SHIELDS 67          100Back   PHY   10/19  CRAN   1:29.43
+BARRY SHIELDS 67          200Back   PHY   03/20  THEL   3:12.69
+BARRY SHIELDS 67          50Fly     PHY   12/19  SEWY     40.34
+BARRY SHIELDS 67          100IM     PHY   12/19  SEWY   1:32.90
+BARRY SHIELDS 67          50Free    PHY   11/19  GRBG     32.22
+BARRY SHIELDS 67          100Free   PHY   11/19  GRBG   1:12.98
+BARRY SHIELDS 67          200Free   PHY   12/19  SEWY   2:42.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN ANDRUS 71             50Back    PHY   10/19  OILC   1:00.42
+DAN ANDRUS 71             100Back   PHY   10/19  OILC   2:16.98
+DAN ANDRUS 71             200Back   PHY   11/19  EDIN   5:14.21
+DAN ANDRUS 71             25Brst    PHY   10/19  OILC     20.38
+DAN ANDRUS 71             50Brst    PHY   03/20  THEL     49.03
+DAN ANDRUS 71             100Brst   PHY   03/20  THEL   2:17.76
+DAN ANDRUS 71             200Brst   PHY   10/19  CRAN   5:13.27
+DAN ANDRUS 71             25Fly     PHY   11/19  GRBG     25.06
+DAN ANDRUS 71             50Fly     PHY   10/19  CRAN     57.22
+DAN ANDRUS 71             100Fly    PHY   10/19  CRAN   2:14.07
+DAN ANDRUS 71             200Fly    PHY   01/20  GROV   5:08.89
+DAN ANDRUS 71             100IM     PHY   10/19  OILC   2:06.43
+DAN ANDRUS 71             200IM     PHY   11/19  EDIN   4:45.01
+DAN ANDRUS 71             400IM     PHY   02/20  AVY   10:29.92
+DAN ANDRUS 71             25Free    PHY   02/20  AVY      19.42
+DAN ANDRUS 71             50Free    PHY   03/20  THEL     42.75
+DAN ANDRUS 71             100Free   PHY   03/20  THEL   1:43.38
+DAN ANDRUS 71             200Free   PHY   10/19  CRAN   3:48.42
+DAN ANDRUS 71             500Free   PHY   11/19  GRBG  10:40.41
+DAN ANDRUS 71             1650Free  PHY   03/20  MAIL  41:00.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GREG BELL 71              25Back    PHY   11/19  GRBG     21.67

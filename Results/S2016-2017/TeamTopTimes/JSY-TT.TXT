@@ -1,0 +1,68 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRET LUKE 24              50Back    JSY   01/17  DUQU     30.79
+BRET LUKE 24              100IM     JSY   01/17  DUQU   1:07.56
+BRET LUKE 24              25Free    JSY   01/17  DUQU     12.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SAM RAY 22                50Fly     JSY   01/17  DUQU     27.18
+SAM RAY 22                25Free    JSY   01/17  DUQU     11.35
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIRIAM MCGEATH 25         50Back    JSY   01/17  DUQU     31.07
+MIRIAM MCGEATH 25         25Brst    JSY   01/17  DUQU     15.09
+MIRIAM MCGEATH 25         100IM     JSY   01/17  DUQU   1:05.00
+MIRIAM MCGEATH 25         25Free    JSY   01/17  DUQU     12.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE SHEETS 45            100Back   JSY   01/17  DUQU     59.99
+DAVE SHEETS 45            100IM     JSY   01/17  DUQU   1:05.60
+DAVE SHEETS 45            25Free    JSY   01/17  DUQU     11.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE YEAGLE 59            50Back    JSY   11/16  CLFD     34.95
+DAVE YEAGLE 59            100Back   JSY   11/16  CLFD   1:20.41
+DAVE YEAGLE 59            25Free    JSY   11/16  CLFD     13.40
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 67          25Brst    JSY   11/16  CLFD     16.91
+MIKE CAMPBELL 67          200Brst   JSY   11/16  CLFD   3:04.82
+MIKE CAMPBELL 67          25Fly     JSY   02/17  FRAN     13.93
+MIKE CAMPBELL 67          50Fly     JSY   04/17  SPIR     32.00
+MIKE CAMPBELL 67          100IM     JSY   04/17  SPIR   1:14.77
+MIKE CAMPBELL 67          200IM     JSY   04/17  SPIR   2:51.14
+MIKE CAMPBELL 67          25Free    JSY   11/16  CLFD     12.69
+MIKE CAMPBELL 67          50Free    JSY   04/17  SPIR     28.24
+MIKE CAMPBELL 67          100Free   JSY   04/17  SPIR   1:02.69
+MIKE CAMPBELL 67          200Free   JSY   04/17  SPIR   2:21.13
+MIKE CAMPBELL 67          500Free   JSY   02/17  FRAN   6:37.19
+MIKE CAMPBELL 67          1650Free  JSY   03/17  MAIL  24:46.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 65          25Back    JSY   04/17  SPIR     16.51
+STEVE MUTHLER 65          50Back    JSY   09/16  BFY      35.94
+STEVE MUTHLER 65          100Back   JSY   04/17  SPIR   1:22.66
+STEVE MUTHLER 65          200Back   JSY   02/17  CRAN   2:49.27
+STEVE MUTHLER 65          25Brst    JSY   01/17  DUQU     16.85
+STEVE MUTHLER 65          50Brst    JSY   10/16  INDY     40.79
+STEVE MUTHLER 65          100Brst   JSY   02/17  CRAN   1:26.60
+STEVE MUTHLER 65          200Brst   JSY   04/17  SPIR   3:09.13
+STEVE MUTHLER 65          50Fly     JSY   11/16  GRBG     32.06
+STEVE MUTHLER 65          100Fly    JSY   11/16  CLFD   1:29.40
+STEVE MUTHLER 65          200Fly    JSY   10/16  INDY   3:28.26
+STEVE MUTHLER 65          100IM     JSY   11/16  GRBG   1:12.50
+STEVE MUTHLER 65          200IM     JSY   02/17  CRAN   2:53.72
+STEVE MUTHLER 65          400IM     JSY   09/16  BFY    6:26.53
+STEVE MUTHLER 65          25Free    JSY   03/17  OILC     12.87
+STEVE MUTHLER 65          50Free    JSY   10/16  INDY     31.32
+STEVE MUTHLER 65          100Free   JSY   02/17  CRAN   1:03.74
+STEVE MUTHLER 65          200Free   JSY   11/16  CLFD   2:30.83
+STEVE MUTHLER 65          500Free   JSY   10/16  INDY   6:54.93
+STEVE MUTHLER 65          1650Free  JSY   03/17  MAIL  27:28.13

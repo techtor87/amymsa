@@ -1,0 +1,94 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALLISON TOMKOWSKI 24      25Back    GJYM  10/12  HLBG     14.94
+ALLISON TOMKOWSKI 24      25Fly     GJYM  10/12  HLBG     13.55
+ALLISON TOMKOWSKI 24      50Free    GJYM  10/12  HLBG     28.33
+ALLISON TOMKOWSKI 24      100Free   GJYM  10/12  HLBG   1:03.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY GILES 27            50Back    GJYM  03/13  IUP      34.08
+BECKY GILES 27            25Brst    GJYM  04/13  INDY     15.53
+BECKY GILES 27            200Brst   GJYM  04/13  INDY   2:44.39
+BECKY GILES 27            50Fly     GJYM  04/13  INDY     30.87
+BECKY GILES 27            100IM     GJYM  04/13  INDY   1:07.60
+BECKY GILES 27            25Free    GJYM  01/13  AVY      13.40
+BECKY GILES 27            1650Free  GJYM  03/13  MAIL  25:05.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STACEY BURNOSKY 29        50Back    GJYM  03/13  IUP      38.07
+STACEY BURNOSKY 29        100Back   GJYM  04/13  INDY   1:23.78
+STACEY BURNOSKY 29        50Brst    GJYM  10/12  HLBG     48.64
+STACEY BURNOSKY 29        100Brst   GJYM  02/13  CRAN   1:44.26
+STACEY BURNOSKY 29        200Brst   GJYM  01/13  GROV   3:50.81
+STACEY BURNOSKY 29        25Fly     GJYM  10/12  HLBG     17.89
+STACEY BURNOSKY 29        50Fly     GJYM  04/13  INDY     37.48
+STACEY BURNOSKY 29        100IM     GJYM  03/13  IUP    1:23.64
+STACEY BURNOSKY 29        200IM     GJYM  02/13  CRAN   3:11.74
+STACEY BURNOSKY 29        50Free    GJYM  02/13  CRAN     31.61
+STACEY BURNOSKY 29        100Free   GJYM  02/13  CRAN   1:09.62
+STACEY BURNOSKY 29        200Free   GJYM  03/13  IUP    2:29.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTINE SHEETS 36       100Back   GJYM  09/12  BFY    1:07.25
+CHRISTINE SHEETS 36       50Brst    GJYM  04/13  INDY     33.02
+CHRISTINE SHEETS 36       100Brst   GJYM  04/13  INDY   1:11.38
+CHRISTINE SHEETS 36       200Brst   GJYM  01/13  AVY    2:41.78
+CHRISTINE SHEETS 36       50Fly     GJYM  09/12  BFY      29.72
+CHRISTINE SHEETS 36       100IM     GJYM  01/13  AVY    1:05.09
+CHRISTINE SHEETS 36       200IM     GJYM  04/13  INDY   2:21.93
+CHRISTINE SHEETS 36       25Free    GJYM  09/12  BFY      12.59
+CHRISTINE SHEETS 36       50Free    GJYM  04/13  INDY     26.90
+CHRISTINE SHEETS 36       100Free   GJYM  04/13  INDY     56.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHERRI KOFMEHL 51         25Back    GJYM  10/12  HLBG     16.87
+SHERRI KOFMEHL 51         50Brst    GJYM  10/12  HLBG     40.97
+SHERRI KOFMEHL 51         25Fly     GJYM  10/12  HLBG     16.80
+SHERRI KOFMEHL 51         50Free    GJYM  10/12  HLBG     31.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHARON GILES 58           25Back    GJYM  02/13  CRAN     24.18
+SHARON GILES 58           50Back    GJYM  04/13  INDY     57.01
+SHARON GILES 58           25Brst    GJYM  03/13  IUP      26.28
+SHARON GILES 58           50Brst    GJYM  02/13  CRAN     58.14
+SHARON GILES 58           100Brst   GJYM  02/13  CRAN   2:01.75
+SHARON GILES 58           200Brst   GJYM  04/13  INDY   4:29.76
+SHARON GILES 58           25Free    GJYM  03/13  IUP      21.40
+SHARON GILES 58           50Free    GJYM  10/12  HLBG     47.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JAKE BURNOSKY 24          100Brst   GJYM  10/12  HLBG   1:27.29
+JAKE BURNOSKY 24          25Fly     GJYM  10/12  HLBG     13.34
+JAKE BURNOSKY 24          200IM     GJYM  02/13  CRAN   2:37.69
+JAKE BURNOSKY 24          50Free    GJYM  02/13  CRAN     26.40
+JAKE BURNOSKY 24          100Free   GJYM  02/13  CRAN     57.25
+JAKE BURNOSKY 24          500Free   GJYM  02/13  CRAN   6:20.66
+JAKE BURNOSKY 24          1650Free  GJYM  03/13  MAIL  23:38.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WAYNE PAPPERT 70          25Back    GJYM  10/12  HLBG     17.14
+WAYNE PAPPERT 70          50Back    GJYM  04/13  INDY     40.09
+WAYNE PAPPERT 70          100Back   GJYM  04/13  INDY   1:33.08
+WAYNE PAPPERT 70          200Back   GJYM  10/12  HLBG   3:35.09
+WAYNE PAPPERT 70          25Brst    GJYM  04/13  INDY     21.01
+WAYNE PAPPERT 70          25Fly     GJYM  10/12  EDIN     15.03
+WAYNE PAPPERT 70          100IM     GJYM  04/13  INDY   1:28.52
+WAYNE PAPPERT 70          25Free    GJYM  04/13  INDY     15.01
+WAYNE PAPPERT 70          50Free    GJYM  10/12  EDIN     33.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WAYNE HANSON 70           25Back    GJYM  10/12  EDIN     21.88
+WAYNE HANSON 70           50Back    GJYM  04/13  INDY     52.21
+WAYNE HANSON 70           25Brst    GJYM  04/13  INDY     24.01
+WAYNE HANSON 70           50Brst    GJYM  04/13  INDY     59.76
+WAYNE HANSON 70           25Free    GJYM  04/13  INDY     18.42
+WAYNE HANSON 70           50Free    GJYM  10/12  EDIN     39.73

@@ -1,0 +1,207 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM CAPOZZI 44            25Brst    CRAN  04/17  SPIR     19.73
+KIM CAPOZZI 44            50Brst    CRAN  12/16  SEWY     43.29
+KIM CAPOZZI 44            100Brst   CRAN  12/16  SEWY   1:33.77
+KIM CAPOZZI 44            25Fly     CRAN  12/16  SEWY     17.25
+KIM CAPOZZI 44            50Fly     CRAN  04/17  SPIR     36.94
+KIM CAPOZZI 44            100IM     CRAN  04/17  SPIR   1:21.78
+KIM CAPOZZI 44            25Free    CRAN  04/17  SPIR     14.46
+KIM CAPOZZI 44            100Free   CRAN  04/17  SPIR   1:09.05
+KIM CAPOZZI 44            200Free   CRAN  04/17  SPIR   2:34.23
+KIM CAPOZZI 44            500Free   CRAN  04/17  SPIR   7:02.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEATHER FISHER 42         50Back    CRAN  11/16  GRBG     35.67
+HEATHER FISHER 42         100Back   CRAN  11/16  GRBG   1:17.26
+HEATHER FISHER 42         200Back   CRAN  10/16  INDY   2:47.98
+HEATHER FISHER 42         25Brst    CRAN  01/17  DUQU     15.99
+HEATHER FISHER 42         50Brst    CRAN  04/17  SPIR     34.87
+HEATHER FISHER 42         100Brst   CRAN  04/17  SPIR   1:16.84
+HEATHER FISHER 42         200Brst   CRAN  04/17  SPIR   2:50.55
+HEATHER FISHER 42         50Fly     CRAN  01/17  DUQU     29.55
+HEATHER FISHER 42         100Fly    CRAN  04/17  SPIR   1:08.70
+HEATHER FISHER 42         200Fly    CRAN  10/16  EDIN   2:51.23
+HEATHER FISHER 42         100IM     CRAN  11/16  GRBG   1:11.23
+HEATHER FISHER 42         200IM     CRAN  04/17  SPIR   2:29.20
+HEATHER FISHER 42         400IM     CRAN  01/17  DUQU   5:30.98
+HEATHER FISHER 42         50Free    CRAN  10/16  EDIN     28.83
+HEATHER FISHER 42         100Free   CRAN  04/17  SPIR   1:00.76
+HEATHER FISHER 42         200Free   CRAN  01/17  GROV   2:20.88
+HEATHER FISHER 42         500Free   CRAN  12/16  SEWY   6:16.01
+HEATHER FISHER 42         1650Free  CRAN  03/17  MAIL  21:41.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TRICIA BREEGER 46         100Back   CRAN  01/17  DUQU   1:15.74
+TRICIA BREEGER 46         200Brst   CRAN  01/17  DUQU   3:04.92
+TRICIA BREEGER 46         50Fly     CRAN  04/17  SPIR     31.06
+TRICIA BREEGER 46         100Fly    CRAN  04/17  SPIR   1:06.94
+TRICIA BREEGER 46         200Fly    CRAN  04/17  SPIR   2:36.33
+TRICIA BREEGER 46         200IM     CRAN  04/17  SPIR   2:29.62
+TRICIA BREEGER 46         400IM     CRAN  04/17  SPIR   5:20.79
+TRICIA BREEGER 46         200Free   CRAN  04/17  SPIR   2:09.76
+TRICIA BREEGER 46         500Free   CRAN  04/17  SPIR   5:47.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STACY MCCANDLESS 50       25Free    CRAN  01/17  DUQU     22.60
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHELLE PEKICH 50        200Brst   CRAN  01/17  DUQU   4:06.07
+MICHELLE PEKICH 50        25Free    CRAN  01/17  DUQU     18.59
+MICHELLE PEKICH 50        200Free   CRAN  01/17  DUQU   3:31.76
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARY ANNE SAVAGE 56       25Back    CRAN  04/17  SPIR     18.29
+MARY ANNE SAVAGE 56       50Back    CRAN  09/16  BFY      40.94
+MARY ANNE SAVAGE 56       100Back   CRAN  09/16  BFY    1:28.66
+MARY ANNE SAVAGE 56       200Back   CRAN  02/17  FRAN   3:03.88
+MARY ANNE SAVAGE 56       25Brst    CRAN  11/16  GRBG     18.53
+MARY ANNE SAVAGE 56       50Brst    CRAN  12/16  SEWY     42.91
+MARY ANNE SAVAGE 56       100Brst   CRAN  12/16  SEWY   1:32.27
+MARY ANNE SAVAGE 56       200Brst   CRAN  04/17  SPIR   3:06.89
+MARY ANNE SAVAGE 56       25Fly     CRAN  02/17  FRAN     15.65
+MARY ANNE SAVAGE 56       50Fly     CRAN  03/17  OILC     34.61
+MARY ANNE SAVAGE 56       100Fly    CRAN  04/17  SPIR   1:19.11
+MARY ANNE SAVAGE 56       200Fly    CRAN  02/17  FRAN   3:07.88
+MARY ANNE SAVAGE 56       100IM     CRAN  01/17  DUQU   1:20.01
+MARY ANNE SAVAGE 56       200IM     CRAN  04/17  SPIR   2:49.30
+MARY ANNE SAVAGE 56       400IM     CRAN  03/17  OILC   6:12.40
+MARY ANNE SAVAGE 56       25Free    CRAN  03/17  OILC     14.36
+MARY ANNE SAVAGE 56       50Free    CRAN  02/17  CRAN     31.35
+MARY ANNE SAVAGE 56       100Free   CRAN  10/16  EDIN   1:11.20
+MARY ANNE SAVAGE 56       200Free   CRAN  04/17  SPIR   2:31.94
+MARY ANNE SAVAGE 56       500Free   CRAN  04/17  SPIR   6:49.81
+MARY ANNE SAVAGE 56       1650Free  CRAN  03/17  MAIL  24:01.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANN LASCUOLA 59           25Brst    CRAN  01/17  GROV     20.20
+ANN LASCUOLA 59           50Brst    CRAN  04/17  SPIR     44.49
+ANN LASCUOLA 59           100Brst   CRAN  04/17  SPIR   1:38.88
+ANN LASCUOLA 59           200Brst   CRAN  01/17  GROV   3:42.19
+ANN LASCUOLA 59           25Fly     CRAN  02/17  FRAN     17.90
+ANN LASCUOLA 59           50Fly     CRAN  04/17  SPIR     43.76
+ANN LASCUOLA 59           100Fly    CRAN  01/17  GROV   1:44.61
+ANN LASCUOLA 59           25Free    CRAN  01/17  GROV     15.39
+ANN LASCUOLA 59           50Free    CRAN  02/17  FRAN     35.17
+ANN LASCUOLA 59           1000Free  CRAN  04/17  SPIR  17:23.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANET MCDONOUGH 58        50Back    CRAN  04/17  SPIR     31.64
+JANET MCDONOUGH 58        100Back   CRAN  04/17  SPIR   1:08.81
+JANET MCDONOUGH 58        200Back   CRAN  04/17  SPIR   2:30.28
+JANET MCDONOUGH 58        25Brst    CRAN  04/17  SPIR     17.80
+JANET MCDONOUGH 58        50Brst    CRAN  02/17  CRAN     37.06
+JANET MCDONOUGH 58        100Brst   CRAN  04/17  SPIR   1:19.72
+JANET MCDONOUGH 58        200Brst   CRAN  01/17  DUQU   2:58.71
+JANET MCDONOUGH 58        100IM     CRAN  04/17  SPIR   1:09.42
+JANET MCDONOUGH 58        200IM     CRAN  04/17  SPIR   2:33.43
+JANET MCDONOUGH 58        1650Free  CRAN  03/17  MAIL  22:41.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANINE SCHULIGER 55       25Back    CRAN  02/17  FRAN     17.01
+JANINE SCHULIGER 55       50Back    CRAN  11/16  CLFD     37.22
+JANINE SCHULIGER 55       100Back   CRAN  11/16  GRBG   1:20.04
+JANINE SCHULIGER 55       200Back   CRAN  12/16  SEWY   2:48.32
+JANINE SCHULIGER 55       25Brst    CRAN  01/17  DUQU     18.35
+JANINE SCHULIGER 55       50Brst    CRAN  02/17  FRAN     39.49
+JANINE SCHULIGER 55       100Brst   CRAN  10/16  INDY   1:28.80
+JANINE SCHULIGER 55       200Brst   CRAN  11/16  CLFD   3:02.20
+JANINE SCHULIGER 55       25Fly     CRAN  02/17  CRAN     16.75
+JANINE SCHULIGER 55       50Fly     CRAN  01/17  GROV     36.16
+JANINE SCHULIGER 55       100Fly    CRAN  01/17  DUQU   1:24.98
+JANINE SCHULIGER 55       200Fly    CRAN  02/17  FRAN   3:01.53
+JANINE SCHULIGER 55       100IM     CRAN  01/17  GROV   1:15.69
+JANINE SCHULIGER 55       200IM     CRAN  02/17  CRAN   2:50.27
+JANINE SCHULIGER 55       400IM     CRAN  03/17  OILC   5:51.37
+JANINE SCHULIGER 55       25Free    CRAN  11/16  GRBG     14.37
+JANINE SCHULIGER 55       50Free    CRAN  02/17  FRAN     29.80
+JANINE SCHULIGER 55       100Free   CRAN  04/17  SPIR   1:05.89
+JANINE SCHULIGER 55       200Free   CRAN  11/16  GRBG   2:28.46
+JANINE SCHULIGER 55       500Free   CRAN  12/16  SEWY   6:40.10
+JANINE SCHULIGER 55       1650Free  CRAN  03/17  MAIL  22:41.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUZANNE PULLEY 58         25Back    CRAN  02/17  CRAN     17.42
+SUZANNE PULLEY 58         50Brst    CRAN  02/17  CRAN     40.08
+SUZANNE PULLEY 58         25Fly     CRAN  02/17  CRAN     14.70
+SUZANNE PULLEY 58         50Free    CRAN  02/17  CRAN     29.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARC WILLIAMS 23          50Back    CRAN  01/17  GROV     34.84
+MARC WILLIAMS 23          100Back   CRAN  09/16  BFY    1:15.03
+MARC WILLIAMS 23          200Back   CRAN  10/16  EDIN   2:34.82
+MARC WILLIAMS 23          50Brst    CRAN  10/16  EDIN     34.81
+MARC WILLIAMS 23          100Brst   CRAN  04/17  SPIR   1:13.76
+MARC WILLIAMS 23          200Brst   CRAN  01/17  GROV   2:40.34
+MARC WILLIAMS 23          50Fly     CRAN  01/17  GROV     32.18
+MARC WILLIAMS 23          100Fly    CRAN  04/17  SPIR   1:08.78
+MARC WILLIAMS 23          100IM     CRAN  04/17  SPIR   1:07.14
+MARC WILLIAMS 23          200IM     CRAN  04/17  SPIR   2:23.42
+MARC WILLIAMS 23          400IM     CRAN  01/17  GROV   5:18.78
+MARC WILLIAMS 23          50Free    CRAN  02/17  CRAN     27.28
+MARC WILLIAMS 23          100Free   CRAN  04/17  SPIR     57.84
+MARC WILLIAMS 23          200Free   CRAN  09/16  BFY    2:06.47
+MARC WILLIAMS 23          500Free   CRAN  04/17  SPIR   5:31.03
+MARC WILLIAMS 23          1000Free  CRAN  04/17  SPIR  11:27.68
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MITCH SCHALL 22           25Fly     CRAN  02/17  CRAN     12.51
+MITCH SCHALL 22           50Free    CRAN  02/17  CRAN     24.24
+MITCH SCHALL 22           100Free   CRAN  02/17  CRAN     54.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN FISHER 42            50Back    CRAN  01/17  DUQU     32.81
+JOHN FISHER 42            100Back   CRAN  01/17  DUQU   1:15.71
+JOHN FISHER 42            25Fly     CRAN  12/16  SEWY     13.20
+JOHN FISHER 42            50Fly     CRAN  04/17  SPIR     29.52
+JOHN FISHER 42            100IM     CRAN  04/17  SPIR   1:07.35
+JOHN FISHER 42            25Free    CRAN  01/17  GROV     11.36
+JOHN FISHER 42            50Free    CRAN  04/17  SPIR     25.20
+JOHN FISHER 42            100Free   CRAN  04/17  SPIR     55.52
+JOHN FISHER 42            200Free   CRAN  04/17  SPIR   2:07.06
+JOHN FISHER 42            500Free   CRAN  04/17  SPIR   5:56.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL SEMAN 49          25Fly     CRAN  02/17  FRAN     14.21
+MICHAEL SEMAN 49          25Free    CRAN  03/17  OILC     11.30
+MICHAEL SEMAN 49          50Free    CRAN  02/17  CRAN     24.73
+MICHAEL SEMAN 49          100Free   CRAN  02/17  CRAN     57.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY MATYKO 64            100IM     CRAN  09/16  BFY    1:16.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE GAVIN 61             50Back    CRAN  01/17  GROV     41.07
+MIKE GAVIN 61             100Back   CRAN  11/16  GRBG   1:30.73
+MIKE GAVIN 61             200Back   CRAN  10/16  INDY   3:13.32
+MIKE GAVIN 61             50Brst    CRAN  04/17  SPIR     35.11
+MIKE GAVIN 61             100Brst   CRAN  04/17  SPIR   1:18.02
+MIKE GAVIN 61             200Brst   CRAN  04/17  SPIR   2:52.98
+MIKE GAVIN 61             50Fly     CRAN  01/17  DUQU     33.97
+MIKE GAVIN 61             100Fly    CRAN  01/17  DUQU   1:20.71
+MIKE GAVIN 61             200Fly    CRAN  12/16  SEWY   3:08.19
+MIKE GAVIN 61             100IM     CRAN  01/17  DUQU   1:16.12
+MIKE GAVIN 61             200IM     CRAN  12/16  SEWY   2:51.06
+MIKE GAVIN 61             400IM     CRAN  01/17  GROV   6:00.43
+MIKE GAVIN 61             50Free    CRAN  10/16  INDY     33.34
+MIKE GAVIN 61             100Free   CRAN  10/16  INDY   1:09.77
+MIKE GAVIN 61             200Free   CRAN  01/17  GROV   2:29.92
+MIKE GAVIN 61             500Free   CRAN  04/17  SPIR   6:40.92
+MIKE GAVIN 61             1000Free  CRAN  04/17  SPIR  13:44.10
+MIKE GAVIN 61             1650Free  CRAN  03/17  MAIL  24:02.38

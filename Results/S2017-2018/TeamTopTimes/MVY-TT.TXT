@@ -1,0 +1,141 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELIZABETH SPROWLS 23      25Back    MVY   01/18  DUQU     15.00
+ELIZABETH SPROWLS 23      50Back    MVY   04/18  SPIR     32.15
+ELIZABETH SPROWLS 23      100Back   MVY   04/18  SPIR   1:09.36
+ELIZABETH SPROWLS 23      200Back   MVY   04/18  SPIR   2:33.83
+ELIZABETH SPROWLS 23      50Brst    MVY   04/18  SPIR     36.10
+ELIZABETH SPROWLS 23      25Fly     MVY   04/18  SPIR     13.66
+ELIZABETH SPROWLS 23      50Free    MVY   04/18  SPIR     28.05
+ELIZABETH SPROWLS 23      1650Free  MVY   03/18  MAIL  25:13.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY DUNAY 32              25Back    MVY   01/18  DUQU     19.09
+AMY DUNAY 32              50Back    MVY   04/18  SPIR     43.72
+AMY DUNAY 32              25Fly     MVY   11/17  GRBG     17.03
+AMY DUNAY 32              50Fly     MVY   02/18  CRAN     37.82
+AMY DUNAY 32              100Fly    MVY   04/18  SPIR   1:28.90
+AMY DUNAY 32              100IM     MVY   04/18  SPIR   1:25.84
+AMY DUNAY 32              200IM     MVY   04/18  SPIR   3:16.35
+AMY DUNAY 32              25Free    MVY   02/18  CRAN     14.30
+AMY DUNAY 32              50Free    MVY   01/18  DUQU     33.22
+AMY DUNAY 32              100Free   MVY   01/18  DUQU   1:16.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARCY SARBER 45           25Back    MVY   01/18  GROV     25.44
+MARCY SARBER 45           50Back    MVY   02/18  CRAN     58.51
+MARCY SARBER 45           25Brst    MVY   10/17  AVY      21.02
+MARCY SARBER 45           50Brst    MVY   11/17  EDIN     46.63
+MARCY SARBER 45           100Brst   MVY   11/17  EDIN   1:42.67
+MARCY SARBER 45           200Brst   MVY   10/17  AVY    3:40.10
+MARCY SARBER 45           25Fly     MVY   11/17  EDIN     22.84
+MARCY SARBER 45           100IM     MVY   10/17  AVY    1:46.95
+MARCY SARBER 45           25Free    MVY   10/17  AVY      18.13
+MARCY SARBER 45           50Free    MVY   11/17  EDIN     39.71
+MARCY SARBER 45           100Free   MVY   04/18  SPIR   1:35.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MAUREEN PATTON 68         25Back    MVY   01/18  DUQU     24.00
+MAUREEN PATTON 68         50Back    MVY   12/17  SEWY     56.89
+MAUREEN PATTON 68         25Brst    MVY   12/17  SEWY     27.22
+MAUREEN PATTON 68         50Brst    MVY   01/18  DUQU     56.99
+MAUREEN PATTON 68         25Fly     MVY   01/18  DUQU     26.59
+MAUREEN PATTON 68         100IM     MVY   12/17  SEWY   2:03.65
+MAUREEN PATTON 68         25Free    MVY   12/17  SEWY     19.69
+MAUREEN PATTON 68         50Free    MVY   01/18  DUQU     44.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELSIE REEBY 77            25Back    MVY   01/18  DUQU     34.28
+ELSIE REEBY 77            50Back    MVY   10/17  CLFD   1:23.00
+ELSIE REEBY 77            25Brst    MVY   10/17  CLFD     35.87
+ELSIE REEBY 77            50Brst    MVY   11/17  EDIN   1:17.97
+ELSIE REEBY 77            25Fly     MVY   11/17  EDIN     43.47
+ELSIE REEBY 77            100IM     MVY   10/17  AVY    2:45.17
+ELSIE REEBY 77            25Free    MVY   10/17  AVY      26.82
+ELSIE REEBY 77            50Free    MVY   11/17  EDIN     59.79
+ELSIE REEBY 77            100Free   MVY   11/17  GRBG   2:10.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+COLE QUATTRONE 24         50Back    MVY   04/18  SPIR     32.93
+COLE QUATTRONE 24         50Brst    MVY   01/18  DUQU     37.80
+COLE QUATTRONE 24         25Fly     MVY   04/18  SPIR     12.57
+COLE QUATTRONE 24         50Fly     MVY   02/18  CRAN     28.46
+COLE QUATTRONE 24         100IM     MVY   04/18  SPIR   1:09.00
+COLE QUATTRONE 24         25Free    MVY   02/18  CRAN     12.13
+COLE QUATTRONE 24         50Free    MVY   01/18  DUQU     26.02
+COLE QUATTRONE 24         100Free   MVY   11/17  GRBG     59.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN JACKSON 47           25Brst    MVY   12/17  SEWY     25.22
+JOHN JACKSON 47           50Brst    MVY   01/18  DUQU     59.24
+JOHN JACKSON 47           200Brst   MVY   12/17  SEWY   5:05.37
+JOHN JACKSON 47           25Free    MVY   12/17  SEWY     18.44
+JOHN JACKSON 47           50Free    MVY   01/18  DUQU     43.66
+JOHN JACKSON 47           100Free   MVY   01/18  DUQU   1:41.72
+JOHN JACKSON 47           200Free   MVY   12/17  SEWY   3:44.59
+JOHN JACKSON 47           500Free   MVY   01/18  DUQU  10:03.53
+JOHN JACKSON 47           1650Free  MVY   03/18  MAIL  43:38.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK STAFFEN 52          25Back    MVY   01/18  GROV     26.54
+FRANK STAFFEN 52          50Back    MVY   01/18  FRNK   1:13.58
+FRANK STAFFEN 52          25Brst    MVY   04/18  SPIR     21.08
+FRANK STAFFEN 52          50Brst    MVY   04/18  SPIR     48.36
+FRANK STAFFEN 52          100Brst   MVY   11/17  GRBG   2:05.70
+FRANK STAFFEN 52          200Brst   MVY   12/17  SEWY   4:27.71
+FRANK STAFFEN 52          25Fly     MVY   04/18  SPIR     22.19
+FRANK STAFFEN 52          50Fly     MVY   02/18  CRAN     54.98
+FRANK STAFFEN 52          25Free    MVY   04/18  SPIR     17.96
+FRANK STAFFEN 52          50Free    MVY   11/17  EDIN     41.08
+FRANK STAFFEN 52          100Free   MVY   01/18  GROV   1:38.72
+FRANK STAFFEN 52          200Free   MVY   10/17  AVY    3:53.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIEL ROSSI 58           25Brst    MVY   01/18  FRNK     21.37
+DANIEL ROSSI 58           50Brst    MVY   04/18  SPIR     57.91
+DANIEL ROSSI 58           100Brst   MVY   04/18  SPIR   2:07.40
+DANIEL ROSSI 58           200Brst   MVY   02/18  CRAN   4:39.99
+DANIEL ROSSI 58           25Free    MVY   02/18  CRAN     17.37
+DANIEL ROSSI 58           50Free    MVY   11/17  GRBG     44.34
+DANIEL ROSSI 58           100Free   MVY   04/18  SPIR   1:42.90
+DANIEL ROSSI 58           200Free   MVY   01/18  FRNK   4:01.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK WESLAGER 61          25Back    MVY   09/17  BFY      16.06
+RICK WESLAGER 61          50Back    MVY   12/17  SEWY     43.20
+RICK WESLAGER 61          25Brst    MVY   12/17  SEWY     24.92
+RICK WESLAGER 61          50Brst    MVY   01/18  DUQU     55.66
+RICK WESLAGER 61          25Fly     MVY   01/18  DUQU     17.88
+RICK WESLAGER 61          50Fly     MVY   12/17  SEWY     47.23
+RICK WESLAGER 61          25Free    MVY   12/17  SEWY     14.50
+RICK WESLAGER 61          50Free    MVY   01/18  DUQU     32.30
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL GENNARO 64           25Back    MVY   04/18  SPIR     34.94
+PHIL GENNARO 64           25Brst    MVY   02/18  CRAN     47.98
+PHIL GENNARO 64           25Fly     MVY   04/18  SPIR     41.11
+PHIL GENNARO 64           25Free    MVY   04/18  SPIR     21.63
+PHIL GENNARO 64           50Free    MVY   04/18  SPIR   1:00.10
+PHIL GENNARO 64           1650Free  MVY   03/18  MAIL  1:11:09.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EDWARD BISHOP 77          50Back    MVY   10/17  AVY      47.77
+EDWARD BISHOP 77          25Brst    MVY   02/18  CRAN     20.33
+EDWARD BISHOP 77          50Brst    MVY   11/17  EDIN     46.55
+EDWARD BISHOP 77          100Brst   MVY   01/18  DUQU   1:42.01
+EDWARD BISHOP 77          200Brst   MVY   04/18  SPIR   3:47.31
+EDWARD BISHOP 77          25Free    MVY   02/18  CRAN     15.74
+EDWARD BISHOP 77          50Free    MVY   09/17  BFY      33.37
+EDWARD BISHOP 77          100Free   MVY   01/18  DUQU   1:22.01

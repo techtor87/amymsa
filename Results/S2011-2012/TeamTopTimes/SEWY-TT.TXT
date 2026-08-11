@@ -1,0 +1,91 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHERINE LONGWELL 40     50Back    SEWY  12/11  SEWY     38.27
+KATHERINE LONGWELL 40     50Brst    SEWY  11/11  GRBG     44.16
+KATHERINE LONGWELL 40     200Brst   SEWY  12/11  SEWY   3:27.07
+KATHERINE LONGWELL 40     25Fly     SEWY  11/11  GRBG     16.32
+KATHERINE LONGWELL 40     100Free   SEWY  11/11  GRBG   1:10.57
+KATHERINE LONGWELL 40     200Free   SEWY  12/11  SEWY   2:32.60
+KATHERINE LONGWELL 40     500Free   SEWY  11/11  GRBG   7:09.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEREMY CORNMAN 32         50Fly     SEWY  12/11  SEWY     26.37
+JEREMY CORNMAN 32         100Fly    SEWY  12/11  SEWY     59.78
+JEREMY CORNMAN 32         100IM     SEWY  12/11  SEWY   1:02.20
+JEREMY CORNMAN 32         25Free    SEWY  12/11  SEWY     10.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BEN MAYHEW 36             25Back    SEWY  11/11  GRBG     14.44
+BEN MAYHEW 36             50Back    SEWY  04/12  CLAR     30.45
+BEN MAYHEW 36             100Back   SEWY  04/12  CLAR   1:06.54
+BEN MAYHEW 36             200Back   SEWY  11/11  ERIE   2:38.58
+BEN MAYHEW 36             25Brst    SEWY  04/12  CLAR     14.38
+BEN MAYHEW 36             50Brst    SEWY  09/11  BFY      33.65
+BEN MAYHEW 36             100Brst   SEWY  11/11  ERIE   1:13.21
+BEN MAYHEW 36             200Brst   SEWY  02/12  CRAN   2:39.59
+BEN MAYHEW 36             25Fly     SEWY  03/12  DUQN     13.70
+BEN MAYHEW 36             50Fly     SEWY  02/12  CLFD     29.93
+BEN MAYHEW 36             100Fly    SEWY  12/11  SEWY   1:07.50
+BEN MAYHEW 36             200Fly    SEWY  09/11  BFY    2:30.42
+BEN MAYHEW 36             100IM     SEWY  04/12  CLAR   1:06.13
+BEN MAYHEW 36             200IM     SEWY  11/11  GRBG   2:24.93
+BEN MAYHEW 36             400IM     SEWY  12/11  SEWY   5:14.12
+BEN MAYHEW 36             25Free    SEWY  04/12  CLAR     11.25
+BEN MAYHEW 36             50Free    SEWY  11/11  ERIE     26.50
+BEN MAYHEW 36             100Free   SEWY  11/11  GRBG     59.08
+BEN MAYHEW 36             200Free   SEWY  10/11  HLBG   2:12.98
+BEN MAYHEW 36             500Free   SEWY  04/12  CLAR   6:02.27
+BEN MAYHEW 36             1650Free  SEWY  03/12  MAIL  21:13.85
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK COX 43               100Brst   SEWY  09/11  BFY    1:07.04
+MARK COX 43               50Free    SEWY  09/11  BFY      23.63
+MARK COX 43               100Free   SEWY  09/11  BFY      52.55
+MARK COX 43               200Free   SEWY  12/11  SEWY   1:54.79
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL WHITE 41             25Back    SEWY  01/12  GROV     13.54
+BILL WHITE 41             100Back   SEWY  02/12  CRAN   1:01.55
+BILL WHITE 41             200Back   SEWY  01/12  AVY    2:17.74
+BILL WHITE 41             25Brst    SEWY  04/12  CLAR     13.07
+BILL WHITE 41             50Brst    SEWY  04/12  CLAR     28.79
+BILL WHITE 41             100Brst   SEWY  11/11  GRBG   1:04.06
+BILL WHITE 41             200Brst   SEWY  04/12  CLAR   2:25.99
+BILL WHITE 41             25Fly     SEWY  01/12  AVY      11.93
+BILL WHITE 41             100Fly    SEWY  12/11  SEWY     59.39
+BILL WHITE 41             200Fly    SEWY  01/12  AVY    2:21.56
+BILL WHITE 41             100IM     SEWY  12/11  SEWY     59.03
+BILL WHITE 41             200IM     SEWY  01/12  GROV   2:14.40
+BILL WHITE 41             400IM     SEWY  04/12  CLAR   4:53.63
+BILL WHITE 41             25Free    SEWY  04/12  CLAR     10.71
+BILL WHITE 41             50Free    SEWY  01/12  GROV     23.38
+BILL WHITE 41             100Free   SEWY  04/12  CLAR     51.57
+BILL WHITE 41             500Free   SEWY  03/12  DUQN   5:41.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM THORNTON 59           25Fly     SEWY  04/12  CLAR     12.96
+JIM THORNTON 59           50Fly     SEWY  12/11  SEWY     28.38
+JIM THORNTON 59           100IM     SEWY  12/11  SEWY   1:04.86
+JIM THORNTON 59           200IM     SEWY  01/12  GROV   2:24.92
+JIM THORNTON 59           25Free    SEWY  04/12  CLAR     10.68
+JIM THORNTON 59           50Free    SEWY  04/12  CLAR     25.03
+JIM THORNTON 59           100Free   SEWY  04/12  CLAR     53.77
+JIM THORNTON 59           200Free   SEWY  04/12  CLAR   1:58.41
+JIM THORNTON 59           500Free   SEWY  04/12  CLAR   5:26.47
+JIM THORNTON 59           1000Free  SEWY  04/12  CLAR  11:30.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN NADLER 61             50Back    SEWY  12/11  SEWY     36.47
+DAN NADLER 61             25Fly     SEWY  01/12  GROV     13.67
+DAN NADLER 61             50Fly     SEWY  02/12  CRAN     31.19
+DAN NADLER 61             100IM     SEWY  02/12  CRAN   1:15.45
+DAN NADLER 61             25Free    SEWY  02/12  CRAN     12.76
+DAN NADLER 61             50Free    SEWY  01/12  GROV     27.62
+DAN NADLER 61             100Free   SEWY  01/12  GROV   1:02.67

@@ -1,0 +1,48 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANIELLE TEMPLETON 20     50Back    MCKP  02-00  PITT     38.11
+DANIELLE TEMPLETON 20     25Brst    MCKP  02-00  PITT     16.48
+DANIELLE TEMPLETON 20     100IM     MCKP  02-00  PITT   1:21.75
+DANIELLE TEMPLETON 20     25Free    MCKP  02-00  PITT     13.69
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALEATA BOOKER 25          25Back    MCKP  03-00  HLBG     20.36
+ALEATA BOOKER 25          50Back    MCKP  02-00  PITT     44.99
+ALEATA BOOKER 25          25Brst    MCKP  02-00  PITT     19.43
+ALEATA BOOKER 25          50Brst    MCKP  03-00  HLBG     44.37
+ALEATA BOOKER 25          25Fly     MCKP  03-00  HLBG     17.89
+ALEATA BOOKER 25          25Free    MCKP  02-00  PITT     15.09
+ALEATA BOOKER 25          50Free    MCKP  03-00  HLBG     34.04
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNON WINKLEBLECH 25    25Back    MCKP  03-00  HLBG     20.00
+SHANNON WINKLEBLECH 25    100Back   MCKP  04-00  CLAR   1:43.16
+SHANNON WINKLEBLECH 25    200Back   MCKP  03-00  HLBG   3:48.65
+SHANNON WINKLEBLECH 25    50Fly     MCKP  02-00  PITT     50.60
+SHANNON WINKLEBLECH 25    100IM     MCKP  02-00  PITT   1:45.57
+SHANNON WINKLEBLECH 25    200IM     MCKP  03-00  HLBG   3:54.65
+SHANNON WINKLEBLECH 25    200Free   MCKP  04-00  CLAR   3:09.04
+SHANNON WINKLEBLECH 25    500Free   MCKP  04-00  CLAR   8:27.74
+SHANNON WINKLEBLECH 25    1000Free  MCKP  04-00  CLAR  16:51.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DONNA TOROK 35            25Back    MCKP  01-00  LGVY     19.00
+DONNA TOROK 35            50Brst    MCKP  01-00  LGVY     53.15
+DONNA TOROK 35            25Fly     MCKP  01-00  LGVY     16.91
+DONNA TOROK 35            50Free    MCKP  01-00  LGVY     34.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+WENDY MAZZINI 40          50Back    MCKP  02-00  PITT     39.23
+WENDY MAZZINI 40          25Fly     MCKP  01-00  LGVY     15.22
+WENDY MAZZINI 40          50Fly     MCKP  02-00  PITT     34.47
+WENDY MAZZINI 40          100IM     MCKP  02-00  PITT   1:22.01
+WENDY MAZZINI 40          200IM     MCKP  01-00  LGVY   3:02.28
+WENDY MAZZINI 40          50Free    MCKP  01-00  LGVY     31.25
+WENDY MAZZINI 40          100Free   MCKP  03-00  HLBG   1:07.78
+WENDY MAZZINI 40          200Free   MCKP  02-00  PITT   2:38.90
+WENDY MAZZINI 40          500Free   MCKP  03-00  HLBG   6:59.63

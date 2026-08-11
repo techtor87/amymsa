@@ -1,0 +1,171 @@
+.....HIGH POINT AWARD..........
+
+
+Female Age Group =  20 - 24 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Kohler, Kara                77             3            
+Gregg, Anna                 77             4             1 
+Newell, Beth                75             3            
+
+Female Age Group =  25 - 29 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Sanders, Becky              235            12           
+Elder, Mandy                166            9            
+Puhala, Alexis              116            6            
+
+Female Age Group =  30 - 34 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+O'Brien, Christine          156            8            
+Stamford, Karin             127            6             1 
+Gray, Lidia                 78             4            
+
+Female Age Group =  35 - 39 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Fisher, Heather             190            7             1 
+Winkleblech, Shannan        132            8            
+Kellar, Ellen Banick        127            6             1 
+
+Female Age Group =  40 - 44 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Ide, Carol                  168            8             1 
+Timon, Jeanine              145            7             1 
+Nuriulu, Olivia             110            6            
+
+Female Age Group =  45 - 49 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Freeman, Brenda             192            8             1 
+Gregg, Jane                 162            7            
+Kofmehl, Sherri             144            6            
+
+Female Age Group =  50 - 54 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Lascuola, Ann               238            10            
+Goldstrohm, Kim             198            9             2 
+Brown, Patty                141            8             1 
+
+Female Age Group =  55 - 59 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Andrus, Nora                255            12           
+Sikora, Rosanna             184            8            
+Koski, Linda                133            8            
+
+Female Age Group =  60 - 64 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Schreckengost, Kathy        168            7             1 
+Nagy-Kemp, Kathleen         63             4                        
+
+Female Age Group =  65 - 69 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Steenson, Dotty             168            7            
+Rozich, Eileen              59             3             1 
+
+Female Age Group =  70 - 74 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Kuzma, Elaine               303            12           
+Daylida, Nancy              182            8            
+Garlitz, Odessa             78             4             1 
+
+Female Age Group =  75 - 79 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Sluss, Alice                238            10            1 
+Morrow, Caroline            126            6             1 
+Quadri, Joyce               93             6            
+
+Female Age Group =  80 - 84 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Martin, Sally               152            7             2 
+Young, Judy                 108            4            
+Menges, Peg                 68             3            
+
+Female Age Group =  85 - 89 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Chimenti, Albia             190            7             1 
+
+
+**************************************************************************
+**************************************************************************
+**************************************************************************
+**************************************************************************
+**************************************************************************
+
+
+Male Age Group =  18 - 19 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Eddy, David                 102            4             1 
+Jeffress, Justin            54             3            
+Gray, Bryan                 50             3             1 
+
+Male Age Group =  20 - 24 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Deibert, Michael            197            10            
+Kofmehl, Jason              71             3            
+Eddy, Cameron               66             3             1 
+
+Male Age Group =  25 - 29 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Fertelmes, Alex             162            6            
+St.Clair, Trevor            68             4            
+Quick, Justin               65             3            
+
+Male Age Group =  30 - 34 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Sanders, Ryan               230            10            
+Corder, Victor              104            4             2 
+Nickou, Tom                 93             4            
+
+Male Age Group =  35 - 39 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Mayhew, Ben                 236            11            1 
+Pruzinsky, Dan              199            11           
+Fisher, John                188            7             1 
+
+Male Age Group =  40 - 44 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+White, Bill                 261            12           
+Sluss, Brad                 190            9             2 
+Ferry, Roger                170            9            
+
+Male Age Group =  45 - 49 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Kucherer, Mark              242            12           
+Fenstermacher, Jim          176            7            
+Oyler, Paul                 154            7            
+
+Male Age Group =  50 - 54 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Turney, Ronald              207            8            
+Garrow, George              194            9             1 
+Harrington, Steven          103            6            
+
+Male Age Group =  55 - 59 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Richmond, Mark              193            10             2 
+Muthler, Steve              171            8            
+Thornton, Jim               164            7            
+
+Male Age Group =  60 - 64 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Andrus, Dan                 244            12           
+Daly, Bill                  217            10            
+Barnhart, Mark              134            8            
+
+Male Age Group =  65 - 69 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Stith, Tim                  239            10            
+Pappert, Wayne              49             3            
+
+Male Age Group =  70 - 74 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Bryce, Bruce                170            8             1 
+Kannenberg, Phil            102            4             2 
+Radack, Bill                70             3            
+
+Male Age Group =  75 - 79 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Kuzma, Frank                306            12           
+Nye, Lynn                   75             3             1 
+
+Male Age Group =  80 - 84 
+ NAME                  Points            #Meets(Swam)    #Meets(Scratched)
+Pamula, Ben                 133            5            
+

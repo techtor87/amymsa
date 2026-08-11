@@ -1,0 +1,50 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EMMA DAGHIR 20            100Back   CLFD  03/17  OILC   1:13.13
+EMMA DAGHIR 20            50Brst    CLFD  04/17  SPIR     31.70
+EMMA DAGHIR 20            100Brst   CLFD  04/17  SPIR   1:10.05
+EMMA DAGHIR 20            200Brst   CLFD  04/17  SPIR   2:50.40
+EMMA DAGHIR 20            25Free    CLFD  01/17  GROV     11.92
+EMMA DAGHIR 20            50Free    CLFD  04/17  SPIR     25.64
+EMMA DAGHIR 20            100Free   CLFD  04/17  SPIR     56.32
+EMMA DAGHIR 20            200Free   CLFD  04/17  SPIR   2:13.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JILL DEFELICE 37          50Brst    CLFD  10/16  EDIN     36.52
+JILL DEFELICE 37          25Fly     CLFD  10/16  INDY     14.83
+JILL DEFELICE 37          50Free    CLFD  10/16  INDY     26.70
+JILL DEFELICE 37          100Free   CLFD  10/16  EDIN     57.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BODLE 28             100Back   CLFD  11/16  CLFD   1:11.60
+JOHN BODLE 28             200Back   CLFD  10/16  EDIN   2:30.19
+JOHN BODLE 28             100Brst   CLFD  04/17  SPIR   1:14.05
+JOHN BODLE 28             200Brst   CLFD  11/16  CLFD   2:45.39
+JOHN BODLE 28             25Fly     CLFD  04/17  SPIR     12.88
+JOHN BODLE 28             50Fly     CLFD  09/16  BFY      28.13
+JOHN BODLE 28             100Fly    CLFD  09/16  BFY    1:03.62
+JOHN BODLE 28             200Fly    CLFD  10/16  INDY   2:32.01
+JOHN BODLE 28             100IM     CLFD  09/16  BFY    1:05.68
+JOHN BODLE 28             200IM     CLFD  10/16  INDY   2:22.32
+JOHN BODLE 28             50Free    CLFD  04/17  SPIR     25.87
+JOHN BODLE 28             100Free   CLFD  04/17  SPIR     56.36
+JOHN BODLE 28             200Free   CLFD  11/16  CLFD   2:05.30
+JOHN BODLE 28             500Free   CLFD  10/16  EDIN   5:41.67
+JOHN BODLE 28             1650Free  CLFD  03/17  MAIL  21:01.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KUCHERER 55          100Back   CLFD  04/17  SPIR   1:32.62
+MARK KUCHERER 55          200Back   CLFD  10/16  INDY   3:08.83
+MARK KUCHERER 55          200Brst   CLFD  01/17  GROV   3:38.83
+MARK KUCHERER 55          100Fly    CLFD  04/17  SPIR   1:44.53
+MARK KUCHERER 55          200Fly    CLFD  10/16  INDY   3:30.60
+MARK KUCHERER 55          100IM     CLFD  01/17  GROV   1:33.33
+MARK KUCHERER 55          200IM     CLFD  10/16  INDY   3:29.39
+MARK KUCHERER 55          400IM     CLFD  01/17  GROV   7:02.97
+MARK KUCHERER 55          200Free   CLFD  01/17  GROV   2:46.90
+MARK KUCHERER 55          500Free   CLFD  10/16  INDY   7:28.43
+MARK KUCHERER 55          1000Free  CLFD  04/17  SPIR  14:32.52

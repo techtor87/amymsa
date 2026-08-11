@@ -1,0 +1,166 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BECKY ROSS 31             25Back    AVY   04/03  CLAR     19.78
+BECKY ROSS 31             50Back    AVY   04/03  CLAR     34.00
+BECKY ROSS 31             100Back   AVY   04/03  CLAR   1:15.36
+BECKY ROSS 31             200Back   AVY   04/03  CLAR   2:47.42
+BECKY ROSS 31             25Brst    AVY   04/03  CLAR     17.84
+BECKY ROSS 31             25Fly     AVY   04/03  CLAR     15.74
+BECKY ROSS 31             50Fly     AVY   01/03  AVY      32.92
+BECKY ROSS 31             100IM     AVY   09/02  SEWY   1:15.85
+BECKY ROSS 31             25Free    AVY   01/03  AVY      14.49
+BECKY ROSS 31             1650Free  AVY   03/03  MAIL  25:19.07
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+YVETTE BECK 34            25Back    AVY   04/03  CLAR     19.24
+YVETTE BECK 34            100Back   AVY   01/03  AVY    1:27.46
+YVETTE BECK 34            200Back   AVY   02/03  UNIO   3:13.61
+YVETTE BECK 34            50Brst    AVY   04/03  CLAR     53.80
+YVETTE BECK 34            100IM     AVY   01/03  AVY    1:30.37
+YVETTE BECK 34            25Free    AVY   01/03  AVY      15.49
+YVETTE BECK 34            50Free    AVY   02/03  UNIO     36.50
+YVETTE BECK 34            100Free   AVY   02/03  UNIO   1:26.40
+YVETTE BECK 34            200Free   AVY   01/03  AVY    3:09.10
+YVETTE BECK 34            500Free   AVY   02/03  UNIO   8:43.09
+YVETTE BECK 34            1650Free  AVY   03/03  MAIL  28:41.10
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRENDA FREEMAN 37         25Back    AVY   12/02  GCAC     15.65
+BRENDA FREEMAN 37         50Back    AVY   11/02  GRBG     33.52
+BRENDA FREEMAN 37         100Back   AVY   01/03  MEAD   1:20.32
+BRENDA FREEMAN 37         25Brst    AVY   01/03  AVY      17.55
+BRENDA FREEMAN 37         50Brst    AVY   10/02  BUTL     37.86
+BRENDA FREEMAN 37         100Brst   AVY   10/02  BUTL   1:23.68
+BRENDA FREEMAN 37         200Brst   AVY   01/03  MEAD   3:05.78
+BRENDA FREEMAN 37         25Fly     AVY   04/03  CLAR     14.04
+BRENDA FREEMAN 37         50Fly     AVY   11/02  GRBG     32.61
+BRENDA FREEMAN 37         100Fly    AVY   01/03  MEAD   1:21.54
+BRENDA FREEMAN 37         200Fly    AVY   12/02  GCAC   3:21.29
+BRENDA FREEMAN 37         100IM     AVY   01/03  AVY    1:12.67
+BRENDA FREEMAN 37         400IM     AVY   09/02  SEWY   6:23.07
+BRENDA FREEMAN 37         25Free    AVY   01/03  AVY      12.43
+BRENDA FREEMAN 37         50Free    AVY   04/03  CLAR     27.55
+BRENDA FREEMAN 37         100Free   AVY   04/03  CLAR   1:01.06
+BRENDA FREEMAN 37         200Free   AVY   01/03  MEAD   2:28.81
+BRENDA FREEMAN 37         500Free   AVY   10/02  BUTL   6:51.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MELISSA SHAW 45           50Back    AVY   09/02  SEWY     43.34
+MELISSA SHAW 45           100Brst   AVY   10/02  BUTL   1:43.69
+MELISSA SHAW 45           200Brst   AVY   01/03  AVY    3:43.41
+MELISSA SHAW 45           25Fly     AVY   04/03  CLAR     17.76
+MELISSA SHAW 45           50Fly     AVY   04/03  CLAR     39.55
+MELISSA SHAW 45           100Fly    AVY   04/03  CLAR   1:33.63
+MELISSA SHAW 45           100IM     AVY   09/02  SEWY   1:28.58
+MELISSA SHAW 45           400IM     AVY   09/02  SEWY   7:21.03
+MELISSA SHAW 45           25Free    AVY   09/02  SEWY     15.60
+MELISSA SHAW 45           50Free    AVY   04/03  CLAR     34.77
+MELISSA SHAW 45           100Free   AVY   10/02  BUTL   1:19.78
+MELISSA SHAW 45           200Free   AVY   01/03  AVY    3:09.70
+MELISSA SHAW 45           500Free   AVY   10/02  BUTL   8:15.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHY BLAIR 60            25Back    AVY   02/03  UNIO     23.51
+KATHY BLAIR 60            50Back    AVY   01/03  AVY      49.84
+KATHY BLAIR 60            100Back   AVY   01/03  AVY    1:55.42
+KATHY BLAIR 60            200Back   AVY   04/03  CLAR   4:22.74
+KATHY BLAIR 60            25Brst    AVY   01/03  AVY      24.77
+KATHY BLAIR 60            50Brst    AVY   04/03  CLAR     56.30
+KATHY BLAIR 60            25Fly     AVY   04/03  CLAR     24.87
+KATHY BLAIR 60            25Free    AVY   01/03  AVY      19.64
+KATHY BLAIR 60            50Free    AVY   02/03  UNIO     44.18
+KATHY BLAIR 60            100Free   AVY   04/03  CLAR   1:50.61
+KATHY BLAIR 60            500Free   AVY   02/03  UNIO  10:44.27
+KATHY BLAIR 60            1650Free  AVY   03/03  MAIL  39:27.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NANCY DAYLIDA 65          25Back    AVY   10/02  BUTL     41.20
+NANCY DAYLIDA 65          50Back    AVY   01/03  AVY    1:20.11
+NANCY DAYLIDA 65          25Brst    AVY   01/03  AVY      40.85
+NANCY DAYLIDA 65          50Brst    AVY   10/02  BUTL   1:38.60
+NANCY DAYLIDA 65          25Free    AVY   03/03  HLBG     28.60
+NANCY DAYLIDA 65          50Free    AVY   10/02  BUTL   1:21.45
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ALICE SLUSS 71            50Back    AVY   03/03  HLBG     48.77
+ALICE SLUSS 71            100Back   AVY   01/03  AVY    1:49.66
+ALICE SLUSS 71            25Brst    AVY   03/03  HLBG     28.74
+ALICE SLUSS 71            50Brst    AVY   10/02  CUMB   1:08.18
+ALICE SLUSS 71            25Fly     AVY   10/02  CUMB     19.46
+ALICE SLUSS 71            50Fly     AVY   09/02  SEWY     53.48
+ALICE SLUSS 71            100IM     AVY   01/03  AVY    1:55.68
+ALICE SLUSS 71            25Free    AVY   01/03  AVY      17.08
+ALICE SLUSS 71            50Free    AVY   10/02  CUMB     38.51
+ALICE SLUSS 71            100Free   AVY   04/03  CLAR   1:31.42
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CARRIE PLUMBO 71          25Back    AVY   12/02  GCAC     28.41
+CARRIE PLUMBO 71          50Back    AVY   01/03  AVY    1:06.77
+CARRIE PLUMBO 71          25Brst    AVY   01/03  AVY      32.39
+CARRIE PLUMBO 71          50Brst    AVY   04/03  CLAR   1:15.87
+CARRIE PLUMBO 71          25Free    AVY   04/03  CLAR     23.46
+CARRIE PLUMBO 71          50Free    AVY   12/02  GCAC     59.72
+CARRIE PLUMBO 71          200Free   AVY   01/03  AVY    5:04.56
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM BECK 35               25Brst    AVY   01/03  AVY      21.98
+JIM BECK 35               50Brst    AVY   02/03  UNIO     44.01
+JIM BECK 35               100Brst   AVY   02/03  UNIO   1:37.59
+JIM BECK 35               25Free    AVY   01/03  AVY      18.81
+JIM BECK 35               50Free    AVY   02/03  UNIO     38.54
+JIM BECK 35               100Free   AVY   02/03  UNIO   1:34.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRAD SLUSS 35             25Back    AVY   10/02  BUTL     14.16
+BRAD SLUSS 35             50Back    AVY   09/02  SEWY     30.07
+BRAD SLUSS 35             25Brst    AVY   04/03  CLAR     13.96
+BRAD SLUSS 35             50Brst    AVY   04/03  CLAR     31.81
+BRAD SLUSS 35             100Brst   AVY   04/03  CLAR   1:11.76
+BRAD SLUSS 35             25Fly     AVY   10/02  CUMB     10.90
+BRAD SLUSS 35             50Fly     AVY   04/03  CLAR     26.38
+BRAD SLUSS 35             100IM     AVY   04/03  CLAR   1:03.59
+BRAD SLUSS 35             100Free   AVY   04/03  CLAR     55.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DANNY HUSTON 47           25Brst    AVY   09/02  SEWY     16.72
+DANNY HUSTON 47           25Free    AVY   09/02  SEWY     12.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTT GARSO 45            50Back    AVY   11/02  ERIE     33.92
+SCOTT GARSO 45            100Back   AVY   11/02  ERIE   1:14.30
+SCOTT GARSO 45            200Back   AVY   12/02  GCAC   2:41.98
+SCOTT GARSO 45            25Brst    AVY   03/03  HLBG     14.95
+SCOTT GARSO 45            50Brst    AVY   12/02  GCAC     34.32
+SCOTT GARSO 45            100Brst   AVY   04/03  CLAR   1:15.64
+SCOTT GARSO 45            200Brst   AVY   01/03  AVY    2:46.19
+SCOTT GARSO 45            25Fly     AVY   04/03  CLAR     13.06
+SCOTT GARSO 45            50Fly     AVY   03/03  HLBG     29.16
+SCOTT GARSO 45            100Fly    AVY   03/03  HLBG   1:07.32
+SCOTT GARSO 45            200Fly    AVY   02/03  UNIO   2:59.00
+SCOTT GARSO 45            100IM     AVY   03/03  HLBG   1:06.95
+SCOTT GARSO 45            200IM     AVY   02/03  UNIO   2:32.32
+SCOTT GARSO 45            400IM     AVY   01/03  AVY    5:54.02
+SCOTT GARSO 45            25Free    AVY   01/03  MEAD     11.59
+SCOTT GARSO 45            50Free    AVY   02/03  UNIO     26.34
+SCOTT GARSO 45            100Free   AVY   12/02  GCAC   1:01.79
+SCOTT GARSO 45            200Free   AVY   01/03  MEAD   2:22.61
+SCOTT GARSO 45            500Free   AVY   10/02  BUTL   6:56.69
+SCOTT GARSO 45            1650Free  AVY   03/03  MAIL  23:30.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GEORGE PLUMBO 74          25Brst    AVY   04/03  CLAR     31.54
+GEORGE PLUMBO 74          25Free    AVY   01/03  AVY      22.77
+GEORGE PLUMBO 74          50Free    AVY   12/02  GCAC     56.72

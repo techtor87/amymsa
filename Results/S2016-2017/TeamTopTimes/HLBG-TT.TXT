@@ -1,0 +1,14 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE GORMAN 58            50Back    HLBG  01/17  DUQU     37.11
+DAVE GORMAN 58            100Back   HLBG  01/17  DUQU   1:19.73
+DAVE GORMAN 58            200Back   HLBG  02/17  CRAN   2:50.71
+DAVE GORMAN 58            50Fly     HLBG  11/16  CLFD     39.18
+DAVE GORMAN 58            100Fly    HLBG  11/16  CLFD   1:33.06
+DAVE GORMAN 58            25Free    HLBG  01/17  DUQU     13.95
+DAVE GORMAN 58            50Free    HLBG  02/17  CRAN     31.51
+DAVE GORMAN 58            100Free   HLBG  02/17  CRAN   1:08.78
+DAVE GORMAN 58            200Free   HLBG  01/17  DUQU   2:31.55
+DAVE GORMAN 58            500Free   HLBG  02/17  CRAN   6:44.57
+DAVE GORMAN 58            1650Free  HLBG  03/17  MAIL  23:32.05

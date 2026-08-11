@@ -1,0 +1,58 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHANNAN KELLAM 43         50Back    GRBG  10/17  AVY      47.67
+SHANNAN KELLAM 43         100Back   GRBG  04/18  SPIR   1:41.47
+SHANNAN KELLAM 43         200Back   GRBG  04/18  SPIR   3:32.61
+SHANNAN KELLAM 43         50Brst    GRBG  09/17  BFY      59.50
+SHANNAN KELLAM 43         100Brst   GRBG  09/17  BFY    2:04.85
+SHANNAN KELLAM 43         200Brst   GRBG  10/17  AVY    4:21.98
+SHANNAN KELLAM 43         50Fly     GRBG  10/17  AVY      52.02
+SHANNAN KELLAM 43         100Fly    GRBG  10/17  AVY    1:47.19
+SHANNAN KELLAM 43         200Fly    GRBG  04/18  SPIR   4:06.63
+SHANNAN KELLAM 43         100IM     GRBG  12/17  SEWY   1:46.58
+SHANNAN KELLAM 43         200IM     GRBG  01/18  DUQU   2:56.58
+SHANNAN KELLAM 43         400IM     GRBG  04/18  SPIR   7:54.02
+SHANNAN KELLAM 43         50Free    GRBG  09/17  BFY      40.75
+SHANNAN KELLAM 43         100Free   GRBG  09/17  BFY    1:31.28
+SHANNAN KELLAM 43         200Free   GBGY  01/18  FRNK   3:11.97
+SHANNAN KELLAM 43         500Free   GRBG  04/18  SPIR   8:13.97
+SHANNAN KELLAM 43         1000Free  GRBG  04/18  SPIR  16:58.62
+SHANNAN KELLAM 43         1650Free  GRBG  03/18  MAIL  29:39.18
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM KELLAM 43             50Back    GBGY  01/18  FRNK     36.97
+JIM KELLAM 43             25Brst    GRBG  10/17  AVY      17.16
+JIM KELLAM 43             50Brst    GRBG  04/18  SPIR     37.15
+JIM KELLAM 43             100Brst   GRBG  11/17  GRBG   1:25.15
+JIM KELLAM 43             25Fly     GRBG  01/18  GROV     14.35
+JIM KELLAM 43             50Fly     GRBG  04/18  SPIR     30.75
+JIM KELLAM 43             100IM     GRBG  10/17  AVY    1:16.49
+JIM KELLAM 43             200IM     GRBG  11/17  EDIN   2:56.01
+JIM KELLAM 43             25Free    GBGY  01/18  FRNK     12.50
+JIM KELLAM 43             50Free    GRBG  04/18  SPIR     27.26
+JIM KELLAM 43             100Free   GRBG  04/18  SPIR   1:03.88
+JIM KELLAM 43             200Free   GRBG  04/18  SPIR   2:27.45
+JIM KELLAM 43             500Free   GRBG  04/18  SPIR   6:50.65
+JIM KELLAM 43             1650Free  GRBG  03/18  MAIL  27:07.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DOUG HAGY 61              50Back    GBGY  01/18  FRNK     48.87
+DOUG HAGY 61              100Back   GRBG  04/18  SPIR   1:54.06
+DOUG HAGY 61              200Back   GRBG  11/17  GRBG   4:14.26
+DOUG HAGY 61              50Brst    GRBG  01/18  GROV     49.29
+DOUG HAGY 61              100Brst   GRBG  01/18  GROV   1:47.78
+DOUG HAGY 61              200Brst   GRBG  12/17  SEWY   4:12.96
+DOUG HAGY 61              50Fly     GRBG  04/18  SPIR     40.57
+DOUG HAGY 61              100Fly    GRBG  12/17  SEWY   1:41.47
+DOUG HAGY 61              200Fly    GRBG  04/18  SPIR   4:30.45
+DOUG HAGY 61              100IM     GRBG  04/18  SPIR   1:31.61
+DOUG HAGY 61              200IM     GRBG  11/17  GRBG   3:44.30
+DOUG HAGY 61              400IM     GRBG  10/17  CLFD   8:38.04
+DOUG HAGY 61              50Free    GRBG  01/18  GROV     32.48
+DOUG HAGY 61              100Free   GRBG  01/18  GROV   1:16.06
+DOUG HAGY 61              200Free   GRBG  12/17  SEWY   3:11.54
+DOUG HAGY 61              500Free   GRBG  04/18  SPIR   9:10.79
+DOUG HAGY 61              1650Free  GRBG  03/18  MAIL  31:33.40

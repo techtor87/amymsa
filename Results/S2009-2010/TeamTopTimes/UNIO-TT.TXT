@@ -1,0 +1,10 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN ARNOLD 54             25Back    GRBG  10/10  AVY      15.05
+DAN ARNOLD 54             50Back    UNIO  10/09  HLBG     35.16
+DAN ARNOLD 54             25Fly     GRBG  10/10  AVY      13.50
+DAN ARNOLD 54             50Fly     UNIO  10/09  HLBG     31.84
+DAN ARNOLD 54             100IM     UNIO  10/09  HLBG   1:15.29
+DAN ARNOLD 54             25Free    UNIO  10/09  HLBG     12.29
+DAN ARNOLD 54             50Free    UNIO  11/09  GRBG     27.97

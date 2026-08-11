@@ -1,0 +1,38 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE YEAGLE 60            50Back    JSY   10/17  CLFD     35.60
+DAVE YEAGLE 60            100Back   JSY   10/17  CLFD   1:23.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 68          25Brst    JSY   12/17  SEWY     17.67
+MIKE CAMPBELL 68          50Brst    JSY   01/18  GROV     38.20
+MIKE CAMPBELL 68          100Brst   JSY   04/18  SPIR   1:23.44
+MIKE CAMPBELL 68          200Brst   JSY   12/17  SEWY   3:09.58
+MIKE CAMPBELL 68          25Fly     JSY   01/18  GROV     13.89
+MIKE CAMPBELL 68          50Fly     JSY   04/18  SPIR     32.67
+MIKE CAMPBELL 68          100IM     JSY   04/18  SPIR   1:15.77
+MIKE CAMPBELL 68          200IM     JSY   01/18  DUQU   2:53.05
+MIKE CAMPBELL 68          25Free    JSY   12/17  SEWY     13.03
+MIKE CAMPBELL 68          50Free    JSY   01/18  GROV     29.32
+MIKE CAMPBELL 68          100Free   JSY   04/18  SPIR   1:03.54
+MIKE CAMPBELL 68          200Free   JSY   12/17  SEWY   2:25.62
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 66          25Back    JSY   03/18  OILC     18.06
+STEVE MUTHLER 66          50Back    JSY   04/18  SPIR     36.79
+STEVE MUTHLER 66          100Back   JSY   04/18  SPIR   1:22.32
+STEVE MUTHLER 66          200Back   JSY   04/18  SPIR   2:57.34
+STEVE MUTHLER 66          25Brst    JSY   12/17  SEWY     16.59
+STEVE MUTHLER 66          50Brst    JSY   11/17  GRBG     40.48
+STEVE MUTHLER 66          100Brst   JSY   11/17  GRBG   1:27.11
+STEVE MUTHLER 66          200Brst   JSY   04/18  SPIR   3:15.43
+STEVE MUTHLER 66          25Fly     JSY   03/18  OILC     15.13
+STEVE MUTHLER 66          50Fly     JSY   10/17  CLFD     56.57
+STEVE MUTHLER 66          100Fly    JSY   12/17  SEWY   1:45.56
+STEVE MUTHLER 66          200Fly    JSY   04/18  SPIR   3:17.19
+STEVE MUTHLER 66          400IM     JSY   04/18  SPIR   6:28.61
+STEVE MUTHLER 66          100Free   JSY   03/18  OILC   1:08.79
+STEVE MUTHLER 66          500Free   JSY   11/17  GRBG   8:16.95

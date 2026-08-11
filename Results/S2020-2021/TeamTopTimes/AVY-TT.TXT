@@ -1,0 +1,19 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROSS HASSLER 49           50Back    AVY   11/21  VIR1     35.85
+ROSS HASSLER 49           100Back   AVY   09/20  VIR1   1:18.56
+ROSS HASSLER 49           200Back   AVY   10/20  VIR1   3:06.57
+ROSS HASSLER 49           50Brst    AVY   12/20  VIR1     33.86
+ROSS HASSLER 49           100Brst   AVY   10/20  VIR1   1:19.77
+ROSS HASSLER 49           200Brst   AVY   09/20  VIR1   3:02.27
+ROSS HASSLER 49           50Fly     AVY   11/21  VIR1     29.98
+ROSS HASSLER 49           100Fly    AVY   09/20  VIR1   1:12.77
+ROSS HASSLER 49           200Fly    AVY   12/20  VIR1   3:14.27
+ROSS HASSLER 49           100IM     AVY   11/21  VIR1   1:10.89
+ROSS HASSLER 49           200IM     AVY   12/20  VIR1   2:47.19
+ROSS HASSLER 49           400IM     AVY   11/21  VIR1   6:18.77
+ROSS HASSLER 49           50Free    AVY   12/20  VIR1     26.98
+ROSS HASSLER 49           100Free   AVY   10/20  VIR1   1:01.88
+ROSS HASSLER 49           200Free   AVY   09/20  VIR1   2:30.42
+ROSS HASSLER 49           500Free   AVY   10/20  VIR1   7:31.65

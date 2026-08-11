@@ -1,0 +1,93 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRISTINE SHEETS 33       25Back    LHY   10/10  AVY      15.64
+CHRISTINE SHEETS 33       100Back   LHY   02/10  FRKN   1:05.30
+CHRISTINE SHEETS 33       25Brst    LHY   04/10  CLAR     14.77
+CHRISTINE SHEETS 33       50Brst    LHY   04/10  CLAR     32.28
+CHRISTINE SHEETS 33       100Brst   LHY   04/10  CLAR   1:09.38
+CHRISTINE SHEETS 33       50Fly     LHY   04/10  CLAR     29.40
+CHRISTINE SHEETS 33       100IM     LHY   04/10  CLAR   1:02.32
+CHRISTINE SHEETS 33       200IM     LHY   04/10  CLAR   2:15.26
+CHRISTINE SHEETS 33       100Free   LHY   04/10  CLAR     56.89
+CHRISTINE SHEETS 33       1650Free  LHY   03/10  MAIL  20:02.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICAH METZEL 23           100Brst   LHY   04/10  CLAR   1:11.20
+MICAH METZEL 23           50Fly     LHY   04/10  CLAR     29.43
+MICAH METZEL 23           100IM     LHY   04/10  CLAR   1:03.83
+MICAH METZEL 23           200IM     LHY   04/10  CLAR   2:23.14
+MICAH METZEL 23           100Free   LHY   10/10  AVY      58.93
+MICAH METZEL 23           200Free   LHY   04/10  CLAR   2:02.55
+MICAH METZEL 23           500Free   LHY   04/10  CLAR   5:51.35
+MICAH METZEL 23           1000Free  LHY   04/10  CLAR  12:34.06
+MICAH METZEL 23           1650Free  LHY   03/10  MAIL  23:00.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KEISTER 36           25Back    LHY   04/10  CLAR     14.12
+MARK KEISTER 36           50Back    LHY   02/10  FRKN     33.39
+MARK KEISTER 36           100Back   LHY   04/10  CLAR   1:17.73
+MARK KEISTER 36           200Back   LHY   04/10  CLAR   2:54.24
+MARK KEISTER 36           25Brst    LHY   04/10  CLAR     17.91
+MARK KEISTER 36           50Brst    LHY   10/10  AVY      41.06
+MARK KEISTER 36           25Fly     LHY   10/10  AVY      15.12
+MARK KEISTER 36           100IM     LHY   02/10  FRKN   1:22.65
+MARK KEISTER 36           25Free    LHY   04/10  CLAR     14.03
+MARK KEISTER 36           50Free    LHY   11/09  GRBG     30.70
+MARK KEISTER 36           100Free   LHY   10/10  AVY    1:13.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE SHEETS 38            25Back    LHY   04/10  CLAR     12.82
+DAVE SHEETS 38            50Back    LHY   04/10  CLAR     26.27
+DAVE SHEETS 38            200Back   LHY   04/10  CLAR   2:00.31
+DAVE SHEETS 38            25Fly     LHY   04/10  CLAR     11.29
+DAVE SHEETS 38            50Fly     LHY   04/10  CLAR     25.41
+DAVE SHEETS 38            100Fly    LHY   04/10  CLAR     56.20
+DAVE SHEETS 38            25Free    LHY   04/10  CLAR     10.54
+DAVE SHEETS 38            50Free    LHY   10/10  AVY      23.13
+DAVE SHEETS 38            1650Free  LHY   03/10  MAIL  20:13.43
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 58          25Back    LHY   04/10  CLAR     16.32
+STEVE MUTHLER 58          50Back    LHY   04/10  CLAR     33.56
+STEVE MUTHLER 58          100Back   LHY   02/10  CRAN   1:12.32
+STEVE MUTHLER 58          200Back   LHY   11/09  GRBG   2:37.34
+STEVE MUTHLER 58          25Brst    LHY   02/10  FRKN     15.93
+STEVE MUTHLER 58          50Brst    LHY   03/10  CORN     36.70
+STEVE MUTHLER 58          100Brst   LHY   11/09  GRBG   1:22.05
+STEVE MUTHLER 58          25Fly     LHY   04/10  CLAR     13.00
+STEVE MUTHLER 58          50Fly     LHY   04/10  CLAR     29.13
+STEVE MUTHLER 58          100Fly    LHY   10/09  HLBG   1:17.74
+STEVE MUTHLER 58          200Fly    LHY   10/09  ERIE   3:01.39
+STEVE MUTHLER 58          100IM     LHY   04/10  CLAR   1:09.49
+STEVE MUTHLER 58          200IM     LHY   11/09  GRBG   2:34.59
+STEVE MUTHLER 58          400IM     LHY   12/09  SEWY   5:40.27
+STEVE MUTHLER 58          25Free    LHY   02/10  FRKN     12.28
+STEVE MUTHLER 58          50Free    LHY   03/10  CORN     27.11
+STEVE MUTHLER 58          100Free   LHY   03/10  CORN     59.75
+STEVE MUTHLER 58          200Free   LHY   12/09  SEWY   2:18.90
+STEVE MUTHLER 58          500Free   LHY   10/09  ERIE   6:35.03
+STEVE MUTHLER 58          1650Free  LHY   03/10  MAIL  23:30.61
+STEVE MUTHLER 58          200MBrst  LHY   10/09  WRRN   3:24.64 SCM
+STEVE MUTHLER 58          50MFly    LHY   10/09  WRRN     34.56 SCM
+STEVE MUTHLER 58          400MIM    LHY   10/09  WRRN   6:47.78 SCM
+STEVE MUTHLER 58          200MFree  LHY   10/09  WRRN   2:43.06 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 60          50Back    LHY   02/10  CRAN     37.41
+MIKE CAMPBELL 60          100Back   LHY   02/10  CRAN   1:22.79
+MIKE CAMPBELL 60          25Brst    LHY   02/10  CRAN     17.32
+MIKE CAMPBELL 60          200Brst   LHY   02/10  CRAN   3:01.95
+MIKE CAMPBELL 60          25Fly     LHY   04/10  CLAR     13.85
+MIKE CAMPBELL 60          50Fly     LHY   04/10  CLAR     30.95
+MIKE CAMPBELL 60          100IM     LHY   02/10  FRKN   1:16.05
+MIKE CAMPBELL 60          25Free    LHY   04/10  CLAR     12.71
+MIKE CAMPBELL 60          50Free    LHY   04/10  CLAR     27.94
+MIKE CAMPBELL 60          100Free   LHY   04/10  CLAR     59.82
+MIKE CAMPBELL 60          200Free   LHY   04/10  CLAR   2:15.33
+MIKE CAMPBELL 60          500Free   LHY   04/10  CLAR   6:14.35

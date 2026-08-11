@@ -1,0 +1,25 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NIKI PRICE 24             50Brst    DUBY  11/19  EDIN     32.54
+NIKI PRICE 24             25Fly     DUBY  11/19  EDIN     12.19
+NIKI PRICE 24             50Free    DUBY  11/19  EDIN     25.46
+NIKI PRICE 24             100Free   DUBY  11/19  EDIN     56.96
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM BEAGLE 57             25Back    DUBY  01/20  GROV     27.25
+KIM BEAGLE 57             50Back    DUBY  02/20  AVY      58.96
+KIM BEAGLE 57             25Free    DUBY  02/20  AVY      18.49
+KIM BEAGLE 57             50Free    DUBY  11/19  GRBG     40.64
+KIM BEAGLE 57             100Free   DUBY  01/20  GROV   1:36.05
+KIM BEAGLE 57             200Free   DUBY  02/20  AVY    3:38.46
+KIM BEAGLE 57             1650Free  CRAN  03/20  MAIL  38:21.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOSH REED 26              50Back    DUBY  10/19  OILC     39.91
+JOSH REED 26              50Fly     DUBY  10/19  OILC     35.59
+JOSH REED 26              100IM     DUBY  10/19  CRAN   1:23.82
+JOSH REED 26              25Free    DUBY  10/19  OILC     13.07
+JOSH REED 26              200Free   DUBY  10/19  OILC   2:38.39

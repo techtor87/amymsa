@@ -1,0 +1,185 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURIE SHOEMAKER 26       25Back    ESPY  02-01  CMU      18.21
+LAURIE SHOEMAKER 26       25Brst    ESPY  04-01  CLAR     16.84
+LAURIE SHOEMAKER 26       50Brst    ESPY  02-01  CMU      38.25
+LAURIE SHOEMAKER 26       100Brst   ESPY  04-01  CLAR   1:26.43
+LAURIE SHOEMAKER 26       200Brst   ESPY  04-01  CLAR   3:09.70
+LAURIE SHOEMAKER 26       25Fly     ESPY  04-01  CLAR     15.63
+LAURIE SHOEMAKER 26       50Fly     ESPY  01-01  MEAD     37.12
+LAURIE SHOEMAKER 26       25Free    ESPY  04-01  CLAR     14.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KIM DENNE 27              25Back    ESPY  02-01  CMU      20.31
+KIM DENNE 27              50Back    ESPY  01-01  MEAD     44.27
+KIM DENNE 27              25Brst    ESPY  01-01  MEAD     20.65
+KIM DENNE 27              50Brst    ESPY  02-01  CMU      46.03
+KIM DENNE 27              25Fly     ESPY  02-01  CMU      19.14
+KIM DENNE 27              50Fly     ESPY  01-01  MEAD     44.47
+KIM DENNE 27              25Free    ESPY  01-01  MEAD     15.80
+KIM DENNE 27              50Free    ESPY  02-01  CMU      36.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANNE MICHE LYONS 30       25Brst    ESPY  01-01  MEAD     17.46
+ANNE MICHE LYONS 30       50Brst    ESPY  10-00  CUMB     38.36
+ANNE MICHE LYONS 30       100Brst   ESPY  12/00  GRBG   1:22.24
+ANNE MICHE LYONS 30       200Brst   ESPY  01-01  MEAD   2:59.43
+ANNE MICHE LYONS 30       50Fly     ESPY  01-01  MEAD     34.54
+ANNE MICHE LYONS 30       100IM     ESPY  11-00  GRBG   1:14.86
+ANNE MICHE LYONS 30       25Free    ESPY  11-00  ERIE     12.84
+ANNE MICHE LYONS 30       50Free    ESPY  10-00  CUMB     28.09
+ANNE MICHE LYONS 30       100Free   ESPY  12/00  GRBG   1:04.26
+ANNE MICHE LYONS 30       200Free   ESPY  11-00  ERIE   2:35.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KELLI MCINTYRE 31         25Back    ESPY  04-01  CLAR     16.04
+KELLI MCINTYRE 31         50Back    ESPY  01-01  MEAD     39.19
+KELLI MCINTYRE 31         25Brst    ESPY  04-01  CLAR     19.19
+KELLI MCINTYRE 31         50Brst    ESPY  02-01  CMU      43.37
+KELLI MCINTYRE 31         25Fly     ESPY  02-01  CMU      14.50
+KELLI MCINTYRE 31         50Fly     ESPY  04-01  CLAR     35.13
+KELLI MCINTYRE 31         25Free    ESPY  01-01  MEAD     13.89
+KELLI MCINTYRE 31         50Free    ESPY  02-01  CMU      31.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LAURA BROCKENBROUGH 30    50Back    ESPY  04-01  CLAR     30.71
+LAURA BROCKENBROUGH 30    100Back   ESPY  04-01  CLAR   1:07.69
+LAURA BROCKENBROUGH 30    200Back   ESPY  04-01  CLAR   2:25.97
+LAURA BROCKENBROUGH 30    50Brst    ESPY  02-01  CMU      36.93
+LAURA BROCKENBROUGH 30    100Brst   ESPY  12/00  GRBG   1:21.29
+LAURA BROCKENBROUGH 30    200Brst   ESPY  04-01  CLAR   2:50.86
+LAURA BROCKENBROUGH 30    50Fly     ESPY  01-01  MEAD     32.73
+LAURA BROCKENBROUGH 30    100Fly    ESPY  01-01  MEAD   1:16.20
+LAURA BROCKENBROUGH 30    200Fly    ESPY  02-01  CMU    2:50.43
+LAURA BROCKENBROUGH 30    100IM     ESPY  04-01  CLAR   1:08.38
+LAURA BROCKENBROUGH 30    200IM     ESPY  04-01  CLAR   2:28.17
+LAURA BROCKENBROUGH 30    400IM     ESPY  04-01  CLAR   5:21.47
+LAURA BROCKENBROUGH 30    50Free    ESPY  02-01  CMU      25.01
+LAURA BROCKENBROUGH 30    100Free   ESPY  12/00  GRBG   1:00.61
+LAURA BROCKENBROUGH 30    200Free   ESPY  01-01  MEAD   2:16.76
+LAURA BROCKENBROUGH 30    500Free   ESPY  02-01  CMU    5:57.00
+LAURA BROCKENBROUGH 30    1650Free  ESPY  02-01  MAIL  20:37.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAM NENNO 43              50Fly     ESPY  11-00  GRBG     40.93
+PAM NENNO 43              100IM     ESPY  11-00  GRBG   1:33.01
+PAM NENNO 43              25Free    ESPY  11-00  GRBG     15.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SHAWN MODAR 23            25Back    ESPY  12/00  GRBG     15.39
+SHAWN MODAR 23            50Back    ESPY  01-01  MEAD     35.31
+SHAWN MODAR 23            100Back   ESPY  01-01  MEAD   1:16.48
+SHAWN MODAR 23            25Brst    ESPY  01-01  MEAD     19.12
+SHAWN MODAR 23            25Free    ESPY  04-01  CLAR     11.51
+SHAWN MODAR 23            50Free    ESPY  04-01  CLAR     25.10
+SHAWN MODAR 23            100Free   ESPY  04-01  CLAR     54.98
+SHAWN MODAR 23            200Free   ESPY  04-01  CLAR   2:02.70
+SHAWN MODAR 23            500Free   ESPY  04-01  CLAR   5:38.27
+SHAWN MODAR 23            1000Free  ESPY  04-01  CLAR  12:02.96
+SHAWN MODAR 23            1650Free  ESPY  02-01  MAIL  20:44.46
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOSH DENNE 31             25Back    ESPY  12/00  GRBG     20.34
+JOSH DENNE 31             50Back    ESPY  01-01  MEAD     41.66
+JOSH DENNE 31             25Brst    ESPY  01-01  MEAD     19.45
+JOSH DENNE 31             50Brst    ESPY  12/00  GRBG     44.31
+JOSH DENNE 31             25Free    ESPY  01-01  MEAD     14.71
+JOSH DENNE 31             50Free    ESPY  12/00  GRBG     33.61
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRIS OSKIN 31            50Back    ESPY  01-01  LIGV     30.56
+CHRIS OSKIN 31            25Brst    ESPY  03-01  HLBG     13.11
+CHRIS OSKIN 31            50Brst    ESPY  02-01  CMU      30.53
+CHRIS OSKIN 31            100Brst   ESPY  04-01  CLAR   1:08.15
+CHRIS OSKIN 31            200Brst   ESPY  04-01  CLAR   2:28.92
+CHRIS OSKIN 31            100IM     ESPY  01-01  LIGV   1:02.82
+CHRIS OSKIN 31            25Free    ESPY  01-01  LIGV     10.87
+CHRIS OSKIN 31            50Free    ESPY  02-01  CMU      24.06
+CHRIS OSKIN 31            100Free   ESPY  02-01  CMU      52.93
+CHRIS OSKIN 31            200Free   ESPY  04-01  CLAR   1:57.20
+CHRIS OSKIN 31            500Free   ESPY  04-01  CLAR   5:23.94
+CHRIS OSKIN 31            1000Free  ESPY  04-01  CLAR  11:14.28
+CHRIS OSKIN 31            1650Free  ESPY  02-01  MAIL  19:34.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL POWERS 36            50Back    ESPY  11-00  GRBG     31.47
+BILL POWERS 36            100Back   ESPY  11-00  GRBG   1:09.56
+BILL POWERS 36            200Back   ESPY  12/00  GRBG   2:33.12
+BILL POWERS 36            50Brst    ESPY  02-01  CMU      30.06
+BILL POWERS 36            100Brst   ESPY  02-01  CMU    1:05.71
+BILL POWERS 36            200Brst   ESPY  01-01  MEAD   2:29.93
+BILL POWERS 36            50Fly     ESPY  01-01  MEAD     27.12
+BILL POWERS 36            100Fly    ESPY  04-01  CLAR     59.01
+BILL POWERS 36            200Fly    ESPY  04-01  CLAR   2:10.00
+BILL POWERS 36            100IM     ESPY  01-01  LIGV   1:02.10
+BILL POWERS 36            200IM     ESPY  02-01  CMU    2:13.43
+BILL POWERS 36            400IM     ESPY  01-01  LIGV   4:54.56
+BILL POWERS 36            50Free    ESPY  12/00  GRBG     25.02
+BILL POWERS 36            100Free   ESPY  10-00  CUMB     56.41
+BILL POWERS 36            200Free   ESPY  01-01  LIGV   2:01.13
+BILL POWERS 36            500Free   ESPY  04-01  CLAR   5:17.34
+BILL POWERS 36            1000Free  ESPY  04-01  CLAR  11:02.29
+BILL POWERS 36            1650Free  ESPY  02-01  MAIL  19:04.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TOM NENNO 43              100IM     ESPY  11-00  GRBG   1:50.88
+TOM NENNO 43              25Free    ESPY  11-00  GRBG     15.94
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TIM BRESLIN 44            200Brst   ESPY  09-00  SEWY   3:03.44
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK STACHEL 40           50Back    ESPY  04-01  CLAR     33.10
+RICK STACHEL 40           25Brst    ESPY  04-01  CLAR     15.57
+RICK STACHEL 40           50Brst    ESPY  12/00  GRBG     36.96
+RICK STACHEL 40           50Fly     ESPY  09-00  SEWY     31.95
+RICK STACHEL 40           100IM     ESPY  09-00  SEWY   1:11.01
+RICK STACHEL 40           50Free    ESPY  04-01  CLAR     26.69
+RICK STACHEL 40           500Free   ESPY  04-01  CLAR   6:22.74
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BROCKENBROUGH 42     200Brst   ESPY  04-01  CLAR   2:57.10
+JOHN BROCKENBROUGH 42     100Fly    ESPY  11-00  GRBG   1:26.48
+JOHN BROCKENBROUGH 42     200Fly    ESPY  12/00  GRBG   3:06.93
+JOHN BROCKENBROUGH 42     100IM     ESPY  01-01  MEAD   1:15.09
+JOHN BROCKENBROUGH 42     200IM     ESPY  02-01  CMU    2:33.31
+JOHN BROCKENBROUGH 42     400IM     ESPY  04-01  CLAR   5:33.54
+JOHN BROCKENBROUGH 42     50Free    ESPY  02-01  CMU      26.50
+JOHN BROCKENBROUGH 42     100Free   ESPY  02-01  CMU      57.00
+JOHN BROCKENBROUGH 42     200Free   ESPY  04-01  CLAR   2:07.08
+JOHN BROCKENBROUGH 42     500Free   ESPY  02-01  CMU    5:39.18
+JOHN BROCKENBROUGH 42     1000Free  ESPY  04-01  CLAR  11:47.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CHRIS LAUGHREY 50         50Fly     ESPY  11-00  GRBG     34.56
+CHRIS LAUGHREY 50         100Fly    ESPY  11-00  GRBG   1:26.30
+CHRIS LAUGHREY 50         100IM     ESPY  11-00  GRBG   1:25.93
+CHRIS LAUGHREY 50         200Free   ESPY  11-00  GRBG   2:55.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER BROCKENBROUGH 67    50Back    ESPY  01-01  MEAD   1:08.16
+ROGER BROCKENBROUGH 67    100Brst   ESPY  02-01  CMU    1:48.28
+ROGER BROCKENBROUGH 67    50Fly     ESPY  01-01  MEAD     58.03
+ROGER BROCKENBROUGH 67    100IM     ESPY  01-01  MEAD   2:02.47
+ROGER BROCKENBROUGH 67    50Free    ESPY  04-01  CLAR     39.26
+ROGER BROCKENBROUGH 67    100Free   ESPY  04-01  CLAR   1:27.96
+ROGER BROCKENBROUGH 67    200Free   ESPY  04-01  CLAR   3:29.64
+ROGER BROCKENBROUGH 67    500Free   ESPY  04-01  CLAR   9:43.12
+ROGER BROCKENBROUGH 67    1000Free  ESPY  04-01  CLAR  20:10.51
+ROGER BROCKENBROUGH 67    1650Free  ESPY  02-01  MAIL  34:03.42

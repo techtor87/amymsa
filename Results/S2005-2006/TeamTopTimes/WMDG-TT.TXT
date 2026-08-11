@@ -1,0 +1,35 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ANNA LEPSCH 42            50Back    WMDG  10/05  GROV   1:03.78
+ANNA LEPSCH 42            25Free    WMDG  10/05  GROV     23.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LINDA BENEDICT 49         25Brst    WMDG  10/05  GROV     27.82
+LINDA BENEDICT 49         200Brst   WMDG  10/05  GROV   4:51.15
+LINDA BENEDICT 49         25Free    WMDG  10/05  GROV     21.98
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNE THOMAS 48          25Back    WILY  04/06  CLAR     29.08
+JOANNE THOMAS 48          50Back    WILY  04/06  CLAR   1:01.91
+JOANNE THOMAS 48          25Brst    WMDG  10/05  GROV     27.37
+JOANNE THOMAS 48          50Brst    SEA   11/05  GRBG     58.87
+JOANNE THOMAS 48          25Fly     WILY  04/06  CLAR     29.22
+JOANNE THOMAS 48          100IM     WILY  04/06  CLAR   2:10.96
+JOANNE THOMAS 48          25Free    WILY  04/06  CLAR     21.20
+JOANNE THOMAS 48          50Free    WILY  04/06  CLAR     50.75
+JOANNE THOMAS 48          100Free   WILY  03/06  ALDE   1:52.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DARLENE RUBLE 55          25Back    WILY  03/06  ALDE     22.87
+DARLENE RUBLE 55          50Back    WILY  02/06  SEWY     50.12
+DARLENE RUBLE 55          25Brst    WMDG  10/05  GROV     23.53
+DARLENE RUBLE 55          50Brst    SEA   11/05  GRBG     54.40
+DARLENE RUBLE 55          100Brst   WILY  04/06  CLAR   1:59.33
+DARLENE RUBLE 55          200Brst   WMDG  10/05  GROV   4:10.94
+DARLENE RUBLE 55          25Free    WILY  02/06  SEWY     17.81
+DARLENE RUBLE 55          50Free    SEA   11/05  GRBG     42.11
+DARLENE RUBLE 55          100Free   WILY  04/06  CLAR   1:37.82

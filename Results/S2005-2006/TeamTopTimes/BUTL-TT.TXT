@@ -1,0 +1,23 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 41            25Back    BUTL  04/06  CLAR     16.81
+MARK MURTHA 41            25Brst    BUTL  02/06  SEWY     18.23
+MARK MURTHA 41            100Brst   BUTL  01/06  AVY    1:27.39
+MARK MURTHA 41            200Brst   BUTL  12/05  MDVL   3:12.41
+MARK MURTHA 41            25Free    BUTL  12/05  MDVL     12.88
+MARK MURTHA 41            50Free    BUTL  04/06  CLAR     28.86
+MARK MURTHA 41            100Free   BUTL  03/06  ALDE   1:03.59
+MARK MURTHA 41            200Free   BUTL  04/06  CLAR   2:23.91
+MARK MURTHA 41            500Free   BUTL  04/06  CLAR   6:35.65
+MARK MURTHA 41            1000Free  BUTL  04/06  CLAR  13:46.72
+MARK MURTHA 41            1650Free  AVY   03/06  MAIL  24:45.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 40          100Brst   BUTL  04/06  CLAR   1:14.95
+PHIL THOMPSON 40          100IM     BUTL  04/06  CLAR   1:05.30
+PHIL THOMPSON 40          200IM     BUTL  04/06  CLAR   2:24.93
+PHIL THOMPSON 40          25Free    BUTL  12/05  MDVL     12.33
+PHIL THOMPSON 40          100Free   BUTL  01/06  GROV     56.68
+PHIL THOMPSON 40          200Free   BUTL  04/06  CLAR   2:03.67

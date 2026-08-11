@@ -1,0 +1,11 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN BODLE 29             50Back    CLFD  10/17  CLFD     33.38
+JOHN BODLE 29             25Brst    CLFD  10/17  AVY      15.83
+JOHN BODLE 29             200Brst   CLFD  10/17  AVY    2:42.56
+JOHN BODLE 29             50Fly     CLFD  10/17  CLFD     28.66
+JOHN BODLE 29             100Fly    CLFD  10/17  AVY    1:06.20
+JOHN BODLE 29             100IM     CLFD  10/17  CLFD   1:08.19
+JOHN BODLE 29             400IM     CLFD  10/17  CLFD   5:07.18
+JOHN BODLE 29             200Free   CLFD  10/17  AVY    2:07.46

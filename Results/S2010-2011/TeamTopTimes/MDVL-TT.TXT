@@ -1,0 +1,101 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVID EDDY 19             100Back   MDVL  11/10  ERIE   1:43.17
+DAVID EDDY 19             25Brst    MDVL  04/11  CLAR     23.30
+DAVID EDDY 19             25Fly     MDVL  12/10  CORA     17.15
+DAVID EDDY 19             50Fly     MDVL  11/10  ERIE     39.91
+DAVID EDDY 19             100IM     MDVL  01/11  GCY    1:35.25
+DAVID EDDY 19             200IM     MDVL  04/11  CLAR   3:34.28
+DAVID EDDY 19             25Free    MDVL  11/10  ERIE     14.49
+DAVID EDDY 19             50Free    MDVL  04/11  CLAR     32.18
+DAVID EDDY 19             100Free   MDVL  04/11  CLAR   1:13.29
+DAVID EDDY 19             200Free   MDVL  11/10  ERIE   2:58.21
+DAVID EDDY 19             500Free   MDVL  12/10  CORA   8:27.24
+DAVID EDDY 19             25MFly    MDVL  10/10  WARN     18.32 SCM
+DAVID EDDY 19             50MFree   MDVL  10/10  WARN     36.11 SCM
+DAVID EDDY 19             100MFree  MDVL  10/10  WARN   1:22.83 SCM
+DAVID EDDY 19             500MFree  MDVL  10/10  WARN   9:08.87 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+CAMERON EDDY 20           25Back    MDVL  04/11  CLAR     14.69
+CAMERON EDDY 20           25Brst    MDVL  01/11  AVY      15.40
+CAMERON EDDY 20           50Brst    MDVL  02/11  CRAN     34.17
+CAMERON EDDY 20           25Fly     MDVL  02/11  FRKN     12.65
+CAMERON EDDY 20           50Fly     MDVL  01/11  AVY      29.44
+CAMERON EDDY 20           200Fly    MDVL  02/11  CRAN   3:00.62
+CAMERON EDDY 20           100IM     MDVL  01/11  AVY    1:08.46
+CAMERON EDDY 20           200IM     MDVL  02/11  CRAN   2:31.71
+CAMERON EDDY 20           25Free    MDVL  01/11  AVY      11.87
+CAMERON EDDY 20           50Free    MDVL  02/11  CRAN     26.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RYAN LAWRENCE 24          100Back   MDVL  01/11  GCY    1:01.61
+RYAN LAWRENCE 24          200Brst   MDVL  01/11  GCY    2:39.50
+RYAN LAWRENCE 24          50Fly     MDVL  11/10  ERIE     25.39
+RYAN LAWRENCE 24          100Fly    MDVL  01/11  GCY      58.07
+RYAN LAWRENCE 24          100IM     MDVL  04/11  CLAR   1:02.68
+RYAN LAWRENCE 24          25Free    MDVL  11/10  ERIE     10.59
+RYAN LAWRENCE 24          200Free   MDVL  11/10  ERIE   1:55.55
+RYAN LAWRENCE 24          200MBack  MDVL  10/10  WARN   2:35.18 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROGER FERRY 43            25Back    MDVL  02/11  FRKN     24.36
+ROGER FERRY 43            50Back    MDVL  01/11  AVY      52.57
+ROGER FERRY 43            100Back   MDVL  03/11  SEWY   1:47.89
+ROGER FERRY 43            200Back   MDVL  12/10  CORA   3:49.71
+ROGER FERRY 43            25Brst    MDVL  11/10  ERIE     19.54
+ROGER FERRY 43            50Brst    MDVL  02/11  CRAN     42.18
+ROGER FERRY 43            100Brst   MDVL  04/11  CLAR   1:36.82
+ROGER FERRY 43            200Brst   MDVL  01/11  GCY    3:31.98
+ROGER FERRY 43            50Fly     MDVL  01/11  AVY      53.67
+ROGER FERRY 43            100Fly    MDVL  01/11  GCY    2:06.28
+ROGER FERRY 43            200Fly    MDVL  02/11  CRAN   4:51.97
+ROGER FERRY 43            100IM     MDVL  01/11  AVY    1:35.81
+ROGER FERRY 43            200IM     MDVL  02/11  CRAN   3:23.75
+ROGER FERRY 43            400IM     MDVL  01/11  GCY    7:54.26
+ROGER FERRY 43            25Free    MDVL  11/10  ERIE     16.09
+ROGER FERRY 43            50Free    MDVL  02/11  CRAN     36.29
+ROGER FERRY 43            100Free   MDVL  02/11  FRKN   1:19.63
+ROGER FERRY 43            200Free   MDVL  11/10  ERIE   2:51.46
+ROGER FERRY 43            500Free   MDVL  12/10  CORA   7:57.76
+ROGER FERRY 43            1000Free  MDVL  04/11  CLAR  16:53.83
+ROGER FERRY 43            1650Free  MDVL  03/11  MAIL  28:09.63
+ROGER FERRY 43            100MBrst  MDVL  10/10  WARN   1:51.21 SCM
+ROGER FERRY 43            25MFly    MDVL  10/10  WARN     23.44 SCM
+ROGER FERRY 43            100MFree  MDVL  10/10  WARN   1:26.86 SCM
+ROGER FERRY 43            500MFree  MDVL  10/10  WARN   8:45.32 SCM
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PAUL OYLER 45             25Back    MDVL  12/10  CORA     18.62
+PAUL OYLER 45             50Back    MDVL  01/11  GCY      35.08
+PAUL OYLER 45             100Back   MDVL  03/11  SEWY   1:07.24
+PAUL OYLER 45             200Back   MDVL  12/10  CORA   2:51.30
+PAUL OYLER 45             50Brst    MDVL  02/11  CRAN     35.50
+PAUL OYLER 45             100Brst   MDVL  02/11  CRAN   1:16.33
+PAUL OYLER 45             200Brst   MDVL  04/11  CLAR   2:57.37
+PAUL OYLER 45             50Fly     MDVL  03/11  SEWY     28.99
+PAUL OYLER 45             100Fly    MDVL  04/11  CLAR   1:00.40
+PAUL OYLER 45             200Fly    MDVL  02/11  CRAN   2:18.41
+PAUL OYLER 45             100IM     MDVL  11/10  ERIE   1:09.47
+PAUL OYLER 45             200IM     MDVL  04/11  CLAR   2:18.88
+PAUL OYLER 45             400IM     MDVL  04/11  CLAR   5:02.16
+PAUL OYLER 45             50Free    MDVL  04/11  CLAR     26.02
+PAUL OYLER 45             100Free   MDVL  02/11  FRKN   1:05.39
+PAUL OYLER 45             200Free   MDVL  11/10  ERIE   2:30.02
+PAUL OYLER 45             500Free   MDVL  02/11  CRAN   5:59.66
+PAUL OYLER 45             1650Free  MDVL  03/11  MAIL  23:33.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL LAWRENCE 58          50Back    MDVL  01/11  GCY      40.87
+BILL LAWRENCE 58          25Brst    MDVL  01/11  GCY      17.28
+BILL LAWRENCE 58          50Brst    MDVL  02/11  FRKN     37.84
+BILL LAWRENCE 58          100Brst   MDVL  02/11  FRKN   1:25.47
+BILL LAWRENCE 58          25Free    MDVL  01/11  GCY      13.98
+BILL LAWRENCE 58          50Free    MDVL  02/11  FRKN     31.04
+BILL LAWRENCE 58          100Free   MDVL  02/11  FRKN   1:12.18

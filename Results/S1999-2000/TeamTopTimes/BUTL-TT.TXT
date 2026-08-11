@@ -1,0 +1,47 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ELIZABETH CHAMBERLAIN 39  25Free    BUTL  02-00  PITT     14.16
+ELIZABETH CHAMBERLAIN 39  200Free   BUTL  02-00  PITT   2:21.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+FRANK CICCO 39            100Brst   BUTL  01-00  MDVL   1:16.50
+FRANK CICCO 39            50Fly     BUTL  04-00  CLAR     27.92
+FRANK CICCO 39            100IM     BUTL  04-00  CLAR   1:05.89
+FRANK CICCO 39            200IM     BUTL  01-00  MDVL   2:29.95
+FRANK CICCO 39            400IM     BUTL  04-00  CLAR   5:32.24
+FRANK CICCO 39            25Free    BUTL  04-00  CLAR     11.35
+FRANK CICCO 39            50Free    BUTL  04-00  CLAR     25.22
+FRANK CICCO 39            100Free   BUTL  04-00  CLAR     55.77
+FRANK CICCO 39            200Free   BUTL  02-00  PITT   2:10.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRUCE ZIEGLER 41          25Brst    BUTL  04-00  CLAR     12.59
+BRUCE ZIEGLER 41          50Brst    BUTL  01-00  MDVL     29.18
+BRUCE ZIEGLER 41          100Brst   BUTL  04-00  CLAR   1:05.01
+BRUCE ZIEGLER 41          50Fly     BUTL  02-00  PITT     27.58
+BRUCE ZIEGLER 41          100Fly    BUTL  04-00  CLAR   1:02.44
+BRUCE ZIEGLER 41          100IM     BUTL  04-00  CLAR   1:01.02
+BRUCE ZIEGLER 41          25Free    BUTL  12-99  SRU      11.17
+BRUCE ZIEGLER 41          50Free    BUTL  01-00  MDVL     24.25
+BRUCE ZIEGLER 41          100Free   BUTL  01-00  MDVL     54.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DENNIS JACK 40            25Back    BUTL  01-00  MDVL     15.83
+DENNIS JACK 40            50Back    BUTL  02-00  PITT     35.41
+DENNIS JACK 40            50Fly     BUTL  04-00  CLAR     28.18
+DENNIS JACK 40            100Fly    BUTL  04-00  CLAR   1:03.97
+DENNIS JACK 40            200Fly    BUTL  04-00  CLAR   2:54.38
+DENNIS JACK 40            100IM     BUTL  04-00  CLAR   1:08.44
+DENNIS JACK 40            25Free    BUTL  04-00  CLAR     12.24
+DENNIS JACK 40            50Free    BUTL  04-00  CLAR     26.34
+DENNIS JACK 40            100Free   BUTL  04-00  CLAR     57.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY WYMER 43            50Fly     BUTL  12-99  SRU      32.42
+RANDY WYMER 43            100IM     BUTL  12-99  SRU    1:12.53
+RANDY WYMER 43            100Free   BUTL  09-99  SEWY     58.47

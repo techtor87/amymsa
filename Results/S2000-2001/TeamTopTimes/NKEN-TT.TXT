@@ -1,0 +1,59 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUE JEFFRIES 40           25Back    NKEN  12/00  GRBG     17.65
+SUE JEFFRIES 40           50Back    NKEN  11-00  GRBG     40.66
+SUE JEFFRIES 40           25Brst    NKEN  04-01  CLAR     18.43
+SUE JEFFRIES 40           50Brst    NKEN  12/00  GRBG     42.85
+SUE JEFFRIES 40           25Fly     NKEN  12/00  GRBG     16.86
+SUE JEFFRIES 40           50Fly     NKEN  11-00  GRBG     41.62
+SUE JEFFRIES 40           100IM     NKEN  04-01  CLAR   1:26.75
+SUE JEFFRIES 40           25Free    NKEN  03-01  HLBG     13.86
+SUE JEFFRIES 40           50Free    NKEN  12/00  GRBG     32.57
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 50         50Back    NKEN  01-01  LIGV     41.09
+KATHLEEN ALTER 50         100Back   NKEN  01-01  LIGV   1:35.19
+KATHLEEN ALTER 50         200Back   NKEN  02-01  BRAD   3:40.04
+KATHLEEN ALTER 50         25Brst    NKEN  09-00  SEWY     20.38
+KATHLEEN ALTER 50         50Brst    NKEN  12/00  GRBG     46.48
+KATHLEEN ALTER 50         100Brst   NKEN  12/00  GRBG   1:45.00
+KATHLEEN ALTER 50         200Brst   NKEN  01-01  MEAD   3:47.22
+KATHLEEN ALTER 50         50Fly     NKEN  11-00  GRBG     38.55
+KATHLEEN ALTER 50         100Fly    NKEN  01-01  MEAD   1:41.75
+KATHLEEN ALTER 50         200Fly    NKEN  02-01  BRAD   4:02.80
+KATHLEEN ALTER 50         100IM     NKEN  01-01  LIGV   1:31.78
+KATHLEEN ALTER 50         200IM     NKEN  02-01  BRAD   3:27.80
+KATHLEEN ALTER 50         400IM     NKEN  09-00  SEWY   7:58.03
+KATHLEEN ALTER 50         25Free    NKEN  11-00  GRBG     16.36
+KATHLEEN ALTER 50         50Free    NKEN  02-01  BRAD     34.52
+KATHLEEN ALTER 50         100Free   NKEN  12/00  GRBG   1:27.30
+KATHLEEN ALTER 50         200Free   NKEN  01-01  MEAD   3:15.32
+KATHLEEN ALTER 50         500Free   NKEN  12/00  GRBG   9:21.59
+KATHLEEN ALTER 50         1650Free  NKEN  02-01  MAIL  31:20.48
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RANDY CAMPANA 41          25Back    NKEN  04-01  CLAR     16.55
+RANDY CAMPANA 41          50Back    NKEN  01-01  MEAD     36.04
+RANDY CAMPANA 41          100Back   NKEN  03-01  HLBG   1:21.94
+RANDY CAMPANA 41          25Brst    NKEN  03-01  HLBG     18.73
+RANDY CAMPANA 41          50Brst    NKEN  04-01  CLAR     42.40
+RANDY CAMPANA 41          25Free    NKEN  09-00  SEWY     12.98
+RANDY CAMPANA 41          50Free    NKEN  12/00  GRBG     28.81
+RANDY CAMPANA 41          100Free   NKEN  02-01  CMU    1:05.21
+RANDY CAMPANA 41          200Free   NKEN  01-01  MEAD   2:36.64
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK CONRY 74             25Back    NKEN  12/00  GRBG     27.30
+JACK CONRY 74             50Back    NKEN  09-00  SEWY     59.82
+JACK CONRY 74             25Brst    NKEN  09-00  SEWY     23.77
+JACK CONRY 74             50Brst    NKEN  12/00  GRBG     55.41
+JACK CONRY 74             100Brst   NKEN  04-01  CLAR   2:28.74
+JACK CONRY 74             25Fly     NKEN  12/00  GRBG     38.14
+JACK CONRY 74             25Free    NKEN  11-00  GRBG     19.94
+JACK CONRY 74             50Free    NKEN  02-01  CMU      45.84
+JACK CONRY 74             100Free   NKEN  02-01  CMU    1:50.53
+JACK CONRY 74             200Free   NKEN  04-01  CLAR   4:16.18

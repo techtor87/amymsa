@@ -1,0 +1,170 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEATHER FISHER 38         50Back    BFY   11/12  GRBG     36.04
+HEATHER FISHER 38         100Back   BFY   11/12  CLFD   1:16.17
+HEATHER FISHER 38         200Back   BFY   02/13  CRAN   2:39.83
+HEATHER FISHER 38         25Brst    BFY   09/12  BFY      15.87
+HEATHER FISHER 38         50Brst    BFY   04/13  INDY     35.43
+HEATHER FISHER 38         100Brst   BFY   04/13  INDY   1:18.93
+HEATHER FISHER 38         200Brst   BFY   11/12  GRBG   2:51.73
+HEATHER FISHER 38         25Fly     BFY   10/12  EDIN     13.52
+HEATHER FISHER 38         50Fly     BFY   04/13  INDY     29.20
+HEATHER FISHER 38         100Fly    BFY   04/13  INDY   1:07.63
+HEATHER FISHER 38         200Fly    BFY   10/12  EDIN   2:38.90
+HEATHER FISHER 38         100IM     BFY   04/13  INDY   1:09.23
+HEATHER FISHER 38         200IM     BFY   10/12  HLBG   2:38.27
+HEATHER FISHER 38         400IM     BFY   09/12  BFY    5:31.03
+HEATHER FISHER 38         25Free    BFY   01/13  GROV     13.53
+HEATHER FISHER 38         50Free    BFY   02/13  CRAN     28.67
+HEATHER FISHER 38         100Free   BFY   04/13  INDY   1:01.33
+HEATHER FISHER 38         200Free   BFY   11/12  CLFD   2:20.13
+HEATHER FISHER 38         500Free   BFY   10/12  EDIN   6:10.34
+HEATHER FISHER 38         1650Free  BFY   03/13  MAIL  22:27.11
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+REBECCA BERTY 38          50Fly     BFY   09/12  BFY      30.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LISA MORELL 44            500Free   BFY   12/12  SEWY   7:20.38
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JANINE SCHULIGER 51       200Brst   BFY   09/12  BFY    3:07.16
+JANINE SCHULIGER 51       100IM     BFY   09/12  BFY    1:18.63
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOANNIE BAXTER 52         25Fly     BFY   12/12  SEWY     13.78
+JOANNIE BAXTER 52         50Fly     BFY   09/12  BFY      36.10
+JOANNIE BAXTER 52         25Free    BFY   09/12  BFY      15.22
+JOANNIE BAXTER 52         200Free   BFY   09/12  BFY    2:40.00
+JOANNIE BAXTER 52         500Free   BFY   12/12  SEWY   7:04.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JEAN ROWAN 56             25Back    BFY   02/13  CRAN     19.20
+JEAN ROWAN 56             50Back    BFY   03/13  IUP      40.91
+JEAN ROWAN 56             100Back   BFY   09/12  BFY    1:28.84
+JEAN ROWAN 56             25Brst    BFY   03/13  IUP      19.08
+JEAN ROWAN 56             50Brst    BFY   02/13  CRAN     41.96
+JEAN ROWAN 56             100Brst   BFY   02/13  CRAN   1:31.66
+JEAN ROWAN 56             200Brst   BFY   09/12  BFY    3:12.97
+JEAN ROWAN 56             50Fly     BFY   03/13  IUP      39.49
+JEAN ROWAN 56             100IM     BFY   09/12  BFY    1:23.00
+JEAN ROWAN 56             100Free   BFY   02/13  CRAN   1:14.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SUE MITTERMEIER 55        25Free    BFY   09/12  BFY      13.66
+SUE MITTERMEIER 55        50Free    BFY   02/13  CRAN     31.05
+SUE MITTERMEIER 55        100Free   BFY   02/13  CRAN   1:07.22
+SUE MITTERMEIER 55        200Free   BFY   09/12  BFY    2:23.66
+SUE MITTERMEIER 55        500Free   BFY   12/12  SEWY   6:28.83
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOSH STACHEL 27           50Back    BFY   11/12  GRBG     30.55
+JOSH STACHEL 27           100Back   BFY   01/13  GROV   1:09.63
+JOSH STACHEL 27           100IM     BFY   01/13  GROV   1:10.33
+JOSH STACHEL 27           25Free    BFY   11/12  GRBG     12.80
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN GLOUDEMANS 30         25Brst    BFY   09/12  BFY      13.99
+DAN GLOUDEMANS 30         50Fly     BFY   09/12  BFY      27.22
+DAN GLOUDEMANS 30         100IM     BFY   09/12  BFY    1:03.28
+DAN GLOUDEMANS 30         25Free    BFY   09/12  BFY      11.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL BERTY 39          100IM     BFY   09/12  BFY    1:03.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROB FISHMAN 37            25Fly     BFY   12/12  SEWY     15.98
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JOHN FISHER 38            25Back    BFY   10/12  EDIN     12.26
+JOHN FISHER 38            50Back    BFY   09/12  BFY      33.00
+JOHN FISHER 38            100Back   BFY   01/13  GROV   1:14.69
+JOHN FISHER 38            25Fly     BFY   12/12  SEWY     12.55
+JOHN FISHER 38            50Fly     BFY   01/13  AVY      28.50
+JOHN FISHER 38            100IM     BFY   04/13  INDY   1:07.07
+JOHN FISHER 38            200IM     BFY   02/13  CRAN   2:30.63
+JOHN FISHER 38            25Free    BFY   01/13  AVY      11.07
+JOHN FISHER 38            50Free    BFY   10/12  HLBG     25.13
+JOHN FISHER 38            100Free   BFY   04/13  INDY     55.67
+JOHN FISHER 38            200Free   BFY   01/13  AVY    2:05.85
+JOHN FISHER 38            500Free   BFY   12/12  SEWY   5:52.50
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JESSE MCCUNE 38           50Back    BFY   09/12  BFY      33.53
+JESSE MCCUNE 38           25Brst    BFY   09/12  BFY      17.40
+JESSE MCCUNE 38           50Fly     BFY   09/12  BFY      32.60
+JESSE MCCUNE 38           25Free    BFY   09/12  BFY      12.47
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAN TOBIN 47              50Back    BFY   11/12  GRBG     35.30
+DAN TOBIN 47              100Back   BFY   01/13  GROV   1:15.06
+DAN TOBIN 47              200Back   BFY   02/13  CRAN   2:39.81
+DAN TOBIN 47              25Brst    BFY   04/13  INDY     15.78
+DAN TOBIN 47              50Brst    BFY   02/13  CRAN     36.07
+DAN TOBIN 47              100Brst   BFY   12/12  SEWY   1:25.71
+DAN TOBIN 47              200Brst   BFY   01/13  GROV   2:54.80
+DAN TOBIN 47              50Fly     BFY   04/13  INDY     29.75
+DAN TOBIN 47              100Fly    BFY   04/13  INDY   1:11.80
+DAN TOBIN 47              200Fly    BFY   12/12  SEWY   2:46.98
+DAN TOBIN 47              100IM     BFY   11/12  GRBG   1:09.01
+DAN TOBIN 47              200IM     BFY   12/12  SEWY   2:41.19
+DAN TOBIN 47              400IM     BFY   04/13  INDY   5:26.14
+DAN TOBIN 47              25Free    BFY   04/13  INDY     12.44
+DAN TOBIN 47              50Free    BFY   02/13  CRAN     26.83
+DAN TOBIN 47              100Free   BFY   02/13  CRAN     59.82
+DAN TOBIN 47              200Free   BFY   01/13  GROV   2:16.13
+DAN TOBIN 47              500Free   BFY   12/12  SEWY   6:14.07
+DAN TOBIN 47              1650Free  BFY   03/13  MAIL  22:02.12
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JIM JENSEN 51             50Back    BFY   03/13  IUP      30.90
+JIM JENSEN 51             25Brst    BFY   03/13  IUP      16.24
+JIM JENSEN 51             50Fly     BFY   03/13  IUP      29.20
+JIM JENSEN 51             100IM     BFY   03/13  IUP    1:09.37
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICK STACHEL 52           50Back    BFY   01/13  GROV     33.53
+RICK STACHEL 52           100Back   BFY   01/13  GROV   1:15.02
+RICK STACHEL 52           25Free    BFY   11/12  GRBG     12.74
+RICK STACHEL 52           200Free   BFY   11/12  GRBG   2:21.23
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVEN WILDE 54           25Back    BFY   12/12  SEWY     16.00
+STEVEN WILDE 54           25Brst    BFY   04/13  INDY     17.13
+STEVEN WILDE 54           25Fly     BFY   02/13  FRNK     13.86
+STEVEN WILDE 54           100Fly    BFY   04/13  INDY   1:15.98
+STEVEN WILDE 54           100IM     BFY   04/13  INDY   1:10.63
+STEVEN WILDE 54           200IM     BFY   12/12  SEWY   2:41.54
+STEVEN WILDE 54           50Free    BFY   02/13  FRNK     27.50
+STEVEN WILDE 54           100Free   BFY   04/13  INDY   1:01.59
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BARRY MITTERMEIER 56      25Free    BFY   09/12  BFY      14.29
+BARRY MITTERMEIER 56      50Free    BFY   02/13  CRAN     31.30
+BARRY MITTERMEIER 56      100Free   BFY   02/13  CRAN   1:12.78
+BARRY MITTERMEIER 56      200Free   BFY   09/12  BFY    2:49.34
+BARRY MITTERMEIER 56      500Free   BFY   12/12  SEWY   7:55.81
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ROB VOLKMAN 59            25Free    BFY   09/12  BFY      16.69
+ROB VOLKMAN 59            200Free   BFY   09/12  BFY    2:57.35
+ROB VOLKMAN 59            500Free   BFY   12/12  SEWY   8:02.04

@@ -1,0 +1,163 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NORRI MCCANDLESS 26       25Back    GROV  11/19  GRBG     20.49
+NORRI MCCANDLESS 26       25Fly     GROV  11/19  EDIN     16.72
+NORRI MCCANDLESS 26       50Fly     GROV  10/19  CRAN     41.06
+NORRI MCCANDLESS 26       25Free    GROV  10/19  CRAN     14.86
+NORRI MCCANDLESS 26       50Free    GROV  11/19  GRBG     32.01
+NORRI MCCANDLESS 26       100Free   GROV  11/19  GRBG   1:14.09
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERA DONNELLY 40          25Back    GROV  01/20  DUQU     17.65
+TERA DONNELLY 40          50Back    GROV  02/20  AVY      36.84
+TERA DONNELLY 40          100Back   GROV  12/19  SEWY   1:18.83
+TERA DONNELLY 40          200Back   GROV  01/20  DUQU   2:47.13
+TERA DONNELLY 40          50Brst    GROV  01/20  GROV     47.33
+TERA DONNELLY 40          100Brst   GROV  01/20  GROV   1:43.65
+TERA DONNELLY 40          200Brst   GROV  02/20  FRNK   3:39.29
+TERA DONNELLY 40          25Fly     GROV  01/20  DUQU     15.87
+TERA DONNELLY 40          50Fly     GROV  02/20  FRNK     35.98
+TERA DONNELLY 40          100Fly    GROV  02/20  FRNK   1:23.05
+TERA DONNELLY 40          200Fly    GROV  01/20  GROV   3:02.33
+TERA DONNELLY 40          100IM     GROV  02/20  AVY    1:20.89
+TERA DONNELLY 40          200IM     GROV  01/20  DUQU   2:56.25
+TERA DONNELLY 40          400IM     GROV  02/20  AVY    6:13.43
+TERA DONNELLY 40          25Free    GROV  02/20  AVY      14.80
+TERA DONNELLY 40          50Free    GROV  11/19  EDIN     32.09
+TERA DONNELLY 40          100Free   GROV  11/19  GRBG   1:11.04
+TERA DONNELLY 40          200Free   GROV  02/20  FRNK   2:35.04
+TERA DONNELLY 40          500Free   GROV  11/19  EDIN   6:48.98
+TERA DONNELLY 40          1650Free  GROV  03/20  MAIL  23:25.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ERICA GIRT 41             25Back    GROV  09/19  EDIN     22.10
+ERICA GIRT 41             50Back    GROV  02/20  FRNK     50.53
+ERICA GIRT 41             100Back   GROV  10/19  CRAN   1:51.13
+ERICA GIRT 41             25Free    GROV  02/20  FRNK     17.46
+ERICA GIRT 41             50Free    GROV  09/19  EDIN     41.26
+ERICA GIRT 41             100Free   GROV  09/19  EDIN   1:35.14
+ERICA GIRT 41             200Free   GROV  10/19  CRAN   3:46.02
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HOLLY SCHUBERT 45         50Back    GROV  12/19  SEWY     43.14
+HOLLY SCHUBERT 45         100Back   GROV  02/20  FRNK   1:30.07
+HOLLY SCHUBERT 45         200Back   GROV  01/20  GROV   3:10.61
+HOLLY SCHUBERT 45         100Brst   GROV  01/20  DUQU   1:29.79
+HOLLY SCHUBERT 45         200Brst   GROV  02/20  FRNK   3:13.06
+HOLLY SCHUBERT 45         25Fly     GROV  01/20  GROV     16.91
+HOLLY SCHUBERT 45         100IM     GROV  02/20  FRNK   1:23.45
+HOLLY SCHUBERT 45         200IM     GROV  01/20  DUQU   3:04.94
+HOLLY SCHUBERT 45         400IM     GROV  02/20  AVY    6:30.60
+HOLLY SCHUBERT 45         200Free   GROV  02/20  FRNK   2:42.61
+HOLLY SCHUBERT 45         500Free   GROV  01/20  GROV   7:23.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KRISTA MENDOZA 47         25Back    GROV  03/20  THEL     19.16
+KRISTA MENDOZA 47         25Brst    GROV  10/19  CRAN     20.13
+KRISTA MENDOZA 47         25Fly     GROV  01/20  GROV     15.15
+KRISTA MENDOZA 47         50Fly     GROV  10/19  CRAN     34.24
+KRISTA MENDOZA 47         100IM     GROV  02/20  FRNK   1:27.36
+KRISTA MENDOZA 47         25Free    GROV  10/19  CRAN     14.48
+KRISTA MENDOZA 47         50Free    GROV  03/20  THEL     31.37
+KRISTA MENDOZA 47         100Free   GROV  03/20  THEL   1:11.08
+KRISTA MENDOZA 47         200Free   GROV  10/19  CRAN   2:44.02
+KRISTA MENDOZA 47         500Free   GROV  09/19  EDIN   7:33.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+HEATHER HERTEL 46         25Back    GROV  01/20  DUQU     22.78
+HEATHER HERTEL 46         25Brst    GROV  02/20  AVY      24.64
+HEATHER HERTEL 46         50Brst    GROV  01/20  DUQU     56.49
+HEATHER HERTEL 46         100Brst   GROV  03/20  THEL   1:58.73
+HEATHER HERTEL 46         25Free    GROV  02/20  AVY      17.90
+HEATHER HERTEL 46         50Free    GROV  01/20  GROV     39.00
+HEATHER HERTEL 46         100Free   GROV  03/20  THEL   1:27.39
+HEATHER HERTEL 46         200Free   GROV  02/20  AVY    3:27.89
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NATASHA AQUE 57           50Back    GROV  10/19  CRAN     53.09
+NATASHA AQUE 57           100Back   GROV  10/19  OILC   1:54.56
+NATASHA AQUE 57           200Back   GROV  09/19  EDIN   4:03.97
+NATASHA AQUE 57           50Brst    GROV  11/19  EDIN     51.69
+NATASHA AQUE 57           100Brst   GROV  01/20  GROV   1:47.50
+NATASHA AQUE 57           200Brst   GROV  10/19  CRAN   3:58.83
+NATASHA AQUE 57           50Fly     GROV  10/19  CRAN     56.22
+NATASHA AQUE 57           100Fly    GROV  10/19  OILC   2:16.49
+NATASHA AQUE 57           200Fly    GROV  11/19  EDIN   5:11.67
+NATASHA AQUE 57           100IM     GROV  02/20  AVY    1:52.79
+NATASHA AQUE 57           200IM     GROV  09/19  EDIN   4:06.84
+NATASHA AQUE 57           400IM     GROV  10/19  CRAN   8:45.06
+NATASHA AQUE 57           50Free    GROV  11/19  EDIN     44.27
+NATASHA AQUE 57           100Free   GROV  09/19  EDIN   1:37.43
+NATASHA AQUE 57           200Free   GROV  10/19  OILC   3:41.33
+NATASHA AQUE 57           500Free   GROV  11/19  EDIN  10:09.58
+NATASHA AQUE 57           1650Free  GROV  03/20  MAIL  38:44.00
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GAIL STECK 62             50Back    GROV  02/20  FRNK   1:05.09
+GAIL STECK 62             100Back   GROV  02/20  AVY    2:15.89
+GAIL STECK 62             200Back   GROV  11/19  GRBG   5:01.09
+GAIL STECK 62             25Free    GROV  02/20  FRNK     21.04
+GAIL STECK 62             50Free    GROV  03/20  THEL     41.50
+GAIL STECK 62             100Free   GROV  03/20  THEL   1:41.48
+GAIL STECK 62             200Free   GROV  02/20  AVY    3:53.30
+GAIL STECK 62             500Free   GROV  03/20  THEL  10:33.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TERRIL MCBRIDE 69         25Back    GROV  09/19  EDIN     21.69
+TERRIL MCBRIDE 69         50Back    GROV  10/19  OILC     51.74
+TERRIL MCBRIDE 69         25Brst    GROV  10/19  OILC     25.94
+TERRIL MCBRIDE 69         50Brst    GROV  09/19  EDIN   1:00.13
+TERRIL MCBRIDE 69         25Fly     GROV  09/19  EDIN     18.91
+TERRIL MCBRIDE 69         50Fly     GROV  10/19  CRAN     45.19
+TERRIL MCBRIDE 69         25Free    GROV  10/19  CRAN     16.29
+TERRIL MCBRIDE 69         50Free    GROV  09/19  EDIN     39.65
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT DONNELLY 40          25Free    GROV  02/20  FRNK     15.58
+MATT DONNELLY 40          50Free    GROV  01/20  GROV     37.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY KRENZER 44           50Brst    GROV  01/20  GROV     39.79
+GARY KRENZER 44           100Brst   GROV  09/19  EDIN   1:27.60
+GARY KRENZER 44           50Fly     GROV  02/20  FRNK     29.62
+GARY KRENZER 44           100Fly    GROV  02/20  FRNK   1:09.80
+GARY KRENZER 44           50Free    GROV  09/19  EDIN     27.07
+GARY KRENZER 44           100Free   GROV  01/20  GROV     59.78
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SETH JENNY 40             25Back    GROV  01/20  GROV     20.39
+SETH JENNY 40             50Free    GROV  01/20  GROV     34.50
+SETH JENNY 40             100Free   GROV  01/20  GROV   1:29.10
+SETH JENNY 40             500Free   GROV  01/20  GROV   9:17.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRUCE WESTON 66           50Back    GROV  02/20  FRNK     40.44
+BRUCE WESTON 66           100Back   GROV  02/20  FRNK   1:29.90
+BRUCE WESTON 66           200Back   GROV  11/19  EDIN   3:07.75
+BRUCE WESTON 66           50Brst    GROV  01/20  DUQU     41.59
+BRUCE WESTON 66           100Brst   GROV  11/19  EDIN   1:31.96
+BRUCE WESTON 66           200Brst   GROV  02/20  FRNK   3:30.43
+BRUCE WESTON 66           50Fly     GROV  12/19  SEWY     35.30
+BRUCE WESTON 66           100Fly    GROV  12/19  SEWY   1:40.92
+BRUCE WESTON 66           200Fly    GROV  01/20  DUQU   3:39.57
+BRUCE WESTON 66           100IM     GROV  12/19  SEWY   1:20.10
+BRUCE WESTON 66           200IM     GROV  01/20  DUQU   3:11.59
+BRUCE WESTON 66           400IM     GROV  02/20  FRNK   7:12.20
+BRUCE WESTON 66           50Free    GROV  01/20  DUQU     31.60
+BRUCE WESTON 66           100Free   GROV  11/19  EDIN   1:10.85
+BRUCE WESTON 66           200Free   GROV  12/19  SEWY   2:46.29
+BRUCE WESTON 66           500Free   GROV  11/19  EDIN   7:31.43
+BRUCE WESTON 66           1650Free  GROV  03/20  MAIL  26:41.19

@@ -1,0 +1,35 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JESSICA PLATZ 26          25Fly     ECYM  04/03  CLAR     13.70
+JESSICA PLATZ 26          50Fly     ECYM  04/03  CLAR     30.31
+JESSICA PLATZ 26          100IM     ECYM  04/03  CLAR   1:13.51
+JESSICA PLATZ 26          200IM     ECYM  02/03  JMST   2:43.67
+JESSICA PLATZ 26          25Free    ECYM  04/03  CLAR     12.66
+JESSICA PLATZ 26          50Free    ECYM  04/03  CLAR     27.55
+JESSICA PLATZ 26          100Free   ECYM  04/03  CLAR   1:00.44
+JESSICA PLATZ 26          200Free   ECYM  11/02  ERIE   2:16.92
+JESSICA PLATZ 26          1650Free  ECYM  03/03  MAIL  25:10.32
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUDY BAKER 42             25Back    ECYM  02/03  JMST     20.26
+JUDY BAKER 42             50Back    ECYM  04/03  CLAR     45.41
+JUDY BAKER 42             25Brst    ECYM  04/03  CLAR     21.04
+JUDY BAKER 42             50Brst    ECYM  04/03  CLAR     47.19
+JUDY BAKER 42             25Fly     ECYM  02/03  JMST     20.53
+JUDY BAKER 42             50Fly     ECYM  04/03  CLAR     48.45
+JUDY BAKER 42             100IM     ECYM  04/03  CLAR   1:34.72
+JUDY BAKER 42             25Free    ECYM  01/03  MEAD     17.53
+JUDY BAKER 42             50Free    ECYM  02/03  JMST     38.95
+JUDY BAKER 42             100Free   ECYM  02/03  JMST   1:30.19
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LINDA BAKER 45            25Brst    ECYM  11/02  ERIE     17.90
+LINDA BAKER 45            50Brst    ECYM  04/03  CLAR     39.55
+LINDA BAKER 45            25Fly     ECYM  04/03  CLAR     15.71
+LINDA BAKER 45            50Fly     ECYM  04/03  CLAR     38.04
+LINDA BAKER 45            100IM     ECYM  04/03  CLAR   1:18.77
+LINDA BAKER 45            25Free    ECYM  11/02  ERIE     13.98
+LINDA BAKER 45            50Free    ECYM  04/03  CLAR     31.11

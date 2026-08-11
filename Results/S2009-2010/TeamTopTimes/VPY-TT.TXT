@@ -1,0 +1,18 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+KATHLEEN ALTER 59         25Back    VPY   03/10  CORN     19.23
+KATHLEEN ALTER 59         50Brst    VPY   03/10  CORN     50.00
+KATHLEEN ALTER 59         100Brst   VPY   04/10  CLAR   1:58.62
+KATHLEEN ALTER 59         25Fly     VPY   04/10  CLAR     16.40
+KATHLEEN ALTER 59         50Free    VPY   03/10  CORN     36.62
+KATHLEEN ALTER 59         100Free   VPY   04/10  CLAR   1:31.66
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+REBECCA STEVENSON 55      25Back    VPY   10/10  AVY      25.65
+REBECCA STEVENSON 55      200Back   VPY   03/10  CORN   4:31.65
+REBECCA STEVENSON 55      50Brst    VPY   10/10  AVY      58.07
+REBECCA STEVENSON 55      200Fly    VPY   03/10  CORN   6:26.62
+REBECCA STEVENSON 55      200IM     VPY   03/10  CORN   4:38.50
+REBECCA STEVENSON 55      50Free    VPY   10/10  AVY      52.75

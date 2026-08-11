@@ -1,0 +1,93 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MACKENZIE WARGO 22        50Back    INDY  12/15  SEWY     36.62
+MACKENZIE WARGO 22        50Fly     INDY  12/15  SEWY     31.55
+MACKENZIE WARGO 22        100IM     INDY  12/15  SEWY   1:12.55
+MACKENZIE WARGO 22        25Free    INDY  12/15  SEWY     13.51
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TAMMY DZIAGWA 34          25Back    INDY  11/15  GRBG     25.25
+TAMMY DZIAGWA 34          50Brst    INDY  11/15  GRBG     55.69
+TAMMY DZIAGWA 34          25Fly     INDY  11/15  GRBG     27.65
+TAMMY DZIAGWA 34          50Free    INDY  11/15  GRBG     50.01
+TAMMY DZIAGWA 34          100Free   INDY  11/15  GRBG   1:54.75
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JODI NEAL 41              25Back    INDY  11/15  GRBG     22.83
+JODI NEAL 41              50Back    INDY  10/15  INDY     55.15
+JODI NEAL 41              25Brst    INDY  10/15  INDY     22.58
+JODI NEAL 41              50Brst    INDY  01/16  DUQN     45.52
+JODI NEAL 41              100Brst   INDY  01/16  DUQN   1:41.49
+JODI NEAL 41              25Free    INDY  10/15  INDY     18.69
+JODI NEAL 41              50Free    INDY  11/15  CLFD     43.01
+JODI NEAL 41              100Free   INDY  11/15  GRBG   1:38.88
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH NORRIS 48            25Back    INDY  09/15  BFY      16.91
+RICH NORRIS 48            50Back    INDY  10/15  INDY     38.57
+RICH NORRIS 48            25Brst    INDY  10/15  GRBG     17.20
+RICH NORRIS 48            50Brst    INDY  11/15  GRBG     38.81
+RICH NORRIS 48            200Brst   INDY  12/15  SEWY   3:19.68
+RICH NORRIS 48            25Fly     INDY  11/15  GRBG     14.28
+RICH NORRIS 48            50Fly     INDY  10/15  GRBG     32.81
+RICH NORRIS 48            100IM     INDY  10/15  INDY   1:16.46
+RICH NORRIS 48            25Free    INDY  10/15  GRBG     12.69
+RICH NORRIS 48            50Free    INDY  11/15  GRBG     29.44
+RICH NORRIS 48            100Free   INDY  09/15  BFY    1:08.99
+RICH NORRIS 48            500Free   INDY  11/15  GRBG   8:07.05
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 48          50Back    INDY  02/16  CRAN     37.51
+GIAN PAGNUCCI 48          200Back   INDY  01/16  GROV   3:14.30
+GIAN PAGNUCCI 48          50Brst    INDY  01/16  GROV     41.62
+GIAN PAGNUCCI 48          100Brst   INDY  11/15  GRBG   1:34.55
+GIAN PAGNUCCI 48          50Fly     INDY  02/16  CRAN     32.46
+GIAN PAGNUCCI 48          100Fly    INDY  02/16  CRAN   1:17.72
+GIAN PAGNUCCI 48          100IM     INDY  02/16  CRAN   1:16.96
+GIAN PAGNUCCI 48          200IM     INDY  11/15  GRBG   2:59.90
+GIAN PAGNUCCI 48          50Free    INDY  11/15  GRBG     30.03
+GIAN PAGNUCCI 48          100Free   INDY  01/16  GROV   1:06.38
+GIAN PAGNUCCI 48          500Free   INDY  01/16  GROV   7:14.26
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MUSTAQ SYED 50            25Back    INDY  11/15  GRBG     31.28
+MUSTAQ SYED 50            25Brst    INDY  10/15  INDY     32.40
+MUSTAQ SYED 50            50Brst    INDY  11/15  GRBG   1:09.85
+MUSTAQ SYED 50            25Free    INDY  10/15  INDY     19.67
+MUSTAQ SYED 50            50Free    INDY  11/15  GRBG     41.77
+MUSTAQ SYED 50            100Free   INDY  11/15  GRBG   1:42.22
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTY KESSLER 58          25Back    INDY  11/15  GRBG     24.34
+MARTY KESSLER 58          25Brst    INDY  10/15  GRBG     19.00
+MARTY KESSLER 58          50Brst    INDY  11/15  GRBG     49.02
+MARTY KESSLER 58          25Free    INDY  10/15  INDY     17.54
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TONY TARTALONE 56         25Back    INDY  11/15  CLFD     18.98
+TONY TARTALONE 56         50Back    INDY  10/15  GRBG     40.00
+TONY TARTALONE 56         100Back   INDY  10/15  GRBG   1:31.35
+TONY TARTALONE 56         25Brst    INDY  10/15  GRBG     18.58
+TONY TARTALONE 56         50Brst    INDY  11/15  CLFD     41.63
+TONY TARTALONE 56         25Free    INDY  10/15  INDY     14.93
+TONY TARTALONE 56         50Free    INDY  11/15  CLFD     34.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAYMOND REINBOLD 63       25Back    INDY  11/15  CLFD     16.26
+RAYMOND REINBOLD 63       50Back    INDY  02/16  CRAN     35.34
+RAYMOND REINBOLD 63       100Back   INDY  02/16  CRAN   1:32.09
+RAYMOND REINBOLD 63       200Back   INDY  11/15  CLFD   3:03.13
+RAYMOND REINBOLD 63       25Brst    INDY  10/15  INDY     26.13
+RAYMOND REINBOLD 63       25Fly     INDY  11/15  CLFD     17.28
+RAYMOND REINBOLD 63       100IM     INDY  10/15  INDY   1:41.78
+RAYMOND REINBOLD 63       25Free    INDY  10/15  INDY     13.93
+RAYMOND REINBOLD 63       50Free    INDY  11/15  CLFD     31.21

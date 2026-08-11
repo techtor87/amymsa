@@ -1,0 +1,83 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RACHEL LABOWSKI 22        25Back    CORY  02/19  FRNK     16.64
+RACHEL LABOWSKI 22        50Back    CORY  04/19  SPIR     37.71
+RACHEL LABOWSKI 22        100Back   CORY  04/19  SPIR   1:22.76
+RACHEL LABOWSKI 22        25Brst    CORY  04/19  SPIR     18.33
+RACHEL LABOWSKI 22        50Brst    CORY  10/18  OCY      40.76
+RACHEL LABOWSKI 22        100Brst   CORY  02/19  FRNK   1:29.44
+RACHEL LABOWSKI 22        200Brst   CORY  01/19  GROV   3:19.70
+RACHEL LABOWSKI 22        50Fly     CORY  04/19  SPIR     33.47
+RACHEL LABOWSKI 22        100IM     CORY  04/19  SPIR   1:17.11
+RACHEL LABOWSKI 22        200IM     CORY  10/18  OCY    2:52.33
+RACHEL LABOWSKI 22        25Free    CORY  04/19  SPIR     13.84
+RACHEL LABOWSKI 22        50Free    CORY  02/19  FRNK     29.26
+RACHEL LABOWSKI 22        100Free   CORY  02/19  FRNK   1:08.76
+RACHEL LABOWSKI 22        500Free   CORY  10/18  OCY    7:26.34
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+NATHAN LABOWSKI 19        25Back    CORY  02/19  AVY      15.12
+NATHAN LABOWSKI 19        50Back    CORY  04/19  SPIR     31.21
+NATHAN LABOWSKI 19        100Back   CORY  01/19  GROV   1:12.24
+NATHAN LABOWSKI 19        200Back   CORY  02/19  FRNK   2:51.09
+NATHAN LABOWSKI 19        25Brst    CORY  04/19  SPIR     14.80
+NATHAN LABOWSKI 19        50Brst    CORY  10/18  OCY      32.87
+NATHAN LABOWSKI 19        100Brst   CORY  02/19  FRNK   1:19.89
+NATHAN LABOWSKI 19        200Brst   CORY  01/19  GROV   2:49.13
+NATHAN LABOWSKI 19        25Fly     CORY  02/19  AVY      12.65
+NATHAN LABOWSKI 19        50Fly     CORY  04/19  SPIR     28.17
+NATHAN LABOWSKI 19        100Fly    CORY  11/18  EDIN   1:14.72
+NATHAN LABOWSKI 19        200Fly    CORY  02/19  FRNK   3:00.16
+NATHAN LABOWSKI 19        100IM     CORY  04/19  SPIR   1:04.40
+NATHAN LABOWSKI 19        200IM     CORY  10/18  OCY    2:27.36
+NATHAN LABOWSKI 19        400IM     CORY  11/18  EDIN   5:30.26
+NATHAN LABOWSKI 19        25Free    CORY  04/19  SPIR     11.44
+NATHAN LABOWSKI 19        50Free    CORY  02/19  AVY      25.16
+NATHAN LABOWSKI 19        100Free   CORY  02/19  FRNK   1:02.85
+NATHAN LABOWSKI 19        200Free   CORY  11/18  EDIN   2:13.73
+NATHAN LABOWSKI 19        500Free   CORY  10/18  OCY    6:17.77
+NATHAN LABOWSKI 19        1650Free  CORY  03/19  MAIL  25:01.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JT COLWELL 42             50Back    CORY  04/19  SPIR     40.87
+JT COLWELL 42             25Brst    CORY  04/19  SPIR     17.90
+JT COLWELL 42             50Brst    CORY  02/19  AVY      39.71
+JT COLWELL 42             25Fly     CORY  02/19  AVY      15.03
+JT COLWELL 42             50Fly     CORY  03/19  FRAN     33.12
+JT COLWELL 42             100Fly    CORY  03/19  FRAN   1:28.62
+JT COLWELL 42             100IM     CORY  04/19  SPIR   1:16.64
+JT COLWELL 42             25Free    CORY  03/19  FRAN     13.22
+JT COLWELL 42             50Free    CORY  02/19  AVY      29.90
+JT COLWELL 42             100Free   CORY  02/19  AVY    1:04.72
+JT COLWELL 42             200Free   CORY  04/19  SPIR   2:40.73
+JT COLWELL 42             1650Free  CORY  03/19  MAIL  24:23.15
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARRY LABOWSKI 48         50Back    CORY  11/18  EDIN     33.23
+LARRY LABOWSKI 48         100Back   CORY  04/19  SPIR   1:17.89
+LARRY LABOWSKI 48         200Back   CORY  02/19  FRNK   3:01.54
+LARRY LABOWSKI 48         25Brst    CORY  04/19  SPIR     15.51
+LARRY LABOWSKI 48         50Brst    CORY  10/18  OCY      39.40
+LARRY LABOWSKI 48         100Brst   CORY  02/19  FRNK   1:26.77
+LARRY LABOWSKI 48         200Brst   CORY  01/19  GROV   3:07.97
+LARRY LABOWSKI 48         50Fly     CORY  04/19  SPIR     32.36
+LARRY LABOWSKI 48         100Fly    CORY  11/18  EDIN   1:24.02
+LARRY LABOWSKI 48         200Fly    CORY  02/19  FRNK   3:15.94
+LARRY LABOWSKI 48         100IM     CORY  04/19  SPIR   1:13.73
+LARRY LABOWSKI 48         200IM     CORY  10/18  OCY    3:02.42
+LARRY LABOWSKI 48         400IM     CORY  11/18  EDIN   6:20.40
+LARRY LABOWSKI 48         25Free    CORY  04/19  SPIR     12.71
+LARRY LABOWSKI 48         50Free    CORY  10/18  OCY      30.57
+LARRY LABOWSKI 48         100Free   CORY  02/19  FRNK   1:12.82
+LARRY LABOWSKI 48         200Free   CORY  11/18  EDIN   2:38.02
+LARRY LABOWSKI 48         500Free   CORY  10/18  OCY    8:08.56
+LARRY LABOWSKI 48         1650Free  CORY  03/19  MAIL  28:22.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JACK MCINTYRE 72          25Brst    CORY  03/19  FRAN     23.14
+JACK MCINTYRE 72          25Free    CORY  03/19  FRAN     19.21

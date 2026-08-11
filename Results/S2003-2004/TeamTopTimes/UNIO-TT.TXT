@@ -1,0 +1,37 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LARA DOWLING 19           25Brst    UNIO  02/04  UNIO     17.65
+LARA DOWLING 19           100IM     UNIO  02/04  UNIO   1:20.08
+LARA DOWLING 19           25Free    UNIO  02/04  UNIO     13.84
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+ZIGGY PARKER 18           25Brst    UNIO  02/04  UNIO     12.96
+ZIGGY PARKER 18           50Fly     UNIO  02/04  UNIO     28.78
+ZIGGY PARKER 18           100IM     UNIO  02/04  UNIO   1:08.31
+ZIGGY PARKER 18           25Free    UNIO  02/04  UNIO     12.53
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+SCOTTY CASTEEL 28         25Back    UNIO  01/04  GROV     20.76
+SCOTTY CASTEEL 28         25Brst    UNIO  02/04  UNIO     23.77
+SCOTTY CASTEEL 28         50Brst    UNIO  09/03  SEWY     54.11
+SCOTTY CASTEEL 28         25Free    UNIO  04/04  CLAR     14.81
+SCOTTY CASTEEL 28         50Free    UNIO  04/04  CLAR     36.09
+SCOTTY CASTEEL 28         100Free   UNIO  04/04  CLAR   1:23.27
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICHAEL STENSON 28        25Free    UNIO  02/04  UNIO     13.89
+MICHAEL STENSON 28        200Free   UNIO  02/04  UNIO   2:49.29
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DONNIE WILLIAMS 37        25Brst    UNIO  02/04  UNIO     37.25
+DONNIE WILLIAMS 37        25Free    UNIO  02/04  UNIO     38.73
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BILL ULMER 42             200Brst   UNIO  02/04  UNIO   3:00.10
+BILL ULMER 42             200Free   UNIO  02/04  UNIO   2:28.11

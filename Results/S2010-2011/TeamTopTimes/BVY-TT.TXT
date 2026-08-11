@@ -1,0 +1,64 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JULIE RONCONE 28          100Back   BVY   09/10  BFY    1:21.53
+JULIE RONCONE 28          200Brst   BVY   09/10  BFY    3:10.40
+JULIE RONCONE 28          100IM     BVY   09/10  BFY    1:18.28
+JULIE RONCONE 28          25Free    BVY   09/10  BFY      14.06
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+AMY KERR 27               25Back    BVY   12/10  CORA     19.37
+AMY KERR 27               50Brst    BVY   12/10  CORA     46.59
+AMY KERR 27               25Fly     BVY   12/10  CORA     18.58
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+BRYAN GRAY 19             25Fly     BVY   12/10  CORA     13.01
+BRYAN GRAY 19             50Fly     BVY   09/10  BFY      29.50
+BRYAN GRAY 19             100Fly    BVY   09/10  BFY    1:08.78
+BRYAN GRAY 19             25Free    BVY   09/10  BFY      11.78
+BRYAN GRAY 19             50Free    BVY   12/10  CORA     28.06
+BRYAN GRAY 19             100Free   BVY   12/10  CORA   1:04.24
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GARY STURM 18             50Back    BVY   09/10  BFY      32.37
+GARY STURM 18             200Back   BVY   12/10  CORA   2:34.36
+GARY STURM 18             50Brst    BVY   12/10  CORA     37.22
+GARY STURM 18             50Fly     BVY   09/10  BFY      30.38
+GARY STURM 18             100IM     BVY   09/10  BFY    1:09.09
+GARY STURM 18             25Free    BVY   09/10  BFY      11.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JUSTIN JEFFRESS 18        50Back    BVY   03/11  SEWY     35.66
+JUSTIN JEFFRESS 18        25Brst    BVY   03/11  SEWY     14.56
+JUSTIN JEFFRESS 18        50Brst    BVY   12/10  CORA     34.17
+JUSTIN JEFFRESS 18        100Brst   BVY   02/11  CRAN   1:17.77
+JUSTIN JEFFRESS 18        25Fly     BVY   12/10  CORA     13.02
+JUSTIN JEFFRESS 18        50Free    BVY   12/10  CORA     26.46
+JUSTIN JEFFRESS 18        100Free   BVY   12/10  CORA   1:00.33
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+PHIL THOMPSON 45          25Brst    BVY   04/11  CLAR     15.40
+PHIL THOMPSON 45          100Brst   BVY   04/11  CLAR   1:14.67
+PHIL THOMPSON 45          25Fly     BVY   04/11  CLAR     12.81
+PHIL THOMPSON 45          100IM     BVY   04/11  CLAR   1:05.47
+PHIL THOMPSON 45          200IM     BVY   04/11  CLAR   2:24.97
+PHIL THOMPSON 45          25Free    BVY   01/11  GCY      12.75
+PHIL THOMPSON 45          100Free   BVY   04/11  CLAR     56.63
+PHIL THOMPSON 45          200Free   BVY   04/11  CLAR   2:04.72
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK MURTHA 46            25Brst    BVY   01/11  GCY      17.95
+MARK MURTHA 46            50Brst    BVY   12/10  CORA     41.64
+MARK MURTHA 46            200Brst   BVY   01/11  GCY    3:19.93
+MARK MURTHA 46            100IM     BVY   09/10  BFY    1:20.78
+MARK MURTHA 46            25Free    BVY   03/11  SEWY     12.00
+MARK MURTHA 46            50Free    BVY   12/10  CORA     29.62
+MARK MURTHA 46            100Free   BVY   12/10  CORA   1:08.01
+MARK MURTHA 46            200Free   BVY   03/11  SEWY   2:35.49
+MARK MURTHA 46            500Free   BVY   12/10  CORA   7:18.46

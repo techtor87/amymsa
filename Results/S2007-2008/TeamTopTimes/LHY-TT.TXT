@@ -1,0 +1,100 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+LELAND THOMPSON 20        50Back    LHY   02/08  HLBG     28.54
+LELAND THOMPSON 20        100Back   LHY   02/08  FRNK   1:03.63
+LELAND THOMPSON 20        25Brst    LHY   04/08  CLAR     12.75
+LELAND THOMPSON 20        50Brst    LHY   04/08  CLAR     28.45
+LELAND THOMPSON 20        100Brst   LHY   04/08  CLAR   1:01.84
+LELAND THOMPSON 20        200Brst   LHY   04/08  CLAR   2:20.01
+LELAND THOMPSON 20        50Fly     LHY   04/08  CLAR     26.52
+LELAND THOMPSON 20        100IM     LHY   02/08  FRNK     59.40
+LELAND THOMPSON 20        100Free   LHY   04/08  CLAR     52.27
+LELAND THOMPSON 20        200Free   LHY   02/08  FRNK   1:58.68
+LELAND THOMPSON 20        1650Free  LHY   03/08  MAIL  21:28.82
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MICAH METZEL 21           25Back    LHY   11/07  GRBG     15.01
+MICAH METZEL 21           50Back    LHY   10/07  UNIO     31.63
+MICAH METZEL 21           100Back   LHY   10/07  UNIO   1:09.42
+MICAH METZEL 21           200Back   LHY   01/08  AVY    2:32.30
+MICAH METZEL 21           25Brst    LHY   10/07  UNIO     14.89
+MICAH METZEL 21           50Brst    LHY   11/07  GRBG     33.86
+MICAH METZEL 21           100Brst   LHY   04/08  CLAR   1:12.72
+MICAH METZEL 21           200Brst   LHY   02/08  HLBG   2:43.38
+MICAH METZEL 21           25Fly     LHY   11/07  GRBG     13.25
+MICAH METZEL 21           50Fly     LHY   12/07  BARL     29.94
+MICAH METZEL 21           100Fly    LHY   12/07  BARL   1:09.24
+MICAH METZEL 21           200Fly    LHY   01/08  AVY    2:50.05
+MICAH METZEL 21           100IM     LHY   04/08  CLAR   1:05.00
+MICAH METZEL 21           200IM     LHY   04/08  CLAR   2:26.48
+MICAH METZEL 21           400IM     LHY   04/08  CLAR   5:27.56
+MICAH METZEL 21           25Free    LHY   02/08  HLBG     11.96
+MICAH METZEL 21           50Free    LHY   11/07  GRBG     26.61
+MICAH METZEL 21           100Free   LHY   03/08  CAST     57.81
+MICAH METZEL 21           200Free   LHY   02/08  HLBG   2:10.25
+MICAH METZEL 21           500Free   LHY   04/08  CLAR   6:05.63
+MICAH METZEL 21           1000Free  LHY   04/08  CLAR  13:09.07
+MICAH METZEL 21           1650Free  LHY   03/08  MAIL  24:45.31
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARK KEISTER 34           25Back    LHY   11/07  GRBG     14.57
+MARK KEISTER 34           50Back    LHY   12/07  BARL     32.67
+MARK KEISTER 34           100Back   LHY   12/07  BARL   1:13.35
+MARK KEISTER 34           200Back   LHY   04/08  CLAR   2:42.61
+MARK KEISTER 34           100Brst   LHY   11/07  GRBG   1:30.77
+MARK KEISTER 34           25Fly     LHY   04/08  CLAR     14.66
+MARK KEISTER 34           100IM     LHY   12/07  BARL   1:16.43
+MARK KEISTER 34           200IM     LHY   11/07  GRBG   2:51.51
+MARK KEISTER 34           50Free    LHY   01/08  AVY      30.34
+MARK KEISTER 34           200Free   LHY   12/07  BARL   2:42.49
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+DAVE SHEETS 36            25Back    LHY   04/08  CLAR     12.60
+DAVE SHEETS 36            50Back    LHY   04/08  CLAR     26.55
+DAVE SHEETS 36            100Back   LHY   04/08  CLAR     55.13
+DAVE SHEETS 36            200Back   LHY   04/08  CLAR   1:59.93
+DAVE SHEETS 36            25Brst    LHY   04/08  CLAR     13.86
+DAVE SHEETS 36            25Fly     LHY   04/08  CLAR     11.49
+DAVE SHEETS 36            100IM     LHY   04/08  CLAR     57.78
+DAVE SHEETS 36            50Free    LHY   09/07  SEWY     24.48
+DAVE SHEETS 36            100Free   LHY   09/07  SEWY     53.56
+DAVE SHEETS 36            1650Free  LHY   03/08  MAIL  19:27.41
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+EDUARDO VALERIO 52        50Brst    LHY   03/08  CAST     37.48
+EDUARDO VALERIO 52        100Brst   LHY   03/08  CAST   1:22.79
+EDUARDO VALERIO 52        50Free    LHY   03/08  CAST     32.82
+EDUARDO VALERIO 52        100Free   LHY   03/08  CAST   1:14.90
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MIKE CAMPBELL 58          100Brst   LHY   01/08  AVY    1:19.39
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+STEVE MUTHLER 56          25Back    LHY   01/08  AVY      15.25
+STEVE MUTHLER 56          50Back    LHY   04/08  CLAR     32.77
+STEVE MUTHLER 56          100Back   LHY   04/08  CLAR   1:10.21
+STEVE MUTHLER 56          200Back   LHY   09/07  SEWY   2:35.76
+STEVE MUTHLER 56          25Brst    LHY   02/08  HLBG     15.94
+STEVE MUTHLER 56          50Brst    LHY   11/07  ERIE     36.16
+STEVE MUTHLER 56          100Brst   LHY   03/08  CAST   1:17.90
+STEVE MUTHLER 56          200Brst   LHY   12/07  BARL   2:54.13
+STEVE MUTHLER 56          25Fly     LHY   03/08  CAST     12.43
+STEVE MUTHLER 56          50Fly     LHY   10/07  UNIO     29.67
+STEVE MUTHLER 56          100Fly    LHY   10/07  UNIO   1:13.37
+STEVE MUTHLER 56          200Fly    LHY   11/07  ERIE   2:54.41
+STEVE MUTHLER 56          100IM     LHY   04/08  CLAR   1:05.92
+STEVE MUTHLER 56          200IM     LHY   04/08  CLAR   2:27.03
+STEVE MUTHLER 56          400IM     LHY   12/07  BARL   5:46.67
+STEVE MUTHLER 56          25Free    LHY   02/08  HLBG     12.18
+STEVE MUTHLER 56          50Free    LHY   11/07  ERIE     26.92
+STEVE MUTHLER 56          100Free   LHY   03/08  CAST     58.96
+STEVE MUTHLER 56          200Free   LHY   02/08  HLBG   2:16.63
+STEVE MUTHLER 56          500Free   LHY   11/07  ERIE   6:25.56
+STEVE MUTHLER 56          1650Free  LHY   03/08  MAIL  23:42.76

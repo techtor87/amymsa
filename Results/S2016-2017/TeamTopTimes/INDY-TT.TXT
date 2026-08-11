@@ -1,0 +1,79 @@
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+JODI NEAL 42              25Back    INDY  10/16  INDY     23.88
+JODI NEAL 42              50Brst    INDY  10/16  INDY     46.85
+JODI NEAL 42              100Brst   INDY  10/16  INDY   1:44.08
+JODI NEAL 42              50Free    INDY  10/16  INDY     42.03
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MATT ROCHNA 23            25Back    INDY  10/16  INDY     12.87
+MATT ROCHNA 23            50Brst    INDY  10/16  INDY     29.49
+MATT ROCHNA 23            25Fly     INDY  10/16  INDY     10.51
+MATT ROCHNA 23            50Free    INDY  10/16  INDY     22.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RICH NORRIS 49            25Back    INDY  10/16  EDIN     17.16
+RICH NORRIS 49            50Back    INDY  09/16  BFY      37.85
+RICH NORRIS 49            100Back   INDY  11/16  GRBG   1:25.38
+RICH NORRIS 49            25Brst    INDY  11/16  CLFD     17.17
+RICH NORRIS 49            50Brst    INDY  10/16  EDIN     39.16
+RICH NORRIS 49            25Fly     INDY  10/16  INDY     14.16
+RICH NORRIS 49            50Fly     INDY  09/16  BFY      33.94
+RICH NORRIS 49            25Free    INDY  11/16  GRBG     12.88
+RICH NORRIS 49            50Free    INDY  10/16  EDIN     30.16
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+GIAN PAGNUCCI 49          25Back    INDY  04/17  SPIR     17.80
+GIAN PAGNUCCI 49          50Brst    INDY  02/17  FRAN     40.63
+GIAN PAGNUCCI 49          100Brst   INDY  02/17  FRAN   1:34.32
+GIAN PAGNUCCI 49          25Fly     INDY  02/17  CRAN     14.72
+GIAN PAGNUCCI 49          50Fly     INDY  04/17  SPIR     32.96
+GIAN PAGNUCCI 49          100IM     INDY  04/17  SPIR   1:19.30
+GIAN PAGNUCCI 49          200IM     INDY  04/17  SPIR   3:05.54
+GIAN PAGNUCCI 49          50Free    INDY  12/16  SEWY     29.77
+GIAN PAGNUCCI 49          100Free   INDY  02/17  CRAN   1:04.52
+GIAN PAGNUCCI 49          200Free   INDY  04/17  SPIR   2:32.67
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MUSTAQ SYED 51            50Brst    INDY  10/16  INDY   1:08.08
+MUSTAQ SYED 51            50Free    INDY  10/16  INDY     43.01
+MUSTAQ SYED 51            100Free   INDY  10/16  INDY   1:42.13
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+TONY TARTALONE 57         25Back    INDY  10/16  EDIN     18.28
+TONY TARTALONE 57         50Back    INDY  11/16  CLFD     39.16
+TONY TARTALONE 57         100Back   INDY  11/16  CLFD   1:30.89
+TONY TARTALONE 57         200Back   INDY  10/16  EDIN   3:17.03
+TONY TARTALONE 57         25Brst    INDY  11/16  CLFD     17.63
+TONY TARTALONE 57         50Brst    INDY  10/16  EDIN     40.17
+TONY TARTALONE 57         100Brst   INDY  10/16  EDIN   1:31.16
+TONY TARTALONE 57         25Free    INDY  11/16  CLFD     14.70
+TONY TARTALONE 57         50Free    INDY  10/16  INDY     32.99
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+MARTY KESSLER 59          25Back    INDY  10/16  INDY     23.01
+MARTY KESSLER 59          25Brst    INDY  11/16  GRBG     19.93
+MARTY KESSLER 59          50Brst    INDY  10/16  INDY     48.15
+MARTY KESSLER 59          25Fly     INDY  10/16  INDY     25.49
+MARTY KESSLER 59          25Free    INDY  11/16  GRBG     18.88
+MARTY KESSLER 59          50Free    INDY  10/16  INDY     40.97
+
+         NAME              EVENT    TEAM  MO/YR  POOL    TIME
+------------------------ --------   ----  -----  ----  --------
+RAYMOND REINBOLD 64       25Back    INDY  10/16  EDIN     16.22
+RAYMOND REINBOLD 64       50Back    INDY  11/16  CLFD     38.86
+RAYMOND REINBOLD 64       100Back   INDY  11/16  CLFD   1:23.16
+RAYMOND REINBOLD 64       200Back   INDY  10/16  EDIN   3:04.33
+RAYMOND REINBOLD 64       25Brst    INDY  11/16  CLFD     21.25
+RAYMOND REINBOLD 64       50Brst    INDY  10/16  EDIN     49.41
+RAYMOND REINBOLD 64       25Fly     INDY  10/16  INDY     17.88
+RAYMOND REINBOLD 64       25Free    INDY  11/16  CLFD     13.89
+RAYMOND REINBOLD 64       50Free    INDY  10/16  INDY     31.42
+RAYMOND REINBOLD 64       100Free   INDY  10/16  EDIN   1:16.63
