@@ -1,0 +1,126 @@
+/* AMYMSA shared stylesheet
+   Replaces the inline <style> blocks and <font> tags that used to be
+   duplicated/repeated on every page. Colors below were chosen to meet
+   WCAG AA contrast (>=4.5:1) against the near-white panel background
+   used throughout the site. */
+
+:root {
+    --color-text: #1a1a1a;
+    --color-link: #0b4f9c;
+    --color-link-visited: #5b2d8e;
+    --color-heading: #7a1030;
+    --color-panel-bg: rgba(255, 255, 255, 0.94);
+    --color-panel-bg-light: rgba(255, 255, 255, 0.88);
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Verdana, Helvetica, sans-serif;
+    background-image: url('./water.jpg');
+    color: var(--color-text);
+}
+
+a {
+    color: var(--color-link);
+}
+
+a:visited {
+    color: var(--color-link-visited);
+}
+
+h1, h2, h3, h4 {
+    color: var(--color-heading);
+}
+
+/* Site-wide compact nav bar, used on every page except the homepage
+   (which has the full sidebar instead). */
+.site-nav {
+    text-align: center;
+    padding: 0.5em;
+    background-color: var(--color-panel-bg-light);
+    border-bottom: 1px solid #999;
+    font-size: 0.9em;
+}
+
+.site-nav a {
+    margin: 0 0.4em;
+}
+
+/* Homepage layout: header + sidebar + main content */
+.page-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em 1em;
+    text-align: center;
+    padding: 0.5em 1em;
+    border-bottom: 1px solid #999;
+    background-color: var(--color-panel-bg-light);
+}
+
+.page-header img {
+    width: 160px;
+    height: 140px;
+}
+
+.layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.sidebar {
+    flex: 0 0 260px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.5em;
+    background-color: var(--color-panel-bg);
+}
+
+.sidebar table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.sidebar th {
+    font-family: Arial, 'Times New Roman', 'Courier New';
+    font-size: 13px;
+    text-align: left;
+}
+
+.sidebar td {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.content {
+    flex: 1 1 480px;
+    min-width: 280px;
+    box-sizing: border-box;
+    padding: 0.5em 1em;
+    background-color: var(--color-panel-bg);
+}
+
+/* Plain content pages: Constitution, Officers, list pages, etc. */
+.page-content {
+    box-sizing: border-box;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0.5em 1em 2em;
+    background-color: var(--color-panel-bg);
+}
+
+.page-content ul {
+    padding-left: 1.2em;
+}
+
+.page-content li {
+    margin-bottom: 0.3em;
+}
+
+@media (max-width: 700px) {
+    .layout { flex-direction: column; }
+    .sidebar { flex-basis: auto; width: 100%; }
+    .content { flex-basis: auto; width: 100%; }
+}
