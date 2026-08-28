@@ -32,77 +32,215 @@ h1, h2, h3, h4 {
     color: var(--color-heading);
 }
 
-/* Site-wide compact nav bar, used on every page except the homepage
-   (which has the full sidebar instead). */
-.site-nav {
-    text-align: center;
-    padding: 0.5em;
-    background-color: var(--color-panel-bg-light);
-    border-bottom: 1px solid #999;
-    font-size: 0.9em;
+/* Visually hidden but still available to screen readers/keyboard users. */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
-.site-nav a {
-    margin: 0 0.4em;
+/* ======================================================================
+   Site header: title bar + dropdown menu, shared by every page.
+   ====================================================================== */
+.site-header {
+    background-color: var(--color-heading);
+    color: #fff;
 }
 
-/* Homepage layout: header + sidebar + main content */
-.page-header {
+.site-header-bar {
+    max-width: 1100px;
+    margin: 0 auto;
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
-    gap: 0.5em 1em;
-    text-align: center;
-    padding: 0.5em 1em;
-    border-bottom: 1px solid #999;
-    background-color: var(--color-panel-bg-light);
-}
-
-.page-header img {
-    width: 160px;
-    height: 140px;
-}
-
-.layout {
-    display: flex;
     flex-wrap: wrap;
-    align-items: flex-start;
+    padding: 0.4em 1em;
+    gap: 0.4em 1em;
 }
 
-.sidebar {
-    flex: 0 0 260px;
-    max-width: 100%;
-    box-sizing: border-box;
-    padding: 0.5em;
-    background-color: var(--color-panel-bg);
-}
-
-.sidebar table {
-    width: 100%;
-    border-collapse: collapse;
-}
-
-.sidebar th {
-    font-family: Arial, 'Times New Roman', 'Courier New';
-    font-size: 13px;
-    text-align: left;
-}
-
-.sidebar td {
-    font-size: 11px;
+.site-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    margin-right: auto;
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.3em;
     font-weight: bold;
 }
 
-.content {
-    flex: 1 1 480px;
-    min-width: 280px;
-    box-sizing: border-box;
-    padding: 0.5em 1em;
-    background-color: var(--color-panel-bg);
+.site-brand:visited {
+    color: #fff;
 }
 
-/* Plain content pages: Constitution, Officers, list pages, etc. */
+.site-brand img {
+    width: 40px;
+    height: 35px;
+}
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    color: #fff;
+    padding: 0.5em 0.7em;
+    cursor: pointer;
+}
+
+.menu-toggle-bars,
+.menu-toggle-bars::before,
+.menu-toggle-bars::after {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: #fff;
+}
+
+.menu-toggle-bars {
+    position: relative;
+}
+
+.menu-toggle-bars::before,
+.menu-toggle-bars::after {
+    content: "";
+    position: absolute;
+    left: 0;
+}
+
+.menu-toggle-bars::before {
+    top: -6px;
+}
+
+.menu-toggle-bars::after {
+    top: 6px;
+}
+
+.site-menu > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.menu-item {
+    position: relative;
+}
+
+.menu-item-toggle {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font: inherit;
+    font-size: 0.95em;
+    padding: 0.9em 0.9em;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.menu-item-toggle::after {
+    content: "\25BE";
+    margin-left: 0.4em;
+    font-size: 0.75em;
+}
+
+.menu-item-toggle:hover,
+.menu-item-toggle:focus,
+.menu-item.is-open > .menu-item-toggle {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+.submenu {
+    display: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 260px;
+    max-height: 75vh;
+    overflow-y: auto;
+    background-color: var(--color-panel-bg);
+    border: 1px solid #999;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+    z-index: 20;
+}
+
+.menu-item.is-open > .submenu {
+    display: block;
+}
+
+.submenu li {
+    border-top: 1px solid #ddd;
+}
+
+.submenu li:first-child {
+    border-top: none;
+}
+
+.submenu a {
+    display: block;
+    padding: 0.6em 0.9em;
+    color: var(--color-text);
+    text-decoration: none;
+    font-size: 0.95em;
+}
+
+.submenu a:hover,
+.submenu a:focus {
+    background-color: rgba(11, 79, 156, 0.1);
+    text-decoration: underline;
+}
+
+@media (max-width: 760px) {
+    .menu-toggle {
+        display: flex;
+    }
+
+    .site-menu {
+        display: none;
+        width: 100%;
+        order: 3;
+    }
+
+    .site-menu.is-open {
+        display: block;
+    }
+
+    .site-menu > ul {
+        flex-direction: column;
+    }
+
+    .menu-item-toggle {
+        width: 100%;
+        text-align: left;
+    }
+
+    .submenu {
+        position: static;
+        border: none;
+        box-shadow: none;
+        min-width: 0;
+        max-height: none;
+        overflow-y: visible;
+    }
+
+    .submenu a {
+        padding-left: 1.6em;
+    }
+}
+
+/* Plain content pages: homepage, Constitution, Officers, list pages, etc. */
 .page-content {
     box-sizing: border-box;
     max-width: 900px;
@@ -119,8 +257,334 @@ h1, h2, h3, h4 {
     margin-bottom: 0.3em;
 }
 
-@media (max-width: 700px) {
-    .layout { flex-direction: column; }
-    .sidebar { flex-basis: auto; width: 100%; }
-    .content { flex-basis: auto; width: 100%; }
+/* ======================================================================
+   Season hub pages: tabbed Schedule / High Point / Downloads view.
+   ====================================================================== */
+.season-content {
+    max-width: 1100px;
+}
+
+.season-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3em;
+    border-bottom: 2px solid var(--color-heading);
+    margin: 1em 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tab-button {
+    background-color: var(--color-panel-bg-light);
+    border: 1px solid #999;
+    border-bottom: none;
+    color: var(--color-text);
+    font: inherit;
+    font-size: 0.95em;
+    padding: 0.6em 1em;
+    cursor: pointer;
+    border-radius: 4px 4px 0 0;
+}
+
+.tab-button:hover,
+.tab-button:focus {
+    background-color: rgba(11, 79, 156, 0.1);
+}
+
+.tab-button[aria-selected="true"] {
+    background-color: var(--color-heading);
+    color: #fff;
+    font-weight: bold;
+}
+
+.tab-button.tab-unavailable {
+    color: #777;
+    font-style: italic;
+}
+
+.tab-panel {
+    display: none;
+    border: 1px solid #999;
+    border-top: none;
+    padding: 1em;
+    background-color: var(--color-panel-bg);
+}
+
+.tab-panel.is-active {
+    display: block;
+}
+
+.tab-unavailable-note {
+    font-style: italic;
+    color: #555;
+}
+
+.season-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.2em;
+    font-size: 0.92em;
+}
+
+.season-table caption {
+    text-align: left;
+    font-weight: bold;
+    color: var(--color-heading);
+    padding: 0.4em 0;
+}
+
+.season-table th,
+.season-table td {
+    border: 1px solid #999;
+    padding: 0.4em 0.6em;
+    text-align: left;
+}
+
+.season-table th {
+    background-color: var(--color-panel-bg-light);
+}
+
+.season-table tr:nth-child(even) td {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+.downloads-list {
+    columns: 1;
+    padding-left: 1.2em;
+}
+
+@media (min-width: 640px) {
+    .downloads-list {
+        columns: 2;
+        column-gap: 2em;
+    }
+}
+
+.downloads-list li {
+    break-inside: avoid;
+    margin-bottom: 0.4em;
+}
+
+/* ======================================================================
+   Modern season layout (currently used only by the 2025-2026 season page,
+   via the extra "season-modern" / "modern-*" classes). Every rule here is
+   scoped under .season-modern so it has no effect on the other season
+   hub pages, which don't carry that class.
+   ====================================================================== */
+.season-modern .stats-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6em;
+    margin: 0.6em 0 1.2em;
+}
+
+.season-modern .stat-pill {
+    background: rgba(122, 16, 48, 0.07);
+    border: 1px solid rgba(122, 16, 48, 0.25);
+    color: var(--color-heading);
+    font-weight: 600;
+    font-size: 0.88em;
+    border-radius: 999px;
+    padding: 0.4em 1em;
+}
+
+.season-modern .season-tabs.modern-tabs {
+    display: inline-flex;
+    flex-wrap: wrap;
+    border-bottom: none;
+    background: rgba(0, 0, 0, 0.04);
+    border-radius: 999px;
+    padding: 0.3em;
+    gap: 0.2em;
+    margin-top: 1.2em;
+}
+
+.season-modern .modern-tabs .tab-button {
+    border: none;
+    border-radius: 999px;
+    padding: 0.55em 1.1em;
+}
+
+.season-modern .modern-tabs .tab-button[aria-selected="true"] {
+    box-shadow: 0 2px 8px rgba(122, 16, 48, 0.35);
+}
+
+.season-modern .tab-panel.modern-panel {
+    border: none;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+    padding: 1.4em;
+}
+
+/* Schedule: card grid instead of a dense table */
+.season-modern .meet-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
+}
+
+@media (min-width: 700px) {
+    .season-modern .meet-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.season-modern .meet-card {
+    background: #fff;
+    border: 1px solid #e2d5da;
+    border-radius: 12px;
+    padding: 1em 1.2em;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.06);
+    display: flex;
+    flex-direction: column;
+    gap: 0.45em;
+}
+
+.season-modern .meet-card-date {
+    font-size: 0.78em;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #8a7a7e;
+}
+
+.season-modern .meet-card-location {
+    margin: 0;
+    font-size: 1.05em;
+    line-height: 1.35;
+}
+
+.season-modern .meet-card-subline {
+    margin: 0;
+    font-size: 0.85em;
+    color: #555;
+    line-height: 1.3;
+}
+
+.season-modern .meet-card-meta {
+    margin: 0;
+    font-size: 0.9em;
+    color: #444;
+}
+
+.season-modern .badge {
+    display: inline-block;
+    background: rgba(11, 79, 156, 0.1);
+    color: var(--color-link);
+    border-radius: 6px;
+    padding: 0.15em 0.6em;
+    font-size: 0.82em;
+    font-weight: 600;
+}
+
+.season-modern .meet-card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin-top: 0.2em;
+}
+
+.season-modern .meet-card-links a {
+    display: inline-block;
+    background: var(--color-heading);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    padding: 0.4em 0.8em;
+    font-size: 0.85em;
+}
+
+.season-modern .meet-card-links a:visited {
+    color: #fff;
+}
+
+.season-modern .meet-card-links a:hover {
+    opacity: 0.85;
+    text-decoration: none;
+}
+
+/* High Point: collapsible gender / age-group groups instead of 48 stacked tables */
+.season-modern .hp-gender-group {
+    margin-bottom: 1em;
+    border: 1px solid #e2d5da;
+    border-radius: 10px;
+    background: #fff;
+    overflow: hidden;
+}
+
+.season-modern .hp-gender-group > summary {
+    padding: 0.7em 1em;
+    font-weight: 700;
+    font-size: 1.05em;
+    cursor: pointer;
+    background: rgba(122, 16, 48, 0.06);
+    color: var(--color-heading);
+    list-style: none;
+}
+
+.season-modern .hp-gender-group > summary::-webkit-details-marker {
+    display: none;
+}
+
+.season-modern .hp-gender-group > summary::before {
+    content: "\25B8";
+    display: inline-block;
+    margin-right: 0.5em;
+}
+
+.season-modern .hp-gender-group[open] > summary::before {
+    content: "\25BE";
+}
+
+.season-modern .hp-gender-body {
+    padding: 0.4em 1em 0.8em;
+}
+
+.season-modern .hp-age-group {
+    margin: 0.5em 0;
+}
+
+.season-modern .hp-age-group > summary {
+    cursor: pointer;
+    padding: 0.4em 0;
+    font-weight: 600;
+    color: #333;
+}
+
+.season-modern .hp-age-group .season-table {
+    margin-top: 0.4em;
+}
+
+/* Downloads: labeled, collapsible categories instead of one flat list */
+.season-modern .dl-category {
+    margin-bottom: 0.8em;
+    border: 1px solid #e2d5da;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.season-modern .dl-category > summary {
+    padding: 0.6em 1em;
+    font-weight: 700;
+    cursor: pointer;
+    color: var(--color-heading);
+}
+
+.season-modern .dl-category .downloads-list {
+    padding: 0 1.2em 0.8em;
+    margin: 0;
+}
+
+@media (max-width: 480px) {
+    .season-modern .season-tabs.modern-tabs {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        border-radius: 12px;
+    }
+
+    .season-modern .modern-tabs .tab-button {
+        border-radius: 8px;
+        text-align: left;
+    }
 }
