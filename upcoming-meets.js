@@ -4,13 +4,17 @@
 // read directly from the current season's Results/S<year>-<year+1>/season.html
 // so there is a single source of truth for the schedule (no data duplicated
 // here). It works by:
-//   1. Computing which season folder is "current" from today's date
-//      (swim seasons run September through April).
+//   1. Getting which season folder is "current" from today's date, via
+//      site-data.js (shared with header.js's nav so the two never disagree
+//      about what "this season" means).
 //   2. Fetching that season.html and reading data-start/data-end ISO date
 //      attributes off each .meet-card article.
 //   3. If fewer than two meets remain in that season, also checking next
 //      season's folder (covers the summer gap and the tail end of a season).
 //   4. Rendering the next two, or an off-season message if none are found.
+//
+// Requires site-data.js to run first (load it in a <script defer> tag
+// before this one).
 //
 // IMPORTANT for future maintainers: when a new Results/S<year>-<year+1>/
 // season.html is created, its .meet-card articles need a data-start="YYYY-MM-DD"
@@ -29,10 +33,6 @@
     function todayISO() {
         var d = new Date();
         return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
-    }
-
-    function seasonUrl(startYear) {
-        return "Results/S" + startYear + "-" + (startYear + 1) + "/season.html";
     }
 
     function parseMeets(html) {
@@ -58,7 +58,7 @@
     }
 
     function fetchSeasonMeets(startYear) {
-        return fetch(seasonUrl(startYear))
+        return fetch(window.AmymsaSiteData.seasonUrl(startYear))
             .then(function (resp) {
                 if (!resp.ok) {
                     throw new Error("season page not found: " + startYear);
@@ -98,12 +98,6 @@
             endDate.toLocaleDateString("en-US", longOpts);
     }
 
-    function escapeHtml(str) {
-        var div = document.createElement("div");
-        div.textContent = str;
-        return div.innerHTML;
-    }
-
     function render(body, meets) {
         if (!meets.length) {
             body.innerHTML = '<p class="upcoming-meets-empty">Have a good summer. See you next season!</p>';
@@ -112,9 +106,9 @@
         var html = '<div class="upcoming-meets-grid">';
         meets.forEach(function (m) {
             html += '<article class="upcoming-meet-card">' +
-                '<div class="upcoming-meet-date">' + escapeHtml(formatDateRange(m.start, m.end)) + '</div>' +
-                '<h3 class="upcoming-meet-location">' + escapeHtml(m.location) + '</h3>' +
-                (m.schedule ? '<p class="upcoming-meet-schedule">' + escapeHtml(m.schedule) + '</p>' : '') +
+                '<div class="upcoming-meet-date">' + window.AmymsaSiteData.escapeHtml(formatDateRange(m.start, m.end)) + '</div>' +
+                '<h3 class="upcoming-meet-location">' + window.AmymsaSiteData.escapeHtml(m.location) + '</h3>' +
+                (m.schedule ? '<p class="upcoming-meet-schedule">' + window.AmymsaSiteData.escapeHtml(m.schedule) + '</p>' : '') +
                 '</article>';
         });
         html += '</div>';
@@ -123,17 +117,12 @@
 
     document.addEventListener("DOMContentLoaded", function () {
         var body = document.querySelector(".upcoming-meets-body");
-        if (!body) {
-            return; // widget markup isn't on this page
+        if (!body || !window.AmymsaSiteData) {
+            return; // widget markup isn't on this page, or site-data.js didn't load
         }
 
         var today = todayISO();
-        var now = new Date();
-        // Swim seasons run September - April and are named
-        // "S<startYear>-<startYear+1>". From September on, the current
-        // season started this calendar year; before that, it started
-        // last calendar year.
-        var nominalStartYear = now.getMonth() >= 8 ? now.getFullYear() : now.getFullYear() - 1;
+        var nominalStartYear = window.AmymsaSiteData.currentSeasonStartYear();
 
         fetchSeasonMeets(nominalStartYear).then(function (currentMeets) {
             var upcoming = futureOnly(currentMeets, today);

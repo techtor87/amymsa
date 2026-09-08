@@ -1,0 +1,16 @@
+# Enables Apache Server Side Includes (SSI) so .html pages can pull in
+# shared fragments, e.g. <!--#include virtual="/header.html" --> for the
+# site nav (see header.html at the site root).
+#
+# This turns on SSI parsing for every .html file on the site, not just the
+# ones that currently use an include -- that's intentional and harmless:
+# pages with no "<!--#...-->" directives are untouched, this just adds a
+# per-request content filter. This requires mod_include and mod_setenvif
+# to be enabled on the server, and AllowOverride to permit these directives
+# in .htaccess -- both are standard on shared/cPanel Apache hosting, but
+# unconfirmed for this specific host. If, after deploying, pages render
+# with the header missing (rather than showing literal "<!--#include...-->"
+# text), that's this piece not being honored -- see the deployment note
+# left alongside this file.
+AddType text/html .html
+AddOutputFilter INCLUDES .html
