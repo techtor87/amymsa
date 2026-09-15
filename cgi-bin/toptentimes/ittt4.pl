@@ -208,7 +208,7 @@ if ($c0 != -1 and $s0!= -1 and $a0 != -1)
    $c1+=1;
     }
 }
-print h2("SPECIAL NOTE: Top Ten results listed within this utility are as of March 25, 2025.<P>");
+print h2("SPECIAL NOTE: Top Ten results listed within this utility are as of March 13, 2026.<P>");
 #print h2("The top ten is being tracked manually while we work on compiling the results for this page.<P>");
 print h2("Select a Stroke,Distance, Gender, and Age bracket before submitting.<P>");
 print ("   Applicable Distances for Backstroke, Breaststroke, and Butterfly Events are 25, 50, 100, and 200.<P>");
