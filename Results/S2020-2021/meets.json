@@ -1,0 +1,83 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2020-2021"
+                 ],
+    "season":  "S2020-2021",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2020-09-13_Virtual_Meet_1",
+                      "dateText":  "Sep. 13-19",
+                      "location":  "Virtual Meet 1",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2020-10-11_Virtual_Meet_2",
+                      "dateText":  "Oct. 11-17",
+                      "location":  "Virtual Meet 2",
+                      "director":  "Carol Ide",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2020-11-14_Virtual_Meet_3",
+                      "dateText":  "Nov. 14-21",
+                      "location":  "Virtual Meet 3",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2020-12-06_Virtual_Meet_4",
+                      "dateText":  "Dec. 6-12",
+                      "location":  "Virtual Meet 4",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2021-02-07_Franklin_YMCA",
+                      "dateText":  "Feb. 7",
+                      "location":  "Franklin YMCA",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2021-02-14_Virtual_Meet_5",
+                      "dateText":  "Feb. 14-20",
+                      "location":  "Virtual Meet 5",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "Mar. 14-20",
+                      "location":  "Virtual Meet 6",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "./Virtual-6-20.html",
+                                             "label":  "Results",
+                                             "target":  "top",
+                                             "at":  0
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  "2021-04-11_Virtual_Meet_7",
+                      "dateText":  "Apr. 11-17",
+                      "location":  "Virtual Meet 7",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A + B"
+                  }
+              ]
+}

@@ -1,0 +1,198 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2024-2025"
+                 ],
+    "season":  "S2024-2025",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2024-09-15_Sewickley_Valley_YMCA",
+                      "dateText":  "Sept. 15",
+                      "location":  "Sewickley Valley YMCA",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 9/19/24)"
+                  },
+                  {
+                      "folder":  "2024-10-06_Edinboro_University",
+                      "dateText":  "Oct. 6",
+                      "location":  "Edinboro University",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 10/10/24)"
+                  },
+                  {
+                      "folder":  "2024-10-20_Oil_City_YMCA",
+                      "dateText":  "Oct. 20",
+                      "location":  "Oil City YMCA",
+                      "director":  "Jen McClellan",
+                      "schedule":  "Reverse A",
+                      "resultsNote":  " (Revised 10/24/24)"
+                  },
+                  {
+                      "folder":  "2024-11-03_Harrison_County_YMCA_Bridge_Sports_Complex",
+                      "dateText":  "Nov. 3",
+                      "location":  "Harrison County YMCA @ Bridge Sports Complex",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 11/10/24)"
+                  },
+                  {
+                      "folder":  "2024-11-17_Meadville_Area_Recreation_Complex_MARC",
+                      "dateText":  "Nov. 17",
+                      "location":  "Meadville Area Recreation Complex (MARC)",
+                      "director":  "Carol Ide",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2024-12-08_Cranberry_Rose_Schneider_YMCA",
+                      "dateText":  "Dec. 8",
+                      "location":  "Cranberry - Rose Schneider YMCA",
+                      "director":  "Jen McClellan",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 12/15/24)",
+                      "meetEventsLabel":  "Team Rep Meet File (Revised 11/28/24)"
+                  },
+                  {
+                      "folder":  "2024-12-15_Christmas_Virtual",
+                      "dateText":  "Dec. 15 - Dec. 22",
+                      "location":  "Christmas Virtual",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A + B NO 25's",
+                      "resultsNote":  " (Revised 1/26/25)"
+                  },
+                  {
+                      "folder":  "2025-01-05_Grove_City_YMCA",
+                      "dateText":  "Jan. 5",
+                      "location":  "Grove City YMCA",
+                      "director":  "Jen McClellan",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 1/11/25)"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "Postponed",
+                      "location":  "Hollidaysburg, PA Hollidaysburg High School",
+                      "sublines":  [
+                                       "<a href=\"https://maps.app.goo.gl/AHkw4tjx1PrWZPeT6\" target=\"_blank\">1510 Montgomery St. Hollidaysburg, PA 16648</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "Reverse B",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "Meet_Events-Hollidaysburg-19Jan2025-001.zip",
+                                             "label":  "Team Rep Meet File",
+                                             "target":  "top",
+                                             "at":  0
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "Postponed",
+                      "location":  "Hollidaysburg, PA Hollidaysburg High School",
+                      "sublines":  [
+                                       "<a href=\"https://maps.app.goo.gl/AHkw4tjx1PrWZPeT6\" target=\"_blank\">1510 Montgomery St. Hollidaysburg, PA 16648</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "1650",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "Meet_Events-1650_Freestyle_Meet_in_Hollidaysburg-19Jan2025-001.zip",
+                                             "label":  "Team Rep Meet File",
+                                             "target":  "top",
+                                             "at":  0
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  "2025-02-02_Grove_City_YMCA",
+                      "dateText":  "Feb. 2",
+                      "location":  "Grove City YMCA",
+                      "director":  "Jen McClellan",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 2/6/25)"
+                  },
+                  {
+                      "folder":  "2025-02-09_Hollidaysburg_PA_Hollidaysburg_High_School",
+                      "dateText":  "Feb. 9",
+                      "location":  "Hollidaysburg, PA Hollidaysburg High School",
+                      "sublines":  [
+                                       "<a href=\"https://maps.app.goo.gl/AHkw4tjx1PrWZPeT6\" target=\"_blank\">1510 Montgomery St. Hollidaysburg, PA 16648</a>"
+                                   ],
+                      "director":  "Loren Hershberger",
+                      "schedule":  "Reverse B",
+                      "resultsNote":  " (Revised 2/26/25)"
+                  },
+                  {
+                      "folder":  "2025-02-09_Hollidaysburg_PA_Hollidaysburg_High_School",
+                      "dateText":  "Feb. 9",
+                      "location":  "Hollidaysburg, PA Hollidaysburg High School",
+                      "sublines":  [
+                                       "<a href=\"https://maps.app.goo.gl/AHkw4tjx1PrWZPeT6\" target=\"_blank\">1510 Montgomery St. Hollidaysburg, PA 16648</a>"
+                                   ],
+                      "director":  "Loren Hershberger",
+                      "schedule":  "1650",
+                      "cardLinks":  [
+                                        "results"
+                                    ],
+                      "resultsFile":  "Results_Hollidaysburg_1650_2025_02_09_r0.pdf"
+                  },
+                  {
+                      "folder":  "2025-02-16_Youngstown_YMCA",
+                      "dateText":  "Feb. 16",
+                      "location":  "Youngstown YMCA",
+                      "sublines":  [
+                                       "<a href=\"https://maps.app.goo.gl/2pxkqFurqXtJxwWV9\" target=\"_blank\">17 N. Champion St. Youngstown, OH 44503</a>"
+                                   ],
+                      "director":  "Carol Ide",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 2/22/25)"
+                  },
+                  {
+                      "folder":  "2025-03-02_Corry_YMCA",
+                      "dateText":  "March 2",
+                      "location":  "Corry YMCA",
+                      "director":  "Jen McClellan",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 3/24/25)"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "Sept. 3- Mar. 2",
+                      "location":  "1650 Mail-In, Marathon, IronPerson",
+                      "director":  "1650 Mail-In: Steve Muthler Marathon & IronPerson: Mark Murtha",
+                      "schedule":  "Results"
+                  },
+                  {
+                      "folder":  "2025-04-05_AMYMSA_Championships",
+                      "dateText":  "April 5 & 6",
+                      "location":  "AMYMSA Championships",
+                      "sublines":  [
+                                       "<a href=\"https://www.thebridgewv.com/\" target=\"_blank\">The Bridge Sports Complex</a>",
+                                       "UHC Aquatic Center",
+                                       "<a href=\"https://goo.gl/maps/2fwZYmrvWvGyA9vRA\" target=\"_blank\">425 Forrester Boulevard Bridgeport, WV 26330</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "Saturday: 1000 Free + Sched. A Sunday: 500 Free + Sched. B",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "../.././newsletters/2025_Championship_Newsletter_Part_2.pdf",
+                                             "label":  "Team Scores",
+                                             "target":  "top",
+                                             "at":  1
+                                         }
+                                     ]
+                  }
+              ]
+}

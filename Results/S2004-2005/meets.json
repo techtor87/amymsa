@@ -1,0 +1,108 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2004-2005"
+                 ],
+    "season":  "S2004-2005",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2004-09-19_Sewickley_YMCA",
+                      "dateText":  "Sep. 19",
+                      "location":  "Sewickley YMCA",
+                      "schedule":  "B",
+                      "linkTarget":  ""
+                  },
+                  {
+                      "folder":  "2004-10-10_Jamestown_YMCA",
+                      "dateText":  "Oct. 10",
+                      "location":  "Jamestown YMCA",
+                      "schedule":  "A",
+                      "linkTarget":  ""
+                  },
+                  {
+                      "folder":  "2004-10-24_Cumberland_YMCA",
+                      "dateText":  "Oct. 24",
+                      "location":  "Cumberland YMCA",
+                      "schedule":  "A",
+                      "linkTarget":  ""
+                  },
+                  {
+                      "folder":  "2004-11-07_Erie_Fairview_High_School",
+                      "dateText":  "Nov. 7",
+                      "location":  "Erie (Fairview High School)",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2004-11-21_Greensburg_YMCA",
+                      "dateText":  "Nov. 21",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2004-12-12_Meadville_at_Meadville_REC_Complex",
+                      "dateText":  "Dec. 12",
+                      "location":  "Meadville (at Meadville REC Complex)",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2005-01-09_Grove_City_YMCA",
+                      "dateText":  "Jan. 9",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2005-01-23_Allegheny_Valley_YMCA",
+                      "dateText":  "Jan. 23",
+                      "location":  "Allegheny Valley YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2005-02-06_Hollidaysburg_YMCA",
+                      "dateText":  "Feb. 6",
+                      "location":  "Hollidaysburg YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2005-02-20_Uniontown_YMCA",
+                      "dateText":  "Feb. 20",
+                      "location":  "Uniontown YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2005-03-06_Carnegie_Mellon_University",
+                      "dateText":  "Mar. 6",
+                      "location":  "Carnegie Mellon University",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "All Season",
+                      "location":  "1650 Mail-In",
+                      "schedule":  "N/A",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "./Mail-In-1650.html",
+                                             "label":  "Results",
+                                             "target":  "top",
+                                             "at":  0
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  "2005-04-09_Championships_at_Clarion_University",
+                      "dateText":  "Apr. 9 - 10",
+                      "location":  "Championships at Clarion University",
+                      "schedule":  "A and B(Modified)"
+                  }
+              ]
+}

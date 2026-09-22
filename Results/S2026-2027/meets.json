@@ -1,0 +1,135 @@
+{
+  "_comment": [
+    "Authored meet metadata for this season -- see Results/S2025-2026/meets.json",
+    "for the full field documentation. Regenerate the page with:",
+    "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2026-2027"
+  ],
+  "season": "S2026-2027",
+  "cardLinks": ["announcement", "results", "meetEvents"],
+  "meets": [
+    {
+      "folder": "2026-09-13_Sewickley_Valley_YMCA",
+      "start": "2026-09-13",
+      "dateText": "Sept. 13",
+      "location": "Sewickley Valley YMCA",
+      "director": "Mark Barnhart",
+      "schedule": "B"
+    },
+    {
+      "folder": "2026-10-04_Allegheny_College",
+      "start": "2026-10-04",
+      "dateText": "Oct. 4",
+      "location": "Allegheny College",
+      "sublines": [
+        "<a href=\"../../directions/Allegheny_College.pdf\" target=\"top\">(Directions)</a>",
+        "<a href=\"https://maps.app.goo.gl/nZcXZBKCqbLXone98\" target=\"_blank\">493 Highland Ave. Meadville, PA 16335</a>"
+      ],
+      "director": "Jen McClellan",
+      "schedule": "B"
+    },
+    {
+      "folder": "2026-10-18_St_Vincent_College",
+      "start": "2026-10-18",
+      "dateText": "Oct. 18",
+      "location": "St. Vincent College",
+      "director": "Mark Barnhart",
+      "schedule": "A"
+    },
+    {
+      "folder": null,
+      "start": "2026-11-01",
+      "dateText": "Nov. 1",
+      "location": "Oil City YMCA",
+      "director": "Jen McClellan",
+      "schedule": "Reverse B"
+    },
+    {
+      "folder": null,
+      "start": "2026-11-15",
+      "dateText": "Nov. 15",
+      "location": "Edinboro University",
+      "director": "Jen McClellan",
+      "schedule": "A"
+    },
+    {
+      "folder": null,
+      "start": "2026-12-06",
+      "dateText": "Dec. 6",
+      "location": "Cranberry YMCA",
+      "director": "Carol Ide",
+      "schedule": "A"
+    },
+    {
+      "folder": null,
+      "start": "2026-12-13",
+      "end": "2026-12-20",
+      "dateText": "Dec. 13 - Dec. 19",
+      "location": "Christmas Virtual",
+      "director": "Mark Barnhart",
+      "schedule": "A + B NO 25's"
+    },
+    {
+      "folder": null,
+      "start": "2027-01-10",
+      "dateText": "Jan. 10",
+      "location": "Grove City YMCA",
+      "director": "Carol Ide",
+      "schedule": "B"
+    },
+    {
+      "folder": null,
+      "start": "2027-01-24",
+      "dateText": "Jan. 24",
+      "location": "Harrison County YMCA @ Bridge Sports Complex",
+      "director": "Mark Barnhart",
+      "schedule": "B"
+    },
+    {
+      "folder": null,
+      "start": "2027-02-07",
+      "dateText": "Feb. 7",
+      "location": "Corry YMCA",
+      "director": "Jen McClellan",
+      "schedule": "A"
+    },
+    {
+      "folder": null,
+      "start": "2027-02-21",
+      "dateText": "Feb. 21",
+      "location": "Youngstown YMCA",
+      "sublines": [
+        "<a href=\"https://maps.app.goo.gl/2pxkqFurqXtJxwWV9\" target=\"_blank\">17 N. Champion St. Youngstown, OH 44503</a>"
+      ],
+      "director": "Carol Ide",
+      "schedule": "TBD A"
+    },
+    {
+      "folder": null,
+      "start": "2027-03-07",
+      "dateText": "Mar. 7",
+      "location": "TBD",
+      "director": "Carol Ide",
+      "schedule": "B"
+    },
+    {
+      "folder": null,
+      "dateText": "Sept. 8 - Mar. 7",
+      "location": "1650 Mail-In, Marathon, IronPerson",
+      "director": "1650 Mail-In: Steve Muthler Marathon &amp; IronPerson: Mark Murtha"
+    },
+    {
+      "folder": null,
+      "start": "2027-04-03",
+      "end": "2027-04-04",
+      "dateText": "April 3 &amp; 4",
+      "location": "AMYMSA Championships",
+      "sublines": [
+        "<a href=\"https://www.thebridgewv.com/\" target=\"_blank\">The Bridge Sports Complex</a>",
+        "UHC Aquatic Center",
+        "<a href=\"https://goo.gl/maps/2fwZYmrvWvGyA9vRA\" target=\"_blank\">425 Forrester Boulevard Bridgeport, WV 26330</a>"
+      ],
+      "director": "Mark Barnhart",
+      "schedule": "Saturday: 1000 Free + Sched. A Sunday: 500 Free + Sched. B"
+    }
+  ]
+}

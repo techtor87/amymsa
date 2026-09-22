@@ -1,0 +1,130 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2018-2019"
+                 ],
+    "season":  "S2018-2019",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2018-09-09_Baierl_Family_Y",
+                      "dateText":  "Sept. 9",
+                      "location":  "Baierl Family Y",
+                      "director":  "Steve Muthler",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2018-10-07_Oil_City_YMCA",
+                      "dateText":  "Oct. 7",
+                      "location":  "Oil City YMCA",
+                      "director":  "Carol Ide",
+                      "schedule":  "A Reversed - N/A"
+                  },
+                  {
+                      "folder":  "2018-10-21_Rose_E_Schneider_YMCA_Cranberry_Twp",
+                      "dateText":  "Oct. 21",
+                      "location":  "Rose E. Schneider YMCA (Cranberry Twp.)",
+                      "director":  "Carol Ide",
+                      "schedule":  "A / N/A"
+                  },
+                  {
+                      "folder":  "2018-11-04_Edinboro_University",
+                      "dateText":  "Nov. 4",
+                      "location":  "Edinboro University",
+                      "director":  "Steve Muthler",
+                      "schedule":  "B(Reversed) - N/A"
+                  },
+                  {
+                      "folder":  "2018-11-18_Greensburg_YMCA",
+                      "dateText":  "Nov. 18",
+                      "location":  "Greensburg YMCA",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2018-12-02_Sewickley_YMCA",
+                      "dateText":  "Dec. 2",
+                      "location":  "Sewickley YMCA",
+                      "director":  "Carol Ide",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  "2019-01-06_Grove_City_YMCA",
+                      "dateText":  "Jan. 6",
+                      "location":  "Grove City YMCA",
+                      "director":  "Steve Muthler",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "Jan. 20",
+                      "location":  "Duquesne University",
+                      "director":  "Steve Muthler",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2019-02-03_Franklin_YMCA",
+                      "dateText":  "Feb. 3",
+                      "location":  "Franklin YMCA",
+                      "director":  "Steve Muthler",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  "2019-02-17_Allegheny_Valley_YMCA",
+                      "dateText":  "Feb. 17",
+                      "location":  "Allegheny Valley YMCA",
+                      "director":  "Steve Muthler",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  "2019-03-03_Franklin_YMCA",
+                      "dateText":  "Mar. 3",
+                      "location":  "Franklin YMCA",
+                      "director":  "Steve Muthler",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2018-09-08_1650_Mail_In",
+                      "dateText":  "Sept. 8, 2018-Mar 3, 2019",
+                      "location":  "1650 Mail-In",
+                      "director":  "Steve Muthler",
+                      "schedule":  "NA"
+                  },
+                  {
+                      "folder":  "2019-04-06_AMYMSA_Championships_at",
+                      "dateText":  "April 6-7",
+                      "location":  "AMYMSA Championships at",
+                      "sublines":  [
+                                       "<a href=\"http://www.spireinstitute.org/\" target=\"top\">Spire Institute</a>",
+                                       "<cr> 5201 Spire Cir. Geneva, OH 44041</cr>"
+                                   ],
+                      "director":  "Steve Muthler",
+                      "schedule":  "Saturday: 1000 Free + Sched. B Sunday: 500 Free + Sched. A",
+                      "resultsFile":  "AMYMSA_Champs_2019.pdf",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "./2019-04-06_AMYMSA_Championships_at/AMYMSA_Champs_Team_Results.pdf",
+                                             "label":  "Team Results",
+                                             "target":  "top",
+                                             "at":  1
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  "2019-04-11_2019_YMCA_Masters_National_Meet_YMCA_of_Central_Florida",
+                      "dateText":  "April 11-14, 2019",
+                      "location":  "2019 YMCA Masters National Meet YMCA of Central Florida Aquatic Center Orlando, Florida",
+                      "director":  "N/A",
+                      "schedule":  "NA"
+                  }
+              ]
+}

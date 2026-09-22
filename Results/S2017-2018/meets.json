@@ -1,0 +1,113 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2017-2018"
+                 ],
+    "season":  "S2017-2018",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2017-09-10_Baierl_Family_Y",
+                      "dateText":  "Sept. 10",
+                      "location":  "Baierl Family Y",
+                      "director":  "Carol Ide",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2017-10-01_Allegheny_Valley_YMCA",
+                      "dateText":  "Oct. 1",
+                      "location":  "Allegheny Valley YMCA",
+                      "director":  "Mary Anne Savage",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2017-10-15_Clearfield_YMCA",
+                      "dateText":  "Oct. 15",
+                      "location":  "Clearfield YMCA",
+                      "director":  "Steve Muthler",
+                      "schedule":  "B (Reversed)"
+                  },
+                  {
+                      "folder":  "2017-11-05_Edinboro_University",
+                      "dateText":  "Nov. 5",
+                      "location":  "Edinboro University",
+                      "director":  "Bill Lawrence",
+                      "schedule":  "A(Reversed)"
+                  },
+                  {
+                      "folder":  "2017-11-19_Greensburg_YMCA",
+                      "dateText":  "Nov. 19",
+                      "location":  "Greensburg YMCA",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2017-12-03_Sewickley_YMCA",
+                      "dateText":  "Dec. 3",
+                      "location":  "Sewickley YMCA",
+                      "director":  "Carol Ide",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2018-01-07_Grove_City_YMCA",
+                      "dateText":  "Jan. 7",
+                      "location":  "Grove City YMCA",
+                      "director":  "Bill Lawrence",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2018-01-21_Duquesne_University",
+                      "dateText":  "Jan. 21",
+                      "location":  "Duquesne University",
+                      "director":  "Steve Muthler",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2018-02-04_Franklin_YMCA",
+                      "dateText":  "Feb. 4",
+                      "location":  "Franklin YMCA",
+                      "director":  "Bill Lawrence",
+                      "schedule":  "B (Reversed)"
+                  },
+                  {
+                      "folder":  "2018-02-18_Rose_E_Schneider_YMCA_Cranberry_Twp",
+                      "dateText":  "Feb. 18",
+                      "location":  "Rose E. Schneider YMCA (Cranberry Twp.)",
+                      "director":  "Mary Anne Savage",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2018-03-04_Oil_City_YMCA",
+                      "dateText":  "Mar. 4",
+                      "location":  "Oil City YMCA",
+                      "director":  "Steve Muthler",
+                      "schedule":  "A(Reversed)"
+                  },
+                  {
+                      "folder":  "2017-09-06_1650_Mail_In",
+                      "dateText":  "Sept. 6, 2017-Mar 4, 2018",
+                      "location":  "1650 Mail-In",
+                      "director":  "Mary Anne Savage",
+                      "schedule":  "NA"
+                  },
+                  {
+                      "folder":  "2018-04-07_Championships_at_Spire_Institute",
+                      "dateText":  "April 7-8",
+                      "location":  "Championships at Spire Institute",
+                      "sublines":  [
+                                       "<cr> 5201 Spire Cir. <cr> Geneva, OH 44041</cr></cr>"
+                                   ],
+                      "director":  "Steve Muthler",
+                      "schedule":  "Saturday: 1000 Free + Sched. A Sunday: 500 Free + Sched. B"
+                  }
+              ]
+}

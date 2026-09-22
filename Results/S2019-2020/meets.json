@@ -1,0 +1,117 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2019-2020"
+                 ],
+    "season":  "S2019-2020",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2019-09-15_Edinboro_University",
+                      "dateText":  "Sept. 15",
+                      "location":  "Edinboro University",
+                      "director":  "Steve Muthler",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2019-10-06_Oil_City_YMCA",
+                      "dateText":  "Oct. 6",
+                      "location":  "Oil City YMCA",
+                      "director":  "Steve Muthler",
+                      "schedule":  "B Reversed"
+                  },
+                  {
+                      "folder":  "2019-10-20_Rose_E_Schneider_YMCA_Cranberry_Twp",
+                      "dateText":  "Oct. 20",
+                      "location":  "Rose E. Schneider YMCA (Cranberry Twp.)",
+                      "director":  "Carol Ide",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2019-11-10_Edinboro_University",
+                      "dateText":  "Nov. 10",
+                      "location":  "Edinboro University",
+                      "director":  "Steve Muthler",
+                      "schedule":  "A(Reversed)"
+                  },
+                  {
+                      "folder":  "2019-11-24_Greensburg_YMCA",
+                      "dateText":  "Nov. 24",
+                      "location":  "Greensburg YMCA",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2019-12-08_Sewickley_YMCA",
+                      "dateText":  "Dec. 8",
+                      "location":  "Sewickley YMCA",
+                      "director":  "Carol Ide",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2020-01-05_Grove_City_YMCA",
+                      "dateText":  "Jan. 5",
+                      "location":  "Grove City YMCA",
+                      "director":  "Steve Muthler",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2020-01-19_Duquesne_University",
+                      "dateText":  "Jan. 19",
+                      "location":  "Duquesne University",
+                      "director":  "Carol Ide",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2020-02-02_Franklin_YMCA",
+                      "dateText":  "Feb. 2",
+                      "location":  "Franklin YMCA",
+                      "director":  "Steve Muthler",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2020-02-16_Allegheny_Valley_YMCA",
+                      "dateText":  "Feb. 16",
+                      "location":  "Allegheny Valley YMCA",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2020-03-01_Thelma_Lovette_YMCA_at_2114_Centre_Avenue_Pittsburgh_PA",
+                      "dateText":  "Mar. 1",
+                      "location":  "Thelma Lovette YMCA at 2114 Centre Avenue, Pittsburgh, PA 15219",
+                      "director":  "Carol Ide",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2019-09-07_1650_Mail_In",
+                      "dateText":  "Sept. 7, 2019-Mar 1, 2020",
+                      "location":  "1650 Mail-In",
+                      "director":  "Steve Muthler",
+                      "schedule":  "N/A"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "April 4-5",
+                      "location":  "AMYMSA Championships at Clarion University",
+                      "director":  "Steve Muthler",
+                      "schedule":  "Saturday: 1000 Free + Sched. A Sunday: 500 Free + Sched. B"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "May 7-10, 2020",
+                      "location":  "2020 YMCA Masters National Meet YMCA of Central Florida Aquatic Center Orlando, Florida",
+                      "director":  "N/A",
+                      "schedule":  "N/A"
+                  }
+              ]
+}

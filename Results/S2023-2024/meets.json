@@ -1,0 +1,157 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2023-2024"
+                 ],
+    "season":  "S2023-2024",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2023-09-10_Sewickley_Valley_YMCA",
+                      "dateText":  "Sept. 10",
+                      "location":  "Sewickley Valley YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/sewickley.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Carol Ide",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 11/13/23)"
+                  },
+                  {
+                      "folder":  "2023-10-08_Oil_City_YMCA",
+                      "dateText":  "Oct. 8",
+                      "location":  "Oil City YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/Oil_City_YMCA_Directions_Maps.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Jennifer McClellan",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 11/14/23)"
+                  },
+                  {
+                      "folder":  "2023-10-22_Edinboro_University",
+                      "dateText":  "Oct. 22",
+                      "location":  "Edinboro University",
+                      "sublines":  [
+                                       "<a href=\"../../directions/Edinboro_Univ_Map_Directions.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Carol Ide",
+                      "schedule":  "Reverse B",
+                      "resultsNote":  " (Revised 11/14/23)"
+                  },
+                  {
+                      "folder":  "2023-11-05_Allegheny_Valley_YMCA",
+                      "dateText":  "Nov. 5",
+                      "location":  "Allegheny Valley YMCA",
+                      "sublines":  [
+                                       "<a href=\"https://maps.app.goo.gl/1A4tgUVkmYmbMCWk9\" target=\"_blank\">5021 Freeport Rd Natrona Heights, PA 15065</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 11/21/23)"
+                  },
+                  {
+                      "folder":  "2023-11-19_Franklin_YMCA",
+                      "dateText":  "Nov. 19",
+                      "location":  "Franklin YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/Franklin-5-pages.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 12/27/23)"
+                  },
+                  {
+                      "folder":  "2023-12-03_Cranberry_Rose_Schneider_YMCA",
+                      "dateText":  "Dec. 3",
+                      "location":  "Cranberry - Rose Schneider YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/RES_YMCA_Directions.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 12/28/23)"
+                  },
+                  {
+                      "folder":  "2023-12-10_Christmas_Virtual",
+                      "dateText":  "Dec. 10 - Dec. 24",
+                      "location":  "Christmas Virtual",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A + B NO 25's",
+                      "resultsNote":  " (Revised 12/30/23)"
+                  },
+                  {
+                      "folder":  "2024-01-07_Grove_City_YMCA",
+                      "dateText":  "Jan. 7",
+                      "location":  "Grove City YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/GroveCityDirections.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "Reverse A",
+                      "resultsNote":  " (Revised 1/8/24)"
+                  },
+                  {
+                      "folder":  "2024-01-21_Meadville_Area_Recreation_Complex_MARC",
+                      "dateText":  "Jan. 21",
+                      "location":  "Meadville Area Recreation Complex (MARC)",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 1/31/24)"
+                  },
+                  {
+                      "folder":  "2024-02-04_Lawrence_County_YMCA",
+                      "dateText":  "Feb. 4",
+                      "location":  "Lawrence County YMCA",
+                      "director":  "Carol Ide",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2024-02-18_Youngstown_YMCA",
+                      "dateText":  "Feb. 18",
+                      "location":  "Youngstown YMCA",
+                      "sublines":  [
+                                       "<a href=\"https://maps.app.goo.gl/2pxkqFurqXtJxwWV9\" target=\"_blank\">17 N. Champion St. Youngstown, OH 44503</a>"
+                                   ],
+                      "director":  "Carol Ide",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2024-03-03_Harrison_County_YMCA_Bridge_Sports_Complex",
+                      "dateText":  "Mar. 3",
+                      "location":  "Harrison County YMCA @ Bridge Sports Complex",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 3/13/24)"
+                  },
+                  {
+                      "folder":  "2023-09-05_1650_Mail_In_Marathon_IronPerson",
+                      "dateText":  "Sept. 5- Mar. 3",
+                      "location":  "1650 Mail-In, Marathon, IronPerson",
+                      "director":  "1650 Mail-In: Steve Muthler Marathon & IronPerson: Mark Murtha"
+                  },
+                  {
+                      "folder":  "2024-04-06_AMYMSA_Championships",
+                      "dateText":  "April 6 & 7",
+                      "location":  "AMYMSA Championships",
+                      "sublines":  [
+                                       "<a href=\"https://www.clarion.edu/\" target=\"_blank\">Clarion University</a>",
+                                       "Waldo S. Tippin Gymnasium and Natatorium",
+                                       "<a href=\"https://goo.gl/maps/JTYW84B3h47RwhxX7\" target=\"_blank\">82 Greenville Ave Clarion, PA 16214</a>",
+                                       "<a href=\"../../newsletters/2024_Championship_Newsletter.pdf\" target=\"top\">Championship Newsletter</a>",
+                                       "<a href=\"../../newsletters/2024_Championship_Newsletter_Part_2.pdf\" target=\"top\">Championship Newsletter (Meet Details)</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "Saturday: 1000 Free + Sched. B Sunday: 500 Free + Sched. A"
+                  }
+              ]
+}

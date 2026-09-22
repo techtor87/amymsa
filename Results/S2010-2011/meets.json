@@ -1,0 +1,97 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2010-2011"
+                 ],
+    "season":  "S2010-2011",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2010-09-19_Baierl_Family_Y",
+                      "dateText":  "Sep. 19",
+                      "location":  "Baierl Family Y",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2010-10-10_Warren_County_Y_Meters_Pool",
+                      "dateText":  "Oct. 10",
+                      "location":  "Warren County Y (Meters Pool!)",
+                      "schedule":  "A -NA"
+                  },
+                  {
+                      "folder":  "2010-10-24_Hollidaysburg_YMCA",
+                      "dateText":  "Oct. 24",
+                      "location":  "Hollidaysburg YMCA",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2010-11-07_Erie_YMCA_Fairview_High_School",
+                      "dateText":  "Nov. 7",
+                      "location":  "Erie YMCA (Fairview High School)",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2010-11-21_Greensburg_YMCA",
+                      "dateText":  "Nov. 21",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "B- NA"
+                  },
+                  {
+                      "folder":  "2010-12-05_Cornell_High_School_Coraopolis_PA",
+                      "dateText":  "Dec. 5",
+                      "location":  "Cornell High School Coraopolis PA",
+                      "schedule":  "A (Reversed Order) - NA"
+                  },
+                  {
+                      "folder":  "2011-01-09_Grove_City_YMCA",
+                      "dateText":  "Jan. 9",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2011-01-23_Allegheny_Valley_YMCA",
+                      "dateText":  "Jan 23",
+                      "location":  "Allegheny Valley YMCA",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2011-02-06_Franklin_YMCA",
+                      "dateText":  "Feb. 6",
+                      "location":  "Franklin YMCA",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  "2011-02-20_Rose_E_Schneider_YMCA_Cranberry_Twp",
+                      "dateText":  "Feb. 20",
+                      "location":  "Rose E. Schneider YMCA (Cranberry Twp.)",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  "2011-03-06_Sewickley_YMCA",
+                      "dateText":  "Mar. 6",
+                      "location":  "Sewickley YMCA",
+                      "schedule":  "B -(Reversed Order of Events!) - 11am"
+                  },
+                  {
+                      "folder":  "2010-09-07_1650_Mail_In",
+                      "dateText":  "Sep 7, 2010-Mar 6, 2010",
+                      "location":  "1650 Mail-In",
+                      "schedule":  "NA"
+                  },
+                  {
+                      "folder":  "2011-04-02_Championships_at_Clarion_University",
+                      "dateText":  "Apr.2 - 3",
+                      "location":  "Championships at Clarion University",
+                      "schedule":  "Saturday: 1000 Free Sched. B Sunday: 500 Free Sched. A"
+                  }
+              ]
+}

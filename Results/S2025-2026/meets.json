@@ -1,0 +1,178 @@
+{
+  "_comment": [
+    "Authored meet metadata for this season. Everything here is information that",
+    "CANNOT be derived from the files on disk: display date text, the location name",
+    "as it should appear on the card (which sometimes differs from the folder name),",
+    "meet director, schedule badge, sublines, and revision notes.",
+    "",
+    "The files themselves (Results / Heat Sheets / Team Rep Meet Events / Announcements)",
+    "are discovered by scanning each meet's folder -- do not list them here.",
+    "",
+    "Run:  pwsh -File tools/Update-SeasonPage.ps1 -Season S2025-2026",
+    "to regenerate the meet cards and the Downloads panel in season.html.",
+    "",
+    "Field notes:",
+    "  folder       - meet subfolder under this season, or null for a meet with no files.",
+    "  start / end  - ISO dates. 'start' is what upcoming-meets.js keys on; omit it for",
+    "                 season-long entry windows so the homepage widget skips them.",
+    "                 'end' is only needed for meets spanning more than one day.",
+    "  sublines     - raw HTML fragments, rendered one per .meet-card-subline div.",
+    "  resultsNote  - trailing text after the Results link, e.g. '(Revised 10/15/25)'.",
+    "  extraLinks   - hand-authored links (e.g. external sites) appended after the",
+    "                 file-derived ones."
+  ],
+  "season": "S2025-2026",
+  "cardLinks": ["announcement", "results", "meetEvents"],
+  "meets": [
+    {
+      "folder": "2025-09-14_Sewickley_Valley_YMCA",
+      "start": "2025-09-14",
+      "dateText": "Sept. 14",
+      "location": "Sewickley Valley YMCA",
+      "director": "Carol Ide",
+      "schedule": "A"
+    },
+    {
+      "folder": "2025-10-05_Edinboro_University",
+      "start": "2025-10-05",
+      "dateText": "Oct. 5",
+      "location": "Edinboro University",
+      "director": "Jen McClellan",
+      "schedule": "B",
+      "resultsNote": " (Revised 10/15/25)"
+    },
+    {
+      "folder": "2025-10-19_Greensburg_YMCA",
+      "start": "2025-10-19",
+      "dateText": "Oct. 19",
+      "location": "Greensburg YMCA",
+      "director": "Mark Barnhart",
+      "schedule": "B",
+      "resultsNote": " (Revised 10/19/25)"
+    },
+    {
+      "folder": "2025-11-02_Hollidaysburg_High_School",
+      "start": "2025-11-02",
+      "dateText": "Nov. 2",
+      "location": "Hollidaysburg High School",
+      "sublines": [
+        "<a href=\"https://maps.app.goo.gl/AHkw4tjx1PrWZPeT6\" target=\"_blank\">1510 Montgomery St. Hollidaysburg, PA 16648</a>"
+      ],
+      "director": "Loren Hershberger",
+      "schedule": "A"
+    },
+    {
+      "folder": "2025-11-16_Oil_City_YMCA",
+      "start": "2025-11-16",
+      "dateText": "Nov. 16",
+      "location": "Oil City YMCA",
+      "director": "Jen McClellan",
+      "schedule": "Reverse A"
+    },
+    {
+      "folder": "2025-12-07_Cranberry_YMCA",
+      "start": "2025-12-07",
+      "dateText": "Dec. 7",
+      "location": "Sewickley Valley YMCA",
+      "director": "Jen McClellan",
+      "schedule": "B",
+      "resultsNote": " (Revised 1/22/26)",
+      "note": "Card says Sewickley Valley YMCA but every file for this meet says Cranberry; see REORGANIZATION_ISSUES.md."
+    },
+    {
+      "folder": "2025-12-14_Christmas_Virtual",
+      "start": "2025-12-14",
+      "end": "2025-12-21",
+      "dateText": "Dec. 14 - Dec. 21",
+      "location": "Christmas Virtual",
+      "director": "Mark Barnhart",
+      "schedule": "A + B NO 25's",
+      "resultsNote": " (Revised 1/4/26)"
+    },
+    {
+      "folder": "2026-01-04_Grove_City_YMCA",
+      "start": "2026-01-04",
+      "dateText": "Jan. 4",
+      "location": "Grove City YMCA",
+      "director": "Jen McClellan",
+      "schedule": "A"
+    },
+    {
+      "folder": "2026-01-18_Franklin_YMCA",
+      "start": "2026-01-18",
+      "dateText": "Jan. 18",
+      "location": "Franklin YMCA",
+      "director": "Jen McClellan",
+      "schedule": "A",
+      "resultsNote": " (Revised 1/26/26)"
+    },
+    {
+      "folder": "2026-02-01_The_Bridge_Sports_Complex",
+      "start": "2026-02-01",
+      "dateText": "Feb. 1",
+      "location": "Harrison County YMCA @ Bridge Sports Complex",
+      "director": "Mark Barnhart",
+      "schedule": "Reverse B"
+    },
+    {
+      "folder": "2026-02-15_Youngstown_YMCA",
+      "start": "2026-02-15",
+      "dateText": "Feb. 15",
+      "location": "Youngstown YMCA",
+      "sublines": [
+        "<a href=\"https://maps.app.goo.gl/2pxkqFurqXtJxwWV9\" target=\"_blank\">17 N. Champion St. Youngstown, OH 44503</a>"
+      ],
+      "director": "Carol Ide",
+      "schedule": "B",
+      "resultsNote": " (Revised 2/19/26)"
+    },
+    {
+      "folder": "2026-03-08_Allegheny_College",
+      "start": "2026-03-08",
+      "dateText": "Mar. 8",
+      "location": "Allegheny College",
+      "sublines": [
+        "<a href=\"../../directions/Allegheny_College.pdf\" target=\"top\">(Directions)</a>",
+        "<a href=\"https://maps.app.goo.gl/nZcXZBKCqbLXone98\" target=\"_blank\">493 Highland Ave. Meadville, PA 16335</a>"
+      ],
+      "director": "Carol Ide",
+      "schedule": "A",
+      "resultsNote": " (Revised 3/14/26)"
+    },
+    {
+      "folder": "2026-03-08_1650_MailIn_Marathon_IronPerson",
+      "dateText": "Sept. 2 - Mar. 8",
+      "location": "1650 Mail-In, Marathon, IronPerson",
+      "director": "1650 Mail-In: Steve Muthler Marathon &amp; IronPerson: Mark Murtha"
+    },
+    {
+      "folder": "2026-04-11_AMYMSA_Championships",
+      "start": "2026-04-11",
+      "end": "2026-04-12",
+      "dateText": "April 11 &amp; 12",
+      "location": "AMYMSA Championships",
+      "sublines": [
+        "<a href=\"https://www.clarion.edu/\" target=\"_blank\">Clarion University</a>",
+        "Waldo S. Tippin Gymnasium and Natatorium",
+        "<a href=\"https://goo.gl/maps/JTYW84B3h47RwhxX7\" target=\"_blank\">82 Greenville Ave Clarion, PA 16214</a>",
+        "<a href=\"../../newsletters/2026_Championship_Newsletter.pdf\" target=\"top\">Championship Newsletter</a>",
+        "<a href=\"../../newsletters/2026_Championship_Meet_Rules_&amp;_Policies.pdf\" target=\"top\">Championship Rules / Policies</a>"
+      ],
+      "director": "Mark Barnhart",
+      "schedule": "Saturday: 1000 Free + Sched. B Sunday: 500 Free + Sched. A"
+    },
+    {
+      "folder": null,
+      "dateText": "April 16-19",
+      "location": "2026 YMCA Masters National Meet Selby Aquatic Center, Sarasota, FL",
+      "director": "N/A",
+      "extraLinks": [
+        {
+          "href": "https://www.ymcaswimminganddiving.org/page/ymca-nationals/2026-ymca-national-masters-meet",
+          "label": "Visit website for Details",
+          "target": "top"
+        }
+      ]
+    }
+  ]
+}

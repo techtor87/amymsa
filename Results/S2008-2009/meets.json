@@ -1,0 +1,97 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2008-2009"
+                 ],
+    "season":  "S2008-2009",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2008-09-14_Baierl_Family_Y",
+                      "dateText":  "Sep. 14",
+                      "location":  "Baierl Family Y",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2008-10-05_Jamestown_YMCA",
+                      "dateText":  "Oct. 5",
+                      "location":  "Jamestown YMCA",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2008-10-19_Uniontown_YMCA",
+                      "dateText":  "Oct. 19",
+                      "location":  "Uniontown YMCA",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2008-11-09_Erie_YMCA_Fairview_High_School",
+                      "dateText":  "Nov. 9",
+                      "location":  "Erie YMCA (Fairview High School)",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2008-11-23_Greensburg_YMCA",
+                      "dateText":  "Nov. 23",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2008-12-07_Sewickley_YMCA",
+                      "dateText":  "Dec. 7",
+                      "location":  "Sewickley YMCA",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2009-01-04_Grove_City_YMCA",
+                      "dateText":  "Jan. 4",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2009-01-18_Allegheny_Valley_YMCA",
+                      "dateText":  "Jan. 18",
+                      "location":  "Allegheny Valley YMCA",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2009-02-01_Franklin_YMCA",
+                      "dateText":  "Feb. 1",
+                      "location":  "Franklin YMCA",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2009-02-15_Hollidaysburg_YMCA",
+                      "dateText":  "Feb. 15",
+                      "location":  "Hollidaysburg YMCA",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2009-03-01_Newcastle_YMCA",
+                      "dateText":  "Mar. 1",
+                      "location":  "Newcastle YMCA",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2008-09-05_1650_Mail_In",
+                      "dateText":  "Sep 5-Mar 1",
+                      "location":  "1650 Mail-In",
+                      "schedule":  "NA"
+                  },
+                  {
+                      "folder":  "2009-04-04_Championships_at_Clarion_University",
+                      "dateText":  "Apr. 4 - 5",
+                      "location":  "Championships at Clarion University",
+                      "schedule":  "1000 Free and Sched. B (Sat.) 500 Free and Sched. A (Sun)"
+                  }
+              ]
+}

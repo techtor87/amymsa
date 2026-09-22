@@ -1,0 +1,20 @@
+<article class="meet-card"{{DATA_ATTRS}}>
+    <div class="meet-card-date">{{DATE_TEXT}}</div>
+    <h3 class="meet-card-location">{{LOCATION}}</h3>
+{{#SUBLINES}}
+    <div class="meet-card-subline">{{SUBLINE}}</div>
+{{/SUBLINES}}
+{{#DIRECTOR}}
+    <p class="meet-card-meta"><strong>Meet Director:</strong> {{DIRECTOR}}</p>
+{{/DIRECTOR}}
+{{#SCHEDULE}}
+    <div class="meet-card-tags"><span class="badge">Schedule: {{SCHEDULE}}</span></div>
+{{/SCHEDULE}}
+{{#LINKS}}
+    <div class="meet-card-links">
+{{#LINK}}
+        <a href="{{HREF}}"{{TARGET_ATTR}}>{{LABEL}}</a>{{NOTE}}
+{{/LINK}}
+    </div>
+{{/LINKS}}
+</article>
