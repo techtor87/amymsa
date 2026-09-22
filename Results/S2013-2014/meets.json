@@ -1,0 +1,97 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2013-2014"
+                 ],
+    "season":  "S2013-2014",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2013-09-15_Baierl_Family_Y",
+                      "dateText":  "Sep. 15",
+                      "location":  "Baierl Family Y",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2013-10-06_Indiana_University_of_PA",
+                      "dateText":  "Oct. 6",
+                      "location":  "Indiana University of PA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2013-10-20_Hollidaysburg_YMCA",
+                      "dateText":  "Oct. 20",
+                      "location":  "Hollidaysburg YMCA",
+                      "schedule":  "B (Reversed)"
+                  },
+                  {
+                      "folder":  "2013-11-03_Clearfield_YMCA",
+                      "dateText":  "Nov. 3",
+                      "location":  "Clearfield YMCA",
+                      "schedule":  "A (Reversed)"
+                  },
+                  {
+                      "folder":  "2013-11-17_Greensburg_YMCA",
+                      "dateText":  "Nov. 17",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2013-12-01_Sewickley_YMCA",
+                      "dateText":  "Dec. 1",
+                      "location":  "Sewickley YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2014-01-05_Grove_City_YMCA",
+                      "dateText":  "Jan. 5",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2014-01-19_Allegheny_Valley_YMCA",
+                      "dateText":  "Jan 19",
+                      "location":  "Allegheny Valley YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2014-02-09_Franklin_YMCA",
+                      "dateText":  "Feb. 9",
+                      "location":  "Franklin YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2014-02-23_Rose_E_Schneider_YMCA_Cranberry_Twp",
+                      "dateText":  "Feb. 23",
+                      "location":  "Rose E. Schneider YMCA (Cranberry Twp.)",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2014-03-09_Edinboro_Univ_of_PA_McComb_Fieldhouse",
+                      "dateText":  "Mar. 9",
+                      "location":  "Edinboro Univ. of PA, McComb Fieldhouse",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2013-09-03_1650_Mail_In",
+                      "dateText":  "Sep 3, 2011-Mar 9, 2013",
+                      "location":  "1650 Mail-In",
+                      "schedule":  "NA"
+                  },
+                  {
+                      "folder":  "2014-04-05_Championships_at_Indiana_University_Indiana_PA",
+                      "dateText":  "April 5-6",
+                      "location":  "Championships at Indiana University (Indiana, PA)",
+                      "schedule":  "Saturday: 1000 Free + Sched. A Sunday: 500 Free + Sched. B"
+                  }
+              ]
+}

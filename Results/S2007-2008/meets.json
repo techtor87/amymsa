@@ -1,0 +1,97 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2007-2008"
+                 ],
+    "season":  "S2007-2008",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2007-09-16_Sewickley_YMCA",
+                      "dateText":  "Sep. 16",
+                      "location":  "Sewickley YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2007-10-07_Jamestown_YMCA",
+                      "dateText":  "Oct. 7",
+                      "location":  "Jamestown YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2007-10-21_Uniontown_YMCA",
+                      "dateText":  "Oct. 21",
+                      "location":  "Uniontown YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2007-11-04_Erie_YMCA_Fairview_High_School",
+                      "dateText":  "Nov. 4",
+                      "location":  "Erie YMCA (Fairview High School)",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2007-11-18_Greensburg_YMCA",
+                      "dateText":  "Nov. 18",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2007-12-09_Baierl_Family_Y",
+                      "dateText":  "Dec. 9",
+                      "location":  "Baierl Family Y",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2008-01-06_Grove_City_YMCA",
+                      "dateText":  "Jan. 6",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2008-01-20_Allegheny_Valley_YMCA",
+                      "dateText":  "Jan. 20",
+                      "location":  "Allegheny Valley YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2008-02-03_Franklin_YMCA",
+                      "dateText":  "Feb. 3",
+                      "location":  "Franklin YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2008-02-17_Hollidaysburg_YMCA",
+                      "dateText":  "Feb. 17",
+                      "location":  "Hollidaysburg YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2008-03-02_Newcastle_YMCA",
+                      "dateText":  "Mar. 2",
+                      "location":  "Newcastle YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2007-09-04_1650_Mail_In",
+                      "dateText":  "Sep 4-Mar 2",
+                      "location":  "1650 Mail-In",
+                      "schedule":  "N/A"
+                  },
+                  {
+                      "folder":  "2008-04-05_Championships_at_Clarion_University",
+                      "dateText":  "Apr. 5 - 6",
+                      "location":  "Championships at Clarion University",
+                      "schedule":  "N/A"
+                  }
+              ]
+}

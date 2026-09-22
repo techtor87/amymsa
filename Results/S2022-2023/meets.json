@@ -1,0 +1,166 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2022-2023"
+                 ],
+    "season":  "S2022-2023",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2022-09-11_Sewickley_Valley_YMCA",
+                      "dateText":  "Sept. 11",
+                      "location":  "Sewickley Valley YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/sewickley.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Carol Ide",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 1/11/23)"
+                  },
+                  {
+                      "folder":  "2022-10-09_Oil_City_YMCA",
+                      "dateText":  "Oct. 9",
+                      "location":  "Oil City YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/Oil_City_YMCA_Directions_Maps.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Steve Muthler",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 1/11/23)"
+                  },
+                  {
+                      "folder":  "2022-10-23_Virtual_Meet_1",
+                      "dateText":  "Oct. 23-29",
+                      "location":  "Virtual Meet #1",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 1/11/23)"
+                  },
+                  {
+                      "folder":  "2022-11-06_Cranberry_Rose_Schneider_YMCA",
+                      "dateText":  "Nov. 6",
+                      "location":  "Cranberry - Rose Schneider YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/RES_YMCA_Directions.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Carol Ide",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 1/30/24)"
+                  },
+                  {
+                      "folder":  "2022-11-20_Harrison_County_YMCA_Bridge_Sports_Complex",
+                      "dateText":  "Nov. 20",
+                      "location":  "Harrison County YMCA @ Bridge Sports Complex",
+                      "director":  "Carol Ide",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 2/5/23)"
+                  },
+                  {
+                      "folder":  "2022-12-04_Virtual_Meet_2",
+                      "dateText":  "Dec. 4-10",
+                      "location":  "Virtual Meet #2",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 1/11/23)"
+                  },
+                  {
+                      "folder":  "2023-01-08_Grove_City_YMCA",
+                      "dateText":  "Jan. 8",
+                      "location":  "Grove City YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/GroveCityDirections.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Carol Ide",
+                      "schedule":  "Reverse B",
+                      "resultsNote":  " (Revised 1/11/23"
+                  },
+                  {
+                      "folder":  "2023-01-22_Franklin_YMCA",
+                      "dateText":  "Jan. 22",
+                      "location":  "Franklin YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/Franklin-5-pages.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Steve Muthler",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 2/5/23)"
+                  },
+                  {
+                      "folder":  "2023-02-05_Lawrence_County_YMCA",
+                      "dateText":  "Feb. 5",
+                      "location":  "Lawrence County YMCA",
+                      "director":  "Carol Ide",
+                      "schedule":  "Reverse A",
+                      "resultsNote":  " (Revised 2/9/23)"
+                  },
+                  {
+                      "folder":  "2023-02-19_Meadville_Area_Recreation_Complex_MARC",
+                      "dateText":  "Feb. 19",
+                      "location":  "Meadville Area Recreation Complex (MARC)",
+                      "director":  "Carol Ide",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 2/26/23)"
+                  },
+                  {
+                      "folder":  "2023-03-05_Virtual_Meet_3",
+                      "dateText":  "Mar. 5-11",
+                      "location":  "Virtual Meet #3",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 3/16/2023)"
+                  },
+                  {
+                      "folder":  "2022-09-06_1650_Mail_In_Marathon_IronPerson",
+                      "dateText":  "Sept. 6- Mar. 11",
+                      "location":  "1650 Mail-In, Marathon, IronPerson",
+                      "director":  "1650 Mail-In: Steve Muthler Marathon & IronPerson: Mark Murtha",
+                      "resultsLabel":  "Results"
+                  },
+                  {
+                      "folder":  "2023-04-01_AMYMSA_Championships",
+                      "dateText":  "April 1 & 2",
+                      "location":  "AMYMSA Championships",
+                      "sublines":  [
+                                       "<a href=\"https://www.thebridgewv.com/\" target=\"_blank\">The Bridge Sports Complex</a>",
+                                       "UHC Aquatic Center",
+                                       "<a href=\"https://goo.gl/maps/2fwZYmrvWvGyA9vRA\" target=\"_blank\">425 Forrester Boulevard Bridgeport, WV 26330</a>",
+                                       "<a href=\"../../newsletters/2023_Championship_Newsletter.pdf\" target=\"top\">Championship Newsletter</a>",
+                                       "<a href=\"../../newsletters/2023_Championship_Newsletter_Part_2.pdf\" target=\"top\">Championship Newsletter (Meet Details)</a>",
+                                       "<a href=\"../../directions/TheBridgeRecreationComplex(WV)Directions.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "Saturday: 1000 Free + Sched. A Sunday: 500 Free + Sched. B",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "2023-04-01_AMYMSA_Championships/2023_Championship_Team_Scores.pdf",
+                                             "label":  "Team Scores",
+                                             "target":  "top",
+                                             "at":  1
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "April 20-23",
+                      "location":  "2023 YMCA Masters National Meet Ft. Lauderdale Aquatic Center, Ft. Lauderdale, FL",
+                      "director":  "N/A",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "https://www.teamunify.com/team/yusa/page/ymca-nationals/2023-ymca-national-masters-meet",
+                                             "label":  "Visit website for Details",
+                                             "target":  "top",
+                                             "at":  0
+                                         }
+                                     ]
+                  }
+              ]
+}

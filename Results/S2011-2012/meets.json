@@ -1,0 +1,114 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2011-2012"
+                 ],
+    "season":  "S2011-2012",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2011-09-18_Baierl_Family_Y",
+                      "dateText":  "Sep. 18",
+                      "location":  "Baierl Family Y",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2011-10-09_Jamestown",
+                      "dateText":  "Oct. 9",
+                      "location":  "Jamestown",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2011-10-23_Hollidaysburg_YMCA",
+                      "dateText":  "Oct. 23",
+                      "location":  "Hollidaysburg YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2011-11-06_Erie_YMCA_Fairview_High_School",
+                      "dateText":  "Nov. 6",
+                      "location":  "Erie YMCA (Fairview High School)",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2011-11-20_Greensburg_YMCA",
+                      "dateText":  "Nov. 20",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2011-12-04_Sewickley_YMCA",
+                      "dateText":  "Dec. 4",
+                      "location":  "Sewickley YMCA",
+                      "schedule":  "B (Reverse Order)"
+                  },
+                  {
+                      "folder":  "2012-01-08_Grove_City_YMCA",
+                      "dateText":  "Jan. 8",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2012-01-22_Allegheny_Valley_YMCA",
+                      "dateText":  "Jan 22",
+                      "location":  "Allegheny Valley YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2012-02-05_Clearfield_YMCA",
+                      "dateText":  "Feb. 5",
+                      "location":  "Clearfield YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2012-02-19_Rose_E_Schneider_YMCA_Cranberry_Twp",
+                      "dateText":  "Feb. 19",
+                      "location":  "Rose E. Schneider YMCA (Cranberry Twp.)",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2012-03-04_South_Hills_Duquesne_University",
+                      "dateText":  "Mar. 4",
+                      "location":  "South Hills (Duquesne University)",
+                      "schedule":  "A (Reverse Order)"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "Sep 6, 2011-Mar 4, 2012",
+                      "location":  "1650 Mail-In",
+                      "schedule":  "NA",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "./Mail-In-1650-2012.html",
+                                             "label":  "Results",
+                                             "target":  "top",
+                                             "at":  0
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  "2012-03-31_Championships_at_Clarion_University",
+                      "dateText":  "March 31 to April 1",
+                      "location":  "Championships at Clarion University",
+                      "schedule":  "Saturday: 1000 Free + Sched. A Sunday: 500 Free + Sched. B",
+                      "resultsFile":  "2012_Champs_Results.html",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "./2012-03-31_Championships_at_Clarion_University/ChampsMeetDivisionScores2012.pdf",
+                                             "label":  "Division/Team Scores",
+                                             "target":  "top",
+                                             "at":  1
+                                         }
+                                     ]
+                  }
+              ]
+}

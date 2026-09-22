@@ -1,0 +1,106 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2009-2010"
+                 ],
+    "season":  "S2009-2010",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2009-09-13_Baierl_Family_Y",
+                      "dateText":  "Sep. 13",
+                      "location":  "Baierl Family Y",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2009-10-04_Warren_County_Y_Meters_Pool",
+                      "dateText":  "Oct. 4",
+                      "location":  "Warren County Y (Meters Pool!)",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2009-10-18_Hollidaysburg_YMCA",
+                      "dateText":  "Oct. 18",
+                      "location":  "Hollidaysburg YMCA",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2009-11-08_Erie_YMCA_Fairview_High_School",
+                      "dateText":  "Nov. 8",
+                      "location":  "Erie YMCA (Fairview High School)",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2009-11-22_Greensburg_YMCA",
+                      "dateText":  "Nov. 22",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2009-12-06_Sewickley_YMCA",
+                      "dateText":  "Dec. 6",
+                      "location":  "Sewickley YMCA",
+                      "schedule":  "B-Reversed - 11am"
+                  },
+                  {
+                      "folder":  "2010-01-10_Grove_City_YMCA",
+                      "dateText":  "Jan. 10",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2010-01-24_Allegheny_Valley_YMCA",
+                      "dateText":  "Jan 24",
+                      "location":  "Allegheny Valley YMCA",
+                      "schedule":  "A - NA"
+                  },
+                  {
+                      "folder":  "2010-02-07_Franklin_YMCA",
+                      "dateText":  "Feb. 7",
+                      "location":  "Franklin YMCA",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2010-02-21_Cranberry_Twp_Rose_E_Schneider_YMCA",
+                      "dateText":  "Feb. 21",
+                      "location":  "Cranberry Twp. (Rose E. Schneider YMCA)",
+                      "schedule":  "B - NA"
+                  },
+                  {
+                      "folder":  "2010-03-07_Cornell_High_School_Coraopolis_PA",
+                      "dateText":  "Mar. 7",
+                      "location":  "Cornell High School Coraopolis PA",
+                      "schedule":  "A - 11am"
+                  },
+                  {
+                      "folder":  "2009-09-12_1650_Mail_In",
+                      "dateText":  "Sep 12, 2008-Mar 7, 2009",
+                      "location":  "1650 Mail-In",
+                      "schedule":  "NA"
+                  },
+                  {
+                      "folder":  "2010-04-10_Championships_at_Clarion_University",
+                      "dateText":  "Apr.10 - 11",
+                      "location":  "Championships at Clarion University",
+                      "schedule":  "Saturday: 1000 Free (8am) Sched. A (11am) Sunday: 500 Free (8:30am) Sched. B (11am)",
+                      "resultsFile":  "2010_champ_results.html",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "./2010-04-10_Championships_at_Clarion_University/2010_champsscore11.html",
+                                             "label":  "Team Scores",
+                                             "target":  "top",
+                                             "at":  1
+                                         }
+                                     ]
+                  }
+              ]
+}

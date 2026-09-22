@@ -1,0 +1,108 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2015-2016"
+                 ],
+    "season":  "S2015-2016",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2015-09-13_Baierl_Family_Y",
+                      "dateText":  "Sept. 13",
+                      "location":  "Baierl Family Y",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2015-10-11_Indiana_University_of_PA",
+                      "dateText":  "Oct. 11",
+                      "location":  "Indiana University of PA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2015-10-25_Greensburg_YMCA",
+                      "dateText":  "Oct. 25",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "B (Reversed)"
+                  },
+                  {
+                      "folder":  "2015-11-08_Clearfield_YMCA",
+                      "dateText":  "Nov. 8",
+                      "location":  "Clearfield YMCA",
+                      "schedule":  "A(Reversed)"
+                  },
+                  {
+                      "folder":  "2015-11-22_Greensburg_YMCA",
+                      "dateText":  "Nov. 22",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2015-12-06_Sewickley_YMCA",
+                      "dateText":  "Dec. 6",
+                      "location":  "Sewickley YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  "2016-01-10_Grove_City_YMCA",
+                      "dateText":  "Jan. 10",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2016-01-24_Duquesne_University",
+                      "dateText":  "Jan. 24",
+                      "location":  "Duquesne University",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2016-02-07_Franklin_YMCA",
+                      "dateText":  "Feb. 7",
+                      "location":  "Franklin YMCA",
+                      "schedule":  "B"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "Feb. 21",
+                      "location":  "Rose E. Schneider YMCA (Cranberry Twp.)",
+                      "schedule":  "B",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "./CranberryFeb16.html",
+                                             "label":  "Results",
+                                             "target":  "top",
+                                             "at":  0
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  "2016-03-06_Franklin_YMCA",
+                      "dateText":  "Mar. 6",
+                      "location":  "Franklin YMCA"
+                  },
+                  {
+                      "folder":  "2015-09-08_1650_Mail_In",
+                      "dateText":  "Sep 8, 2015-Mar 6, 2016",
+                      "location":  "1650 Mail-In",
+                      "schedule":  "NA"
+                  },
+                  {
+                      "folder":  "2016-04-09_Championships_at",
+                      "dateText":  "April 9-10",
+                      "location":  "Championships at",
+                      "sublines":  [
+                                       "<a href=\"http://www.spireinstitute.org/\" target=\"top\">Spire Institute</a>",
+                                       "<cr> 5201 Spire Cir. <cr> Geneva, OH 44041</cr></cr>"
+                                   ],
+                      "schedule":  "Saturday: 1000 Free + Sched. A Sunday: 500 Free + Sched. B"
+                  }
+              ]
+}

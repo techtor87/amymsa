@@ -1,0 +1,190 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2021-2022"
+                 ],
+    "season":  "S2021-2022",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2021-09-12_Sewickley_Valley_YMCA",
+                      "dateText":  "Sept. 12",
+                      "location":  "Sewickley Valley YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/sewickley.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 1/15/2023)",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "2021-09-12_Sewickley_Valley_YMCA/Top_Times_Sewickley_09_12_2021.pdf",
+                                             "label":  "Meet Top Ten",
+                                             "target":  "top",
+                                             "at":  1
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  "2021-10-03_Oil_City_YMCA",
+                      "dateText":  "Oct. 3",
+                      "location":  "Oil City YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/Oil_City_YMCA_Directions_Maps.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Steve Muthler",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 1/16/2023)",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "2021-10-03_Oil_City_YMCA/Top_Times_OilCity_10_03_2021.pdf",
+                                             "label":  "Meet Top Ten",
+                                             "target":  "top",
+                                             "at":  1
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  "2021-10-17_Rose_Schneider_YMCA",
+                      "dateText":  "Oct. 17",
+                      "location":  "Rose Schneider YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/RES_YMCA_Directions.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Carol Ide",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 1/16/2023)"
+                  },
+                  {
+                      "folder":  "2021-11-07_Virtual_Meet_1",
+                      "dateText":  "Nov. 7-13",
+                      "location":  "Virtual Meet #1",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsLabel":  "Results v3"
+                  },
+                  {
+                      "folder":  "2021-11-21_Edinboro_University_Directions_COVID_Info_Must_wear_a_mask",
+                      "dateText":  "Nov. 21",
+                      "location":  "Edinboro University (Directions) COVID Info: Must wear a mask in the building and on deck.",
+                      "sublines":  [
+                                       "<p>Edinboro University <a href=\"../../directions/Edinboro_Univ_Map_Directions.pdf\" target=\"top\">(Directions)</a></p> <p style=\"font-size:12px;\">COVID Info: Must wear a mask in the building and on deck.</p>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "Reverse A",
+                      "resultsNote":  " (Revised 1/20/2023)"
+                  },
+                  {
+                      "folder":  "2021-12-05_Virtual_Meet_2",
+                      "dateText":  "Dec. 5-11",
+                      "location":  "Virtual Meet #2",
+                      "director":  "Carol Ide",
+                      "schedule":  "Reverse B",
+                      "resultsLabel":  "Results v2"
+                  },
+                  {
+                      "folder":  "2022-01-09_Grove_City_YMCA_Directions_COVID_Info_Must_wear_a_mask_in",
+                      "dateText":  "Jan. 9",
+                      "location":  "Grove City YMCA (Directions) COVID Info: Must wear a mask in the building and on deck (regardless of vaccination status).",
+                      "sublines":  [
+                                       "<p>Grove City YMCA <a href=\"../../directions/GroveCityDirections.pdf\" target=\"top\">(Directions)</a></p> <p style=\"font-size:12px;\">COVID Info: Must wear a mask in the building and on deck (regardless of vaccination status).</p>"
+                                   ],
+                      "director":  "Carol Ide",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 1/20/2023)"
+                  },
+                  {
+                      "folder":  "2022-01-23_Virtual_Meet_3",
+                      "dateText":  "Jan. 23-29",
+                      "location":  "Virtual Meet #3",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A"
+                  },
+                  {
+                      "folder":  "2022-02-06_Franklin_YMCA",
+                      "dateText":  "Feb. 6",
+                      "location":  "Franklin YMCA",
+                      "sublines":  [
+                                       "<a href=\"../../directions/Franklin-5-pages.pdf\" target=\"top\">(Directions)</a>"
+                                   ],
+                      "director":  "Steve Muthler",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 1/20/2023)"
+                  },
+                  {
+                      "folder":  "2022-02-20_Lawrence_County_YMCA",
+                      "dateText":  "Feb. 20",
+                      "location":  "Lawrence County YMCA",
+                      "director":  "Mark Barnhart",
+                      "schedule":  "B",
+                      "resultsNote":  " (Revised 1/20/2023)"
+                  },
+                  {
+                      "folder":  "2022-03-06_Bridge_Sports_Complex_Bridgeport_WV_Directions_400",
+                      "dateText":  "Mar. 6",
+                      "location":  "Bridge Sports Complex (Bridgeport, WV) (Directions) 400 Forrester Boulevard Bridgeport, WV 26330",
+                      "sublines":  [
+                                       "<a href=\"https://www.thebridgewv.com/\" target=\"_blank\">Bridge Sports Complex</a>",
+                                       "(Bridgeport, WV)",
+                                       "<a href=\"../../directions/TheBridgeRecreationComplex(WV)Directions.pdf\" target=\"top\">(Directions)</a>",
+                                       "<a href=\"https://goo.gl/maps/3XWYpRxGXnb3jH4V9\" target=\"_blank\">400 Forrester Boulevard Bridgeport, WV 26330</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "A",
+                      "resultsNote":  " (Revised 1/26/2023)"
+                  },
+                  {
+                      "folder":  "2021-09-07_1650_Mail_In_Marathon_IronPerson",
+                      "dateText":  "Sept. 7- Mar. 6",
+                      "location":  "1650 Mail-In, Marathon, IronPerson",
+                      "director":  "Steve Muthlert"
+                  },
+                  {
+                      "folder":  "2022-04-02_AMYMSA_Championships",
+                      "dateText":  "April 2 & 3",
+                      "location":  "AMYMSA Championships",
+                      "sublines":  [
+                                       "<a href=\"https://www.clarion.edu/\" target=\"_blank\">Clarion University</a>",
+                                       "Waldo S. Tippin Gymnasium and Natatorium",
+                                       "<a href=\"https://goo.gl/maps/JTYW84B3h47RwhxX7\" target=\"_blank\">82 Greenville Ave Clarion, PA 16214</a>",
+                                       "<a href=\"../../newsletters/2022_Championship_Newsletter.pdf\" target=\"top\">Championship Newsletter</a>",
+                                       "<a href=\"2022-04-02_AMYMSA_Championships/2022_Championship_Divisions_and_Schedule.pdf\" target=\"top\">Divisions and Schedule</a>",
+                                       "<a href=\"2022-04-02_AMYMSA_Championships/2022_Championship_Hotel_Information.pdf\" target=\"top\">Championship Hotel Information</a>"
+                                   ],
+                      "director":  "Mark Barnhart",
+                      "schedule":  "Saturday: 1000 Free + Sched. B Sunday: 500 Free + Sched. A",
+                      "resultsNote":  " (Revised 1/28/2023)",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "2022-04-02_AMYMSA_Championships/2022_Championship_Team_Scores.pdf",
+                                             "label":  "Team Scores",
+                                             "target":  "top",
+                                             "at":  1
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "April 7-10",
+                      "location":  "2022 YMCA Masters National Meet Location: Rosen YMCA Aquatic & Fitness Center, Orlando, Fla.",
+                      "director":  "N/A",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "https://www.teamunify.com/team/yusa/page/ymca-nationals/2022-ymca-national-masters-meet",
+                                             "label":  "Visit website for Details",
+                                             "target":  "top",
+                                             "at":  0
+                                         }
+                                     ]
+                  }
+              ]
+}

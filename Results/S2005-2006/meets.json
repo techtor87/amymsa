@@ -1,0 +1,105 @@
+{
+    "_comment":  [
+                     "Authored meet metadata for this season -- imported from the cards that were",
+                     "already on season.html by tools/Import-SeasonMeets.ps1. See",
+                     "Results/S2025-2026/meets.json for what each field means.",
+                     "",
+                     "Regenerate the page with:",
+                     "  pwsh -File tools/Update-SeasonPage.ps1 -Season S2005-2006"
+                 ],
+    "season":  "S2005-2006",
+    "cardLinks":  [
+                      "announcement",
+                      "results",
+                      "meetEvents"
+                  ],
+    "defaultLinkTarget":  "top",
+    "meets":  [
+                  {
+                      "folder":  "2005-09-18_Uniontown_YMCA",
+                      "dateText":  "Sep. 18",
+                      "location":  "Uniontown YMCA",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  "2005-10-09_Jamestown_YMCA",
+                      "dateText":  "Oct. 9",
+                      "location":  "Jamestown YMCA",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2005-10-23_Grove_City_YMCA",
+                      "dateText":  "Oct. 23",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "B- N/A"
+                  },
+                  {
+                      "folder":  "2005-11-06_Erie_YMCA",
+                      "dateText":  "Nov. 6",
+                      "location":  "Erie YMCA",
+                      "schedule":  "A -N/A"
+                  },
+                  {
+                      "folder":  "2005-11-20_Greensburg_YMCA",
+                      "dateText":  "Nov. 20",
+                      "location":  "Greensburg YMCA",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  "2005-12-11_Meadville_YMCA",
+                      "dateText":  "Dec. 11",
+                      "location":  "Meadville YMCA",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2006-01-08_Grove_City_YMCA",
+                      "dateText":  "Jan. 8",
+                      "location":  "Grove City YMCA",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  "2006-01-22_Allegheny_Valley_YMCA",
+                      "dateText":  "Jan. 22",
+                      "location":  "Allegheny Valley YMCA",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  "2006-02-05_Hollidaysburg_YMCA",
+                      "dateText":  "Feb. 5",
+                      "location":  "Hollidaysburg YMCA",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2006-02-19_Sewickley_YMCA",
+                      "dateText":  "Feb. 19",
+                      "location":  "Sewickley YMCA",
+                      "schedule":  "B - N/A"
+                  },
+                  {
+                      "folder":  "2006-03-05_Alderdice_High_School_South_Hills_YMCA",
+                      "dateText":  "Mar. 5",
+                      "location":  "Alderdice High School (South Hills YMCA)",
+                      "schedule":  "A - N/A"
+                  },
+                  {
+                      "folder":  null,
+                      "dateText":  "N/A",
+                      "location":  "1650 Mail-In",
+                      "schedule":  "N/A",
+                      "extraLinks":  [
+                                         {
+                                             "href":  "./Mail-In-1650Mar2006.html",
+                                             "label":  "Results",
+                                             "target":  "top",
+                                             "at":  0
+                                         }
+                                     ]
+                  },
+                  {
+                      "folder":  "2006-04-01_Championships_at_Clarion_University",
+                      "dateText":  "Apr. 1 - 2",
+                      "location":  "Championships at Clarion University",
+                      "schedule":  "NA"
+                  }
+              ]
+}
