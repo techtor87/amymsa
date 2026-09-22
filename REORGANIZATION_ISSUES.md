@@ -1,0 +1,101 @@
+# Swim Meet Folder Reorganization — Issues Log
+
+This documents everything found while reorganizing `Results/S2004-2005` through
+`Results/S2026-2027` into per-meet subfolders (`YYYY-MM-DD_Location_Name/`).
+Every item below is a **pre-existing** site issue — content that was already
+broken, mismatched, or incomplete before this reorganization. Nothing here was
+introduced by the file moves; the moves and link rewrites were verified
+afterward by resolving every local `href` in every touched file against the
+filesystem, and no link that worked before the reorg stopped working after it.
+
+## Scope
+
+- Reorganized: `S2004-2005` through `S2026-2027` (23 seasons).
+- Skipped entirely: `S1999-2000`, `S2000-2001`, `S2001-2002`, `S2002-2003`,
+  `S2003-2004`. These seasons' `season.html` pages carry no meet-schedule data
+  (the page text says the old CGI-based schedule "can't be reliably
+  converted"), and their files sit in a flat "Other Files" downloads list with
+  abbreviated names (e.g. `AvyJan04.html`, `GrbgNov03.html`) that have no
+  day-level date and would require guessing the full location name. Left
+  untouched at the user's direction.
+
+## Dead links (file referenced but does not exist on disk)
+
+These were broken before the reorg and remain exactly as broken — the rewrite
+only touches references to files that actually exist, so a reference to a
+nonexistent file is left untouched rather than silently "fixed" into pointing
+at the wrong thing.
+
+| Season | Broken reference | Note |
+|---|---|---|
+| `S2011-2012` | `./Mail-In-1650-2012.html` | No 1650 Mail-In file exists in this season's folder at all. |
+| `S2015-2016` | `./CranberryFeb16.html` | Referenced by the Feb. meet card; file not present. |
+| `S2020-2021` | `./Virtual-6-20.html` | The real file is `Virtual-6-20.pdf` (wrong extension in the source card). |
+| `S2026-2027` | `results_sewickley_2026_09_13_r1.pdf` | Only `results_sewickley_2026_09_13_r0.pdf` exists; the "Results - r1" card link has no matching file. |
+
+## Broken links unrelated to file moves
+
+| Location | Broken reference | Note |
+|---|---|---|
+| `S2021-2022`, `S2022-2023`, `S2023-2024`, `S2025-2026`, `S2026-2027` `season.html` | `../../directions/*.pdf` (e.g. `sewickley.pdf`, `Oil_City_YMCA_Directions_Maps.pdf`, `Allegheny_College.pdf`, etc.) | A `directions/` folder does not exist anywhere in this repository. Every link into it across every season is broken. |
+| `S2005-2006/season.html` | `../AMYMSA-info.html` | Wrong relative depth — from `Results/S2005-2006/`, `../` resolves to `Results/`, not the site root, so this can never resolve correctly as written. |
+
+## Wrong link / mislinked file (points at the wrong meet's file)
+
+| Season | Card | Issue |
+|---|---|---|
+| `S2026-2027` | "Oct. 18 — St. Vincent College" | Links `Meet_Events-Allegheny_College-04Oct2026-001.zip` (the Allegheny College meet's file), not a St. Vincent College file. Left as-is rather than guessed/reassigned. |
+
+## Location/file-name mismatches (same meet card, inconsistent naming)
+
+These are cases where a single meet card's own linked files disagree with
+each other or with the card's displayed location. The folder name was chosen
+from the more specific/consistent signal (usually the file names, since they
+agree with each other across Results/Heat Sheet/Meet Events), and the
+mismatch itself was left alone rather than "corrected" on the page.
+
+| Season | Card date/location as shown | Mismatch |
+|---|---|---|
+| `S2025-2026` | Dec. 7, "Sewickley Valley YMCA" | All three linked files (`Results_Cranberry_*`, `Heat_Sheet_Cranberry_*`, `Meet_Events-Cranberry_Meet_*`) say "Cranberry." Folder named `2025-12-07_Cranberry_YMCA`. |
+| `S2024-2025` | Feb. 2, "Grove City YMCA" | Results file says "Grove_City" but the Team Rep zip is `Meet_Events-Lawrence_County_YMCA-02Feb2025-001.zip`. Folder named `2025-02-02_Grove_City_YMCA` (matches the results file and card text; the zip stays mismatched). |
+
+## Content errors in the meet-card date text itself
+
+| Season | Card | Issue |
+|---|---|---|
+| `S2012-2013` | "1650 Mail-In" | Card text reads "Sep 4, **2011**-Mar 3, 2012" — the year is a leftover copy-paste from the prior season page (S2012-2013 runs Sep 2012–Mar 2013). Folder was named `2012-09-04_1650_Mail_In` using the correct season year rather than the erroneous 2011 in the source text; the on-page text itself was not edited. |
+| `S2013-2014` | "1650 Mail-In" | Same issue: card text reads "Sep 3, **2011**-Mar 9, 2013". Folder named `2013-09-03_1650_Mail_In`. |
+
+## Meet-card entries that could not be auto-dated (files left at season root)
+
+The parser derives each folder's date from the meet card's own date text. A
+handful of cards have no usable date text, so their linked files were left in
+place at the season root rather than guessed into a folder:
+
+| Season | Card | Date text | File(s) left in place |
+|---|---|---|---|
+| `S2004-2005` | "1650 Mail-In" | "All Season" | `MailIn...` file for that season (no specific date given on the page) |
+| `S2005-2006` | "1650 Mail-In" | "N/A" | same |
+| `S2024-2025` | "Hollidaysburg, PA Hollidaysburg High School" (×2, "Reverse B" and "1650" schedule) | "Postponed" | `Meet_Events-Hollidaysburg-19Jan2025-001.zip`, `Meet_Events-1650_Freestyle_Meet_in_Hollidaysburg-19Jan2025-001.zip` — this meet was postponed from Jan. 19 and rescheduled; the actual Feb. 9 results already live in `2025-02-09_Hollidaysburg_PA_Hollidaysburg_High_School/`. These two Team Rep zip files plausibly belong in that same folder but were left at the root since the page gives no explicit link between the "Postponed" cards and the rescheduled one. |
+
+## Orphaned files (not referenced by any meet card or downloads list at all)
+
+Every season's `TeamTopTimes/` subfolder (per-team PDF/TXT files) and, in a
+few seasons, a `Save/`, `SAVE/`, or `Archive/` subfolder of old backups
+(`.doc`, `.rtf`, old `swimmeet##.html` files, superseded HiPoint images) are
+not linked from `season.html` at all — they predate this reorg and were
+already unreachable from the season page (team-level top-times are surfaced
+separately via each season's `TeamTopTimes.html` index, which this task did
+not touch). These were left exactly where they were; nothing was moved into
+or out of them.
+
+Affected `Save`/`SAVE`/`Archive` folders: `S2004-2005/Save`,
+`S2005-2006/SAVE`, `S2006-2007/Save`, `S2007-2008/SAVE`, `S2021-2022/Archive`.
+
+## Files intentionally left at each season's root (not meet-specific)
+
+Not issues — noted for completeness. These never had a single associated
+meet card, so they stay at the season root: `HiPoint.html`,
+`TeamTopTimes.html` (+ its `TeamTopTimes/` folder), and each season's
+`TopTenTimes_NewestSeasonAdditions_*.pdf` / `TopTenTimes_Individual_*.pdf`
+cumulative files.
