@@ -26,17 +26,10 @@
 (function () {
     "use strict";
 
-    function pad(n) {
-        return String(n).padStart(2, "0");
-    }
-
-    function todayISO() {
-        var d = new Date();
-        return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
-    }
-
-    function parseMeets(html) {
-        var doc = new DOMParser().parseFromString(html, "text/html");
+    function parseMeets(doc) {
+        if (!doc) {
+            return [];
+        }
         var cards = doc.querySelectorAll(".meet-card[data-start]");
         var meets = [];
         cards.forEach(function (card) {
@@ -58,17 +51,9 @@
     }
 
     function fetchSeasonMeets(startYear) {
-        return fetch(window.AmymsaSiteData.seasonUrl(startYear))
-            .then(function (resp) {
-                if (!resp.ok) {
-                    throw new Error("season page not found: " + startYear);
-                }
-                return resp.text();
-            })
-            .then(parseMeets)
-            .catch(function () {
-                return [];
-            });
+        // Shared, cached fetch (site-data.js) -- latest-news.js reads the
+        // same season page, so the homepage only downloads it once.
+        return window.AmymsaSiteData.fetchSeasonDoc(startYear).then(parseMeets);
     }
 
     function futureOnly(meets, today) {
@@ -121,7 +106,7 @@
             return; // widget markup isn't on this page, or site-data.js didn't load
         }
 
-        var today = todayISO();
+        var today = window.AmymsaSiteData.todayISO();
         var nominalStartYear = window.AmymsaSiteData.currentSeasonStartYear();
 
         fetchSeasonMeets(nominalStartYear).then(function (currentMeets) {

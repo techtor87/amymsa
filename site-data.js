@@ -1,9 +1,10 @@
 // AMYMSA shared client-side data helpers.
 //
-// One implementation of "what season are we in right now" and "what are
-// the newest newsletters", used by header.js (nav dropdowns), by
-// upcoming-meets.js (homepage meet widget), and by latest-newsletters.js
-// (homepage newsletter widget). Nothing about a season or a newsletter
+// One implementation of "what season are we in right now", "what are
+// the newest newsletters", and "fetch a season's page", used by header.js
+// (nav dropdowns), by upcoming-meets.js (homepage meet widget), by
+// latest-news.js (homepage latest-results widget), and by
+// latest-newsletters.js (homepage newsletter widget). Nothing about a season or a newsletter
 // list is duplicated between those files -- they all call in here, so
 // there's exactly one place that can go stale or drift out of sync.
 //
@@ -92,12 +93,47 @@ window.AmymsaSiteData = (function () {
         return newslettersPromise;
     }
 
+    var seasonDocPromises = {}; // in-memory only; keyed by start year, one fetch per season per page load
+
+    // Resolves to the parsed Document of Results/S<year>-<year+1>/season.html,
+    // or null if that season page doesn't exist / can't be fetched. Shared
+    // by upcoming-meets.js and latest-news.js so the homepage only
+    // downloads the current season page once.
+    function fetchSeasonDoc(startYear) {
+        if (seasonDocPromises[startYear]) {
+            return seasonDocPromises[startYear];
+        }
+        seasonDocPromises[startYear] = fetch(seasonUrl(startYear))
+            .then(function (resp) {
+                if (!resp.ok) {
+                    throw new Error("season page not found: " + startYear);
+                }
+                return resp.text();
+            })
+            .then(function (html) {
+                return new DOMParser().parseFromString(html, "text/html");
+            })
+            .catch(function () {
+                return null;
+            });
+        return seasonDocPromises[startYear];
+    }
+
+    function todayISO() {
+        var d = new Date();
+        var pad = function (n) { return String(n).padStart(2, "0"); };
+        return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+    }
+
     return {
         EARLIEST_SEASON_START_YEAR: EARLIEST_SEASON_START_YEAR,
         currentSeasonStartYear: currentSeasonStartYear,
         seasonLabel: seasonLabel,
         seasonUrl: seasonUrl,
         escapeHtml: escapeHtml,
-        fetchNewsletters: fetchNewsletters
+        toRootRelative: toRootRelative,
+        todayISO: todayISO,
+        fetchNewsletters: fetchNewsletters,
+        fetchSeasonDoc: fetchSeasonDoc
     };
 })();

@@ -10,6 +10,7 @@
 <script src="./site-data.js" defer></script>
 <script src="./header.js" defer></script>
 <script src="./upcoming-meets.js" defer></script>
+<script src="./latest-news.js" defer></script>
 <script src="./latest-newsletters.js" defer></script>
 </head>
 <body>
@@ -36,17 +37,25 @@
 </section>
 
 <!-- ============================================================
-     WEEKLY NEWS UPDATES: add new entries in the "Latest News"
-     section below. Follow the existing pattern used for years in
-     this file: add a new entry, and wrap old ones in an HTML
-     comment (rather than deleting them) so history is kept.
-     This section used to live in the separate file
-     AMYMSA-info.html; that file now just redirects here.
+     LATEST NEWS: the "most recent meet results" entry is populated
+     client-side by latest-news.js, which reads the current season's
+     Results/S*/season.html meet cards and links the newest meet that
+     has a Results link. Posting results (and regenerating season.html
+     with tools/Update-SeasonPage.ps1) is all it takes -- nothing here
+     needs to change.
+
+     One-off announcements (heat sheets, entry deadlines, positive
+     check-in notes, etc.) can still be added by hand below the
+     #latest-news div; the commented-out entries are templates for
+     those. Wrap old ones in an HTML comment (or move them to
+     news-history-archive.html) rather than deleting them.
      ============================================================ -->
     <center>
         <h2>Latest News</h2>
-        <p style="font-size:20px;">2025 / 2026 Season</p>
-        
+        <div class="latest-news-body" id="latest-news" aria-live="polite">
+            <p class="latest-news-status">Loading latest results&hellip;</p>
+        </div>
+
         <!--<p>The preliminary heat sheet for the Championship meet is now available.<br />
         <a href="./Results/S2025-2026/2026-04-11_AMYMSA_Championships/Heat_Sheet_Championships_2026_04_11_Preliminary.pdf">Heat Sheet</a> (Preliminary)<br />
         Corrections must be submitted from your team rep to Mark Barnhart by midnight Sunday night, March 22nd.</p>-->
@@ -54,8 +63,8 @@
         <a href="./Results/S2025-2026/2026-04-11_AMYMSA_Championships/Heat_Sheet_Championships_2026_04_11_Final.pdf">Heat Sheet</a> (Final)</p>-->
         <!--<p>The final heat sheet for the Championship meet has been revised.<br />
         <a href="./Results/S2024-2025/Heat_Sheet_Championships_2025_04_05_Final_r1.pdf">Heat Sheet r1</a> (Final - Revised 3/20/2025)</p>-->
-        <p>The results for the 2026 Championship Meet are now available.<br />
-        <a href="./Results/S2025-2026/2026-04-11_AMYMSA_Championships/Results_2026_Championship_2026_04_11_r0.pdf">Results</a><br />
+        <!--<p>The results for the 2026 Championship Meet are now available.<br />
+        <a href="./Results/S2025-2026/2026-04-11_AMYMSA_Championships/Results_2026_Championship_2026_04_11_r0.pdf">Results</a><br />-->
         <!--<a href="./Results/S2022-2023/2023-04-01_AMYMSA_Championships/2023_Championship_Team_Scores.pdf">Team Scores</a></p>-->
         
         <!--<p>The heat sheet for the Allegheny College meet is now available.<br />

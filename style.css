@@ -351,6 +351,29 @@ h1, h2, h3, h4 {
 }
 
 /* ======================================================================
+   Homepage "Latest News" widget (see latest-news.js).
+   ====================================================================== */
+.latest-news-body {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.latest-news-season {
+    font-size: 20px;
+}
+
+.latest-news-status,
+.latest-news-empty {
+    font-style: italic;
+    color: #555;
+}
+
+.latest-news-more {
+    font-size: 0.95em;
+}
+
+/* ======================================================================
    Homepage "Latest Newsletters" widget (see latest-newsletters.js).
    ====================================================================== */
 .latest-newsletters-body {
