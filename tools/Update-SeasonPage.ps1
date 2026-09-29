@@ -169,8 +169,12 @@ function New-TargetAttr([string]$Target) {
 # so orders e.g. TT-2004.html after Top10Swims2004.html. The hand-maintained
 # download lists these pages already carry are in plain ordinal order, so sort
 # that way and the generated lists come out in the order readers are used to.
+#
+# Nulls are dropped first: a Where-Object that matches nothing yields $null,
+# and @($null) is an array of length 1 -- which is how empty Downloads
+# categories used to render as a card with a single blank link.
 function Sort-Ordinal($Items, [string]$Property) {
-    $arr = @($Items)
+    $arr = @($Items | Where-Object { $null -ne $_ })
     if ($arr.Count -lt 2) { return $arr }
     [Array]::Sort($arr, [System.Comparison[object]] {
             param($a, $b)
