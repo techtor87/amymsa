@@ -26,7 +26,7 @@
         "<a href=\"https://maps.app.goo.gl/nZcXZBKCqbLXone98\" target=\"_blank\">493 Highland Ave. Meadville, PA 16335</a>"
       ],
       "director": "Jen McClellan",
-      "schedule": "B"
+      "schedule": "A"
     },
     {
       "folder": "2026-10-18_St_Vincent_College",
@@ -37,7 +37,7 @@
       "schedule": "A"
     },
     {
-      "folder": null,
+      "folder": "2026-11-01_Oil_City_YMCA",
       "start": "2026-11-01",
       "dateText": "Nov. 1",
       "location": "Oil City YMCA",
@@ -45,15 +45,15 @@
       "schedule": "Reverse B"
     },
     {
-      "folder": null,
+      "folder": "2026-11-15_Edinboro_University",
       "start": "2026-11-15",
       "dateText": "Nov. 15",
       "location": "Edinboro University",
       "director": "Jen McClellan",
-      "schedule": "A"
+      "schedule": "B"
     },
     {
-      "folder": null,
+      "folder": "2026-12-06_Cranberry_YMCA",
       "start": "2026-12-06",
       "dateText": "Dec. 6",
       "location": "Cranberry YMCA",
@@ -61,7 +61,7 @@
       "schedule": "A"
     },
     {
-      "folder": null,
+      "folder": "2026-12-13_Christmas_Virtual",
       "start": "2026-12-13",
       "end": "2026-12-20",
       "dateText": "Dec. 13 - Dec. 19",
@@ -70,7 +70,7 @@
       "schedule": "A + B NO 25's"
     },
     {
-      "folder": null,
+      "folder": "2027-01-10_Grove_City_YMCA",
       "start": "2027-01-10",
       "dateText": "Jan. 10",
       "location": "Grove City YMCA",
@@ -78,7 +78,7 @@
       "schedule": "B"
     },
     {
-      "folder": null,
+      "folder": "2027-01-24_The_Bridge_Sports_Complex",
       "start": "2027-01-24",
       "dateText": "Jan. 24",
       "location": "Harrison County YMCA @ Bridge Sports Complex",
@@ -86,15 +86,15 @@
       "schedule": "B"
     },
     {
-      "folder": null,
+      "folder": "2027-02-07_Corry_YMCA",
       "start": "2027-02-07",
       "dateText": "Feb. 7",
       "location": "Corry YMCA",
       "director": "Jen McClellan",
-      "schedule": "A"
+      "schedule": "Reverse A"
     },
     {
-      "folder": null,
+      "folder": "2027-02-21_Youngstown_YMCA",
       "start": "2027-02-21",
       "dateText": "Feb. 21",
       "location": "Youngstown YMCA",
@@ -102,7 +102,7 @@
         "<a href=\"https://maps.app.goo.gl/2pxkqFurqXtJxwWV9\" target=\"_blank\">17 N. Champion St. Youngstown, OH 44503</a>"
       ],
       "director": "Carol Ide",
-      "schedule": "TBD A"
+      "schedule": "A"
     },
     {
       "folder": null,
@@ -113,13 +113,13 @@
       "schedule": "B"
     },
     {
-      "folder": null,
+      "folder": "2027-03-07_1650_MailIn_Marathon_IronPerson",
       "dateText": "Sept. 8 - Mar. 7",
       "location": "1650 Mail-In, Marathon, IronPerson",
       "director": "1650 Mail-In: Steve Muthler Marathon &amp; IronPerson: Mark Murtha"
     },
     {
-      "folder": null,
+      "folder": "2027-04-03_AMYMSA_Championships",
       "start": "2027-04-03",
       "end": "2027-04-04",
       "dateText": "April 3 &amp; 4",
