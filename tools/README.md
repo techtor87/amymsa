@@ -46,7 +46,7 @@ and the Downloads panel lists both. Nothing on the page is hand-edited.
 | Results / Team Rep / Announcement links | scan of the meet folder |
 | Downloads panel + its `(N)` counts | scan of the whole season folder |
 | Date text, location, meet director, schedule badge, sublines, "(Revised …)" notes | `meets.json` |
-| `data-start` / `data-end` | `meets.json` — current and next season only |
+| `data-start` / `data-end` / `data-deadline` | `meets.json` — current and next season only (`data-deadline` defaults to `start` − 7 days) |
 
 The split matters: anything a human typed lives in `meets.json`, and anything
 derived from files is regenerated. The location shown on a card is *not* always
@@ -71,6 +71,7 @@ Per meet, beyond the obvious `dateText` / `location` / `director` / `schedule`:
 | `resultsNote` | Trailing text after the Results link, e.g. `(Revised 10/15/25)`. |
 | `cardLinks` | Narrows the season's list for this meet. Needed where two cards share one folder and only one should carry the Team Rep file. |
 | `linkTarget` | Overrides the season's `defaultLinkTarget`. `""` means no `target` attribute at all — some older cards deliberately have none, and `target="top"` is a *named window*, not `_top`. |
+| `deadline` | `YYYY-MM-DD` cut-off for meet updates, written to the card as `data-deadline` and shown on the homepage card. Optional: when absent the generator uses 7 days before `start`. Meets with no `start` get none. |
 | `extraLinks` | Hand-authored links. `at` is the 0-based slot to put the link back into, so a "Team Scores" link that sat between Results and the Team Rep file stays there. |
 
 ### Choosing which links go on the cards

@@ -205,6 +205,15 @@ function New-MeetCard {
     if ($start) { $attrs += " data-start=""$start""" }
     if ($end) { $attrs += " data-end=""$end""" }
 
+    # Update deadline: meets.json "deadline" (YYYY-MM-DD) wins; otherwise one
+    # week before the meet's start date. Meets with no start date (the
+    # season-long 1650/Marathon/IronPerson entry) get no deadline.
+    $deadline = Get-Prop $Meet "deadline"
+    if (-not $deadline -and $start) {
+        $deadline = [datetime]::ParseExact($start, "yyyy-MM-dd", [System.Globalization.CultureInfo]::InvariantCulture).AddDays(-7).ToString("yyyy-MM-dd")
+    }
+    if ($deadline) { $attrs += " data-deadline=""$deadline""" }
+
     $sublines = @()
     foreach ($s in @(Get-Prop $Meet "sublines")) {
         if ($s) { $sublines += @{ SUBLINE = $s } }

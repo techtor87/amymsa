@@ -10,6 +10,7 @@
     {
       "folder": "2026-09-13_Sewickley_Valley_YMCA",
       "start": "2026-09-13",
+      "deadline": "2026-09-06",
       "dateText": "Sept. 13",
       "location": "Sewickley Valley YMCA",
       "director": "Mark Barnhart",
@@ -19,6 +20,7 @@
     {
       "folder": "2026-10-04_Allegheny_College",
       "start": "2026-10-04",
+      "deadline": "2026-09-27",
       "dateText": "Oct. 4",
       "location": "Allegheny College",
       "sublines": [
@@ -31,6 +33,7 @@
     {
       "folder": "2026-10-18_St_Vincent_College",
       "start": "2026-10-18",
+      "deadline": "2026-10-11",
       "dateText": "Oct. 18",
       "location": "St. Vincent College",
       "director": "Mark Barnhart",
@@ -39,6 +42,7 @@
     {
       "folder": "2026-11-01_Oil_City_YMCA",
       "start": "2026-11-01",
+      "deadline": "2026-10-25",
       "dateText": "Nov. 1",
       "location": "Oil City YMCA",
       "director": "Jen McClellan",
@@ -47,6 +51,7 @@
     {
       "folder": "2026-11-15_Edinboro_University",
       "start": "2026-11-15",
+      "deadline": "2026-11-08",
       "dateText": "Nov. 15",
       "location": "Edinboro University",
       "director": "Jen McClellan",
@@ -55,6 +60,7 @@
     {
       "folder": "2026-12-06_Cranberry_YMCA",
       "start": "2026-12-06",
+      "deadline": "2026-11-29",
       "dateText": "Dec. 6",
       "location": "Cranberry YMCA",
       "director": "Carol Ide",
@@ -64,6 +70,7 @@
       "folder": "2026-12-13_Christmas_Virtual",
       "start": "2026-12-13",
       "end": "2026-12-20",
+      "deadline": "2026-12-06",
       "dateText": "Dec. 13 - Dec. 19",
       "location": "Christmas Virtual",
       "director": "Mark Barnhart",
@@ -72,6 +79,7 @@
     {
       "folder": "2027-01-10_Grove_City_YMCA",
       "start": "2027-01-10",
+      "deadline": "2027-01-03",
       "dateText": "Jan. 10",
       "location": "Grove City YMCA",
       "director": "Carol Ide",
@@ -80,6 +88,7 @@
     {
       "folder": "2027-01-24_The_Bridge_Sports_Complex",
       "start": "2027-01-24",
+      "deadline": "2027-01-17",
       "dateText": "Jan. 24",
       "location": "Harrison County YMCA @ Bridge Sports Complex",
       "director": "Mark Barnhart",
@@ -88,6 +97,7 @@
     {
       "folder": "2027-02-07_Corry_YMCA",
       "start": "2027-02-07",
+      "deadline": "2027-01-31",
       "dateText": "Feb. 7",
       "location": "Corry YMCA",
       "director": "Jen McClellan",
@@ -96,6 +106,7 @@
     {
       "folder": "2027-02-21_Youngstown_YMCA",
       "start": "2027-02-21",
+      "deadline": "2027-02-14",
       "dateText": "Feb. 21",
       "location": "Youngstown YMCA",
       "sublines": [
@@ -107,6 +118,7 @@
     {
       "folder": null,
       "start": "2027-03-07",
+      "deadline": "2027-02-28",
       "dateText": "Mar. 7",
       "location": "TBD",
       "director": "Carol Ide",
@@ -122,6 +134,7 @@
       "folder": "2027-04-03_AMYMSA_Championships",
       "start": "2027-04-03",
       "end": "2027-04-04",
+      "deadline": "2027-03-27",
       "dateText": "April 3 &amp; 4",
       "location": "AMYMSA Championships",
       "sublines": [

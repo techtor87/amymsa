@@ -23,6 +23,10 @@
 // widget to find them. Cards without a data-start (e.g. the season-long
 // 1650 Mail-In/Marathon/Iron-Person entry window) are intentionally skipped
 // since they aren't a single dated meet.
+//
+// Each card may also carry data-deadline="YYYY-MM-DD" (generated from
+// meets.json; defaults to 1 week before the meet start). When present it is
+// shown on the homepage card as "All meet updates need to be submitted by ...".
 (function () {
     "use strict";
 
@@ -43,6 +47,7 @@
             meets.push({
                 start: start,
                 end: end,
+                deadline: card.getAttribute("data-deadline") || "",
                 location: locationEl ? locationEl.textContent.trim() : "TBD",
                 schedule: schedule
             });
@@ -83,6 +88,11 @@
             endDate.toLocaleDateString("en-US", longOpts);
     }
 
+    function formatDate(iso) {
+        return new Date(iso + "T00:00:00").toLocaleDateString("en-US",
+            { month: "long", day: "numeric", year: "numeric" });
+    }
+
     function render(body, meets) {
         if (!meets.length) {
             body.innerHTML = '<p class="upcoming-meets-empty">Have a good summer. See you next season!</p>';
@@ -94,6 +104,7 @@
                 '<div class="upcoming-meet-date">' + window.AmymsaSiteData.escapeHtml(formatDateRange(m.start, m.end)) + '</div>' +
                 '<h3 class="upcoming-meet-location">' + window.AmymsaSiteData.escapeHtml(m.location) + '</h3>' +
                 (m.schedule ? '<p class="upcoming-meet-schedule">' + window.AmymsaSiteData.escapeHtml(m.schedule) + '</p>' : '') +
+                (m.deadline ? '<p class="upcoming-meet-deadline">All meet updates need to be submitted by ' + window.AmymsaSiteData.escapeHtml(formatDate(m.deadline)) + '</p>' : '') +
                 '</article>';
         });
         html += '</div>';
