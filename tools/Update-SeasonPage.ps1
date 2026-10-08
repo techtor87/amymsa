@@ -407,6 +407,7 @@ foreach ($s in $Season) {
     $allFiles = @()
     foreach ($file in (Get-ChildItem -Path $seasonDir -File)) {
         if ($file.Name -in @("season.html", "meets.json")) { continue }
+        if (Test-IgnoredFile $file.Name) { continue }
         $kind = Get-FileKind $file.Name
         $allFiles += [PSCustomObject]@{ Name = $file.Name; RelPath = $file.Name; Kind = $kind; Folder = "" }
     }
@@ -419,6 +420,7 @@ foreach ($s in $Season) {
     foreach ($folder in $meetFolders) {
         $byKind = New-EmptyKindMap
         foreach ($file in (Get-ChildItem -Path (Join-Path $seasonDir $folder) -File)) {
+            if (Test-IgnoredFile $file.Name) { continue }
             $kind = Get-FileKind $file.Name
             $byKind[$kind] += $file
             $allFiles += [PSCustomObject]@{

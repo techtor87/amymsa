@@ -7,6 +7,13 @@
 # categories, in the order the panel lists them.
 $script:AllKinds = @("announcement", "heatSheet", "meetEvents", "results", "topTen", "teamTopTimes", "hiPoint", "other")
 
+# Files that exist only to keep an empty folder in git. They are never season
+# content, so they are left out of the Downloads panel and cannot be picked up
+# as a meet card's "Results" link by the "other" fallback.
+function Test-IgnoredFile([string]$Name) {
+    return ($Name -ieq ".gitkeep")
+}
+
 # Classify a file -- in a meet folder or at the season root -- by its name.
 # These rules were derived from, and checked against, how the existing
 # hand-maintained season pages already categorise every file in every season.
