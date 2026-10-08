@@ -10,9 +10,14 @@ there is nothing to generate.
 
 ## Update-SeasonPage.ps1
 
-Regenerates the **meet cards** and the **Downloads (All Files)** panel on a
-season page from the files that are actually sitting in that season's per-meet
-folders.
+Regenerates the **meet cards**, the **Downloads (All Files)** panel, the
+**High Point Standings** panel and the **stats pills** on a season page from the
+files that are actually sitting in the season's folders.
+
+The deploy workflow (`.github/workflows/deploy.yml`) runs this script before the
+FTP upload, so pushing a new file is enough: the deployed page picks it up
+without anyone running the script. Running it locally is still worthwhile to
+preview, and so the committed `season.html` matches what gets deployed.
 
 ```bash
 pwsh -File tools/Update-SeasonPage.ps1
@@ -45,6 +50,8 @@ and the Downloads panel lists both. Nothing on the page is hand-edited.
 | Overall structure | `tools/templates/meet-card.template.html` |
 | Results / Team Rep / Announcement links | scan of the meet folder |
 | Downloads panel + its `(N)` counts | scan of the whole season folder |
+| High Point Standings panel, its "Updated" date and group/swimmer counts | the season's `HiPoint.html` (the meet software's export) |
+| Stats pills ("N meets scheduled", "N High Point age groups · N swimmers") | `meets.json` entry count and `HiPoint.html` |
 | Date text, location, meet director, schedule badge, sublines, "(Revised …)" notes | `meets.json` |
 | `data-start` / `data-end` / `data-deadline` | `meets.json` — current and next season only (`data-deadline` defaults to `start` − 7 days) |
 
@@ -91,9 +98,22 @@ regardless.
 ### Adding a meet
 
 Add an entry to the season's `meets.json`. `folder` may be `null` for a meet
-with no files yet — the card still renders, just without links. Then bump the
-"N meets scheduled" pill in `season.html` by hand; the script warns when that
+with no files yet — the card still renders, just without links. The "N meets
+scheduled" pill follows automatically on pages that have the `stats` markers
+(S2026-2027); on older pages bump it by hand — the script warns when that
 number and the meet count disagree.
+
+### High Point standings
+
+Replace `Results/<Season>/HiPoint.html` with the new export and run the script
+(or just push). The parser looks for `Female Age Group = 18-19` / `Male Age
+Group = ...` lines each followed by a `<table>`, and an `UPDATED <Month D, YYYY>`
+line for the "Updated" date. Group order is the file's order. If the file has no
+such tables, the existing panel is left alone and a warning is raised.
+
+Only seasons whose `season.html` has the optional `hipoint` / `stats` markers
+are touched; add them around the panel body and the `<div class="stats-strip">`
+to opt another season in.
 
 ### What the script will not touch
 
@@ -102,6 +122,8 @@ It only rewrites the text between these markers:
 ```html
 <!-- BEGIN generated: meet-grid -->  …  <!-- END generated: meet-grid -->
 <!-- BEGIN generated: downloads -->  …  <!-- END generated: downloads -->
+<!-- BEGIN generated: hipoint -->    …  <!-- END generated: hipoint -->   (optional)
+<!-- BEGIN generated: stats -->      …  <!-- END generated: stats -->     (optional)
 ```
 
 Everything else — the High Point tables, the Event Schedule table, the
@@ -114,7 +136,8 @@ is refused with a message telling you where to add them.
 - Two results files tie for "newest" with no revision to separate them.
 - A meet folder on disk has no entry in `meets.json`.
 - `meets.json` names a folder that does not exist, or a `resultsFile` that is not in it.
-- The "N meets scheduled" pill disagrees with the number of meets.
+- The "N meets scheduled" pill disagrees with the number of meets (pages without the `stats` markers).
+- `HiPoint.html` has no age-group tables, or no `UPDATED` date.
 
 ## Import-SeasonMeets.ps1
 

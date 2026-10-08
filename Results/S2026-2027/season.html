@@ -11,14 +11,16 @@
     <script src="../../site-data.js" defer></script>
     <script src="../../header.js" defer></script>
     <script src="../../season-tabs.js" defer></script>
+    <script src="../../season-dynamic.js" defer></script>
 </head>
 
 <body>
     <!--#include virtual="/header.html" -->
     <main class="page-content season-content season-modern">
         <h1>2026-2027 Season</h1>
-        <div class="stats-strip"><span class="stat-pill">14 meets scheduled</span><span class="stat-pill">23 High Point
-                age groups &middot; 82 swimmers</span></div>
+        <!-- BEGIN generated: stats -->
+        <div class="stats-strip"><span class="stat-pill">14 meets scheduled</span><span class="stat-pill">23 High Point age groups &middot; 82 swimmers</span></div>
+        <!-- END generated: stats -->
         <ul class="season-tabs modern-tabs" role="tablist">
             <li><button type="button" class="tab-button" id="tab-schedule" aria-controls="panel-schedule"
                     aria-selected="true">Meet Schedule &amp; Results</button></li>
@@ -208,6 +210,8 @@
             </table>
         </div>
         <div class="tab-panel modern-panel" id="panel-hipoint" role="tabpanel">
+            <div id="hipoint-dynamic">
+            <!-- BEGIN generated: hipoint -->
             <p>Updated: September 29, 2026</p>
             <details class="hp-gender-group" open>
                 <summary>Female Age Groups (13 groups, 49 swimmers)</summary>
@@ -1161,8 +1165,11 @@
                     </details>
                 </div>
             </details>
+            <!-- END generated: hipoint -->
+            </div>
         </div>
         <div class="tab-panel modern-panel" id="panel-downloads" role="tabpanel">
+            <div id="downloads-dynamic">
             <!-- BEGIN generated: downloads -->
             <details class="dl-category" open>
                 <summary>Heat Sheets (4)</summary>
@@ -1219,6 +1226,7 @@
                 </ul>
             </details>
             <!-- END generated: downloads -->
+            </div>
         </div>
     </main>
 </body>

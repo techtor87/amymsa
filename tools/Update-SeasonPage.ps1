@@ -16,10 +16,21 @@
     and directions links, "(Revised ...)" notes) lives in the season's
     meets.json. That file is the thing a human edits; season.html is output.
 
-    Only the two regions between the BEGIN/END generated markers are touched:
+    The High Point Standings panel and the stats pills at the top of the page
+    are generated too: the panel from the season's HiPoint.html (the file the
+    meet software exports; drop in a new one and re-run), the pills from the
+    meet count and the High Point group/swimmer totals.
+
+    Only the regions between the BEGIN/END generated markers are touched:
 
         <!-- BEGIN generated: meet-grid -->  ...  <!-- END generated: meet-grid -->
         <!-- BEGIN generated: downloads -->  ...  <!-- END generated: downloads -->
+        <!-- BEGIN generated: hipoint -->    ...  <!-- END generated: hipoint -->    (optional)
+        <!-- BEGIN generated: stats -->      ...  <!-- END generated: stats -->      (optional)
+
+    meet-grid and downloads are required. hipoint and stats are optional: a
+    season page without those markers keeps its hand-written panel and pills.
+    The deploy workflow runs this script before uploading, so a push is enough.
 
     Everything else on the page (the High Point tables, the Event Schedule
     table, footnotes, the SSI header include) is left byte-for-byte alone.
@@ -356,15 +367,114 @@ function New-DownloadsPanel {
 }
 
 # ---------------------------------------------------------------------------
+# High Point standings
+# ---------------------------------------------------------------------------
+function ConvertTo-Plural([int]$N, [string]$Word) {
+    if ($N -eq 1) { return "$N $Word" }
+    return "$N ${Word}s"
+}
+
+# Reads the meet software's HiPoint.html export: a free-text "Female Age Group
+# = 18-19" line followed by one <table> per group. Cell text is passed through
+# as-is (the export is already HTML-escaped).
+function Read-HighPoint([string]$Path) {
+    $html = (Get-Content $Path -Raw -Encoding UTF8) -replace "`r`n", "`n"
+    $opt = [System.Text.RegularExpressions.RegexOptions]"IgnoreCase, Singleline"
+
+    $updated = $null
+    $um = [regex]::Match($html, '(?i)UPDATED\s+([A-Za-z]+\s+\d{1,2},\s+\d{4})')
+    if ($um.Success) { $updated = $um.Groups[1].Value }
+
+    $groups = @()
+    foreach ($m in [regex]::Matches($html, '(Female|Male)\s+Age\s+Group\s*=\s*([^\r\n<]+?)\s*<table.*?</table>', $opt)) {
+        $table = $m.Value
+        $body = [regex]::Match($table, '<tbody>(.*?)</tbody>', $opt)
+        if (-not $body.Success) { continue }
+        $headers = @([regex]::Matches($table, '<th\b[^>]*>(.*?)</th>', $opt) | ForEach-Object { $_.Groups[1].Value.Trim() })
+        $rows = @()
+        foreach ($r in [regex]::Matches($body.Groups[1].Value, '<tr\b[^>]*>(.*?)</tr>', $opt)) {
+            $cells = @([regex]::Matches($r.Groups[1].Value, '<td\b[^>]*>(.*?)</td>', $opt) | ForEach-Object { $_.Groups[1].Value.Trim() })
+            $rows += , $cells
+        }
+        $gender = $m.Groups[1].Value.Substring(0, 1).ToUpper() + $m.Groups[1].Value.Substring(1).ToLower()
+        $groups += [PSCustomObject]@{ Gender = $gender; Age = $m.Groups[2].Value.Trim(); Headers = $headers; Rows = $rows }
+    }
+    return [PSCustomObject]@{ Updated = $updated; Groups = $groups }
+}
+
+function New-HighPointPanel($HighPoint) {
+    $lines = [System.Collections.Generic.List[string]]::new()
+    if ($HighPoint.Updated) { $lines.Add("<p>Updated: $($HighPoint.Updated)</p>") }
+
+    $genders = @($HighPoint.Groups | ForEach-Object { $_.Gender } | Select-Object -Unique)
+    foreach ($gender in $genders) {
+        $groups = @($HighPoint.Groups | Where-Object { $_.Gender -eq $gender })
+        $swimmers = 0
+        foreach ($g in $groups) { $swimmers += @($g.Rows).Count }
+
+        $lines.Add('<details class="hp-gender-group" open>')
+        $groupCount = $groups.Count
+        $groupLabel = ConvertTo-Plural $groupCount "group"
+        $swimmerLabel = ConvertTo-Plural $swimmers "swimmer"
+        $lines.Add("    <summary>$gender Age Groups ($groupLabel, $swimmerLabel)</summary>")
+        $lines.Add('    <div class="hp-gender-body">')
+        foreach ($g in $groups) {
+            $lines.Add('        <details class="hp-age-group">')
+            $rowCount = @($g.Rows).Count
+            $rowLabel = ConvertTo-Plural $rowCount "swimmer"
+            $lines.Add("            <summary>Ages $($g.Age) ($rowLabel)</summary>")
+            $lines.Add('            <table class="season-table">')
+            $lines.Add('                <thead>')
+            $lines.Add('                    <tr>')
+            foreach ($h in $g.Headers) { $lines.Add("                        <th>$h</th>") }
+            $lines.Add('                    </tr>')
+            $lines.Add('                </thead>')
+            $lines.Add('                <tbody>')
+            foreach ($row in $g.Rows) {
+                $lines.Add('                    <tr>')
+                foreach ($cell in $row) { $lines.Add("                        <td>$cell</td>") }
+                $lines.Add('                    </tr>')
+            }
+            $lines.Add('                </tbody>')
+            $lines.Add('            </table>')
+            $lines.Add('        </details>')
+        }
+        $lines.Add('    </div>')
+        $lines.Add('</details>')
+    }
+    return ($lines -join "`n")
+}
+
+function New-StatsStrip([int]$MeetCount, $HighPoint) {
+    $meetLabel = ConvertTo-Plural $MeetCount "meet"
+    $html = '<div class="stats-strip"><span class="stat-pill">' + $meetLabel + ' scheduled</span>'
+    $groupCount = 0
+    if ($HighPoint) { $groupCount = @($HighPoint.Groups).Count }
+    if ($groupCount -gt 0) {
+        $swimmers = 0
+        foreach ($g in $HighPoint.Groups) { $swimmers += @($g.Rows).Count }
+        $groupLabel = ConvertTo-Plural $groupCount "High Point age group"
+        $swimmerLabel = ConvertTo-Plural $swimmers "swimmer"
+        $html += '<span class="stat-pill">' + $groupLabel + ' &middot; ' + $swimmerLabel + '</span>'
+    }
+    return $html + '</div>'
+}
+
+# ---------------------------------------------------------------------------
 # Marker replacement
 # ---------------------------------------------------------------------------
+function Test-GeneratedRegion([string]$Html, [string]$Marker) {
+    return ($Html.Contains("<!-- BEGIN generated: $Marker -->") -and $Html.Contains("<!-- END generated: $Marker -->"))
+}
+
 function Set-GeneratedRegion {
-    param([string]$Html, [string]$Marker, [string]$Content, [string]$SeasonPath)
+    param([string]$Html, [string]$Marker, [string]$Content, [string]$SeasonPath, [switch]$Optional)
 
     $begin = "<!-- BEGIN generated: $Marker -->"
     $end = "<!-- END generated: $Marker -->"
     $startIdx = $Html.IndexOf($begin)
     $endIdx = $Html.IndexOf($end)
+    if ($Optional -and $startIdx -lt 0 -and $endIdx -lt 0) { return $Html }
     if ($startIdx -lt 0 -or $endIdx -lt 0 -or $endIdx -lt $startIdx) {
         throw "$SeasonPath is missing the '$Marker' generated region. Wrap the block this script owns in:`n    $begin`n    $end"
     }
@@ -467,9 +577,23 @@ foreach ($s in $Season) {
         }
     }
 
-    # --- Sanity-check the "N meets scheduled" pill (not a generated region) -
+    # --- High Point standings (optional: only seasons with the markers) ----
     $html = (Get-Content $pagePath -Raw -Encoding UTF8) -replace "`r`n", "`n"
-    if ($html -match '(\d+)\s+meets scheduled') {
+    $hpFile = Get-ChildItem -Path $seasonDir -File | Where-Object { $_.Name -ieq "HiPoint.html" } | Select-Object -First 1
+    $highPoint = $null
+    if ($hpFile) {
+        $highPoint = Read-HighPoint $hpFile.FullName
+        if (@($highPoint.Groups).Count -eq 0) {
+            Add-SeasonWarning $s "$($hpFile.Name) has no 'Female/Male Age Group = ...' tables; the High Point panel was not regenerated."
+            $highPoint = $null
+        }
+        elseif (-not $highPoint.Updated) {
+            Add-SeasonWarning $s "$($hpFile.Name) has no 'UPDATED <date>' line; the High Point panel has no Updated date."
+        }
+    }
+
+    # --- Sanity-check the "N meets scheduled" pill when it is hand-written -
+    if (-not (Test-GeneratedRegion $html "stats") -and $html -match '(\d+)\s+meets scheduled') {
         $pill = [int]$Matches[1]
         if ($pill -ne $meta.meets.Count) {
             Add-SeasonWarning $s "stats-strip says '$pill meets scheduled' but meets.json has $($meta.meets.Count). Update the pill in season.html by hand."
@@ -482,6 +606,17 @@ foreach ($s in $Season) {
 
     $updated = Set-GeneratedRegion -Html $html -Marker "meet-grid" -Content $gridHtml -SeasonPath $pagePath
     $updated = Set-GeneratedRegion -Html $updated -Marker "downloads" -Content $downloadsHtml -SeasonPath $pagePath
+
+    if ($hpFile -and -not $highPoint) {
+        # Unparseable HiPoint.html: leave the existing panel and pills alone.
+    }
+    else {
+        $hpHtml = if ($highPoint) { Add-Indent (New-HighPointPanel $highPoint) 12 } else { "            <p>High Point standings have not been posted yet.</p>" }
+        $updated = Set-GeneratedRegion -Html $updated -Marker "hipoint" -Content $hpHtml -SeasonPath $pagePath -Optional
+        $meetCount = @($meta.meets).Count
+        $statsHtml = Add-Indent (New-StatsStrip -MeetCount $meetCount -HighPoint $highPoint) 8
+        $updated = Set-GeneratedRegion -Html $updated -Marker "stats" -Content $statsHtml -SeasonPath $pagePath -Optional
+    }
 
     $summary = "$($meta.meets.Count) cards, $($allFiles.Count) files"
     if ($updated -eq $html) {
