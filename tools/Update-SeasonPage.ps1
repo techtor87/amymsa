@@ -211,6 +211,8 @@ function New-MeetCard {
     $targetAttr = New-TargetAttr $linkTarget
 
     $attrs = ""
+    # season-dynamic.js uses data-folder to confirm it is re-linking the right card.
+    if ($Folder) { $attrs += " data-folder=""$Folder""" }
     $start = Get-Prop $Meet "start"
     $end = Get-Prop $Meet "end"
     if ($start) { $attrs += " data-start=""$start""" }
@@ -236,14 +238,28 @@ function New-MeetCard {
     $meetCardLinks = @(@(Get-Prop $Meet "cardLinks") | Where-Object { $_ })
     if ($meetCardLinks.Count -gt 0) { $CardLinks = $meetCardLinks }
 
+    # Heat sheets show until results are posted: with no results file, the newest
+    # heat sheet takes the Results slot (unless "heatSheet" is listed in its own
+    # right); once results exist the heat sheet drops off the card. Mirrored in
+    # season-dynamic.js -- keep the two in step.
+    $resultsPosted = @(Get-ResultsCandidates $FilesByKind | Where-Object { $_ }).Count -gt 0
+    $heatSheetListed = $CardLinks -contains "heatSheet"
+
     $links = @()
     foreach ($kind in $CardLinks) {
-        $candidates = @($FilesByKind[$kind])
+        $candidates = @($FilesByKind[$kind] | Where-Object { $_ })
 
         # Before 2021 a meet's results were a one-off .html name (SewySept04.html)
         # that no prefix rule can recognise, so they land in "other". When a meet
         # folder holds no Results_* file, its other files are the results.
-        if ($kind -eq "results") { $candidates = @(Get-ResultsCandidates $FilesByKind) }
+        if ($kind -eq "results") {
+            $candidates = @(Get-ResultsCandidates $FilesByKind | Where-Object { $_ })
+            if ($candidates.Count -eq 0 -and -not $heatSheetListed) {
+                $candidates = @($FilesByKind["heatSheet"] | Where-Object { $_ })
+                $kind = "heatSheet"
+            }
+        }
+        if ($kind -eq "heatSheet" -and $resultsPosted) { continue }
         if ($candidates.Count -eq 0) { continue }
 
         switch ($kind) {

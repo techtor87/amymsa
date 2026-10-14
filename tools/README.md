@@ -90,10 +90,25 @@ file get a link on the card itself. Every season currently uses:
 "cardLinks": ["announcement", "results", "meetEvents"]
 ```
 
-`"heatSheet"` is also supported — add it and every card with heat sheets gains a
-link to its newest one ("Heat Sheet r1"). Heat sheets are off by default because
-they are most useful *before* a meet; they always appear in the Downloads panel
-regardless.
+**Heat sheets show until results are posted.** While a meet folder holds no
+results file, the card links its newest heat sheet ("Heat Sheet r1") in the
+Results slot. As soon as a results file is there, the heat sheet drops off the
+card and Results takes its place. Heat sheets always stay in the Downloads
+panel. Listing `"heatSheet"` explicitly in `cardLinks` gives it its own slot
+instead, under the same rule.
+
+Note the pre-2021 fallback: a folder with no `Results_*` file treats its
+"other" files as the results. A stray file in a current meet folder (an `.mdb`
+backup, say) therefore counts as "results posted" and hides the heat sheet.
+
+### Live updates in the browser
+
+`season-dynamic.js` rebuilds the card links, the Downloads panel and the High
+Point panel in the browser from `season-files.php` (falling back to Apache
+directory listings). Uploading a file into a meet folder is enough for the live
+page to pick it up; no regeneration step is needed. The generated markup is only
+the fallback for when that lookup fails. The card logic mirrors `New-MeetCard`,
+so a change to the link rules has to go into both files.
 
 ### Adding a meet
 

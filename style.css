@@ -357,6 +357,12 @@ h1, h2, h3, h4 {
     color: #444;
 }
 
+.upcoming-meet-heatsheet {
+    margin: 0.5em 0 0;
+    font-size: 0.95em;
+    font-weight: 600;
+}
+
 /* ======================================================================
    Homepage "Latest News" widget (see latest-news.js).
    ====================================================================== */

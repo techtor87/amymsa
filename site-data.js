@@ -119,6 +119,62 @@ window.AmymsaSiteData = (function () {
         return seasonDocPromises[startYear];
     }
 
+    var seasonFilesPromises = {}; // keyed by start year, one fetch per season per page load
+    var seasonMetaPromises = {};
+
+    // Resolves to [{ name, path }] for every file in a season's folders, from
+    // /season-files.php (paths are relative to Results/S<year>-<year+1>/).
+    // Resolves to [] if the listing can't be fetched -- callers just show less.
+    function fetchSeasonFiles(startYear) {
+        if (!seasonFilesPromises[startYear]) {
+            seasonFilesPromises[startYear] = fetch("/season-files.php?season=S" + seasonLabel(startYear), { cache: "no-store" })
+                .then(function (resp) {
+                    if (!resp.ok) { throw new Error("no file list: " + startYear); }
+                    return resp.json();
+                })
+                .then(function (data) {
+                    return (data.files || []).map(function (p) {
+                        return { name: p.split("/").pop(), path: p };
+                    });
+                })
+                .catch(function () { return []; });
+        }
+        return seasonFilesPromises[startYear];
+    }
+
+    // Resolves to the parsed Results/S<year>-<year+1>/meets.json, or null.
+    function fetchSeasonMeta(startYear) {
+        if (!seasonMetaPromises[startYear]) {
+            seasonMetaPromises[startYear] = fetch("/Results/S" + seasonLabel(startYear) + "/meets.json", { cache: "no-store" })
+                .then(function (resp) {
+                    if (!resp.ok) { throw new Error("no meets.json: " + startYear); }
+                    return resp.json();
+                })
+                .catch(function () { return null; });
+        }
+        return seasonMetaPromises[startYear];
+    }
+
+    // Revision from a trailing _rN (Heat_Sheet_X_2026_10_18_r1.pdf -> 1), or
+    // null. Same rule as Get-Revision in tools/SeasonFiles.ps1.
+    function fileRevision(name) {
+        var m = /_r(\d+)$/.exec(name.replace(/\.[^.]*$/, ""));
+        return m ? parseInt(m[1], 10) : null;
+    }
+
+    // Which of several files is "newest": highest revision, then shorter
+    // name, then alphabetical. Same rule as Select-NewestFile.
+    function selectNewestFile(files) {
+        return files.slice().sort(function (a, b) {
+            var ra = fileRevision(a.name), rb = fileRevision(b.name);
+            ra = ra === null ? -1 : ra;
+            rb = rb === null ? -1 : rb;
+            if (ra !== rb) { return rb - ra; }
+            if (a.name.length !== b.name.length) { return a.name.length - b.name.length; }
+            return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1;
+        })[0] || null;
+    }
+
     function todayISO() {
         var d = new Date();
         var pad = function (n) { return String(n).padStart(2, "0"); };
@@ -134,6 +190,10 @@ window.AmymsaSiteData = (function () {
         toRootRelative: toRootRelative,
         todayISO: todayISO,
         fetchNewsletters: fetchNewsletters,
-        fetchSeasonDoc: fetchSeasonDoc
+        fetchSeasonDoc: fetchSeasonDoc,
+        fetchSeasonFiles: fetchSeasonFiles,
+        fetchSeasonMeta: fetchSeasonMeta,
+        fileRevision: fileRevision,
+        selectNewestFile: selectNewestFile
     };
 })();

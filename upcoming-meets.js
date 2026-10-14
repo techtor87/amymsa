@@ -27,10 +27,20 @@
 // Each card may also carry data-deadline="YYYY-MM-DD" (generated from
 // meets.json; defaults to 1 week before the meet start). When present it is
 // shown on the homepage card as "All meet updates need to be submitted by ...".
+//
+// Heat sheets: once a meet's folder holds a Heat_Sheet_* file, the card links
+// the newest one (highest _rN revision) and adds "All heat sheet corrections
+// need to be submitted by 5:00 p.m. on Thursday, <date>", the Thursday before
+// the meet's start (the deadline stated in the season page's footnotes).
+// Files come from /season-files.php; the card's folder from its data-folder
+// attribute, or failing that the meets.json entry with the same start date.
+// If either lookup fails the card simply shows without the heat sheet.
 (function () {
     "use strict";
 
-    function parseMeets(doc) {
+    var esc = function (s) { return window.AmymsaSiteData.escapeHtml(s); };
+
+    function parseMeets(doc, startYear) {
         if (!doc) {
             return [];
         }
@@ -49,7 +59,10 @@
                 end: end,
                 deadline: card.getAttribute("data-deadline") || "",
                 location: locationEl ? locationEl.textContent.trim() : "TBD",
-                schedule: schedule
+                schedule: schedule,
+                folder: card.getAttribute("data-folder") || "",
+                startYear: startYear,
+                heatSheet: null // { href, label }, filled in by addHeatSheets
             });
         });
         return meets;
@@ -58,7 +71,52 @@
     function fetchSeasonMeets(startYear) {
         // Shared, cached fetch (site-data.js) -- latest-news.js reads the
         // same season page, so the homepage only downloads it once.
-        return window.AmymsaSiteData.fetchSeasonDoc(startYear).then(parseMeets);
+        return window.AmymsaSiteData.fetchSeasonDoc(startYear).then(function (doc) {
+            return parseMeets(doc, startYear);
+        });
+    }
+
+    // The Thursday strictly before the meet's start date, as YYYY-MM-DD.
+    // A Sunday meet's deadline is 3 days earlier; a Thursday meet's is a week.
+    function thursdayBefore(iso) {
+        var d = new Date(iso + "T00:00:00");
+        do { d.setDate(d.getDate() - 1); } while (d.getDay() !== 4);
+        var pad = function (n) { return String(n).padStart(2, "0"); };
+        return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+    }
+
+    function encodePath(path) {
+        return path.split("/").map(encodeURIComponent).join("/");
+    }
+
+    function folderFor(meet, meta) {
+        if (meet.folder) { return meet.folder; }
+        var match = ((meta && meta.meets) || []).filter(function (m) {
+            return m.start === meet.start && m.folder;
+        })[0];
+        return match ? match.folder : "";
+    }
+
+    // Resolves once every meet that has a heat sheet has meet.heatSheet set.
+    function addHeatSheets(meets) {
+        var site = window.AmymsaSiteData;
+        return Promise.all(meets.map(function (meet) {
+            return Promise.all([site.fetchSeasonMeta(meet.startYear), site.fetchSeasonFiles(meet.startYear)])
+                .then(function (r) {
+                    var folder = folderFor(meet, r[0]);
+                    if (!folder) { return; }
+                    var sheets = r[1].filter(function (f) {
+                        return f.path === folder + "/" + f.name && /^heat[_ -]?sheet/i.test(f.name);
+                    });
+                    var newest = site.selectNewestFile(sheets);
+                    if (!newest) { return; }
+                    var rev = site.fileRevision(newest.name);
+                    meet.heatSheet = {
+                        href: "/Results/S" + site.seasonLabel(meet.startYear) + "/" + encodePath(newest.path),
+                        label: rev > 0 ? "Heat Sheet r" + rev : "Heat Sheet"
+                    };
+                });
+        }));
     }
 
     function futureOnly(meets, today) {
@@ -101,14 +159,28 @@
         var html = '<div class="upcoming-meets-grid">';
         meets.forEach(function (m) {
             html += '<article class="upcoming-meet-card">' +
-                '<div class="upcoming-meet-date">' + window.AmymsaSiteData.escapeHtml(formatDateRange(m.start, m.end)) + '</div>' +
-                '<h3 class="upcoming-meet-location">' + window.AmymsaSiteData.escapeHtml(m.location) + '</h3>' +
-                (m.schedule ? '<p class="upcoming-meet-schedule">' + window.AmymsaSiteData.escapeHtml(m.schedule) + '</p>' : '') +
-                (m.deadline ? '<p class="upcoming-meet-deadline">All meet updates need to be submitted by ' + window.AmymsaSiteData.escapeHtml(formatDate(m.deadline)) + '</p>' : '') +
+                '<div class="upcoming-meet-date">' + esc(formatDateRange(m.start, m.end)) + '</div>' +
+                '<h3 class="upcoming-meet-location">' + esc(m.location) + '</h3>' +
+                (m.schedule ? '<p class="upcoming-meet-schedule">' + esc(m.schedule) + '</p>' : '') +
+                (m.deadline ? '<p class="upcoming-meet-deadline">All meet updates need to be submitted by ' + esc(formatDate(m.deadline)) + '</p>' : '') +
+                (m.heatSheet
+                    ? '<p class="upcoming-meet-heatsheet"><a href="' + esc(m.heatSheet.href) + '" target="top">' + esc(m.heatSheet.label) + '</a></p>' +
+                      '<p class="upcoming-meet-deadline">All heat sheet corrections need to be submitted by 5:00 p.m. on Thursday, ' +
+                      esc(formatDate(thursdayBefore(m.start))) + '</p>'
+                    : '') +
                 '</article>';
         });
         html += '</div>';
         body.innerHTML = html;
+    }
+
+    // Render straight away, then again once any heat sheets are found, so a
+    // slow or missing file listing never holds up the schedule itself.
+    function show(body, meets) {
+        render(body, meets);
+        addHeatSheets(meets).then(function () {
+            if (meets.some(function (m) { return m.heatSheet; })) { render(body, meets); }
+        }).catch(function () { /* keep what's shown */ });
     }
 
     document.addEventListener("DOMContentLoaded", function () {
@@ -123,14 +195,14 @@
         fetchSeasonMeets(nominalStartYear).then(function (currentMeets) {
             var upcoming = futureOnly(currentMeets, today);
             if (upcoming.length >= 2) {
-                render(body, upcoming.slice(0, 2));
+                show(body, upcoming.slice(0, 2));
                 return;
             }
             // Fewer than 2 meets left in the nominal season: also check
             // next season (summer off-season, or tail end of this one).
             fetchSeasonMeets(nominalStartYear + 1).then(function (nextMeets) {
                 var combined = upcoming.concat(futureOnly(nextMeets, today));
-                render(body, combined.slice(0, 2));
+                show(body, combined.slice(0, 2));
             });
         });
     });
