@@ -737,3 +737,119 @@ h1, h2, h3, h4 {
         text-align: left;
     }
 }
+
+/* ======================================================================
+   Top Times page (top-times.html / top-times.js).
+   ====================================================================== */
+.top-times-content {
+    max-width: 1100px;
+}
+
+.tt-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 0.8em 1em;
+    align-items: end;
+    background: #fff;
+    border: 1px solid #e2d5da;
+    border-radius: 12px;
+    padding: 1em 1.2em;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.06);
+}
+
+.tt-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25em;
+}
+
+.tt-field label {
+    font-size: 0.85em;
+    font-weight: 700;
+    color: var(--color-heading);
+}
+
+.tt-field select,
+.tt-field input {
+    font: inherit;
+    padding: 0.4em 0.5em;
+    border: 1px solid #999;
+    border-radius: 6px;
+    background: #fff;
+    color: var(--color-text);
+    min-width: 0;
+}
+
+.tt-actions button,
+.tt-more {
+    font: inherit;
+    padding: 0.45em 1em;
+    border: 1px solid var(--color-heading);
+    border-radius: 6px;
+    background: var(--color-heading);
+    color: #fff;
+    cursor: pointer;
+}
+
+.tt-actions button:hover,
+.tt-more:hover {
+    opacity: 0.85;
+}
+
+.tt-status {
+    font-style: italic;
+    color: #555;
+}
+
+.tt-table-wrap {
+    overflow-x: auto;
+}
+
+.tt-table th {
+    padding: 0;
+    white-space: nowrap;
+}
+
+.tt-sort {
+    all: unset;
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    padding: 0.4em 0.6em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tt-sort:hover,
+.tt-sort:focus-visible {
+    background-color: rgba(11, 79, 156, 0.1);
+    text-decoration: underline;
+}
+
+.tt-table th[aria-sort="ascending"] .tt-sort::after {
+    content: " \25B2";
+    font-size: 0.7em;
+}
+
+.tt-table th[aria-sort="descending"] .tt-sort::after {
+    content: " \25BC";
+    font-size: 0.7em;
+}
+
+.tt-num {
+    text-align: right !important;
+    font-variant-numeric: tabular-nums;
+}
+
+.tt-time {
+    font-weight: 600;
+}
+
+.tt-date {
+    white-space: nowrap;
+}
+
+.tt-sub {
+    font-size: 0.85em;
+    color: #555;
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMYMSA Top Times</title>
+<meta name="description" content="Searchable AMYMSA all-time top swim times by event, age group, gender and team.">
+<link rel="stylesheet" href="./style.css">
+<script src="./site-data.js" defer></script>
+<script src="./header.js" defer></script>
+<script src="./top-times-data.js" defer></script>
+<script src="./top-times.js" defer></script>
+</head>
+<body>
+<!--#include virtual="/header.html" -->
+<div class="page-content top-times-content">
+<h1>AMYMSA Top Times</h1>
+<p class="top-times-asof">Top times as of <span id="tt-asof">&hellip;</span>. Pick any combination of filters; leave a filter on "All" to ignore it.</p>
+
+<form id="tt-form" class="tt-form" autocomplete="off">
+    <div class="tt-field">
+        <label for="tt-gender">Gender</label>
+        <select id="tt-gender" name="gender">
+            <option value="">All</option>
+            <option value="F">Women</option>
+            <option value="M">Men</option>
+        </select>
+    </div>
+    <div class="tt-field">
+        <label for="tt-age">Age group</label>
+        <select id="tt-age" name="age"><option value="">All</option></select>
+    </div>
+    <div class="tt-field">
+        <label for="tt-event">Event</label>
+        <select id="tt-event" name="event"><option value="">All</option></select>
+    </div>
+    <div class="tt-field">
+        <label for="tt-team">Team</label>
+        <select id="tt-team" name="team"><option value="">All</option></select>
+    </div>
+    <div class="tt-field">
+        <label for="tt-name">Swimmer name</label>
+        <input type="search" id="tt-name" name="name" placeholder="e.g. Parish">
+    </div>
+    <div class="tt-field">
+        <label for="tt-place">Places shown</label>
+        <select id="tt-place" name="place">
+            <option value="1">Top 1 (record)</option>
+            <option value="3">Top 3</option>
+            <option value="5">Top 5</option>
+            <option value="10" selected>Top 10</option>
+            <option value="">All ranked</option>
+        </select>
+    </div>
+    <div class="tt-actions">
+        <button type="reset" id="tt-reset">Reset filters</button>
+    </div>
+</form>
+
+<p id="tt-status" class="tt-status" role="status" aria-live="polite">Loading&hellip;</p>
+
+<div class="tt-table-wrap">
+<table class="season-table tt-table" id="tt-table" hidden>
+    <thead>
+        <tr>
+            <th scope="col" data-sort="event">Event</th>
+            <th scope="col" data-sort="gender">Gender</th>
+            <th scope="col" data-sort="age">Age</th>
+            <th scope="col" data-sort="place">Place</th>
+            <th scope="col" data-sort="name">Swimmer</th>
+            <th scope="col" data-sort="time">Time</th>
+            <th scope="col" data-sort="team">Team</th>
+            <th scope="col" data-sort="meet">Meet</th>
+            <th scope="col" data-sort="date">Date</th>
+        </tr>
+    </thead>
+    <tbody id="tt-body"></tbody>
+</table>
+</div>
+<p><button type="button" id="tt-more" class="tt-more" hidden>Show more</button></p>
+<noscript><p>This page needs JavaScript to filter the top times.</p></noscript>
+</div>
+</body>
+</html>
