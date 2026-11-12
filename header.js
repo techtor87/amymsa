@@ -37,7 +37,7 @@
         var currentSeasonLink = document.getElementById("nav-current-season-link");
         if (currentSeasonLink) {
             currentSeasonLink.href = data.seasonUrl(currentYear);
-            currentSeasonLink.textContent = data.seasonLabel(currentYear) + " Swim Meet Schedule & Results";
+            currentSeasonLink.textContent = data.seasonLabel(currentYear) + " Meet Schedule & Results";
         }
 
         var pastResultsMenu = document.getElementById("nav-past-results-menu");

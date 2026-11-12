@@ -35,7 +35,7 @@ window.AmymsaSiteData = (function () {
     // Root-relative so the same URL is correct regardless of how deep in
     // the site the current page lives (e.g. /teams/grove-city.html).
     function seasonUrl(startYear) {
-        return "/Results/" + "S" + seasonLabel(startYear) + "/season.html";
+        return "/Results/" + "S" + seasonLabel(startYear) + "/season";
     }
 
     function escapeHtml(str) {
@@ -66,7 +66,7 @@ window.AmymsaSiteData = (function () {
         if (newslettersPromise) {
             return newslettersPromise;
         }
-        newslettersPromise = fetch("/newsletters.html")
+        newslettersPromise = fetch("/newsletters")
             .then(function (resp) {
                 if (!resp.ok) {
                     throw new Error("newsletters.html not found");

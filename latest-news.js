@@ -122,7 +122,7 @@
         }
         if (!window.AmymsaSiteData) {
             container.innerHTML = '<p class="latest-news-empty">See ' +
-                '<a href="/results.html">Results</a> for the latest meet results.</p>';
+                '<a href="/results">Results</a> for the latest meet results.</p>';
             return;
         }
 

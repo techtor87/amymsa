@@ -38,7 +38,7 @@
         if (!window.AmymsaSiteData) {
             container.innerHTML = '<p class="latest-newsletters-empty">' +
                 'Unable to load newsletters right now &mdash; see the ' +
-                '<a href="/newsletters.html">full archive</a>.</p>';
+                '<a href="/newsletters">full archive</a>.</p>';
             return;
         }
 
@@ -49,7 +49,7 @@
             .catch(function () {
                 container.innerHTML = '<p class="latest-newsletters-empty">' +
                     'Unable to load newsletters right now &mdash; see the ' +
-                    '<a href="/newsletters.html">full archive</a>.</p>';
+                    '<a href="/newsletters">full archive</a>.</p>';
             });
     });
 })();

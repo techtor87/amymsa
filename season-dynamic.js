@@ -170,7 +170,7 @@
                 "<summary>" + esc(cat.name) + " (" + list.length + ")</summary>" +
                 '<ul class="downloads-list">' +
                 list.map(function (f) {
-                    return '<li><a href="' + esc(encodePath(f.path)) + '">' + esc(label(f.name)) + "</a></li>";
+                    return '<li><a href="' + esc(encodePath(f.path.replace(/\.html$/, ""))) + '">' + esc(label(f.name)) + "</a></li>";
                 }).join("") +
                 "</ul></details>";
         });
@@ -317,7 +317,8 @@
 
     function targetAttr(t) { return t ? ' target="' + esc(t) + '"' : ""; }
 
-    function hrefFor(path) { return esc(path.replace(/ /g, "%20")); }
+    // Extensionless URLs: .htaccess serves /x from x.html and 301s /x.html to /x.
+    function hrefFor(path) { return esc(path.replace(/\.html$/, "").replace(/ /g, "%20")); }
 
     function groupByFolder(files) {
         var map = {};

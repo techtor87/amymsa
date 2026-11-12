@@ -159,7 +159,8 @@ function Select-NewestPicked($Files, [string]$SeasonName, [string]$Folder, [stri
 function ConvertTo-Href([string]$Path) {
     # Percent-encode the characters that actually occur in these filenames
     # (spaces), then escape what an HTML attribute value requires.
-    $encoded = $Path -replace ' ', '%20'
+    # Extensionless URLs: .htaccess serves /x from x.html and 301s /x.html to /x.
+    $encoded = ($Path -replace '\.html$', '') -replace ' ', '%20'
     return ($encoded -replace '&', '&amp;' -replace '"', '&quot;')
 }
 
