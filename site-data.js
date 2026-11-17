@@ -66,7 +66,10 @@ window.AmymsaSiteData = (function () {
         if (newslettersPromise) {
             return newslettersPromise;
         }
-        newslettersPromise = fetch("/newsletters")
+        // Explicit .html: "/newsletters" collides with the newsletters/ folder and
+        // some hosts redirect it to "/newsletters/" (403, no index) when the
+        // extensionless rewrite in .htaccess isn't honored.
+        newslettersPromise = fetch("/newsletters.html")
             .then(function (resp) {
                 if (!resp.ok) {
                     throw new Error("newsletters.html not found");
