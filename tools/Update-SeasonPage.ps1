@@ -185,12 +185,19 @@ function New-TargetAttr([string]$Target) {
 # Nulls are dropped first: a Where-Object that matches nothing yields $null,
 # and @($null) is an array of length 1 -- which is how empty Downloads
 # categories used to render as a card with a single blank link.
-function Sort-Ordinal($Items, [string]$Property) {
+# Ordinal sort by $Property, with $TieBreaker deciding equal values. The
+# tie-breaker matters because [Array]::Sort is not stable: two files can share a
+# Name (a season root and its TeamTopTimes/ folder both holding JOHN-TT.TXT),
+# and without it their order would be arbitrary here and different again in
+# season-dynamic.js -- see byName() there, which breaks the same tie on path.
+function Sort-Ordinal($Items, [string]$Property, [string]$TieBreaker) {
     $arr = @($Items | Where-Object { $null -ne $_ })
     if ($arr.Count -lt 2) { return $arr }
     [Array]::Sort($arr, [System.Comparison[object]] {
             param($a, $b)
-            [string]::CompareOrdinal($a.$Property, $b.$Property)
+            $c = [string]::CompareOrdinal($a.$Property, $b.$Property)
+            if ($c -ne 0 -or -not $TieBreaker) { return $c }
+            return [string]::CompareOrdinal($a.$TieBreaker, $b.$TieBreaker)
         })
     return $arr
 }
@@ -363,16 +370,21 @@ $script:DownloadCategories = @(
 )
 
 function New-DownloadsPanel {
-    param($AllFiles, [string]$DownloadTemplate)
+    param($AllFiles, [string]$DownloadTemplate, $TeamNames)
 
     $blocks = @()
     foreach ($category in $script:DownloadCategories) {
-        $files = @(Sort-Ordinal ($AllFiles | Where-Object { $_.Kind -eq $category.Kind }) "Name")
+        $files = @(Sort-Ordinal ($AllFiles | Where-Object { $_.Kind -eq $category.Kind }) "Name" "RelPath")
         if ($files.Count -eq 0) { continue }
 
         $rows = @()
         foreach ($f in $files) {
-            $rows += @{ HREF = ConvertTo-Href $f.RelPath; LABEL = ConvertTo-DownloadLabel $f.Name }
+            # Team Top Times files are named after the team's code, which on its
+            # own says nothing to a reader; team-codes.json turns it into a name.
+            $label = $null
+            if ($f.Kind -eq "teamTopTimes") { $label = Get-TeamTopTimesLabel $f.Name $TeamNames }
+            if (-not $label) { $label = ConvertTo-DownloadLabel $f.Name }
+            $rows += @{ HREF = ConvertTo-Href $f.RelPath; LABEL = $label }
         }
         $blocks += Invoke-Template -Template $DownloadTemplate -Data @{
             CATEGORY = $category.Name
@@ -520,6 +532,42 @@ if (-not $Season) {
 
 $utf8NoBom = New-Object System.Text.UTF8Encoding $false
 
+# Cache-buster for the <script src="../../season-dynamic.js"> tag.
+#
+# Everything season-dynamic.js fetches at run time (season-files.php,
+# team-codes.json) is requested "no-store", so it is always fresh -- but the
+# script tag itself carries no cache headers, so a browser that has been to a
+# season page before happily runs a stale copy of the script against a fresh
+# file list. That mismatch is what makes the Team Top Times files reappear under
+# "Other Files": the old script only knew the name-based rules. Stamping the
+# script's own hash into the URL means a changed script is always a new URL.
+# Derived from the file, not the clock, so re-running this script is a no-op.
+$scriptVersion = $null
+$dynamicPath = Join-Path $Root "season-dynamic.js"
+if (Test-Path $dynamicPath) {
+    $scriptVersion = (Get-FileHash $dynamicPath -Algorithm SHA256).Hash.Substring(0, 8).ToLowerInvariant()
+}
+else {
+    Write-Warning "No season-dynamic.js at $dynamicPath; the script tag's cache-buster is left as it is."
+}
+
+# Team code -> team name, for the Downloads panel's Team Top Times labels. Read
+# once for every season; season-dynamic.js fetches the same file at run time.
+# Missing or unreadable, the labels fall back to the bare codes.
+$teamNames = $null
+$teamCodesPath = Join-Path $Root "team-codes.json"
+if (Test-Path $teamCodesPath) {
+    try {
+        $teamNames = (Get-Content $teamCodesPath -Raw -Encoding UTF8 | ConvertFrom-Json).teams
+    }
+    catch {
+        Write-Warning "team-codes.json could not be parsed ($($_.Exception.Message)); Team Top Times links fall back to bare team codes."
+    }
+}
+else {
+    Write-Warning "No team-codes.json at $teamCodesPath; Team Top Times links fall back to bare team codes."
+}
+
 foreach ($s in $Season) {
     $seasonDir = Join-Path $resultsRoot $s
     $metaPath = Join-Path $seasonDir "meets.json"
@@ -542,7 +590,7 @@ foreach ($s in $Season) {
     # --- Scan every file in the season, bucketed by kind -------------------
     $allFiles = @()
     foreach ($file in (Get-ChildItem -Path $seasonDir -File)) {
-        if ($file.Name -in @("season.html", "meets.json")) { continue }
+        if (Test-NonContentSeasonFile $file.Name) { continue }
         if (Test-IgnoredFile $file.Name) { continue }
         $kind = Get-FileKind $file.Name
         $allFiles += [PSCustomObject]@{ Name = $file.Name; RelPath = $file.Name; Kind = $kind; Folder = "" }
@@ -567,6 +615,26 @@ foreach ($s in $Season) {
             }
         }
         $filesByFolder[$folder] = $byKind
+    }
+
+    # The per-team top-times folder is scanned too, so the Downloads panel can
+    # list each team's file instead of linking the folder (which the host
+    # refuses: directory listings are off). It is not a meet folder, so its
+    # files are kept out of $filesByFolder -- no meet card can link them -- and
+    # they are classified by folder, not by name. See Test-TeamTopTimesFolder.
+    $ttDir = Get-ChildItem -Path $seasonDir -Directory |
+        Where-Object { Test-TeamTopTimesFolder $_.Name } |
+        Select-Object -First 1
+    if ($ttDir) {
+        foreach ($file in (Get-ChildItem -Path $ttDir.FullName -File)) {
+            if (Test-IgnoredFile $file.Name) { continue }
+            $allFiles += [PSCustomObject]@{
+                Name    = $file.Name
+                RelPath = "$($ttDir.Name)/$($file.Name)"
+                Kind    = "teamTopTimes"
+                Folder  = $ttDir.Name
+            }
+        }
     }
 
     # --- Render cards ------------------------------------------------------
@@ -619,10 +687,16 @@ foreach ($s in $Season) {
 
     # --- Splice ------------------------------------------------------------
     $gridHtml = Add-Indent ($cards -join "") 16
-    $downloadsHtml = Add-Indent (New-DownloadsPanel -AllFiles $allFiles -DownloadTemplate $downloadTemplate) 12
+    $downloadsHtml = Add-Indent (New-DownloadsPanel -AllFiles $allFiles -DownloadTemplate $downloadTemplate -TeamNames $teamNames) 12
 
     $updated = Set-GeneratedRegion -Html $html -Marker "meet-grid" -Content $gridHtml -SeasonPath $pagePath
     $updated = Set-GeneratedRegion -Html $updated -Marker "downloads" -Content $downloadsHtml -SeasonPath $pagePath
+
+    # Re-stamp the script tag's ?v= (see $scriptVersion above). Pages that don't
+    # load season-dynamic.js are untouched -- the pattern simply doesn't match.
+    if ($scriptVersion) {
+        $updated = $updated -replace '(season-dynamic\.js)(\?v=[0-9a-fA-F]*)?(?=")', "`$1?v=$scriptVersion"
+    }
 
     if ($hpFile -and -not $highPoint) {
         # Unparseable HiPoint.html: leave the existing panel and pills alone.

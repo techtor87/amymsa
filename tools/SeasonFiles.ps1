@@ -14,6 +14,55 @@ function Test-IgnoredFile([string]$Name) {
     return ($Name -ieq ".gitkeep")
 }
 
+# The season-root subfolder holding the per-team top-times exports (one file
+# per team: BCY.pdf, AACM-TT.TXT). Those names are just a team code, so nothing
+# in the name says what the file is -- files in this folder are classified by
+# the folder they sit in rather than by Get-FileKind. It is not a meet folder:
+# its files only ever populate the Downloads panel's "Team Top Times"
+# category, never a meet card.
+#
+# The match is case-insensitive (PowerShell's -match) because the generator
+# also runs on Linux, where the folder name's casing is not forgiven.
+function Test-TeamTopTimesFolder([string]$Name) {
+    return ($Name -match '^teamtoptimes$')
+}
+
+# The team code a TeamTopTimes/ file is named after: the filename without its
+# extension and without a trailing "-TT" (SEWY-TT.TXT -> SEWY), upper-cased for
+# the lookup in team-codes.json. A file named after the team rather than the
+# code (a few of the oldest seasons do that) simply never matches.
+# Mirrored by teamCode() in season-dynamic.js.
+function Get-TeamCode([string]$Name) {
+    $stem = [System.IO.Path]::GetFileNameWithoutExtension($Name)
+    return ($stem -replace '-TT$', '').ToUpperInvariant()
+}
+
+# The label a Team Top Times link carries: "<team name> (<CODE>)" when the code
+# is in the map, otherwise $null so the caller falls back to the plain filename
+# label -- an unmapped code keeps the label it has today. $Names is the "teams"
+# object out of team-codes.json.
+#
+# The name is hand-written in that file and goes straight into the page, so it
+# is escaped here exactly as ConvertTo-DownloadLabel escapes a filename (and as
+# esc() does on the browser side). Without this a team name containing "&"
+# would emit invalid markup, and the two renderers would stop agreeing.
+function Get-TeamTopTimesLabel([string]$Name, $Names) {
+    $code = Get-TeamCode $Name
+    if ($Names -and $Names.PSObject.Properties.Name -contains $code) {
+        $label = "$($Names.$code) ($code)"
+        return ($label -replace '&', '&amp;' -replace '<', '&lt;' -replace '>', '&gt;')
+    }
+    return $null
+}
+
+# Season-root files that are never Downloads content. TeamTopTimes.html is the
+# hand-maintained index of the TeamTopTimes/ folder; the panel lists that
+# folder's files one by one instead, and the page's own extensionless URL
+# collides with the folder (see the note in ConvertTo-Href).
+function Test-NonContentSeasonFile([string]$Name) {
+    return ($Name -ieq "season.html" -or $Name -ieq "meets.json" -or $Name -ieq "TeamTopTimes.html")
+}
+
 # Classify a file -- in a meet folder or at the season root -- by its name.
 # These rules were derived from, and checked against, how the existing
 # hand-maintained season pages already categorise every file in every season.
@@ -31,6 +80,11 @@ function Get-FileKind([string]$Name) {
     if ($Name -match 'announcement') { return "announcement" }
     if ($Name -match '^top[_ ]?(times|10swims|tentimes)' -or $Name -match '^TT-') { return "topTen" }
     if ($Name -match '^teamtoptimes') { return "teamTopTimes" }
+    # "<CODE>-TT.TXT" is the per-team top-times naming. Nearly all of these sit
+    # in the season's TeamTopTimes/ folder and are classified by that folder, but
+    # a few seasons have one loose at the season root (S2011-2012/JOHN-TT.TXT),
+    # and by name alone those used to fall through to "other".
+    if ([System.IO.Path]::GetFileNameWithoutExtension($Name) -match '-TT$') { return "teamTopTimes" }
     if ($Name -match '^hipoint') { return "hiPoint" }
     if ($Name -match '^results?[_ -]') { return "results" }
     return "other"
