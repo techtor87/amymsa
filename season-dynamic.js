@@ -9,7 +9,12 @@
 // Downloads: asks season-files.php (site root) for the season's files, falling
 // back to the web server's directory listings (Apache autoindex) if that is
 // unavailable. Files are bucketed by name using the same rules as
-// tools/SeasonFiles.ps1.
+// tools/SeasonFiles.ps1 -- except the season's TeamTopTimes/ folder, whose
+// per-team files are bucketed by their folder (their names are bare team
+// codes). That folder is listed file by file rather than linked, because a
+// link to the folder itself is a 403 on this host; each file is labelled with
+// its team's name from team-codes.json (site root), the same map the generator
+// reads -- if that fetch fails the labels fall back to the bare codes.
 // High Point: fetches HiPoint.html (the meet software's export) from the season
 // folder and renders its age-group tables.
 //
@@ -61,17 +66,73 @@
         if (/announcement/i.test(name)) { return "announcement"; }
         if (/^top[_ ]?(times|10swims|tentimes)/i.test(name) || /^TT-/i.test(name)) { return "topTen"; }
         if (/^teamtoptimes/i.test(name)) { return "teamTopTimes"; }
+        // "<CODE>-TT.TXT": the per-team top-times naming, for the few that sit
+        // loose at a season root instead of in the TeamTopTimes/ folder.
+        if (/-TT$/i.test(name.replace(/\.[^.]*$/, ""))) { return "teamTopTimes"; }
         if (/^hipoint/i.test(name)) { return "hiPoint"; }
         if (/^results?[_ -]/i.test(name)) { return "results"; }
         return "other";
     }
 
+    // The season's per-team top-times exports live one level down in
+    // TeamTopTimes/. Their names are just a team code (BCY.pdf, AACM-TT.TXT),
+    // so nothing in the name says what they are: they are classified by the
+    // folder they sit in. Mirrors Test-TeamTopTimesFolder in
+    // tools/SeasonFiles.ps1.
+    function isTeamTopTimesPath(path) {
+        return /^teamtoptimes\//i.test(path);
+    }
+
+    // The bucket a collected file belongs in: folder first, then the name
+    // rules. Every file collected below carries the result as .kind.
+    function pathKind(path, name) {
+        return isTeamTopTimesPath(path) ? "teamTopTimes" : fileKind(name);
+    }
+
+    // TeamTopTimes.html is the hand-maintained index of the TeamTopTimes
+    // folder. It is left out of Downloads because the panel now lists that
+    // folder's files one by one, and because its extensionless URL collides
+    // with the folder of the same name (the host then serves the folder, which
+    // has listings off -- a 403).
     function isIgnored(name) {
-        return /^\./.test(name) || /^(season\.html|meets\.json)$/i.test(name);
+        return /^\./.test(name) ||
+            /^(season\.html|meets\.json|teamtoptimes\.html)$/i.test(name) ||
+            /^thumbs\.db$/i.test(name);
     }
 
     function label(name) {
         return name.replace(/\.[^.]*$/, "").replace(/_/g, " ");
+    }
+
+    // The team code a TeamTopTimes/ file is named after: the name without its
+    // extension and without a trailing "-TT" (SEWY-TT.TXT -> SEWY), upper-cased
+    // for the lookup. Mirrors Get-TeamCode in tools/SeasonFiles.ps1.
+    function teamCode(name) {
+        return name.replace(/\.[^.]*$/, "").replace(/-TT$/i, "").toUpperCase();
+    }
+
+    // A Team Top Times file is named after the team's code, which on its own
+    // says nothing to a reader, so team-codes.json turns it into a name. An
+    // unmapped code keeps the label it would otherwise have.
+    function fileLabel(f, names) {
+        if ((f.kind || pathKind(f.path, f.name)) === "teamTopTimes" && names) {
+            var name = names[teamCode(f.name)];
+            if (name) { return name + " (" + teamCode(f.name) + ")"; }
+        }
+        return label(f.name);
+    }
+
+    // Team code -> team name. Shared with tools/Update-SeasonPage.ps1, which
+    // reads the same file when it regenerates the fallback markup. Resolved
+    // from the site root, like season-files.php above.
+    var namesPromise = null;
+    function loadTeamNames() {
+        if (!namesPromise) {
+            namesPromise = fetchText(new URL("../../team-codes.json", base).href)
+                .then(function (text) { return JSON.parse(text).teams || {}; })
+                .catch(function () { return {}; }); // no map: bare codes, as before
+        }
+        return namesPromise;
     }
 
     // Parse an Apache autoindex page into {files: [...], dirs: [...]} of
@@ -125,8 +186,13 @@
             root.files.forEach(function (n) {
                 if (!isIgnored(n)) { all.push({ name: n, path: n }); }
             });
-            var meetDirs = root.dirs.filter(function (d) { return /^\d{4}-\d{2}-\d{2}_/.test(d); });
-            return Promise.all(meetDirs.map(function (d) {
+            // Dated meet folders, plus TeamTopTimes. Each folder is loaded with
+            // its own catch below, so one unreadable folder (TeamTopTimes
+            // usually is: listings are off) never fails the whole fallback.
+            var subDirs = root.dirs.filter(function (d) {
+                return /^\d{4}-\d{2}-\d{2}_/.test(d) || /^teamtoptimes$/i.test(d);
+            });
+            return Promise.all(subDirs.map(function (d) {
                 return loadListing(d).then(function (l) {
                     l.files.forEach(function (n) {
                         if (!isIgnored(n)) { all.push({ name: n, path: d + "/" + n }); }
@@ -142,7 +208,11 @@
         if (!filesPromise) {
             filesPromise = Promise.resolve().then(collectFromPhp).catch(collectFromListings)
                 .then(function (all) {
-                    return all.filter(function (f) { return !isIgnored(f.name); });
+                    return all.filter(function (f) { return !isIgnored(f.name); })
+                        .map(function (f) {
+                            f.kind = pathKind(f.path, f.name);
+                            return f;
+                        });
                 });
         }
         return filesPromise;
@@ -156,21 +226,28 @@
         return metaPromise;
     }
 
-    // Plain ordinal ordering, matching Sort-Ordinal in the generator.
+    // Plain ordinal ordering, matching Sort-Ordinal in the generator. Path
+    // breaks a tie on the name, which happens when the same filename exists in
+    // two places in one season (a season root and its TeamTopTimes/ folder both
+    // holding JOHN-TT.TXT); the generator's sort is unstable, so leaving that
+    // tie open would order the two differently on each side.
     function byName(a, b) {
-        return a.name < b.name ? -1 : (a.name > b.name ? 1 : 0);
+        if (a.name !== b.name) { return a.name < b.name ? -1 : 1; }
+        return a.path < b.path ? -1 : (a.path > b.path ? 1 : 0);
     }
 
-    function renderDownloads(files) {
+    function renderDownloads(files, names) {
         var html = "";
         CATEGORIES.forEach(function (cat) {
-            var list = files.filter(function (f) { return fileKind(f.name) === cat.kind; }).sort(byName);
+            var list = files.filter(function (f) {
+                return (f.kind || pathKind(f.path, f.name)) === cat.kind;
+            }).sort(byName);
             if (!list.length) { return; }
             html += '<details class="dl-category" open>' +
                 "<summary>" + esc(cat.name) + " (" + list.length + ")</summary>" +
                 '<ul class="downloads-list">' +
                 list.map(function (f) {
-                    return '<li><a href="' + esc(encodePath(f.path.replace(/\.html$/, ""))) + '">' + esc(label(f.name)) + "</a></li>";
+                    return '<li><a href="' + esc(encodePath(f.path.replace(/\.html$/, ""))) + '">' + esc(fileLabel(f, names)) + "</a></li>";
                 }).join("") +
                 "</ul></details>";
         });
@@ -180,9 +257,10 @@
     function loadDownloads() {
         var target = document.getElementById("downloads-dynamic");
         if (!target) { return; }
-        collectFiles().then(function (files) {
+        Promise.all([collectFiles(), loadTeamNames()]).then(function (r) {
+            var files = r[0], names = r[1];
             if (!files.length) { return; } // listing unavailable: keep fallback
-            target.innerHTML = renderDownloads(files);
+            target.innerHTML = renderDownloads(files, names);
         }).catch(function () { /* keep fallback */ });
     }
 
@@ -325,8 +403,9 @@
         files.forEach(function (f) {
             var i = f.path.indexOf("/");
             if (i < 0) { return; } // season-root file, not a meet's
+            if (isTeamTopTimesPath(f.path)) { return; } // not a meet folder
             var folder = f.path.slice(0, i);
-            var kind = fileKind(f.name);
+            var kind = f.kind || pathKind(f.path, f.name);
             map[folder] = map[folder] || {};
             (map[folder][kind] = map[folder][kind] || []).push(f);
         });
@@ -468,7 +547,7 @@
         }).catch(function () { /* keep fallback */ });
     }
 
-    window.AmymsaSeasonDynamic = { fileKind: fileKind, parseListing: parseListing, parseHighPoint: parseHighPoint, renderDownloads: renderDownloads, renderHighPoint: renderHighPoint, buildLinks: buildLinks, groupByFolder: groupByFolder };
+    window.AmymsaSeasonDynamic = { fileKind: fileKind, pathKind: pathKind, teamCode: teamCode, parseListing: parseListing, parseHighPoint: parseHighPoint, renderDownloads: renderDownloads, renderHighPoint: renderHighPoint, buildLinks: buildLinks, groupByFolder: groupByFolder };
 
     document.addEventListener("DOMContentLoaded", function () {
         loadMeetCards();
