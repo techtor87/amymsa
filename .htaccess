@@ -30,6 +30,10 @@ RewriteEngine On
 # Leave the CGI folders alone.
 RewriteRule ^(cgi|cgi-bin)/ - [L]
 
+# newsletters.html sits next to the newsletters/ folder, so Apache sends
+# /newsletters to /newsletters/ (403, no index). Serve the page there.
+RewriteRule ^newsletters/$ newsletters.html [L]
+
 # 1. /index.html and /folder/index.html -> the folder URL.
 RewriteCond %{THE_REQUEST} \s/+(?:[^\s?]*/)?index\.html[\s?]
 RewriteRule ^(.*?)index\.html$ /$1 [R=301,L]
