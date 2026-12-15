@@ -1,0 +1,20 @@
+# cPanel Git Version Control deploy (cPanel > Files > Git Version Control >
+# Manage > Pull or Deploy > "Deploy HEAD Commit").
+#
+# Copies the site out of the cPanel clone of this repo into the web root.
+# Nothing has to be built first: every page is assembled by PHP on request.
+#
+# CHECK BEFORE THE FIRST DEPLOY:
+#   DEPLOYPATH must be the folder the site is served from. To try the new
+#   pages on a test copy first, point it at that folder instead.
+#
+# No --delete on purpose: files uploaded straight to the server (forms,
+# newsletters, meet files) that aren't in git yet are left alone. That also
+# means files removed from git stay on the server until you delete them
+# there; the .htaccess rules make sure the retired season.html / results.html
+# / newsletters.html / index.html copies are never served.
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=$HOME/public_html/
+    - /usr/bin/rsync -rlt --exclude='.git' --exclude='.github' --exclude='.vscode' --exclude='.cpanel.yml' --exclude='.gitignore' --exclude='tools/' --exclude='docs/' --exclude='*.md' --exclude='*.ps1' ./ "$DEPLOYPATH"

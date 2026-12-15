@@ -1,0 +1,12 @@
+{
+  "_comment": [
+    "Titles and dates for newsletter files whose names don't follow the usual",
+    "patterns (2027_01_Newsletter.pdf, 2027_Championship_Newsletter.pdf,",
+    "..._Part_2.pdf). The date only decides the order; it isn't shown.",
+    "Add \"hidden\": true to keep a file off the page without deleting it."
+  ],
+  "2026_Championship_Meet_Rules_&_Policies.pdf": {
+    "title": "2026 Championship Meet Rules & Policies",
+    "date": "2026-03-20"
+  }
+}

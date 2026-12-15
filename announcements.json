@@ -1,0 +1,17 @@
+{
+  "_comment": [
+    "Hand-written notes for the homepage's Latest News. Heat sheets and results",
+    "are announced automatically -- use this only for anything else (positive",
+    "check-in events, entry deadlines, venue changes...).",
+    "",
+    "  html     the text; HTML is allowed (links, <br />)",
+    "  posted   YYYY-MM-DD: first day it shows (default: today)",
+    "  expires  YYYY-MM-DD: last day it shows (default: 14 days after posted)",
+    "",
+    "Expired entries simply stop showing; delete them whenever you like.",
+    "Example:",
+    "  { \"posted\": \"2027-03-01\", \"expires\": \"2027-03-16\",",
+    "    \"html\": \"The 2027 Championship entries are due to Mark Barnhart by NOON March 16th.\" }"
+  ],
+  "announcements": []
+}

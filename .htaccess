@@ -15,6 +15,10 @@
 AddType text/html .html
 AddOutputFilter INCLUDES .html
 
+# The homepage is index.php (built from the files on each request). index.html
+# is only a fallback should PHP ever be unavailable.
+DirectoryIndex index.php index.html
+
 # ---------------------------------------------------------------------------
 # Clean (extensionless) URLs
 #   /teams/grove-city          is served from teams/grove-city.html
@@ -30,9 +34,17 @@ RewriteEngine On
 # Leave the CGI folders alone.
 RewriteRule ^(cgi|cgi-bin)/ - [L]
 
-# newsletters.html sits next to the newsletters/ folder, so Apache sends
+# lib/ holds the PHP the pages include; it is not a page itself.
+RewriteRule ^lib/ - [F,L]
+
+# Season pages: /Results/S2026-2027/season is built by season.php from that
+# season's folder on every request. Comes before the .html rule below, so a
+# leftover season.html on the server is never served.
+RewriteRule ^Results/(S\d{4}-\d{4})/season$ season.php?season=$1 [L,QSA]
+
+# newsletters.php sits next to the newsletters/ folder, so Apache sends
 # /newsletters to /newsletters/ (403, no index). Serve the page there.
-RewriteRule ^newsletters/$ newsletters.html [L]
+RewriteRule ^newsletters/$ newsletters.php [L]
 
 # 1. /index.html and /folder/index.html -> the folder URL.
 RewriteCond %{THE_REQUEST} \s/+(?:[^\s?]*/)?index\.html[\s?]
@@ -41,6 +53,13 @@ RewriteRule ^(.*?)index\.html$ /$1 [R=301,L]
 # 2. /anything.html -> /anything
 RewriteCond %{THE_REQUEST} \s/+[^\s?]*\.html[\s?]
 RewriteRule ^(.+)\.html$ /$1 [R=301,L]
+
+# 3a. /anything -> anything.php, if that file exists (/results, /newsletters).
+#     Checked before the .html rule, so a leftover results.html or
+#     newsletters.html on the server is never served instead.
+RewriteCond %{REQUEST_URI} !/$
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+)$ $1.php [L]
 
 # 3. /anything -> anything.html, if that file exists. Checked before the
 #    directory case on purpose: newsletters.html sits next to a newsletters/

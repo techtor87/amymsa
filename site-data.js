@@ -58,40 +58,26 @@ window.AmymsaSiteData = (function () {
     var newslettersPromise = null; // in-memory only; one fetch per page load, shared by every caller
 
     // Resolves to an array of { date: "YYYY-MM-DD", href, label }, newest
-    // first. Reads directly out of /newsletters.html (the full archive)
-    // so there is a single source of truth -- nothing about which
-    // newsletters exist is duplicated here. See the comment on the
-    // archive's <li data-date="..."> markup in newsletters.html.
+    // first, from /newsletters.php?format=json -- the same list the
+    // newsletters page shows, read from the newsletters/ folder.
     function fetchNewsletters() {
         if (newslettersPromise) {
             return newslettersPromise;
         }
-        // Explicit .html: "/newsletters" collides with the newsletters/ folder and
-        // some hosts redirect it to "/newsletters/" (403, no index) when the
-        // extensionless rewrite in .htaccess isn't honored.
-        newslettersPromise = fetch("/newsletters.html")
+        // newsletters.php builds the list from the files in /newsletters on
+        // each request (already sorted newest first). Explicit .php: the
+        // extensionless "/newsletters" collides with the newsletters/ folder.
+        newslettersPromise = fetch("/newsletters.php?format=json")
             .then(function (resp) {
                 if (!resp.ok) {
-                    throw new Error("newsletters.html not found");
+                    throw new Error("newsletter list not available");
                 }
-                return resp.text();
+                return resp.json();
             })
-            .then(function (html) {
-                var doc = new DOMParser().parseFromString(html, "text/html");
-                var links = doc.querySelectorAll("li[data-date] > a");
-                var items = Array.prototype.map.call(links, function (a) {
-                    return {
-                        date: a.parentElement.getAttribute("data-date"),
-                        href: toRootRelative(a.getAttribute("href")),
-                        label: a.textContent.trim()
-                    };
+            .then(function (items) {
+                return items.map(function (n) {
+                    return { date: n.date, href: toRootRelative(n.href), label: n.label };
                 });
-                items.sort(function (a, b) {
-                    if (a.date > b.date) return -1;
-                    if (a.date < b.date) return 1;
-                    return 0;
-                });
-                return items;
             });
         return newslettersPromise;
     }
