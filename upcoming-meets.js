@@ -27,6 +27,7 @@
 // Each card may also carry data-deadline="YYYY-MM-DD" (generated from
 // meets.json; defaults to 1 week before the meet start). When present it is
 // shown on the homepage card as "All meet updates need to be submitted by ...".
+// Virtual meets (location contains "Virtual") don't show that note.
 //
 // Heat sheets: once a meet's folder holds a Heat_Sheet_* file, the card links
 // the newest one (highest _rN revision) and adds "All heat sheet corrections
@@ -162,7 +163,7 @@
                 '<div class="upcoming-meet-date">' + esc(formatDateRange(m.start, m.end)) + '</div>' +
                 '<h3 class="upcoming-meet-location">' + esc(m.location) + '</h3>' +
                 (m.schedule ? '<p class="upcoming-meet-schedule">' + esc(m.schedule) + '</p>' : '') +
-                (m.deadline ? '<p class="upcoming-meet-deadline">All meet updates need to be submitted by ' + esc(formatDate(m.deadline)) + '</p>' : '') +
+                (m.deadline && !/virtual/i.test(m.location) ? '<p class="upcoming-meet-deadline">All meet updates need to be submitted by ' + esc(formatDate(m.deadline)) + '</p>' : '') +
                 (m.heatSheet
                     ? '<p class="upcoming-meet-heatsheet"><a href="' + esc(m.heatSheet.href) + '" target="top">' + esc(m.heatSheet.label) + '</a></p>' +
                       '<p class="upcoming-meet-deadline">All heat sheet corrections need to be submitted by 5:00 p.m. on Thursday, ' +
