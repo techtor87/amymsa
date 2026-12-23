@@ -62,7 +62,7 @@ header('Content-Type: text/html; charset=utf-8');
                 <p class="upcoming-meet-schedule">Schedule: <?= amy_esc(strip_tags($m['schedule'])) ?></p>
 <?php endif; ?>
 <?php if ($deadline && !preg_match('/virtual/i', $location)): ?>
-                <p class="upcoming-meet-deadline">All meet updates need to be submitted by <?= amy_esc(amy_long_date($deadline)) ?></p>
+                <p class="upcoming-meet-deadline">All meet entries need to be submitted to the meet director by <?= amy_esc(amy_long_date($deadline)) ?> at noon</p>
 <?php endif; ?>
 <?php if ($hs): ?>
                 <p class="upcoming-meet-heatsheet"><a href="/Results/<?= $m['season'] ?>/<?= amy_href($m['folder'] . '/' . $hs) ?>" target="top"><?= amy_esc(amy_heat_sheet_label($hs)) ?></a></p>

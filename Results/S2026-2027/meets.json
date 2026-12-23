@@ -79,7 +79,7 @@
     {
       "folder": "2027-01-10_Grove_City_YMCA",
       "start": "2027-01-10",
-      "deadline": "2027-01-03",
+      "deadline": "2027-01-04",
       "dateText": "Jan. 10",
       "location": "Grove City YMCA",
       "director": "Carol Ide",
@@ -88,7 +88,7 @@
     {
       "folder": "2027-01-24_The_Bridge_Sports_Complex",
       "start": "2027-01-24",
-      "deadline": "2027-01-17",
+      "deadline": "2027-01-18",
       "dateText": "Jan. 24",
       "location": "Harrison County YMCA @ Bridge Sports Complex",
       "director": "Mark Barnhart",
@@ -97,7 +97,7 @@
     {
       "folder": "2027-02-07_Corry_YMCA",
       "start": "2027-02-07",
-      "deadline": "2027-01-31",
+      "deadline": "2027-02-01",
       "dateText": "Feb. 7",
       "location": "Corry YMCA",
       "director": "Jen McClellan",
@@ -106,7 +106,7 @@
     {
       "folder": "2027-02-21_Youngstown_YMCA",
       "start": "2027-02-21",
-      "deadline": "2027-02-14",
+      "deadline": "2027-02-15",
       "dateText": "Feb. 21",
       "location": "Youngstown YMCA",
       "sublines": [
@@ -116,11 +116,11 @@
       "schedule": "A"
     },
     {
-      "folder": null,
+      "folder": "2027-03-07_Franklin_YMCA",
       "start": "2027-03-07",
-      "deadline": "2027-02-28",
+      "deadline": "2027-03-01",
       "dateText": "Mar. 7",
-      "location": "TBD",
+      "location": "Franklin YMCA",
       "director": "Carol Ide",
       "schedule": "B"
     },
@@ -134,7 +134,7 @@
       "folder": "2027-04-03_AMYMSA_Championships",
       "start": "2027-04-03",
       "end": "2027-04-04",
-      "deadline": "2027-03-27",
+      "deadline": "2027-03-29",
       "dateText": "April 3 &amp; 4",
       "location": "AMYMSA Championships",
       "sublines": [
